@@ -1,9 +1,10 @@
 # Infarct volume variability in rodent MCAO models
 
-Data, code and calculator for a systematic review and meta-analysis of **variability in control
-groups** of the rodent middle cerebral artery occlusion model. The review asks how much the infarct
-volume of an untreated control group varies, because that number, and not the size of the infarct, is
-what a sample size calculation needs.
+Data, code and calculator for a systematic review and meta-analysis of **variability in ischemic
+control groups** of the rodent middle cerebral artery occlusion model. Ischemic control means the
+occluded, untreated arm that a treatment study compares against, never a sham-operated group. The
+review asks how much that group's infarct volume varies, because that number, and not the size of
+the infarct, is what a sample size calculation needs.
 
 Principal investigator: Richard Simon Machado, Universidade do Estado de Santa Catarina, Departamento
 de Ciências Biológicas.
@@ -76,7 +77,8 @@ sources' own terms.
 
 The manuscript is in preparation. Until it appears, cite this archive:
 
-> Machado RS. Infarct volume variability in rodent MCAO models: data, code and calculator.
+> Machado RS. Infarct volume variability in ischemic control groups of rodent MCAO models: data,
+> code and calculator.
 > Zenodo. https://doi.org/10.5281/zenodo.25772088
 
 That is the concept DOI and it always resolves to the newest version. Version v1.0.0 has its own
