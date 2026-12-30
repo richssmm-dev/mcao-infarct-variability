@@ -35,7 +35,12 @@ UNIT_LAB <- c("mm3"                   = "Infarct in mm\u00b3",
               "area_slice"            = "Area per slice",
               "other"                 = "Other units")
 unit_lab <- function(x) ifelse(is.na(UNIT_LAB[x]), x, UNIT_LAB[x])
+# Every plot is kept so 110_composite_figures.R can assemble the multi-panel figures from the same
+# objects the single-panel files are drawn from. Rebuilding the panels in a second script would let
+# the two drift apart, which is exactly the kind of divergence this project keeps finding.
+PLOTS <- list()
 save_fig <- function(p, name, w = 8, h = 5.5) {
+  PLOTS[[name]] <<- p
   if (BARE) {
     p <- if (inherits(p, "patchwork")) {
       (p & labs(title = NULL, subtitle = NULL, caption = NULL)) +
@@ -245,8 +250,9 @@ if (!is.null(tl)) {
   sl <- tf$estimate[tf$term == "ln_mean"]; lo <- tf$ci_lo[tf$term == "ln_mean"]; hi <- tf$ci_hi[tf$term == "ln_mean"]
   tlw <- read_csv(file.path(A, "taylor_law.csv"), show_col_types = FALSE) %>%
     filter(scenario == "as_reported", subset != "ALL units")
+  tl$unit_label <- unit_lab(tl$unit_category)
   p <- ggplot(tl, aes(ln_mean, ln_sd)) +
-    geom_point(aes(colour = unit_lab(unit_category)), alpha = .4, size = 1) +
+    geom_point(aes(colour = unit_label), alpha = .4, size = 1) +
     geom_smooth(method = "lm", formula = y ~ x, colour = ACC, se = FALSE, linewidth = .9) +
     geom_abline(slope = 1, intercept = median(tl$ln_sd - tl$ln_mean), linetype = 2, colour = WARN) +
     annotate("text", x = Inf, y = -Inf, hjust = 1.03, vjust = -1.2, size = 3.2, colour = "grey25",
@@ -300,7 +306,7 @@ if (nrow(fm) > 30) {
     geom_point(alpha = .35, size = 1, colour = "grey25") +
     geom_smooth(method = "lm", formula = y ~ x, colour = WARN, se = FALSE, linewidth = .8) +
     scale_y_reverse("Imprecision  1 / sqrt(n)") +
-    scale_x_continuous("Mean infarct volume of the control group (mm3)") +
+    scale_x_continuous("Mean infarct volume of the control group (mm\u00b3)") +
     labs(title = "Mean infarct volume against study size",
          subtitle = sprintf("Control groups reported in mm3 (n = %d)", nrow(fm)),
          caption = "A gradient here would suggest that smaller studies report systematically different infarct sizes.")
@@ -383,3 +389,5 @@ p <- ggplot(att, aes(rep, cv)) +
 save_fig(p, "S02_attrition_reporting", 8, 5)
 
 cat(sprintf("\n%d files written to %s/\n", length(list.files(OUT)), OUT))
+saveRDS(PLOTS, file.path(A, "figure_objects.rds"))
+cat(sprintf("%d plot objects saved for the composite figures\n", length(PLOTS)))

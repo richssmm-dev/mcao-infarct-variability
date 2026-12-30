@@ -129,8 +129,15 @@ def main():
             path = os.path.join(OUT, entry)
             shutil.rmtree(path) if os.path.isdir(path) else os.remove(path)
     tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
-    held_back = [f for f in tracked if f.startswith("manuscript/")]
-    tracked = [f for f in tracked if not f.startswith("manuscript/")]
+    # The manuscript stays back until acceptance, and so do the three builders that carry its
+    # text: they hold the reference list, the figure legends and the supplement's prose. They
+    # produce no result, so holding them leaves no claim in the paper without its code.
+    HOLD = ("105_build_stroke_manuscript.py", "106_build_supplement.py",
+            "107_build_legends_stroke.py")
+    def withheld(f):
+        return f.startswith("manuscript/") or os.path.basename(f) in HOLD
+    held_back = [f for f in tracked if withheld(f)]
+    tracked = [f for f in tracked if not withheld(f)]
     stripped, copied, total_abs = [], 0, 0
     for rel in tracked:
         src = os.path.join(ROOT, rel)
