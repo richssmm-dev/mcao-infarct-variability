@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00162",
+ "groups": [
+  {
+   "group_id": "R00162_g01",
+   "figure_id": "Fig 5",
+   "panel": "Total, vehicle (open bar)",
+   "image": "data/raw/pdf_pages/fig_R00162_f5_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 938,
+    "v0": 0,
+    "p1": 50,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 259,
+   "err_px": 50,
+   "mean": 22.94,
+   "dispersion_value": 7.06,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.9,
+   "note": "Upper error bar only; legend states mean+-SD, n=6."
+  }
+ ]
+}

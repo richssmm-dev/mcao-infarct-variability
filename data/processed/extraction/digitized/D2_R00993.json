@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00993",
+ "groups": [
+  {
+   "group_id": "R00993_g01",
+   "figure_id": "Fig 1E (D1, Vehicle)",
+   "panel": "E D1 white bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00993_p26z_D2.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 437,
+    "v0": 0,
+    "p1": 33,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 103,
+   "err_px": 93,
+   "mean": 413.4,
+   "dispersion_value": 12.3,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar from zero; error bar upward only; legend does not state error type (SEM/SD unclear). Pixel reads on 100-px grid approximate."
+  },
+  {
+   "group_id": "R00993_g02",
+   "figure_id": "Fig 1E (D14, Vehicle)",
+   "panel": "E D14 white bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00993_p26z_D2.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 437,
+    "v0": 0,
+    "p1": 33,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 167,
+   "err_px": 157,
+   "mean": 334.2,
+   "dispersion_value": 12.3,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar from zero; error bar upward only; legend does not state error type (SEM/SD unclear). Pixel reads on 100-px grid approximate."
+  },
+  {
+   "group_id": "R00993_g03",
+   "figure_id": "Fig 1E (D35, Vehicle)",
+   "panel": "E D35 white bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00993_p26z_D2.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 437,
+    "v0": 0,
+    "p1": 33,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 225,
+   "err_px": 222,
+   "mean": 262.4,
+   "dispersion_value": 3.7,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Bar from zero; error bar upward only; legend does not state error type (SEM/SD unclear). Pixel reads on 100-px grid approximate. D35 error bar very short."
+  }
+ ]
+}

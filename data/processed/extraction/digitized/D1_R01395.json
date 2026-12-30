@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01395",
+ "groups": [
+  {
+   "group_id": "R01395_g01",
+   "figure_id": "Fig 1f",
+   "panel": "f",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01395_Fig1f_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 262,
+    "v0": 0,
+    "p1": 35,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 151,
+   "err_px": 119,
+   "mean": 7.34,
+   "dispersion_value": 2.11,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% total infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Vehicle+MCAO bar (dark grey); pixels in crop coordinates."
+  }
+ ]
+}

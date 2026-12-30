@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01542",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly allocated'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male ICR mice 25–30 g; no between-group baseline comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "'Double-blind' claimed for treatment and behaviour; surgeon or caregiver blinding not explicit."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct area analysed 'by an investigator blinded to the experimental groups'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths excluded and mortality plotted, but allocated n unstated; analysed n varies (5–26)."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, deficits, weight, mortality and brain water all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Large varying control n across protocols suggests possible pooling/reuse of controls; not stated."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Isoflurane anaesthesia. Deaths attributed to surgical vessel rupture were excluded from other outcomes."
+}

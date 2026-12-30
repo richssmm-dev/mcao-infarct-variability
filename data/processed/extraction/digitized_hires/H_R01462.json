@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01462",
+ "groups": [
+  {
+   "group_id": "R01462_g02",
+   "figure_id": "Fig 7L (beta-cyclodextrin)",
+   "image": "fig_R01462_g02_H2.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1097.9,
+    "v0": 0,
+    "p1": 963.1,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 987.5,
+   "err_px": 981.35,
+   "mean": 24.57,
+   "dispersion_value": 1.37,
+   "dispersion_type": "error bar (type not stated)",
+   "px_per_errorbar": 6.15,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": false,
+   "note": "Source is a native-resolution JPG (g007); 600 dpi gives no extra detail, so measured by pixel-profile on the original. Mean agrees with previous (24.8) but dispersion 1.37 vs previous 1.13 (+21%). Error bar read at cap centre; bar top at outline edge. Dispersion type not stated here (assumed SEM, error bar one-sided)."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00816",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into five groups'; method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult male SD, 200–250 g; no per-group baseline comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described for surgery or care."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "6 of 12 per group used for TTC; selection method not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neurological test only, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths and exclusions not reported; only scores 1–4 counted as useful models."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, infarct volume, Akt and p-Akt all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Neurological score df=23 implies not all 12 per group analysed."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Only housing temperature reported. blinded_assessment scored 0: blinding covered neurological test, not infarct."
+}

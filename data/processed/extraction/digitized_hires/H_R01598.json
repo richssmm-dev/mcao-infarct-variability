@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01598",
+ "groups": [
+  {
+   "group_id": "R01598_g01",
+   "figure_id": "Fig 2b",
+   "image": "data/raw/pdf_pages/fig_R01598_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 172.16666666666666,
+    "v0": 0,
+    "p1": 25.0,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 69.5,
+   "err_px": 64.66666666666667,
+   "mean": 55.81,
+   "dispersion_value": 2.63,
+   "dispersion_type": "SEM (per legend)",
+   "px_per_errorbar": 4.8,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "MCAO group. Source JPG low resolution; pixels read on 6x upscale of crop (163x178) and divided by 6. Bar top = outline top; upper whisker cap centre used. Lower whisker hidden behind data points, so only upper arm measured. Whisker partly overlaps a data dot."
+  }
+ ]
+}

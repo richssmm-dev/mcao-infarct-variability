@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00480",
+ "groups": [
+  {
+   "group_id": "R00480_g01",
+   "figure_id": "Fig 6",
+   "image": "data/raw/pdf_pages/fig_R00480_g01_V.png",
+   "calibration": {
+    "p0": 548,
+    "v0": 0,
+    "p1": 107,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 121,
+   "err_px": 45,
+   "mean": 19.37,
+   "dispersion_value": 3.45,
+   "unit": "%",
+   "confidence_0_to_1": 0.75,
+   "note": "Vehicle marker at 0 h; error bar upward end."
+  }
+ ]
+}

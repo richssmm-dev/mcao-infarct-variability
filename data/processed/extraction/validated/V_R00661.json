@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00661",
+ "groups": [
+  {
+   "group_id": "R00661_g01",
+   "figure_id": "Fig. 4B",
+   "image": "fig_R00661_g01_V.png",
+   "calibration": {
+    "p0": 913,
+    "v0": 0,
+    "p1": 176,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 465,
+   "err_px": 316,
+   "mean": 24.31,
+   "dispersion_value": 8.09,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.85,
+   "note": "cMCAO bar. Figure error bars are 95% CI (stated in figure); dispersion_value is the CI half-width (upper 32.40, lower 16.17), not SD/SEM."
+  }
+ ]
+}

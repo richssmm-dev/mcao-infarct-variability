@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00025",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Mice 'studied in 6 groups'; no randomisation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Overall weight 25-32 g; sex, age and weight by group not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Only lighting cycle described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgeon/caregiver blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neurological score and immunostaining, not for infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mice with hippocampal involvement excluded; number not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, neurological score, Evans blue, immunohistochemistry and physiology all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Saline is the only vehicle, although 7-NI was dissolved in peanut oil."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Blinded assessment credited for neurological score/immunostaining only. Chloral hydrate anaesthesia."
+}

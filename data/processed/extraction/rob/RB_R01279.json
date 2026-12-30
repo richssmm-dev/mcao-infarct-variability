@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01279",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation not mentioned in the available text."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male C57BL6 mice; age and weight not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mortality compared but counts, exclusions and allocated n not given; criteria only in supplement."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Hemorrhage, infarct, neurologic outcome, mortality and platelet function all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Group sizes for infarct volume not stated in text."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 1,
+ "notes": "Methods mostly in supplement, not available in this file; anaesthetic not named. Judged on main text only."
+}

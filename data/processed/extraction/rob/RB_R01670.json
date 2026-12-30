@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01670",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned to six groups'; no method of sequence generation stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 6 weeks, 250-280 g; pre-treatment Zea Longa scores equal across MCAO groups (P > 0.05)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Standard cages and controlled environment; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for infarct or immunofluorescence assays not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Rats without paralysis excluded, but number of exclusions and deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods (scores, infarct, immunofluorescence, blots) all have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "TTC used for infarct volume about three weeks after MCAO, a questionable time point for TTC."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Temperature credit rests on 'maintained at 37°C' during MCAO surgery."
+}

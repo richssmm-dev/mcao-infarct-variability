@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00176",
+ "groups": [
+  {
+   "group_id": "R00176_g01",
+   "figure_id": "Fig. 2A",
+   "image": "fig_R00176_g01_V.png",
+   "calibration": {
+    "p0": 614,
+    "v0": 0,
+    "p1": 191,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 315,
+   "err_px": 294,
+   "mean": 28.27,
+   "dispersion_value": 1.99,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Err bar end = mean+err (SEM presumed). Accidentally saw page 946 text (Results) showing the IFN-g-KO value 32.4 mm3 and a cut-off WT value; BALB/c value not seen. Measured from figure Fig 2A."
+  }
+ ]
+}

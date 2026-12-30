@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00215",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'mice were divided into 5 groups'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Weight range 24–33 g; sex, age and weight by group not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Masked observer stated for neurologic score only, not infarct."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "38 mice studied; Table 1 sums to 36, unexplained; deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are all reported in Results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No conflict of interest statement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "blinded_assessment scored for neurologic score only. Two vehicle control groups (ICV PBS at 1 h and 3 h)."
+}

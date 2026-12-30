@@ -1,0 +1,63 @@
+{
+ "screen_id": "P00235",
+ "groups": [
+  {
+   "group_id": "P00235_g01",
+   "figure_id": "Fig 3B",
+   "panel": "DIO-GFP",
+   "image": "data/raw/preprint_figures/P00235_p36.png",
+   "page": 36,
+   "calibration": {
+    "axis": "y",
+    "p0": 924,
+    "v0": 0,
+    "p1": 461,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "points_px": [
+    565,
+    583,
+    601,
+    646,
+    713,
+    722
+   ],
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "mm3 (infarct volume)",
+   "confidence_0_to_1": 0.9,
+   "note": "All six individual animals are plotted, so the SD comes from the points rather than from the whisker. DIO-GFP is the non-DREADD control of the chemogenetic DMH experiment. Caption gives n = 6 and mean +/- SEM; the whisker read back as 5.7 against a 5.9 SEM computed from the points, which confirms both the reading and the caption. Read from a 3x crop."
+  },
+  {
+   "group_id": "P00235_g02",
+   "figure_id": "Fig 6A",
+   "panel": "DIO-GFP (vlPOA)",
+   "image": "data/raw/preprint_figures/P00235_p40.png",
+   "page": 40,
+   "calibration": {
+    "axis": "y",
+    "p0": 639.5,
+    "v0": 0,
+    "p1": 226.0,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "points_px": [
+    301,
+    326,
+    329.5,
+    371,
+    391,
+    392,
+    415,
+    530
+   ],
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "mm3 (infarct volume)",
+   "confidence_0_to_1": 0.9,
+   "note": "The second control group of this paper, and the one the first reading left unrecorded: the optogenetic experiment on the vlPOA to DMH pathway has its own GFP-only arm, vlPOA-VGAT:GFP, against ChR2. Its eight markers were located by colour threshold on the grey square fill, which is the n the caption states, and their mean of 37.37 lands within 0.01 of the drawn bar top at 37.36. One animal at 15.9 against a cluster from 32 to 49 pulls the SD to 10.4 and the CV to 0.28. The locator did score this page; the group was missed because the study's first reading stopped at Figure 3."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00672",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat tMCAO macrophage infusion MRI study; lesions shown only qualitatively, no infarct volume quantified; saline control tMCAO n=1.",
+ "ft_where": "Results, MRI; Table 1; Figs 2-4",
+ "study": {
+  "doi": "10.1002/nbm.2826",
+  "first_author": "Riou",
+  "year": 2013,
+  "country": "France",
+  "journal": "NMR in Biomedicine",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

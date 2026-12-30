@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01778",
+ "groups": [
+  {
+   "group_id": "R01778_g01",
+   "figure_id": "Fig 8A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01778_A_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 235,
+    "v0": 0,
+    "p1": 33,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 146,
+   "err_px": 116,
+   "mean": 35.25,
+   "dispersion_value": 11.88,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct area %",
+   "confidence_0_to_1": 0.7,
+   "note": "I/R untreated bar (second bar); dots visible ~11, legend n=6-13"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "screen_id": "R01263",
+ "groups": [
+  {
+   "group_id": "R01263_g01",
+   "figure_id": "Fig 6A",
+   "panel": "A CTR infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01263_6Az_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 318,
+    "v0": 0,
+    "p1": 38,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 173,
+   "err_px": 155,
+   "mean": 41.43,
+   "dispersion_value": 5.14,
+   "dispersion_type": "SD",
+   "points": [
+    63.4,
+    57.1,
+    45.7,
+    30.3,
+    30.3,
+    30.9,
+    31.4
+   ],
+   "n": 7,
+   "unit": "% infarcted volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Mean line and SD bars read (upper 155 px; lower bar at 192 px symmetric); 7 points read, mean of points 41.3 agrees with mean line."
+  }
+ ]
+}

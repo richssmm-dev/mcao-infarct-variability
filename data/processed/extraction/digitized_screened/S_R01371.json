@@ -1,0 +1,74 @@
+{
+ "screen_id": "R01371",
+ "groups": [
+  {
+   "group_id": "R01371_g01",
+   "figure_id": "Fig. 3C",
+   "panel": "WT infarct volume",
+   "image": "fig_S10_3full.png",
+   "page": 10,
+   "calibration": {
+    "p0": 372,
+    "v0": 0,
+    "p1": 176,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean": 23.2,
+   "dispersion_value": 1.48,
+   "dispersion_type": "SEM",
+   "unit": "Infarct volume (%)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "WT bar ~23 on 0-40 % axis; matches."
+  },
+  {
+   "group_id": "R01371_g02",
+   "figure_id": "Fig. 6E",
+   "panel": "WT infarct volume",
+   "image": "fig_S10_6full.png",
+   "page": 15,
+   "calibration": {
+    "p0": 423,
+    "v0": 0,
+    "p1": 240,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean": 26.46,
+   "dispersion_value": 1.58,
+   "dispersion_type": "SEM",
+   "unit": "fraction (axis printed 'Infarct volume (%)', range 0-0.4)",
+   "value_source": "figure",
+   "verdict": "corrected",
+   "what_was_wrong": "Axis is a fraction (0-0.4) though labelled %; 0.2646 must be x100 to be percent.",
+   "confidence_0_to_1": 0.85,
+   "note": "Panel 6D/E; WT cohort mean 0.2646 fraction = 26.5%, consistent with 3C (23%) and 6M (34%)."
+  },
+  {
+   "group_id": "R01371_g03",
+   "figure_id": "Fig. 6M",
+   "panel": "Vehicle infarct volume",
+   "image": "fig_S10_6full.png",
+   "page": 15,
+   "calibration": {
+    "p0": 1195,
+    "v0": 0,
+    "p1": 1010,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean": 33.95,
+   "dispersion_value": 2.27,
+   "dispersion_type": "SEM",
+   "unit": "Infarct volume (%)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Vehicle mean ~34 on 0-40 % axis; matches."
+  }
+ ]
+}

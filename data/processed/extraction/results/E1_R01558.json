@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01558",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse MCAO cell-transplantation study; control group (astrocytes) exists but no infarct volume or size is reported, only behaviour and BDNF/NGF expression.",
+ "ft_where": "Methods 2.11; Results 3.4-3.5; Figures 5-6",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": 2022,
+  "country": "China",
+  "journal": "Frontiers in Bioengineering and Biotechnology",
+  "funding_source": "National Natural Science Foundation of China (No. 82072194); Hunan Provincial Science and Technology Department (No. 2020DK 2001)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

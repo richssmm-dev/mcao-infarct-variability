@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00375",
+ "groups": [
+  {
+   "group_id": "R00375_g02",
+   "figure_id": "Fig 2",
+   "image": "fig_R00375_g02_V1.png",
+   "calibration": {
+    "p0": 508,
+    "v0": 0,
+    "p1": 47,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 374,
+   "err_px": 356,
+   "mean": 72.7,
+   "dispersion_value": 9.8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Striatum, Group II (black dotted) bar; dispersion = error-bar extent above mean (SD/SE not stated in masked view)."
+  }
+ ]
+}

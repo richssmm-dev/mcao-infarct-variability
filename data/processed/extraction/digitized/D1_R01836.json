@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01836",
+ "groups": [
+  {
+   "group_id": "R01836_g01",
+   "figure_id": "Fig 3D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01836_g01_D1u.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 655,
+    "v0": 0,
+    "p1": 122,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 277,
+   "err_px": 213,
+   "mean": 56.7,
+   "dispersion_value": 9.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 11,
+   "unit": "% infarct volume (contralateral)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; image is 5x upscaled crop of gr3.jpg (pixel frame of upscaled crop); error bar upper end read; points not read."
+  },
+  {
+   "group_id": "R01836_g02",
+   "figure_id": "Fig 6B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01836_g02_D1u.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 929,
+    "v0": 0,
+    "p1": 212,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 520,
+   "err_px": 418,
+   "mean": 45.6,
+   "dispersion_value": 11.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "% atrophy (contralateral), cresyl violet tissue loss",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; 5x upscaled crop of gr6.jpg; error bar upper end read; points not read."
+  }
+ ]
+}

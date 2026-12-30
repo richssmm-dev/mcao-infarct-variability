@@ -1,0 +1,109 @@
+{
+ "articles": [
+  {
+   "id": "R00025",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO model group (no EA; vehicle-treated), 3 d TTC, short-term experiment",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods MCAO, Infarct Volume; Figure 2C legend (n=6 per group, mean ± SEM)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Abstract says vehicle injected; MCAO group presumed vehicle control. Long-term (28 d) experiment reports no infarct volume."
+  },
+  {
+   "id": "R00026",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO + vehicle (Veh), TTC after 7 d treatment, post-treatment experiment",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods MCAO, TTC, Statistics (mean ± SD); Figure 1B-C legend (n=5 for each group)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Pre-treatment experiment (Suppl. Fig S1) legend lists no infarct panel, so not counted; infarct size formula is per-section percentage of contralateral area."
+  },
+  {
+   "id": "R00027",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO model group (no treatment), 24 h TTC",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods Materials, TTC; Results Quantitative analysis (n=5 per analysis); Figure 2B legend"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "no",
+   "note": "Deaths per group stated (5 in model group, SAH ~two-thirds); final n of 5 per analysis technique, unclear if TTC n=5 exact. Ratio is infarct area/ipsilateral area."
+  },
+  {
+   "id": "R00032",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO/R + PBS, TTC at day 7",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "not_reported",
+     "where": "Methods 2.1, 2.3, 2.5, 2.10 (mean ± SD); Figure 2b legend"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "yes",
+   "note": "Survival rates per group (MCAO/R 50%) and exclusion criteria stated; infarct n per group not given (92 survivors total; mNSS table suggests n=8). Dispersion SD stated globally, not for figure."
+  },
+  {
+   "id": "R00033",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO without prior exercise, 48 h TTC, edema-corrected",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "mm3",
+     "dispersion_type": "SD",
+     "value_source": "text",
+     "n_reported_how": "per_group_statement",
+     "where": "Results 2.3 (175.9 ± 13.5 mm3); Methods 3.2 (n=12/group); Figure 2 legend (mean ± SD)"
+    }
+   ],
+   "mortality_reported": "zero_stated",
+   "exclusions_reported": "zero_stated",
+   "note": "'All animals completed the study' read as no deaths or exclusions. Control is non-exercised MCAO; abstract says 175.9 ± 13.5 without dispersion type."
+  }
+ ]
+}

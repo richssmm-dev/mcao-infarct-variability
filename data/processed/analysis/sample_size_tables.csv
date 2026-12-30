@@ -1,0 +1,321 @@
+scenario,stratum,groups,studies,cv_pooled,cv_pi_hi,reduction,power,n_pooled,n_worst
+as_reported,ALL (all units),611,375,0.217,0.839,0.2,0.8,20,278
+as_reported,ALL (all units),611,375,0.217,0.839,0.2,0.9,26,371
+as_reported,ALL (all units),611,375,0.217,0.839,0.3,0.8,10,124
+as_reported,ALL (all units),611,375,0.217,0.839,0.3,0.9,13,166
+as_reported,ALL (all units),611,375,0.217,0.839,0.4,0.8,6,71
+as_reported,ALL (all units),611,375,0.217,0.839,0.4,0.9,8,94
+as_reported,ALL (all units),611,375,0.217,0.839,0.5,0.8,5,46
+as_reported,ALL (all units),611,375,0.217,0.839,0.5,0.9,6,61
+as_reported,unit=other,26,15,0.244,1.189,0.2,0.8,25,556
+as_reported,unit=other,26,15,0.244,1.189,0.2,0.9,33,744
+as_reported,unit=other,26,15,0.244,1.189,0.3,0.8,12,248
+as_reported,unit=other,26,15,0.244,1.189,0.3,0.9,15,332
+as_reported,unit=other,26,15,0.244,1.189,0.4,0.8,7,140
+as_reported,unit=other,26,15,0.244,1.189,0.4,0.9,9,187
+as_reported,unit=other,26,15,0.244,1.189,0.5,0.8,5,90
+as_reported,unit=other,26,15,0.244,1.189,0.5,0.9,7,120
+as_reported,unit=mm3,261,168,0.249,0.924,0.2,0.8,26,336
+as_reported,unit=mm3,261,168,0.249,0.924,0.2,0.9,34,450
+as_reported,unit=mm3,261,168,0.249,0.924,0.3,0.8,12,150
+as_reported,unit=mm3,261,168,0.249,0.924,0.3,0.9,16,201
+as_reported,unit=mm3,261,168,0.249,0.924,0.4,0.8,8,85
+as_reported,unit=mm3,261,168,0.249,0.924,0.4,0.9,10,114
+as_reported,unit=mm3,261,168,0.249,0.924,0.5,0.8,6,55
+as_reported,unit=mm3,261,168,0.249,0.924,0.5,0.9,7,73
+as_reported,unit=pct_hemisphere_contra,148,76,0.195,0.717,0.2,0.8,16,203
+as_reported,unit=pct_hemisphere_contra,148,76,0.195,0.717,0.2,0.9,22,272
+as_reported,unit=pct_hemisphere_contra,148,76,0.195,0.717,0.3,0.8,8,91
+as_reported,unit=pct_hemisphere_contra,148,76,0.195,0.717,0.3,0.9,10,122
+as_reported,unit=pct_hemisphere_contra,148,76,0.195,0.717,0.4,0.8,5,52
+as_reported,unit=pct_hemisphere_contra,148,76,0.195,0.717,0.4,0.9,7,69
+as_reported,unit=pct_hemisphere_contra,148,76,0.195,0.717,0.5,0.8,4,34
+as_reported,unit=pct_hemisphere_contra,148,76,0.195,0.717,0.5,0.9,5,45
+as_reported,unit=pct_brain,38,34,0.183,0.619,0.2,0.8,15,152
+as_reported,unit=pct_brain,38,34,0.183,0.619,0.2,0.9,19,203
+as_reported,unit=pct_brain,38,34,0.183,0.619,0.3,0.8,7,68
+as_reported,unit=pct_brain,38,34,0.183,0.619,0.3,0.9,9,91
+as_reported,unit=pct_brain,38,34,0.183,0.619,0.4,0.8,5,39
+as_reported,unit=pct_brain,38,34,0.183,0.619,0.4,0.9,6,52
+as_reported,unit=pct_brain,38,34,0.183,0.619,0.5,0.8,4,26
+as_reported,unit=pct_brain,38,34,0.183,0.619,0.5,0.9,5,34
+as_reported,unit=pct_hemisphere_ipsi,40,24,0.191,1.005,0.2,0.8,16,398
+as_reported,unit=pct_hemisphere_ipsi,40,24,0.191,1.005,0.2,0.9,21,532
+as_reported,unit=pct_hemisphere_ipsi,40,24,0.191,1.005,0.3,0.8,8,178
+as_reported,unit=pct_hemisphere_ipsi,40,24,0.191,1.005,0.3,0.9,10,237
+as_reported,unit=pct_hemisphere_ipsi,40,24,0.191,1.005,0.4,0.8,5,101
+as_reported,unit=pct_hemisphere_ipsi,40,24,0.191,1.005,0.4,0.9,6,134
+as_reported,unit=pct_hemisphere_ipsi,40,24,0.191,1.005,0.5,0.8,4,65
+as_reported,unit=pct_hemisphere_ipsi,40,24,0.191,1.005,0.5,0.9,5,86
+as_reported,unit=pct_unspecified,83,50,0.182,0.855,0.2,0.8,15,288
+as_reported,unit=pct_unspecified,83,50,0.182,0.855,0.2,0.9,19,386
+as_reported,unit=pct_unspecified,83,50,0.182,0.855,0.3,0.8,7,129
+as_reported,unit=pct_unspecified,83,50,0.182,0.855,0.3,0.9,9,172
+as_reported,unit=pct_unspecified,83,50,0.182,0.855,0.4,0.8,5,73
+as_reported,unit=pct_unspecified,83,50,0.182,0.855,0.4,0.9,6,98
+as_reported,unit=pct_unspecified,83,50,0.182,0.855,0.5,0.8,4,47
+as_reported,unit=pct_unspecified,83,50,0.182,0.855,0.5,0.9,5,63
+as_reported,unit=area_slice,15,9,0.268,0.56,0.2,0.8,30,125
+as_reported,unit=area_slice,15,9,0.268,0.56,0.2,0.9,39,166
+as_reported,unit=area_slice,15,9,0.268,0.56,0.3,0.8,14,56
+as_reported,unit=area_slice,15,9,0.268,0.56,0.3,0.9,18,75
+as_reported,unit=area_slice,15,9,0.268,0.56,0.4,0.8,9,32
+as_reported,unit=area_slice,15,9,0.268,0.56,0.4,0.9,11,43
+as_reported,unit=area_slice,15,9,0.268,0.56,0.5,0.8,6,21
+as_reported,unit=area_slice,15,9,0.268,0.56,0.5,0.9,8,28
+as_reported,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.2,0.8,56,168
+as_reported,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.2,0.9,74,224
+as_reported,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.3,0.8,26,75
+as_reported,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.3,0.9,34,101
+as_reported,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.4,0.8,15,43
+as_reported,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.4,0.9,20,57
+as_reported,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.5,0.8,10,28
+as_reported,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.5,0.9,13,37
+as_reported,mouse | mm3 | transient | filament,83,54,0.288,1.228,0.2,0.8,34,593
+as_reported,mouse | mm3 | transient | filament,83,54,0.288,1.228,0.2,0.9,45,794
+as_reported,mouse | mm3 | transient | filament,83,54,0.288,1.228,0.3,0.8,16,265
+as_reported,mouse | mm3 | transient | filament,83,54,0.288,1.228,0.3,0.9,21,354
+as_reported,mouse | mm3 | transient | filament,83,54,0.288,1.228,0.4,0.8,10,149
+as_reported,mouse | mm3 | transient | filament,83,54,0.288,1.228,0.4,0.9,12,200
+as_reported,mouse | mm3 | transient | filament,83,54,0.288,1.228,0.5,0.8,7,96
+as_reported,mouse | mm3 | transient | filament,83,54,0.288,1.228,0.5,0.9,9,128
+as_reported,mouse | pct_hemisphere_contra | transient | filament,50,19,0.24,0.618,0.2,0.8,24,151
+as_reported,mouse | pct_hemisphere_contra | transient | filament,50,19,0.24,0.618,0.2,0.9,32,202
+as_reported,mouse | pct_hemisphere_contra | transient | filament,50,19,0.24,0.618,0.3,0.8,12,68
+as_reported,mouse | pct_hemisphere_contra | transient | filament,50,19,0.24,0.618,0.3,0.9,15,91
+as_reported,mouse | pct_hemisphere_contra | transient | filament,50,19,0.24,0.618,0.4,0.8,7,39
+as_reported,mouse | pct_hemisphere_contra | transient | filament,50,19,0.24,0.618,0.4,0.9,9,52
+as_reported,mouse | pct_hemisphere_contra | transient | filament,50,19,0.24,0.618,0.5,0.8,5,25
+as_reported,mouse | pct_hemisphere_contra | transient | filament,50,19,0.24,0.618,0.5,0.9,6,34
+as_reported,mouse | pct_unspecified | transient | filament,22,13,0.24,1.102,0.2,0.8,24,478
+as_reported,mouse | pct_unspecified | transient | filament,22,13,0.24,1.102,0.2,0.9,32,639
+as_reported,mouse | pct_unspecified | transient | filament,22,13,0.24,1.102,0.3,0.8,12,213
+as_reported,mouse | pct_unspecified | transient | filament,22,13,0.24,1.102,0.3,0.9,15,285
+as_reported,mouse | pct_unspecified | transient | filament,22,13,0.24,1.102,0.4,0.8,7,121
+as_reported,mouse | pct_unspecified | transient | filament,22,13,0.24,1.102,0.4,0.9,9,161
+as_reported,mouse | pct_unspecified | transient | filament,22,13,0.24,1.102,0.5,0.8,5,78
+as_reported,mouse | pct_unspecified | transient | filament,22,13,0.24,1.102,0.5,0.9,6,103
+as_reported,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.247,0.87,0.2,0.8,25,299
+as_reported,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.247,0.87,0.2,0.9,33,399
+as_reported,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.247,0.87,0.3,0.8,12,133
+as_reported,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.247,0.87,0.3,0.9,16,178
+as_reported,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.247,0.87,0.4,0.8,8,76
+as_reported,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.247,0.87,0.4,0.9,10,101
+as_reported,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.247,0.87,0.5,0.8,5,49
+as_reported,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.247,0.87,0.5,0.9,7,65
+as_reported,rat | mm3 | permanent | filament,13,11,0.167,0.703,0.2,0.8,13,195
+as_reported,rat | mm3 | permanent | filament,13,11,0.167,0.703,0.2,0.9,16,261
+as_reported,rat | mm3 | permanent | filament,13,11,0.167,0.703,0.3,0.8,7,88
+as_reported,rat | mm3 | permanent | filament,13,11,0.167,0.703,0.3,0.9,8,117
+as_reported,rat | mm3 | permanent | filament,13,11,0.167,0.703,0.4,0.8,4,50
+as_reported,rat | mm3 | permanent | filament,13,11,0.167,0.703,0.4,0.9,5,66
+as_reported,rat | mm3 | permanent | filament,13,11,0.167,0.703,0.5,0.8,4,32
+as_reported,rat | mm3 | permanent | filament,13,11,0.167,0.703,0.5,0.9,4,43
+as_reported,rat | mm3 | transient | filament,97,77,0.237,0.813,0.2,0.8,23,261
+as_reported,rat | mm3 | transient | filament,97,77,0.237,0.813,0.2,0.9,31,349
+as_reported,rat | mm3 | transient | filament,97,77,0.237,0.813,0.3,0.8,11,117
+as_reported,rat | mm3 | transient | filament,97,77,0.237,0.813,0.3,0.9,15,156
+as_reported,rat | mm3 | transient | filament,97,77,0.237,0.813,0.4,0.8,7,66
+as_reported,rat | mm3 | transient | filament,97,77,0.237,0.813,0.4,0.9,9,88
+as_reported,rat | mm3 | transient | filament,97,77,0.237,0.813,0.5,0.8,5,43
+as_reported,rat | mm3 | transient | filament,97,77,0.237,0.813,0.5,0.9,6,57
+as_reported,rat | other | transient | filament,10,7,0.155,1.354,0.2,0.8,11,721
+as_reported,rat | other | transient | filament,10,7,0.155,1.354,0.2,0.9,14,965
+as_reported,rat | other | transient | filament,10,7,0.155,1.354,0.3,0.8,6,321
+as_reported,rat | other | transient | filament,10,7,0.155,1.354,0.3,0.9,7,430
+as_reported,rat | other | transient | filament,10,7,0.155,1.354,0.4,0.8,4,181
+as_reported,rat | other | transient | filament,10,7,0.155,1.354,0.4,0.9,5,242
+as_reported,rat | other | transient | filament,10,7,0.155,1.354,0.5,0.8,3,117
+as_reported,rat | other | transient | filament,10,7,0.155,1.354,0.5,0.9,4,156
+as_reported,rat | pct_brain | transient | filament,20,20,0.172,0.549,0.2,0.8,13,120
+as_reported,rat | pct_brain | transient | filament,20,20,0.172,0.549,0.2,0.9,17,160
+as_reported,rat | pct_brain | transient | filament,20,20,0.172,0.549,0.3,0.8,7,54
+as_reported,rat | pct_brain | transient | filament,20,20,0.172,0.549,0.3,0.9,9,72
+as_reported,rat | pct_brain | transient | filament,20,20,0.172,0.549,0.4,0.8,5,31
+as_reported,rat | pct_brain | transient | filament,20,20,0.172,0.549,0.4,0.9,6,41
+as_reported,rat | pct_brain | transient | filament,20,20,0.172,0.549,0.5,0.8,4,20
+as_reported,rat | pct_brain | transient | filament,20,20,0.172,0.549,0.5,0.9,4,27
+as_reported,rat | pct_hemisphere_contra | transient | filament,64,38,0.175,0.765,0.2,0.8,14,231
+as_reported,rat | pct_hemisphere_contra | transient | filament,64,38,0.175,0.765,0.2,0.9,18,309
+as_reported,rat | pct_hemisphere_contra | transient | filament,64,38,0.175,0.765,0.3,0.8,7,103
+as_reported,rat | pct_hemisphere_contra | transient | filament,64,38,0.175,0.765,0.3,0.9,9,138
+as_reported,rat | pct_hemisphere_contra | transient | filament,64,38,0.175,0.765,0.4,0.8,5,59
+as_reported,rat | pct_hemisphere_contra | transient | filament,64,38,0.175,0.765,0.4,0.9,6,78
+as_reported,rat | pct_hemisphere_contra | transient | filament,64,38,0.175,0.765,0.5,0.8,4,38
+as_reported,rat | pct_hemisphere_contra | transient | filament,64,38,0.175,0.765,0.5,0.9,4,51
+as_reported,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.209,1.407,0.2,0.8,19,779
+as_reported,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.209,1.407,0.2,0.9,24,1042
+as_reported,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.209,1.407,0.3,0.8,9,347
+as_reported,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.209,1.407,0.3,0.9,12,464
+as_reported,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.209,1.407,0.4,0.8,6,196
+as_reported,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.209,1.407,0.4,0.9,7,262
+as_reported,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.209,1.407,0.5,0.8,4,126
+as_reported,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.209,1.407,0.5,0.9,5,168
+as_reported,rat | pct_unspecified | transient | filament,49,30,0.149,0.751,0.2,0.8,10,223
+as_reported,rat | pct_unspecified | transient | filament,49,30,0.149,0.751,0.2,0.9,13,298
+as_reported,rat | pct_unspecified | transient | filament,49,30,0.149,0.751,0.3,0.8,6,100
+as_reported,rat | pct_unspecified | transient | filament,49,30,0.149,0.751,0.3,0.9,7,133
+as_reported,rat | pct_unspecified | transient | filament,49,30,0.149,0.751,0.4,0.8,4,57
+as_reported,rat | pct_unspecified | transient | filament,49,30,0.149,0.751,0.4,0.9,5,76
+as_reported,rat | pct_unspecified | transient | filament,49,30,0.149,0.751,0.5,0.8,3,37
+as_reported,rat | pct_unspecified | transient | filament,49,30,0.149,0.751,0.5,0.9,4,49
+sem_assumed,ALL (all units),611,375,0.247,0.682,0.2,0.8,25,184
+sem_assumed,ALL (all units),611,375,0.247,0.682,0.2,0.9,33,246
+sem_assumed,ALL (all units),611,375,0.247,0.682,0.3,0.8,12,83
+sem_assumed,ALL (all units),611,375,0.247,0.682,0.3,0.9,16,110
+sem_assumed,ALL (all units),611,375,0.247,0.682,0.4,0.8,8,47
+sem_assumed,ALL (all units),611,375,0.247,0.682,0.4,0.9,10,63
+sem_assumed,ALL (all units),611,375,0.247,0.682,0.5,0.8,5,31
+sem_assumed,ALL (all units),611,375,0.247,0.682,0.5,0.9,7,41
+sem_assumed,unit=other,26,15,0.274,1.001,0.2,0.8,31,395
+sem_assumed,unit=other,26,15,0.274,1.001,0.2,0.9,41,528
+sem_assumed,unit=other,26,15,0.274,1.001,0.3,0.8,15,176
+sem_assumed,unit=other,26,15,0.274,1.001,0.3,0.9,19,235
+sem_assumed,unit=other,26,15,0.274,1.001,0.4,0.8,9,100
+sem_assumed,unit=other,26,15,0.274,1.001,0.4,0.9,11,133
+sem_assumed,unit=other,26,15,0.274,1.001,0.5,0.8,6,64
+sem_assumed,unit=other,26,15,0.274,1.001,0.5,0.9,8,86
+sem_assumed,unit=mm3,261,168,0.273,0.696,0.2,0.8,31,191
+sem_assumed,unit=mm3,261,168,0.273,0.696,0.2,0.9,41,256
+sem_assumed,unit=mm3,261,168,0.273,0.696,0.3,0.8,15,86
+sem_assumed,unit=mm3,261,168,0.273,0.696,0.3,0.9,19,115
+sem_assumed,unit=mm3,261,168,0.273,0.696,0.4,0.8,9,49
+sem_assumed,unit=mm3,261,168,0.273,0.696,0.4,0.9,11,65
+sem_assumed,unit=mm3,261,168,0.273,0.696,0.5,0.8,6,32
+sem_assumed,unit=mm3,261,168,0.273,0.696,0.5,0.9,8,42
+sem_assumed,unit=pct_hemisphere_contra,148,76,0.227,0.598,0.2,0.8,22,142
+sem_assumed,unit=pct_hemisphere_contra,148,76,0.227,0.598,0.2,0.9,29,189
+sem_assumed,unit=pct_hemisphere_contra,148,76,0.227,0.598,0.3,0.8,11,64
+sem_assumed,unit=pct_hemisphere_contra,148,76,0.227,0.598,0.3,0.9,14,85
+sem_assumed,unit=pct_hemisphere_contra,148,76,0.227,0.598,0.4,0.8,7,37
+sem_assumed,unit=pct_hemisphere_contra,148,76,0.227,0.598,0.4,0.9,8,48
+sem_assumed,unit=pct_hemisphere_contra,148,76,0.227,0.598,0.5,0.8,5,24
+sem_assumed,unit=pct_hemisphere_contra,148,76,0.227,0.598,0.5,0.9,6,32
+sem_assumed,unit=pct_brain,38,34,0.215,0.594,0.2,0.8,20,140
+sem_assumed,unit=pct_brain,38,34,0.215,0.594,0.2,0.9,26,187
+sem_assumed,unit=pct_brain,38,34,0.215,0.594,0.3,0.8,10,63
+sem_assumed,unit=pct_brain,38,34,0.215,0.594,0.3,0.9,12,84
+sem_assumed,unit=pct_brain,38,34,0.215,0.594,0.4,0.8,6,36
+sem_assumed,unit=pct_brain,38,34,0.215,0.594,0.4,0.9,8,48
+sem_assumed,unit=pct_brain,38,34,0.215,0.594,0.5,0.8,5,24
+sem_assumed,unit=pct_brain,38,34,0.215,0.594,0.5,0.9,6,31
+sem_assumed,unit=pct_hemisphere_ipsi,40,24,0.229,0.806,0.2,0.8,22,256
+sem_assumed,unit=pct_hemisphere_ipsi,40,24,0.229,0.806,0.2,0.9,29,343
+sem_assumed,unit=pct_hemisphere_ipsi,40,24,0.229,0.806,0.3,0.8,11,115
+sem_assumed,unit=pct_hemisphere_ipsi,40,24,0.229,0.806,0.3,0.9,14,153
+sem_assumed,unit=pct_hemisphere_ipsi,40,24,0.229,0.806,0.4,0.8,7,65
+sem_assumed,unit=pct_hemisphere_ipsi,40,24,0.229,0.806,0.4,0.9,8,87
+sem_assumed,unit=pct_hemisphere_ipsi,40,24,0.229,0.806,0.5,0.8,5,42
+sem_assumed,unit=pct_hemisphere_ipsi,40,24,0.229,0.806,0.5,0.9,6,56
+sem_assumed,unit=pct_unspecified,83,50,0.216,0.742,0.2,0.8,20,217
+sem_assumed,unit=pct_unspecified,83,50,0.216,0.742,0.2,0.9,26,291
+sem_assumed,unit=pct_unspecified,83,50,0.216,0.742,0.3,0.8,10,97
+sem_assumed,unit=pct_unspecified,83,50,0.216,0.742,0.3,0.9,12,130
+sem_assumed,unit=pct_unspecified,83,50,0.216,0.742,0.4,0.8,6,55
+sem_assumed,unit=pct_unspecified,83,50,0.216,0.742,0.4,0.9,8,74
+sem_assumed,unit=pct_unspecified,83,50,0.216,0.742,0.5,0.8,5,36
+sem_assumed,unit=pct_unspecified,83,50,0.216,0.742,0.5,0.9,6,48
+sem_assumed,unit=area_slice,15,9,0.268,0.56,0.2,0.8,30,125
+sem_assumed,unit=area_slice,15,9,0.268,0.56,0.2,0.9,39,166
+sem_assumed,unit=area_slice,15,9,0.268,0.56,0.3,0.8,14,56
+sem_assumed,unit=area_slice,15,9,0.268,0.56,0.3,0.9,18,75
+sem_assumed,unit=area_slice,15,9,0.268,0.56,0.4,0.8,9,32
+sem_assumed,unit=area_slice,15,9,0.268,0.56,0.4,0.9,11,43
+sem_assumed,unit=area_slice,15,9,0.268,0.56,0.5,0.8,6,21
+sem_assumed,unit=area_slice,15,9,0.268,0.56,0.5,0.9,8,28
+sem_assumed,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.2,0.8,56,168
+sem_assumed,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.2,0.9,74,224
+sem_assumed,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.3,0.8,26,75
+sem_assumed,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.3,0.9,34,101
+sem_assumed,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.4,0.8,15,43
+sem_assumed,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.4,0.9,20,57
+sem_assumed,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.5,0.8,10,28
+sem_assumed,mouse | mm3 | permanent | distal_electrocoagulation,15,7,0.371,0.651,0.5,0.9,13,37
+sem_assumed,mouse | mm3 | transient | filament,83,54,0.313,0.905,0.2,0.8,40,323
+sem_assumed,mouse | mm3 | transient | filament,83,54,0.313,0.905,0.2,0.9,53,432
+sem_assumed,mouse | mm3 | transient | filament,83,54,0.313,0.905,0.3,0.8,19,144
+sem_assumed,mouse | mm3 | transient | filament,83,54,0.313,0.905,0.3,0.9,24,193
+sem_assumed,mouse | mm3 | transient | filament,83,54,0.313,0.905,0.4,0.8,11,82
+sem_assumed,mouse | mm3 | transient | filament,83,54,0.313,0.905,0.4,0.9,14,109
+sem_assumed,mouse | mm3 | transient | filament,83,54,0.313,0.905,0.5,0.8,8,53
+sem_assumed,mouse | mm3 | transient | filament,83,54,0.313,0.905,0.5,0.9,10,70
+sem_assumed,mouse | pct_hemisphere_contra | transient | filament,50,19,0.253,0.566,0.2,0.8,27,127
+sem_assumed,mouse | pct_hemisphere_contra | transient | filament,50,19,0.253,0.566,0.2,0.9,35,170
+sem_assumed,mouse | pct_hemisphere_contra | transient | filament,50,19,0.253,0.566,0.3,0.8,13,57
+sem_assumed,mouse | pct_hemisphere_contra | transient | filament,50,19,0.253,0.566,0.3,0.9,16,76
+sem_assumed,mouse | pct_hemisphere_contra | transient | filament,50,19,0.253,0.566,0.4,0.8,8,33
+sem_assumed,mouse | pct_hemisphere_contra | transient | filament,50,19,0.253,0.566,0.4,0.9,10,44
+sem_assumed,mouse | pct_hemisphere_contra | transient | filament,50,19,0.253,0.566,0.5,0.8,6,22
+sem_assumed,mouse | pct_hemisphere_contra | transient | filament,50,19,0.253,0.566,0.5,0.9,7,28
+sem_assumed,mouse | pct_unspecified | transient | filament,22,13,0.27,0.883,0.2,0.8,30,308
+sem_assumed,mouse | pct_unspecified | transient | filament,22,13,0.27,0.883,0.2,0.9,40,411
+sem_assumed,mouse | pct_unspecified | transient | filament,22,13,0.27,0.883,0.3,0.8,14,138
+sem_assumed,mouse | pct_unspecified | transient | filament,22,13,0.27,0.883,0.3,0.9,19,184
+sem_assumed,mouse | pct_unspecified | transient | filament,22,13,0.27,0.883,0.4,0.8,9,78
+sem_assumed,mouse | pct_unspecified | transient | filament,22,13,0.27,0.883,0.4,0.9,11,104
+sem_assumed,mouse | pct_unspecified | transient | filament,22,13,0.27,0.883,0.5,0.8,6,50
+sem_assumed,mouse | pct_unspecified | transient | filament,22,13,0.27,0.883,0.5,0.9,8,67
+sem_assumed,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.254,0.755,0.2,0.8,27,225
+sem_assumed,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.254,0.755,0.2,0.9,35,301
+sem_assumed,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.254,0.755,0.3,0.8,13,101
+sem_assumed,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.254,0.755,0.3,0.9,17,134
+sem_assumed,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.254,0.755,0.4,0.8,8,57
+sem_assumed,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.254,0.755,0.4,0.9,10,76
+sem_assumed,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.254,0.755,0.5,0.8,6,37
+sem_assumed,rat | mm3 | permanent | distal_electrocoagulation,37,12,0.254,0.755,0.5,0.9,7,49
+sem_assumed,rat | mm3 | permanent | filament,13,11,0.211,0.371,0.2,0.8,19,56
+sem_assumed,rat | mm3 | permanent | filament,13,11,0.211,0.371,0.2,0.9,25,74
+sem_assumed,rat | mm3 | permanent | filament,13,11,0.211,0.371,0.3,0.8,9,26
+sem_assumed,rat | mm3 | permanent | filament,13,11,0.211,0.371,0.3,0.9,12,34
+sem_assumed,rat | mm3 | permanent | filament,13,11,0.211,0.371,0.4,0.8,6,15
+sem_assumed,rat | mm3 | permanent | filament,13,11,0.211,0.371,0.4,0.9,7,20
+sem_assumed,rat | mm3 | permanent | filament,13,11,0.211,0.371,0.5,0.8,5,10
+sem_assumed,rat | mm3 | permanent | filament,13,11,0.211,0.371,0.5,0.9,5,13
+sem_assumed,rat | mm3 | transient | filament,97,77,0.262,0.639,0.2,0.8,28,162
+sem_assumed,rat | mm3 | transient | filament,97,77,0.262,0.639,0.2,0.9,37,216
+sem_assumed,rat | mm3 | transient | filament,97,77,0.262,0.639,0.3,0.8,13,73
+sem_assumed,rat | mm3 | transient | filament,97,77,0.262,0.639,0.3,0.9,17,97
+sem_assumed,rat | mm3 | transient | filament,97,77,0.262,0.639,0.4,0.8,8,42
+sem_assumed,rat | mm3 | transient | filament,97,77,0.262,0.639,0.4,0.9,11,55
+sem_assumed,rat | mm3 | transient | filament,97,77,0.262,0.639,0.5,0.8,6,27
+sem_assumed,rat | mm3 | transient | filament,97,77,0.262,0.639,0.5,0.9,7,36
+sem_assumed,rat | other | transient | filament,10,7,0.202,1.271,0.2,0.8,18,635
+sem_assumed,rat | other | transient | filament,10,7,0.202,1.271,0.2,0.9,23,850
+sem_assumed,rat | other | transient | filament,10,7,0.202,1.271,0.3,0.8,9,283
+sem_assumed,rat | other | transient | filament,10,7,0.202,1.271,0.3,0.9,11,379
+sem_assumed,rat | other | transient | filament,10,7,0.202,1.271,0.4,0.8,6,160
+sem_assumed,rat | other | transient | filament,10,7,0.202,1.271,0.4,0.9,7,214
+sem_assumed,rat | other | transient | filament,10,7,0.202,1.271,0.5,0.8,4,103
+sem_assumed,rat | other | transient | filament,10,7,0.202,1.271,0.5,0.9,5,137
+sem_assumed,rat | pct_brain | transient | filament,20,20,0.21,0.56,0.2,0.8,19,125
+sem_assumed,rat | pct_brain | transient | filament,20,20,0.21,0.56,0.2,0.9,25,166
+sem_assumed,rat | pct_brain | transient | filament,20,20,0.21,0.56,0.3,0.8,9,56
+sem_assumed,rat | pct_brain | transient | filament,20,20,0.21,0.56,0.3,0.9,12,75
+sem_assumed,rat | pct_brain | transient | filament,20,20,0.21,0.56,0.4,0.8,6,32
+sem_assumed,rat | pct_brain | transient | filament,20,20,0.21,0.56,0.4,0.9,7,43
+sem_assumed,rat | pct_brain | transient | filament,20,20,0.21,0.56,0.5,0.8,5,21
+sem_assumed,rat | pct_brain | transient | filament,20,20,0.21,0.56,0.5,0.9,5,28
+sem_assumed,rat | pct_hemisphere_contra | transient | filament,64,38,0.21,0.602,0.2,0.8,19,144
+sem_assumed,rat | pct_hemisphere_contra | transient | filament,64,38,0.21,0.602,0.2,0.9,25,192
+sem_assumed,rat | pct_hemisphere_contra | transient | filament,64,38,0.21,0.602,0.3,0.8,9,65
+sem_assumed,rat | pct_hemisphere_contra | transient | filament,64,38,0.21,0.602,0.3,0.9,12,86
+sem_assumed,rat | pct_hemisphere_contra | transient | filament,64,38,0.21,0.602,0.4,0.8,6,37
+sem_assumed,rat | pct_hemisphere_contra | transient | filament,64,38,0.21,0.602,0.4,0.9,7,49
+sem_assumed,rat | pct_hemisphere_contra | transient | filament,64,38,0.21,0.602,0.5,0.8,4,24
+sem_assumed,rat | pct_hemisphere_contra | transient | filament,64,38,0.21,0.602,0.5,0.9,5,32
+sem_assumed,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.227,1.211,0.2,0.8,22,577
+sem_assumed,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.227,1.211,0.2,0.9,28,772
+sem_assumed,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.227,1.211,0.3,0.8,11,257
+sem_assumed,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.227,1.211,0.3,0.9,14,344
+sem_assumed,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.227,1.211,0.4,0.8,7,145
+sem_assumed,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.227,1.211,0.4,0.9,8,194
+sem_assumed,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.227,1.211,0.5,0.8,5,94
+sem_assumed,rat | pct_hemisphere_ipsi | transient | filament,29,15,0.227,1.211,0.5,0.9,6,125
+sem_assumed,rat | pct_unspecified | transient | filament,49,30,0.188,0.678,0.2,0.8,15,182
+sem_assumed,rat | pct_unspecified | transient | filament,49,30,0.188,0.678,0.2,0.9,20,243
+sem_assumed,rat | pct_unspecified | transient | filament,49,30,0.188,0.678,0.3,0.8,8,82
+sem_assumed,rat | pct_unspecified | transient | filament,49,30,0.188,0.678,0.3,0.9,10,109
+sem_assumed,rat | pct_unspecified | transient | filament,49,30,0.188,0.678,0.4,0.8,5,47
+sem_assumed,rat | pct_unspecified | transient | filament,49,30,0.188,0.678,0.4,0.9,6,62
+sem_assumed,rat | pct_unspecified | transient | filament,49,30,0.188,0.678,0.5,0.8,4,30
+sem_assumed,rat | pct_unspecified | transient | filament,49,30,0.188,0.678,0.5,0.9,5,40

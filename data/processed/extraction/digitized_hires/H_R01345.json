@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01345",
+ "groups": [
+  {
+   "group_id": "R01345_g01",
+   "figure_id": "Fig 1B",
+   "image": "41598_2020_63213_Fig1_HTML.jpg",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 82.0,
+    "v0": 60,
+    "p1": 337.9,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 163.8,
+   "err_px": 158.9,
+   "mean": 40.82,
+   "dispersion_value": 1.15,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 4.9,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": true,
+   "note": "Control bar. Source raster is only 643 px wide; measured on native pixels via intensity profile. Cap centre used (cap outer edge would give 1.27); only upper whisker visible."
+  }
+ ]
+}

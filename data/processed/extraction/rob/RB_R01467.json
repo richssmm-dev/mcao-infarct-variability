@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01467",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Allocation of animal treatment was randomised by throwing a dice.' | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 250-280 g overall; group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Dice randomisation; concealment from allocator not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Temperature and light cycle only."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'All researchers involved in the study were blinded to the intervention.'"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'All researchers involved in the study were blinded to the intervention.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "CBF and rotarod exclusion criteria stated; excluded numbers and deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct and rotarod outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No clear additional problem in the in vivo experiment."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Ketamine/xylazine anaesthesia. No competing-interest statement in the supplied text."
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00072",
+ "groups": [
+  {
+   "group_id": "R00072_g01",
+   "figure_id": "Fig. 2 (per-slice)",
+   "image": "fig_R00072_g01_V.png",
+   "calibration": {
+    "p0": 489,
+    "v0": 0,
+    "p1": 41,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 194,
+   "err_px": 179,
+   "mean": 65.85,
+   "dispersion_value": 3.35,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.3,
+   "note": "Per-slice plot (slices 1-8); no single group value. Reported value is non-treated slice 4 (peak) with its visible upper error cap (overlapped by HBO error bar, so dispersion uncertain). Approx non-treated per-slice means: 5,30.5,46,65.8,65.5,46.5,28.7,31.7 (sum ~320, mean ~40)."
+  }
+ ]
+}

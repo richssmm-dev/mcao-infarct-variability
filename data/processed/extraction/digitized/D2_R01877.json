@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01877",
+ "groups": [
+  {
+   "group_id": "R01877_g01",
+   "figure_id": "Figure 2D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01877_2D_D2v.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 641,
+    "v0": 0,
+    "p1": 150,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 347,
+   "err_px": 318,
+   "mean": 29.94,
+   "dispersion_value": 2.95,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar top = mean line"
+  },
+  {
+   "group_id": "R01877_g02",
+   "figure_id": "Figure 4D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01877_4D_D2v.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 620,
+    "v0": 0,
+    "p1": 100,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 372,
+   "err_px": 357,
+   "mean": 23.85,
+   "dispersion_value": 1.44,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.8,
+   "note": "WT/Vehicle first bar"
+  }
+ ]
+}

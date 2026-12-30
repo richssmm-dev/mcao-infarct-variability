@@ -1,0 +1,53 @@
+{
+ "screen_id": "R00224",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Rat 2 h filament MCAO, untreated; infarct given once for all MCAO rats as cortex 81.6+/-23.1 and striatum 21.7+/-3.3 mm3 (SD), pooled over 1 wk/1 mo/9 mo histology groups; no total volume, no timepoint, n for infarct not stated (only histology n 6+10+10).",
+ "ft_where": "Methods Histology; Results p2 (Estimation of Infarct Volumes)",
+ "study": {
+  "doi": "10.1161/01.STR.0000169933.88903.cf",
+  "first_author": "van Groen",
+  "year": 2005,
+  "country": "Finland",
+  "journal": "Stroke",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": [],
+ "reconciliation": [
+  {
+   "field": "ft_decision",
+   "group": "",
+   "E1": "include",
+   "E2": "unclear",
+   "final": "unclear",
+   "basis": "Methods Histology: MCAO n=6 (9 mo), 10 (1 wk), 10 (1 mo); Results: single pooled cortex/striatum volumes for all MCAO rats, no n or timepoint stated; undecidable, kept as unclear"
+  },
+  {
+   "field": "ft_code",
+   "group": "",
+   "E1": "INC",
+   "E2": "UNC",
+   "final": "UNC",
+   "basis": "Methods Histology: MCAO n=6 (9 mo), 10 (1 wk), 10 (1 mo); Results: single pooled cortex/striatum volumes for all MCAO rats, no n or timepoint stated; undecidable, kept as unclear"
+  },
+  {
+   "field": "n_primary_groups",
+   "group": "",
+   "E1": 1,
+   "E2": 0,
+   "final": 0,
+   "basis": "Methods Histology: MCAO n=6 (9 mo), 10 (1 wk), 10 (1 mo); Results: single pooled cortex/striatum volumes for all MCAO rats, no n or timepoint stated; undecidable, kept as unclear"
+  }
+ ]
+}

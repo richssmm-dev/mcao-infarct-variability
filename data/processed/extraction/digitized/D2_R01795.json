@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01795",
+ "groups": [
+  {
+   "group_id": "R01795_g01",
+   "figure_id": "Fig 1D",
+   "panel": "D (MACO/R bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01795_Fig1D_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 738,
+    "v0": 0,
+    "p1": 456,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 487,
+   "err_px": null,
+   "mean": 13.35,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "infarct volume ratio (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Error bar hidden behind overlapping data points (points span about 12.8-13.7%); dispersion not readable; legend says SD, n=8 from text. Source is image gr1.jpg."
+  }
+ ]
+}

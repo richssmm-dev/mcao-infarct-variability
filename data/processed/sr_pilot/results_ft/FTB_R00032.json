@@ -1,0 +1,12 @@
+{
+ "label": "FTB:R00032@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00032",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90-min suture MCAO/R + PBS control; TTC infarct % in Fig 2b, mean ± SD; group n only approximate (>=15 survivors).",
+   "where": "Methods 2.1, 2.3, 2.5, 2.10; Results 3.2 Fig 2b"
+  }
+ ]
+}

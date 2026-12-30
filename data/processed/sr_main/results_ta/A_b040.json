@@ -1,0 +1,245 @@
+{
+ "label": "A:b040@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01821",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01822",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01823",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01824",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01825",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01826",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01827",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse ischemic stroke model unspecified; aorta reactivity outcome"
+  },
+  {
+   "id": "R01828",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01829",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01830",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01831",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01832",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01833",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01834",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01835",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01836",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse ischemic stroke, model type not stated in abstract"
+  },
+  {
+   "id": "R01837",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Bilateral carotid artery occlusion, global ischaemia"
+  },
+  {
+   "id": "R01838",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01839",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01840",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01841",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01842",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01843",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01844",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01845",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Laser Doppler probe placement methods only, no post-ischaemia brain outcome"
+  },
+  {
+   "id": "R01846",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01847",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01848",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01849",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01850",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01851",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01852",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01853",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01854",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01855",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01856",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Photothrombotic model stated, but summary mentions MCAO animal model"
+  },
+  {
+   "id": "R01857",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01858",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01859",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01860",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  }
+ ]
+}

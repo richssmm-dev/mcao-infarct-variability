@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00596",
+ "groups": [
+  {
+   "group_id": "R00596_g01",
+   "figure_id": "Fig 1C",
+   "image": "fig_R00596_g01_V.png",
+   "calibration": {
+    "p0": 473,
+    "v0": 0,
+    "p1": 160,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 156,
+   "err_px": 136,
+   "mean": 202.6,
+   "dispersion_value": 215.3,
+   "unit": "relative difference in infarct volume (axis units, 0-250)",
+   "confidence_0_to_1": 0.8,
+   "note": "Veh bar; dispersion_value is the error-bar end (mean+err). Axis is relative difference, not mm3."
+  }
+ ]
+}

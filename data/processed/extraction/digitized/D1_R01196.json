@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01196",
+ "groups": [
+  {
+   "group_id": "R01196_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01196_f1C_D1.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 286,
+    "v0": 0,
+    "p1": 39,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 99,
+   "err_px": 84,
+   "mean": 45.43,
+   "dispersion_value": 3.64,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.8,
+   "note": "I/R (saline) bar from zero baseline."
+  }
+ ]
+}

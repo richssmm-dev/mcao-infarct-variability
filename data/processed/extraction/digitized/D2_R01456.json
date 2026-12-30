@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01456",
+ "groups": [
+  {
+   "group_id": "R01456_g01",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01456_1c_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 249,
+    "v0": 0,
+    "p1": 47,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 131,
+   "err_px": 108,
+   "mean": 0.467,
+   "dispersion_value": 0.091,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "unlabelled infarct volume (axis 0-0.8)",
+   "confidence_0_to_1": 0.75,
+   "note": "MCAO/R Ad-shNC bar; bar from zero; error bar type not stated in legend, SEM per batch."
+  }
+ ]
+}

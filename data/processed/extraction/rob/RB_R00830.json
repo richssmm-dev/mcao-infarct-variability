@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00830",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Animals were divided into three groups'; no randomisation stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Sprague-Dawley, 250-270 g; no group-wise comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No mention of deaths, exclusions or number of animals operated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported in Results."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other evident problem; vehicle control used."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Temperature control is post-operative incubator at 37 C only. Infarct area ratio not corrected for edema."
+}

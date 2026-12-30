@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01951",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "high",
+   "support": "'No randomization was performed'; assignment by surgery date order (elsewhere says randomly assigned)."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "'mice with comparable body weights'; no per-group weights or comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "high",
+   "support": "Systematic allocation by surgery order, so upcoming assignment was predictable."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions described; rack or cage order not."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for outcome assessments, not surgery or care."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'All outcome assessments... were conducted by investigators blinded to group identities.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "'All randomized subjects... were retained', but no allocated totals or deaths; TTC n varies 8/6."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Laser speckle, whisker placement and postural reflex tests announced; no results shown."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Contradictory randomisation statements; sham described both as filament-free and 'craniotomy without stroke'."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Random allocation scored 0 because the article explicitly denies randomisation. Only housing temperature reported."
+}

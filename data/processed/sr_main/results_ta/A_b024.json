@@ -1,0 +1,305 @@
+{
+ "label": "A:b024@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01113",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, U0126 vs vehicle; infarct size and MRI"
+  },
+  {
+   "id": "R01114",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, PINTA745 vs vehicle-treated MCAO group"
+  },
+  {
+   "id": "R01115",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, YCW capsule; infarct area and neurological score"
+  },
+  {
+   "id": "R01116",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, Iris tenuifolia extract; infarct volume reported"
+  },
+  {
+   "id": "R01117",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, N-NAM vs PBS-treated MCAO controls; infarct volume"
+  },
+  {
+   "id": "R01118",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, TSLP injection; infarct area angiogenesis markers"
+  },
+  {
+   "id": "R01119",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Plasma metabolomics only; no brain tissue outcome stated"
+  },
+  {
+   "id": "R01120",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, baicalin vs delayed t-PA group; HT and BBB"
+  },
+  {
+   "id": "R01121",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat non-reperfusion MCAO, TGN-020 vs control; oedema and histology"
+  },
+  {
+   "id": "R01122",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Plasma metabolomics only; no brain tissue outcome stated"
+  },
+  {
+   "id": "R01123",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, myeloid Hif-1a knockout vs wild-type; neuronal survival"
+  },
+  {
+   "id": "R01124",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture focal ischaemia-reperfusion, BFRD vs model group"
+  },
+  {
+   "id": "R01125",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, plumbagin vs ischaemic group; infarct volume"
+  },
+  {
+   "id": "R01126",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, pepper extract vs model; inflammatory markers and brain tissue"
+  },
+  {
+   "id": "R01127",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, dihydromyricetin; infarction and behaviour outcomes"
+  },
+  {
+   "id": "R01128",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Book, not a primary article"
+  },
+  {
+   "id": "R01129",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, Buyang Huanwu decoction vs MCAO group; hippocampal Cdk5"
+  },
+  {
+   "id": "R01130",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischaemia-reperfusion, VEGF vs saline controls; SVZ outcomes"
+  },
+  {
+   "id": "R01131",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, electroacupuncture vs injured group; brain expression"
+  },
+  {
+   "id": "R01132",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, PPARg agonist; infarct volume and brain cytokines"
+  },
+  {
+   "id": "R01133",
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic rat MCAO, imatinib treatment; infarct volume outcomes"
+  },
+  {
+   "id": "R01134",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90 min MCAO, fullerenol vs control ischaemic group"
+  },
+  {
+   "id": "R01135",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Book, not a primary article"
+  },
+  {
+   "id": "R01136",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, antagomir-130a vs control; infarct volume"
+  },
+  {
+   "id": "R01137",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, lyophilised FGF21 vs MCAO control; infarct outcomes"
+  },
+  {
+   "id": "R01138",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO brain sections, TTC-treated vs untreated; model characterisation"
+  },
+  {
+   "id": "R01139",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 30 min MCAO, Faim2 knockout vs wild-type with EPO"
+  },
+  {
+   "id": "R01140",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, platelet mutants with rt-PA; I/R injury outcomes"
+  },
+  {
+   "id": "R01141",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischaemia, OPNpt20 vs control; vessel density"
+  },
+  {
+   "id": "R01142",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, S-oxiracetam; infarct size and neurological score"
+  },
+  {
+   "id": "R01143",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, gradual vs rapid flow restoration; infarct ratio"
+  },
+  {
+   "id": "R01144",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse focal cerebral ischaemia, NG2 cell fate in brain"
+  },
+  {
+   "id": "R01145",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90 min focal ischaemia, 2-BFI vs vehicle; infarct volume"
+  },
+  {
+   "id": "R01146",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO, resistin doses; infarct size vs controls"
+  },
+  {
+   "id": "R01147",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, TBN treatment; brain infarction outcomes"
+  },
+  {
+   "id": "R01148",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO spin-lock MRI at time points; model characterisation"
+  },
+  {
+   "id": "R01149",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, lig4-4 vs vehicle control; infarct volume"
+  },
+  {
+   "id": "R01150",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, RvD2 vs controls; infarction outcomes"
+  },
+  {
+   "id": "R01151",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, miR-210 overexpression vs control; NPC accumulation"
+  },
+  {
+   "id": "R01152",
+   "d": "include",
+   "code": "INC",
+   "why": "Wistar rat pMCAO, R18 vs R18D vs vehicle; infarct volume"
+  },
+  {
+   "id": "R01153",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal CIRI, phosphocreatine vs saline; penumbra apoptosis"
+  },
+  {
+   "id": "R01154",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombotic ischaemia model, not MCAO"
+  },
+  {
+   "id": "R01155",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse FeCl3 distal MCA thrombosis; MCA occlusion plausibly met"
+  },
+  {
+   "id": "R01156",
+   "d": "include",
+   "code": "INC",
+   "why": "Neonatal mouse permanent MCAO, UC-MSC doses vs vehicle"
+  },
+  {
+   "id": "R01157",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischaemia, postconditioning vs control; infarct volume"
+  },
+  {
+   "id": "R01158",
+   "d": "include",
+   "code": "INC",
+   "why": "Aged rat transient MCAO, finasteride vs controls; neuronal damage"
+  },
+  {
+   "id": "R01159",
+   "d": "include",
+   "code": "INC",
+   "why": "SHR transient MCAO vs sham; brain T-UCR expression"
+  },
+  {
+   "id": "R01160",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 1 h MCAO, Cdk1 knockout and roscovitine; neuroprotection"
+  },
+  {
+   "id": "R01161",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, LIPUS pretreatment vs control; infarct area"
+  },
+  {
+   "id": "R01162",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 1 h MCAO, mild hypothermia; brain tissue loss outcomes"
+  }
+ ]
+}

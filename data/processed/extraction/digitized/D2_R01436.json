@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01436",
+ "groups": [
+  {
+   "group_id": "R01436_g01",
+   "figure_id": "Fig 1c",
+   "panel": "Stroke+Saline (first column)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01436_1c_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 133,
+    "v0": 20,
+    "p1": 10,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 84,
+   "err_px": 50,
+   "mean": 31.95,
+   "dispersion_value": 8.29,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarction volume (axis label: of contralateral hemisphere; methods: ipsilateral)",
+   "confidence_0_to_1": 0.6,
+   "note": "Scatter with mean+/-SD; calibration from ticks 20 and 50 (intermediate tick labels partly hidden); mean of dot positions ~31.8 agrees. PDF page 3."
+  }
+ ]
+}

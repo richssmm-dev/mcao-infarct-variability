@@ -1,0 +1,149 @@
+study_id,group_id,set,group_label,figure_id,unit_reported,n_analyzed,dispersion_type,pdf,note
+P00001,P00001_g01,preprint_sensitivity,"WT, tMCAO, no treatment",Fig 3a,NA,27,unclear,data/raw/preprints/P00001.pdf,infarct volume shown only in Fig 3a; queue for digitisation
+P00009,P00009_g01,preprint_sensitivity,A/J after pMCAO,Fig 1D,mm3,NA,unclear,data/raw/preprints/P00009.pdf,"eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+P00009,P00009_g02,preprint_sensitivity,C57BL/6J after pMCAO,Fig 1D,mm3,NA,unclear,data/raw/preprints/P00009.pdf,"eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+P00009,P00009_g03,preprint_sensitivity,PWK/PhJ after pMCAO,Fig 1D,mm3,NA,unclear,data/raw/preprints/P00009.pdf,"eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+P00009,P00009_g04,preprint_sensitivity,NOD/ShiLtJ after pMCAO,Fig 1D,mm3,NA,unclear,data/raw/preprints/P00009.pdf,"eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+P00009,P00009_g05,preprint_sensitivity,NZO/HILtJ after pMCAO,Fig 1D,mm3,NA,unclear,data/raw/preprints/P00009.pdf,"eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+P00009,P00009_g06,preprint_sensitivity,129S1/SvImJ after pMCAO,Fig 1D,mm3,NA,unclear,data/raw/preprints/P00009.pdf,"eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+P00009,P00009_g07,preprint_sensitivity,WSB/EiJ after pMCAO,Fig 1D,mm3,NA,unclear,data/raw/preprints/P00009.pdf,"eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+P00009,P00009_g08,preprint_sensitivity,CAST/EiJ after pMCAO,Fig 1D,mm3,NA,unclear,data/raw/preprints/P00009.pdf,"eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+P00010,P00010_g01,preprint_sensitivity,"I/R, normothermia",Fig 3A,% of hemisphere,NA,unclear,data/raw/preprints/P00010.pdf,text declares mean +/- SEM in one place and mean +/- SD in two others; flag as ambiguous dispersion
+P00011,P00011_g01,preprint_sensitivity,"vehicle, oral gavage",Fig 1C,NA,NA,SD,data/raw/preprints/P00011.pdf,infarct area in Fig 1C; text declares mean +/- SD
+P00016,P00016_g01,preprint_sensitivity,pMCAO,Fig 1,NA,5,SEM,data/raw/preprints/P00016.pdf,"lesion volume over time in Fig 1; caption declares mean +/- SEM, n=5"
+P00022,P00022_g01,preprint_sensitivity,"WT, MCAO, untreated",Fig 5,infarct volume,NA,unclear,data/raw/preprints/P00022.pdf,infarct volume measured across brain sections 24 h after MCAO; text declares mean +/- sd in one place and mean +/- SEM elsewhere for electrophysiology. Flag ambiguous dispersion | figure id inferred from a result sentence in the text
+P00046,P00046_g01,preprint_sensitivity,WT MCAO,NA,NA,9,unclear,data/raw/preprints/P00046.pdf,"TTC at 3 d after MCAO/reperfusion; caption gives n = 9 WT, n = 11 FGF21 KO"
+P00047,P00047_g01,preprint_sensitivity,I/R control,NA,% (edema-corrected),9,SD,data/raw/preprints/P00047.pdf,infarct volume = 100 x (unstained volume / edema index) / total volume
+P00048,P00048_g01,preprint_sensitivity,MCAO,NA,mm3,3,SD,data/raw/preprints/P00048.pdf,n = 3 per group is unusually small; keep the flag
+P00051,P00051_g01,preprint_sensitivity,MCAO/R model,Fig 3A,% of left hemisphere area,8,SD,data/raw/preprints/P00051.pdf,NA
+P00020,P00020_g01,preprint_sensitivity,IR,Fig (c) TTC 24 h,NA,NA,unclear,data/raw/preprints/P00020.pdf,text declares mean +/- SD in one place and mean +/- SEM in two others; n per group between 4 and 5. Queue for digitisation and flag ambiguous dispersion
+P00029,P00029_g01,preprint_sensitivity,model group,Fig 2B,% of whole area,6,SEM,data/raw/preprints/P00029.pdf,"caption: quantitative analysis of percentage of infarct volume versus whole area, mean +/- SEM, n = 6. Queue for digitisation"
+P00032,P00032_g01,preprint_sensitivity,normal saline control,Fig 4B,% (infarcted/total brain volume),6,SD,data/raw/preprints/P00032.pdf,text declares mean +/- SD. Queue for digitisation
+P00085,P00085_g01,preprint_sensitivity,MCAO model,NA,cerebral infarct area,NA,unclear,data/raw/preprints/P00085.pdf,"Research Square posting whose body is image-only: 10 pages carrying just the cover, abstract and figure captions as text. The abstract confirms the infarct area was measured and reduced by treatment. Needs page rendering at digitisation"
+P00033,P00033_g01,preprint_sensitivity,MCAO,Fig 7,NA,6,SD,data/raw/preprints/P00033.pdf,"Fig 7: TSPN reduce infarction in MCAO rats; n = 6 vs MCAO group, mean +/- SD"
+P00034,P00034_g01,preprint_sensitivity,MCAO-R model,NA,NA,NA,SD,data/raw/preprints/P00034.pdf,infarct size on day 5 by TTC; figure number to be confirmed at digitisation
+P00035,P00035_g01,preprint_sensitivity,M (model) group,Fig 2a,infarction area,NA,SD,data/raw/preprints/P00035.pdf,NA
+P00036,P00036_g01,preprint_sensitivity,MCAO model,NA,total infarct volume,6-9,SEM,data/raw/preprints/P00036.pdf,"infarct volume measured 72 h after reperfusion; caption gives n = 6-9 per group, mean +/- SEM"
+P00037,P00037_g01,preprint_sensitivity,tMCAO,Fig 9G,NA,NA,unclear,data/raw/preprints/P00037.pdf,TTC performed; figure and dispersion to be confirmed at digitisation | figure id inferred from a result sentence in the text
+P00038,P00038_g01,preprint_sensitivity,MCAO vehicle,Fig (C) quantitative analysis of infarct volume,infarct volume,8,unclear,data/raw/preprints/P00038.pdf,"text declares mean +/- SEM in one place and mean +/- SD in two others; flag ambiguous dispersion. Paper also has an ICH arm, which is out of scope"
+P00039,P00039_g01,preprint_sensitivity,I/R + DMSO,NA,infarct volume,8,SD,data/raw/preprints/P00039.pdf,"DMSO given to sham and I/R rats; mean +/- SD, n = 8"
+P00040,P00040_g01,preprint_sensitivity,"normal chow, tMCAO",Fig 1B-C,infarct volume,NA,SEM,data/raw/preprints/P00040.pdf,high-salt diet is the exposure; normal-chow tMCAO is the control | figure id inferred from a result sentence in the text
+P00042,P00042_g01,preprint_sensitivity,I/R,Fig 3B/3C,infarction volume,NA,unclear,data/raw/preprints/P00042.pdf,27 male rats in total across groups; per-group n to be read at digitisation
+P00043,P00043_g01,preprint_sensitivity,MCAO + vehicle,Fig 5,lesion volume (MRI),6,SEM,data/raw/preprints/P00043.pdf,"lesion volume by MRI, n = 6 per group from three independent experiments. The ICH arm of the paper is out of scope | figure id inferred from a result sentence in the text | Fig 5 is the MCAO arm; Fig 4 and 7 are the ICH arm"
+P00044,P00044_g01,preprint_sensitivity,tMCAO,NA,estimated infarct,NA,unclear,data/raw/preprints/P00044.pdf,infarct volume followed from day 1 to 6 months; take the earliest standard timepoint. Flag the repeated-measures design
+P00053,P00053_g01,preprint_sensitivity,MCAO model,NA,cerebral infarction rate (%),5,SD,data/raw/preprints/P00053.pdf,NA
+P00054,P00054_g01,preprint_sensitivity,MCAO model,NA,NA,15,SD,data/raw/preprints/P00054.pdf,TTC at 24 h; n = 15 per group
+P00057,P00057_g01,preprint_sensitivity,"NaCl-treated diabetic, MCAO",Fig 4,infarct area x thickness (mm3),NA,SD,data/raw/preprints/P00057.pdf,NA
+P00058,P00058_g01,preprint_sensitivity,MCAO model,Fig 1,% (infarct volume / total slice volume),NA,SEM,data/raw/preprints/P00058.pdf,NA
+P00059,P00059_g01,preprint_sensitivity,tMCAO,NA,NA,NA,SD,data/raw/preprints/P00059.pdf,brain infarct size by TTC 24 h after I/R
+P00060,P00060_g01,preprint_sensitivity,MCAO/R model,NA,NA,15,SD,data/raw/preprints/P00060.pdf,15 rats per group allocated; captions give n >= 5 for the figures
+P00063,P00063_g01,preprint_sensitivity,IR,"TTC figure, panel A",infarct volume percentage (%),NA,SD,data/raw/preprints/P00063.pdf,NA
+P00068,P00068_g01,preprint_sensitivity,MCAO,Fig 1c,% infarction volume,5,SD,data/raw/preprints/P00068.pdf,text gives 45.6% infarcted after MCAO without a dispersion; read mean and error from Fig 1c
+P00070,P00070_g01,preprint_sensitivity,"WT littermate, MCAO",Fig S1F-H,% of whole brain,NA,SEM,data/raw/preprints/P00070.pdf,text says about 5% of the whole brain affected and that Cobl KO infarct volumes were comparable to WT; values are in a supplementary figure
+P00071,P00071_g01,preprint_sensitivity,tMCAO + control vector,NA,infarct area in striatum (DARPP32),8,SEM,data/raw/preprints/P00071.pdf,"infarct area measured by DARPP32 staining; n = 8 per group for the sham+control comparison, n = 12 for the CD68-EGFP control line"
+P00074,P00074_g01,preprint_sensitivity,PBS control,Fig 3A,NA,6,SD,data/raw/preprints/P00074.pdf,NA
+P00075,P00075_g01,preprint_sensitivity,MCAO/R model,Fig 2,NA,NA,SD,data/raw/preprints/P00075.pdf,NA
+P00076,P00076_g01,preprint_sensitivity,untreated stroke,NA,% infarct volume,8,SD,data/raw/preprints/P00076.pdf,text gives 53.9% at 48 h reperfusion with no dispersion; read mean and error from the figure
+P00080,P00080_g01,preprint_sensitivity,I/R + vehicle,Fig 1B,% infarct area,6,SD,data/raw/preprints/P00080.pdf,"text gives the I/R group at approximately 44.23% without a dispersion; read the error bar from Fig 1B. Captions state mean +/- SD, n = 6 per subgroup"
+P00082,P00082_g01,preprint_sensitivity,MCAO (wild type),Fig 2C,% of overall brain tissue,NA,SD,data/raw/preprints/P00082.pdf,text gives the MCAO-KO group at 44.20 +/- 1.028%; the wild-type MCAO value is in Fig 2C
+P00084,P00084_g01,preprint_sensitivity,MCAO/R model,"TTC figure, panel A",% of ipsilateral hemisphere,NA,SD,data/raw/preprints/P00084.pdf,NA
+P00086,P00086_g01,preprint_sensitivity,tMCAO model,Fig 4H,cerebral infarct volume,5,SEM,data/raw/preprints/P00086.pdf,infarct volume detected at 72 h; caption gives n = 5
+P00089,P00089_g01,preprint_sensitivity,MCAO,Fig 6C,% infarct volume,5,NA,data/raw/preprints/P00089.pdf,mean given in the caption without a dispersion; read the error bar from Fig 6C
+P00089,P00089_g02,preprint_sensitivity,MCAO + DMSO,Fig 6C,% infarct volume,5,NA,data/raw/preprints/P00089.pdf,same
+P00091,P00091_g01,preprint_sensitivity,I/R model,NA,NA,6,SD,data/raw/preprints/P00091.pdf,NA
+P00092,P00092_g01,preprint_sensitivity,MCAO control,NA,infarct area,5,unclear,data/raw/preprints/P00092.pdf,"infarct areas measured on 5 sections per animal, experiments repeated five times; per-group n and dispersion to be read at digitisation"
+P00093,P00093_g01,preprint_sensitivity,MCAO model,NA,cerebral infarct volume,6,SEM,data/raw/preprints/P00093.pdf,caption: infarct volume in different groups (n = 6)
+P00094,P00094_g01,preprint_sensitivity,vehicle,NA,% of contralateral hemisphere,5,SD,data/raw/preprints/P00094.pdf,"infarct size as a percentage of the contralateral hemisphere, 3 days after stroke; caption gives mean +/- SD, n = 5 per group"
+P00095,P00095_g01,preprint_sensitivity,MCAO model,NA,NA,6,SD,data/raw/preprints/P00095.pdf,NA
+P00096,P00096_g01,preprint_sensitivity,MCAO model,NA,infarction volume,24,SD,data/raw/preprints/P00096.pdf,24 rats per group
+P00098,P00098_g01,preprint_sensitivity,Model group,"Fig 2A,B",NA,8,SEM,data/raw/preprints/P00098.pdf,NA
+P00099,P00099_g01,preprint_sensitivity,MCAO control,NA,NA,8,SD,data/raw/preprints/P00099.pdf,"captions give n = 12, n = 8 and n = 3 for different panels; confirm which applies to the TTC panel at digitisation"
+P00100,P00100_g01,preprint_sensitivity,tMCAO + vehicle,NA,infarct area summed over sections,4-5,SEM,data/raw/preprints/P00100.pdf,infarct at 3 days and atrophy at 28 days; take the 3-day panel
+P00102,P00102_g01,preprint_sensitivity,I/R + DMSO,NA,infarct area ratio,5,SEM,data/raw/preprints/P00102.pdf,NA
+P00106,P00106_g01,preprint_sensitivity,MCAO model,NA,NA,5,SD,data/raw/preprints/P00106.pdf,NA
+P00108,P00108_g01,preprint_sensitivity,MCAO,NA,NA,5,unclear,data/raw/preprints/P00108.pdf,six groups of n = 5; dispersion not declared in the text
+P00109,P00109_g01,preprint_sensitivity,MCAO control,Fig 2g-h,total infarct volume,NA,SEM,data/raw/preprints/P00109.pdf,NA
+P00110,P00110_g01,preprint_sensitivity,"MCAO/R model, 24 h reperfusion",NA,infarction volume,4,SD,data/raw/preprints/P00110.pdf,"infarct volume measured at several reperfusion times; take the earliest standard timepoint. Possible sample overlap with P00075 (same group, same model and pathway, different first author) - flag for the duplicate review"
+P00115,P00115_g01,preprint_sensitivity,model group,NA,cerebral infarction rate (% by weight),NA,SD,data/raw/preprints/P00115.pdf,"kept as the earlier of a duplicate pair with P00077 (same first author Dong T, same drug, same pathway, same model, same formula)"
+P00115,P00115_g02,preprint_sensitivity,vehicle group,NA,cerebral infarction rate (% by weight),NA,SD,data/raw/preprints/P00115.pdf,"kept as the earlier of a duplicate pair with P00077 (same first author Dong T, same drug, same pathway, same model, same formula)"
+P00116,P00116_g01,preprint_sensitivity,MCAO/R + vehicle,Fig 6,% of ipsilateral volume,9,SD,data/raw/preprints/P00116.pdf,NA | figure id inferred from a result sentence in the text
+P00118,P00118_g01,preprint_sensitivity,DMSO control,NA,% of uninfarcted hemisphere area,6,SD,data/raw/preprints/P00118.pdf,NA
+P00120,P00120_g01,preprint_sensitivity,MCAO control,NA,NA,6,SEM,data/raw/preprints/P00120.pdf,NA
+P00121,P00121_g01,preprint_sensitivity,vehicle,Fig 1A,NA,8,SEM,data/raw/preprints/P00121.pdf,NA | figure id inferred from a result sentence in the text
+P00122,P00122_g01,preprint_sensitivity,tMCAO + normal saline,NA,NA,6,SD,data/raw/preprints/P00122.pdf,NA
+P00123,P00123_g01,preprint_sensitivity,MCAO/R model,NA,NA,5,SD,data/raw/preprints/P00123.pdf,NA
+P00124,P00124_g01,preprint_sensitivity,MCAO/R + DMSO,Fig 3c,infarction volume,6,SEM,data/raw/preprints/P00124.pdf,NA | figure id inferred from a result sentence in the text
+P00126,P00126_g01,preprint_sensitivity,"Control (MCAO, untreated)",NA,infarct area x slice thickness,NA,SEM,data/raw/preprints/P00126.pdf,NA
+P00128,P00128_g01,preprint_sensitivity,I/R,Fig 2c,% infarct volume,6,SEM,data/raw/preprints/P00128.pdf,mean given in the text without a dispersion; read the error bar from Fig 2c
+P00129,P00129_g01,preprint_sensitivity,tMCAO control,NA,NA,NA,SD,data/raw/preprints/P00129.pdf,infarct volume at 3 days post-ischaemia
+P00131,P00131_g01,preprint_sensitivity,I/R,NA,NA,3,SD,data/raw/preprints/P00131.pdf,n = 3 for the TTC panel
+P00132,P00132_g01,preprint_sensitivity,MCAO,NA,infarction area,5,SD,data/raw/preprints/P00132.pdf,NA
+P00133,P00133_g01,preprint_sensitivity,vehicle,Fig 3F-I,NA,5,unclear,data/raw/preprints/P00133.pdf,dispersion not declared anywhere in the text; read it from the figure
+P00134,P00134_g01,preprint_sensitivity,I/R,NA,% infarct area of hemisphere,5,unclear,data/raw/preprints/P00134.pdf,dispersion not declared in the text
+P00135,P00135_g01,preprint_sensitivity,MCAO/R model,NA,NA,5,SEM,data/raw/preprints/P00135.pdf,NA
+P00137,P00137_g01,preprint_sensitivity,MCAO model,NA,NA,6,SD,data/raw/preprints/P00137.pdf,NA
+P00138,P00138_g01,preprint_sensitivity,"control (air-exposed), tMCAO",Fig 3A-C,infarct ratio,NA,SD,data/raw/preprints/P00138.pdf,"text states mean +/- SD except Figures 2 and 3(A,C), which are box and whisker plots - check which panel carries the infarct quantification"
+P00139,P00139_g01,preprint_sensitivity,I/R,NA,brain infarct volume,NA,SD,data/raw/preprints/P00139.pdf,NA
+P00140,P00140_g01,preprint_sensitivity,ischaemia/reperfusion vehicle (Veh/Con),NA,infarct volume,6,SD,data/raw/preprints/P00140.pdf,8 allocated per group; the TTC panel caption gives n = 6
+P00141,P00141_g01,preprint_sensitivity,I/R,NA,infarction volume,NA,unclear,data/raw/preprints/P00141.pdf,dispersion not declared in the text
+P00142,P00142_g01,preprint_sensitivity,vehicle control,Fig 4B,% of contralateral hemisphere,6,SD,data/raw/preprints/P00142.pdf,NA | figure id inferred from a result sentence in the text
+P00143,P00143_g01,preprint_sensitivity,tMCAO,NA,infarction volume,12,SD,data/raw/preprints/P00143.pdf,12 mice allocated per group
+P00144,P00144_g01,preprint_sensitivity,MCAO/R,NA,infarct volume,NA,unclear,data/raw/preprints/P00144.pdf,dispersion not declared in the text
+P00147,P00147_g01,preprint_sensitivity,MCAO control,NA,cerebral infarction volume,NA,SEM,data/raw/preprints/P00147.pdf,NA
+P00148,P00148_g01,preprint_sensitivity,"control siRNA, MCAO/R",NA,% of contralateral volume,NA,SD,data/raw/preprints/P00148.pdf,NA
+P00149,P00149_g01,preprint_sensitivity,"control (MCAO, untreated)",Fig 2C,infarct volume,NA,SEM,data/raw/preprints/P00149.pdf,NA | figure id inferred from a result sentence in the text
+P00150,P00150_g01,preprint_sensitivity,MCAO,NA,infarct volume,4,SD,data/raw/preprints/P00150.pdf,"caption gives n >= 4; the environmental circadian disruption arm (MCAO-ECD) is the exposure, plain MCAO is the control"
+P00152,P00152_g01,preprint_sensitivity,MCAO/R,"Fig 1D,E",infarct volume,3-5,SD,data/raw/preprints/P00152.pdf,captions give n = 3-5 and n = 3-6 for different panels; confirm at digitisation
+P00154,P00154_g01,preprint_sensitivity,MCAO/R model,NA,NA,NA,SD,data/raw/preprints/P00154.pdf,NA
+P00155,P00155_g01,preprint_sensitivity,I/R,NA,infarct volume,NA,unclear,data/raw/preprints/P00155.pdf,dispersion not declared in the text
+P00156,P00156_g01,preprint_sensitivity,MCAO/R 24 h,NA,% cerebral infarct area,4,SD,data/raw/preprints/P00156.pdf,"infarct measured at 12, 24, 48 and 72 h; take the 24 h timepoint"
+P00157,P00157_g01,preprint_sensitivity,MCAO model,NA,infarct area,NA,SD,data/raw/preprints/P00157.pdf,NA
+P00158,P00158_g01,preprint_sensitivity,tMCAO,NA,infarct volume,NA,SD,data/raw/preprints/P00158.pdf,NA
+P00159,P00159_g01,preprint_sensitivity,MCAO control,NA,cerebral infarct volume,7,SD,data/raw/preprints/P00159.pdf,NA
+P00160,P00160_g01,preprint_sensitivity,MCAO + negative control,Fig 4,infarct volume,NA,SEM,data/raw/preprints/P00160.pdf,NA | figure id inferred from a result sentence in the text
+P00163,P00163_g01,preprint_sensitivity,model (MCAO-R),NA,NA,5,SD,data/raw/preprints/P00163.pdf,NA
+P00176,P00176_g01,preprint_sensitivity,M (model) group,NA,% of contralateral volume,15,SD,data/raw/preprints/P00176.pdf,infarct volumes followed to days 7 and 14; take the earliest standard timepoint
+P00177,P00177_g01,preprint_sensitivity,MCAO model,NA,% of brain (infarct volume ratio),3,SD,data/raw/preprints/P00177.pdf,n = 3 per group is small; keep the flag
+P00178,P00178_g01,preprint_sensitivity,CIR (MCAO + reperfusion),Fig 2B,% of total brain volume,4,SEM,data/raw/preprints/P00178.pdf,text gives approximately 35% without a dispersion; read mean and error from Fig 2B
+P00179,P00179_g01,preprint_sensitivity,dMCAO,Fig 1H,mm3,3,SEM,data/raw/preprints/P00179.pdf,text gives the mean without a dispersion; read the error bar from Fig 1H. Paper states data as mean +/- SEM or mean +/- SD without saying which applies where - flag
+P00180,P00180_g01,preprint_sensitivity,MCAO-R,NA,% of whole brain volume,3,SD,data/raw/preprints/P00180.pdf,NA
+P00181,P00181_g01,preprint_sensitivity,MCAO model,NA,infarct volume,6,SD,data/raw/preprints/P00181.pdf,NA
+P00182,P00182_g01,preprint_sensitivity,I/R 48 h,NA,NA,5,SD,data/raw/preprints/P00182.pdf,NA
+P00183,P00183_g01,preprint_sensitivity,I/R,NA,infarcted cerebral area,3,SEM,data/raw/preprints/P00183.pdf,NA
+P00185,P00185_g01,preprint_sensitivity,I/R vehicle,NA,% of ipsilateral hemisphere,NA,unclear,data/raw/preprints/P00185.pdf,dispersion not declared in the text
+P00187,P00187_g01,preprint_sensitivity,MCAO + control exosomes,NA,% (infarcted/total brain volume),NA,SD,data/raw/preprints/P00187.pdf,NA
+P00188,P00188_g01,preprint_sensitivity,MCAO untreated,NA,infarct volume,NA,SD,data/raw/preprints/P00188.pdf,NA
+P00190,P00190_g01,preprint_sensitivity,MCAO/R + PBS,NA,infarct volume,NA,SD,data/raw/preprints/P00190.pdf,haemorrhagic transformation model; the plain MCAO/R arm is the comparator
+P00191,P00191_g01,preprint_sensitivity,MCAO/R,NA,cerebral infarct volume,5,SD,data/raw/preprints/P00191.pdf,NA
+P00194,P00194_g01,preprint_sensitivity,M + 21% O2 (room air),NA,infarction,NA,SD,data/raw/preprints/P00194.pdf,NA
+P00195,P00195_g01,preprint_sensitivity,MCAO + AAV-sh-ctr,NA,cerebral infarction area,NA,unclear,data/raw/preprints/P00195.pdf,dispersion not declared in the text
+P00197,P00197_g01,preprint_sensitivity,vehicle,NA,infarction size over 6 coronal sections,6,SD,data/raw/preprints/P00197.pdf,"TTC at 3 days with n = 6; MRI infarct volume tracked at 1, 3 and 7 days with n = 4. Take the TTC panel"
+P00198,P00198_g01,preprint_sensitivity,MCAO model,NA,cerebral infarction volume,6,SD,data/raw/preprints/P00198.pdf,NA
+P00199,P00199_g01,preprint_sensitivity,ischaemia 2 h,NA,infarct volume,NA,unclear,data/raw/preprints/P00199.pdf,dispersion not declared in the text
+P00200,P00200_g01,preprint_sensitivity,tMCAO (no alcohol),NA,% of non-ischaemic hemisphere (oedema-corrected),NA,SEM,data/raw/preprints/P00200.pdf,long-term alcohol is the exposure; the plain tMCAO arm is the control
+P00202,P00202_g01,preprint_sensitivity,"control diet, no physical activity",NA,infarct volume,NA,SEM,data/raw/preprints/P00202.pdf,NA
+P00203,P00203_g01,preprint_sensitivity,tMCAO/R + DMSO,NA,% of contralateral hemisphere,5,SD,data/raw/preprints/P00203.pdf,"kept as the earlier of an overlapping pair with P00210 (same first author Cao G, consecutive Research Square DOIs, identical primer sequences and identical result phrasing)"
+P00204,P00204_g01,preprint_sensitivity,MCAO/R,NA,cerebral infarction volume,6,unclear,data/raw/preprints/P00204.pdf,dispersion not declared in the text
+P00209,P00209_g01,preprint_sensitivity,model group,NA,% (pale area mass / total mass),12,SD,data/raw/preprints/P00209.pdf,48 rats in four groups of 12
+P00212,P00212_g01,preprint_sensitivity,MCAO model,NA,cerebral infarct volume,NA,SEM,data/raw/preprints/P00212.pdf,NA
+P00213,P00213_g01,preprint_sensitivity,OVX + MCAO/R model,Fig 3A,cerebral infarct volume,3,unclear,data/raw/preprints/P00213.pdf,n = 3 per group for the TTC panel; dispersion not declared in the text | figure id inferred from a result sentence in the text
+P00215,P00215_g01,preprint_sensitivity,MCAO control,NA,infarct area,6,unclear,data/raw/preprints/P00215.pdf,NA
+P00217,P00217_g01,preprint_sensitivity,MCAO,NA,NA,NA,unclear,data/raw/preprints/P00217.pdf,dispersion not declared in the text
+P00218,P00218_g01,preprint_sensitivity,isotype antibody (Iso Ab),Fig 1,infarct area,3,SD,data/raw/preprints/P00218.pdf,"captions give n = 3, 5 and 6 for different panels; the infarct-area panel states n = 3"
+P00219,P00219_g01,preprint_sensitivity,model (I/R),NA,cerebral infarct area,NA,SD,data/raw/preprints/P00219.pdf,TTC performed 3 days after ischaemia-reperfusion
+P00222,P00222_g01,preprint_sensitivity,control group,NA,stroke volume,15,unclear,data/raw/preprints/P00222.pdf,"60 rats in 4 groups of 15, each split into 5 subgroups of 3; confirm which n applies to the stroke-volume panel"
+P00223,P00223_g01,preprint_sensitivity,tMCAO control,Fig S1B,total infarct area,6,unclear,data/raw/preprints/P00223.pdf,captions give mean +/- SEM in one place and mean +/- SD in others; flag ambiguous dispersion
+P00224,P00224_g01,preprint_sensitivity,MCAO model,Fig 8,infarcted area,NA,unclear,data/raw/preprints/P00224.pdf,NA
+P00235,P00235_g01,preprint_sensitivity,DMH-VGAT:GFP non-DREADD control,Fig 3,infarct volume,6,SEM,data/raw/preprints/P00235.pdf,NA
+P00235,P00235_g02,preprint_sensitivity,vlPOA-VGAT:GFP control,Fig 3,infarct volume,8,SEM,data/raw/preprints/P00235.pdf,NA | figure id inferred from a result sentence in the text
+P00236,P00236_g01,preprint_sensitivity,model group,Fig 1,infarct volume ratio,NA,SD,data/raw/preprints/P00236.pdf,NA | figure id inferred from a result sentence in the text
+P00237,P00237_g01,preprint_sensitivity,MCAO model,NA,% (infarct volume / ipsilateral half brain),3,SD,data/raw/preprints/P00237.pdf,NA
+P00238,P00238_g01,preprint_sensitivity,MCAO/R,NA,cerebral infarct volume,3,unclear,data/raw/preprints/P00238.pdf,n = 3 per group
+P00240,P00240_g01,preprint_sensitivity,tMCAO + saline,NA,infarcted area,NA,SD,data/raw/preprints/P00240.pdf,NA
+P00242,P00242_g01,preprint_sensitivity,model group,NA,infarct size,NA,SD,data/raw/preprints/P00242.pdf,captions give n = 3-17 and n = 3-8 for different panels; confirm which applies to the infarct panel
+P00243,P00243_g01,preprint_sensitivity,vehicle,NA,infarct volume (MRI),NA,SD,data/raw/preprints/P00243.pdf,aged mice; MRI at 24 h used to confirm infarct generation
+P00244,P00244_g01,preprint_sensitivity,MCAO,NA,infarct size (MRI),6,SD,data/raw/preprints/P00244.pdf,thirty rats in five groups of six
+P00245,P00245_g01,preprint_sensitivity,untreated stroke,Fig 4,infarct area (px2),NA,SD,data/raw/preprints/P00245.pdf,NA
+P00245,P00245_g02,preprint_sensitivity,sham-stimulated,Fig 4,infarct area (px2),NA,SD,data/raw/preprints/P00245.pdf,NA
+P00248,P00248_g01,preprint_sensitivity,"AAV control, tMCAO",NA,infarct volume,3,unclear,data/raw/preprints/P00248.pdf,n = 3 per group
+P00249,P00249_g01,preprint_sensitivity,MCAO control,NA,cerebral infarct volume (MRI),3,SEM,data/raw/preprints/P00249.pdf,n = 3 per group

@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00990",
+ "groups": [
+  {
+   "group_id": "R00990_g01",
+   "figure_id": "Fig 1",
+   "panel": "Control bar 0 h",
+   "image": "data/raw/pdf_pages/fig_R00990_1_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 325,
+    "v0": 0,
+    "p1": 62,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 129,
+   "err_px": 92,
+   "mean": 74.52,
+   "dispersion_value": 14.07,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Legend does not state error-bar type"
+  },
+  {
+   "group_id": "R00990_g02",
+   "figure_id": "Fig 1",
+   "panel": "Control bar 3 h",
+   "image": "data/raw/pdf_pages/fig_R00990_1_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 325,
+    "v0": 0,
+    "p1": 62,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 118,
+   "err_px": 104,
+   "mean": 78.71,
+   "dispersion_value": 5.32,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Legend does not state error-bar type"
+  },
+  {
+   "group_id": "R00990_g03",
+   "figure_id": "Fig 1",
+   "panel": "Control bar 6 h",
+   "image": "data/raw/pdf_pages/fig_R00990_1_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 325,
+    "v0": 0,
+    "p1": 62,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 141,
+   "err_px": 107,
+   "mean": 69.96,
+   "dispersion_value": 12.93,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Legend does not state error-bar type"
+  },
+  {
+   "group_id": "R00990_g04",
+   "figure_id": "Fig 1",
+   "panel": "Control bar 9 h",
+   "image": "data/raw/pdf_pages/fig_R00990_1_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 325,
+    "v0": 0,
+    "p1": 62,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 122,
+   "err_px": 80,
+   "mean": 77.19,
+   "dispersion_value": 15.97,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Legend does not state error-bar type"
+  }
+ ]
+}

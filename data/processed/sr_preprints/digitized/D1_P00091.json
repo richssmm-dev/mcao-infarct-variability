@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00091",
+ "groups": [
+  {
+   "group_id": "P00091_g01",
+   "figure_id": "Fig 1B",
+   "panel": "Model",
+   "image": "data/raw/preprint_figures/P00091_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 867,
+    "v0": 0,
+    "p1": 254,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 362,
+   "err_px": 42,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Model is the untreated MCAO/R control; EDA is edaravone. The figure legends state three times that all data are means +/- SD with n = 6."
+  }
+ ]
+}

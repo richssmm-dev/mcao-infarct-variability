@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00016",
+ "groups": [
+  {
+   "group_id": "R00016_g03",
+   "figure_id": "Fig 5",
+   "image": "data/raw/pdf_pages/fig_R00016_g03_H.png",
+   "page": null,
+   "dpi": 0,
+   "calibration": {
+    "p0": 397.5,
+    "v0": 0,
+    "p1": 73.5,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 54.5,
+   "err_px": 33.5,
+   "mean": 31.76,
+   "dispersion_value": 1.94,
+   "dispersion_type": "SEM (type not re-verified; as previously extracted)",
+   "px_per_errorbar": 21,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source is a 720x536 raster JPG (ns0904132005.jpg), so 600 dpi gives no extra resolution; measured on native pixels. Axis ticks 0 and 30; bar top outer edge vs. top end of the cap-less error stem (outer edge). Agrees with previous."
+  }
+ ]
+}

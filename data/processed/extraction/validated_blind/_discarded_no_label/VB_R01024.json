@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01024",
+ "groups": [
+  {
+   "group_id": "R01024_g03",
+   "figure_id": "Results text; Fig 3c",
+   "image": "fig_R01024_g03_V.png",
+   "calibration": {
+    "p0": 384,
+    "v0": 0,
+    "p1": 76,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 303,
+   "err_px": 296,
+   "mean": 21.0,
+   "dispersion_value": 1.8,
+   "unit": "% infarct volume (SD)",
+   "confidence_0_to_1": 0.3,
+   "note": "group_label empty: line chart with 4 groups x 3 times; reported M at 28 days (ambiguous). Other 28d means: IM 28.0, EM 9.4, IEM 16.1; 7d: M ~32, IM ~43, EM ~21.5, IEM ~29."
+  }
+ ]
+}

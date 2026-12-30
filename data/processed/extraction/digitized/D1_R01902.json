@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01902",
+ "groups": [
+  {
+   "group_id": "R01902_g02",
+   "figure_id": "Fig. 1c",
+   "panel": "Iso Ab infarct area (horizontal bars; x pixels)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01902_fig1c_D1b.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 57,
+    "v0": 0,
+    "p1": 178,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 152,
+   "err_px": 160,
+   "mean": 47.1,
+   "dispersion_value": 4.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.3,
+   "note": "Very small low-res panel; horizontal bar, calibrated on x axis (0 and 60); error bar end pixel uncertain."
+  },
+  {
+   "group_id": "R01902_g03",
+   "figure_id": "Fig. 3b",
+   "panel": "MCAO/R (first bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01902_fig3b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 147,
+    "v0": 0,
+    "p1": 22,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 66,
+   "err_px": 56,
+   "mean": 51.8,
+   "dispersion_value": 6.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.4,
+   "note": "Low-res panel; bar read for MCAO/R (DPBS) bar; error bar end pixel uncertain."
+  }
+ ]
+}

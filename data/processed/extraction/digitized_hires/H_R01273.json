@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01273",
+ "groups": [
+  {
+   "group_id": "R01273_g01",
+   "figure_id": "Fig 1B",
+   "image": "fig_R01273_Hfull.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 194.2,
+    "v0": 40,
+    "p1": 319.0,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 213.7,
+   "err_px": 206.6,
+   "mean": 33.75,
+   "dispersion_value": 2.28,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 7.1,
+   "confidence_0_to_1": 0.65,
+   "agrees_with_previous": true,
+   "note": "Saline bar, day 1, upper error bar only. 777x368 JPG native pixels; cap line centre vs bar-top outline centre."
+  },
+  {
+   "group_id": "R01273_g02",
+   "figure_id": "Fig 1E",
+   "image": "fig_R01273_Hfull.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 196.1,
+    "v0": 40,
+    "p1": 318.0,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 241.1,
+   "err_px": 235.0,
+   "mean": 25.23,
+   "dispersion_value": 2.01,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 6.1,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Saline bar, day 3, upper error bar only. Dispersion 2.0 vs previous 1.81 (about 10% higher); native 777x368 JPG so limited by source resolution."
+  }
+ ]
+}

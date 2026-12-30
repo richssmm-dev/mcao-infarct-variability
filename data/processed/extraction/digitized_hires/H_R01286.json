@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01286",
+ "groups": [
+  {
+   "group_id": "R01286_g01",
+   "figure_id": "Fig 3B",
+   "image": "fig_R01286_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 828,
+    "v0": 0,
+    "p1": 75,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 167,
+   "err_px": 134,
+   "mean": 52.67,
+   "dispersion_value": 2.63,
+   "dispersion_type": "SD (upper whisker)",
+   "px_per_errorbar": 33,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Cap centre line used for error end. Embedded raster is low resolution so 600 dpi adds little beyond interpolation."
+  }
+ ]
+}

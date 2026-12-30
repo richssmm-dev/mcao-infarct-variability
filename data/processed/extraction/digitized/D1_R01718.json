@@ -1,0 +1,130 @@
+{
+ "screen_id": "R01718",
+ "groups": [
+  {
+   "group_id": "R01718_g01",
+   "figure_id": "Fig 4d",
+   "panel": "Fig 4d vehicle+MCAO (first MCAO bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01718_f4d_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 445,
+    "v0": 0,
+    "p1": 38,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 118,
+   "err_px": 107,
+   "mean": 48.21,
+   "dispersion_value": 1.62,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "infarct volume (mm3)",
+   "confidence_0_to_1": 0.8,
+   "note": "Source image upscaled 4x (copy) before gridding; pixel coordinates refer to the upscaled crop. Bar drawn from zero baseline. Legend gives SD, n=3; error bar drawn upward only."
+  },
+  {
+   "group_id": "R01718_g02",
+   "figure_id": "Fig 4e",
+   "panel": "Fig 4e vehicle+MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01718_f4e_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 512,
+    "v0": 0,
+    "p1": 102,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 181,
+   "err_px": 169,
+   "mean": 40.37,
+   "dispersion_value": 1.46,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "infarct volume (mm3)",
+   "confidence_0_to_1": 0.8,
+   "note": "Source image upscaled 4x (copy) before gridding; pixel coordinates refer to the upscaled crop. Bar drawn from zero baseline. "
+  },
+  {
+   "group_id": "R01718_g03",
+   "figure_id": "Fig 4f",
+   "panel": "Fig 4f vehicle+MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01718_f4f_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 530,
+    "v0": 0,
+    "p1": 124,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 214,
+   "err_px": 203,
+   "mean": 38.92,
+   "dispersion_value": 1.35,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "infarct volume (mm3)",
+   "confidence_0_to_1": 0.8,
+   "note": "Source image upscaled 4x (copy) before gridding; pixel coordinates refer to the upscaled crop. Bar drawn from zero baseline. "
+  },
+  {
+   "group_id": "R01718_g04",
+   "figure_id": "Fig 6k",
+   "panel": "Fig 6k MCAO+vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01718_f6k_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 572,
+    "v0": 0,
+    "p1": 115,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 126,
+   "err_px": 107,
+   "mean": 39.04,
+   "dispersion_value": 1.66,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "infarct volume (mm3)",
+   "confidence_0_to_1": 0.8,
+   "note": "Source image upscaled 4x (copy) before gridding; pixel coordinates refer to the upscaled crop. Bar drawn from zero baseline. "
+  },
+  {
+   "group_id": "R01718_g05",
+   "figure_id": "Fig 6m",
+   "panel": "Fig 6m MCAO+vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01718_f6m_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 646,
+    "v0": 0,
+    "p1": 50,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 181,
+   "err_px": 169,
+   "mean": 39.01,
+   "dispersion_value": 1.01,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "infarct volume (mm3)",
+   "confidence_0_to_1": 0.8,
+   "note": "Source image upscaled 4x (copy) before gridding; pixel coordinates refer to the upscaled crop. Bar drawn from zero baseline. "
+  }
+ ]
+}

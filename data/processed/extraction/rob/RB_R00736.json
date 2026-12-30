@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00736",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male rats 250–300 g; no between-group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neuroscore and histology, not for TTC infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=8 in figures; allocated numbers, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, neuroscore and molecular outcomes described in Methods are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Vehicle group apparently lacked the intraventricular injection given to LY294002 groups."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Blinded assessment scored 0: blinding covers neuroscore and histology only, not infarct volume."
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01111",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Control (MCAO + saline) infarct 47.6 ± 8.9% (SD) reported, but number of animals per group is not stated anywhere in the article.",
+ "ft_where": "Results p.5 (PDF), Fig 1B; Methods Animal groups; whole text searched for n",
+ "study": {
+  "doi": "10.1159/000481840",
+  "first_author": "Lv",
+  "year": 2017,
+  "country": "China",
+  "journal": "Cellular Physiology and Biochemistry",
+  "funding_source": "National Natural Science Foundation of China (81372026)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

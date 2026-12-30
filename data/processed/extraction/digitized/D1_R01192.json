@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01192",
+ "groups": [
+  {
+   "group_id": "R01192_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C MCAO+Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01192_2Cz_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 307,
+    "v0": 0,
+    "p1": 39,
+    "v1": 1.0,
+    "scale": "linear"
+   },
+   "mean_px": 157,
+   "err_px": 134,
+   "mean": 0.56,
+   "dispersion_value": 0.086,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "fraction of ipsilateral hemisphere (axis 0-1.0, labelled %; x100 for %)",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero. Error bar drawn upward only. Small image; SD per Methods statistics (mean+-SD). n not stated in legend."
+  }
+ ]
+}

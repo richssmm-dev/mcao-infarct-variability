@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01885",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Grouping \"based on the score\" after surgery; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male 10-12-week mice; no baseline comparison between groups found."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Blinded observer grouped by score; concealment of treatment assignment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgeons blinded to genotype only; blinding to treatment not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Neurological scoring blinded; infarct measurement blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Exclusion criterion pre-set but excluded numbers not reported; n given as 8-10."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, neurological, behavioural and survival outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct n given only as range 8-10 per group."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded induction/assessment refer to genotype and neurological scores. 37 °C control reported only for stereotactic injection, not MCAO."
+}

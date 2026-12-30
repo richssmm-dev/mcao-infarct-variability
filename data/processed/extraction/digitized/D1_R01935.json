@@ -1,0 +1,41 @@
+{
+ "screen_id": "R01935",
+ "groups": [
+  {
+   "group_id": "R01935_g01",
+   "figure_id": "Fig 3a",
+   "panel": "",
+   "image": "",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 10,
+   "unit": "",
+   "confidence_0_to_1": 0,
+   "note": "No figure images available (data/raw/figures/R01935 empty, no PDF); text only."
+  },
+  {
+   "group_id": "R01935_g02",
+   "figure_id": "Fig 4a",
+   "panel": "",
+   "image": "",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 7,
+   "unit": "",
+   "confidence_0_to_1": 0,
+   "note": "No figure images available (data/raw/figures/R01935 empty, no PDF); text only."
+  }
+ ]
+}

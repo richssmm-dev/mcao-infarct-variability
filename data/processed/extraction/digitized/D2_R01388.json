@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01388",
+ "groups": [
+  {
+   "group_id": "R01388_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01388_1C_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 227,
+    "v0": 0,
+    "p1": 22,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 87,
+   "err_px": 64,
+   "mean": 34.15,
+   "dispersion_value": 5.61,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "note": "Model bar (2nd); from zero baseline. Legend gives N=10 per group."
+  }
+ ]
+}

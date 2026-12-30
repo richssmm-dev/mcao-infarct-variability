@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01068",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly allocated to one of four groups\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "\"8-week old male Sprague-Dawley (SD) rats (220–260 g)\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Double-blind testing stated for neurological scores only, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "60 rats obtained; infarct groups total 40; no deaths or exclusions explained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Contradictory permanent versus transient MCAO; isoquercetin timing and neuroscore day inconsistent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Methods say permanent occlusion; title/Results say transient 2 h. Chloral hydrate anaesthesia. Double-blinding applies to neuroscores only."
+}

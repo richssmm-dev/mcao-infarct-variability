@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01715",
+ "groups": [
+  {
+   "group_id": "R01715_g01",
+   "figure_id": "Fig. 5F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01715_f5F_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 205,
+    "v0": 0,
+    "p1": 28,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 149,
+   "err_px": 146,
+   "mean": 31.64,
+   "dispersion_value": 1.69,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero baseline; small figure."
+  },
+  {
+   "group_id": "R01715_g02",
+   "figure_id": "Fig. 5F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01715_f5F_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 205,
+    "v0": 0,
+    "p1": 28,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 147,
+   "err_px": 143,
+   "mean": 32.77,
+   "dispersion_value": 2.26,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.65,
+   "note": "Scramble bar (2nd bar); the figure shows control for ATF4 siRNA is scramble; bar from zero baseline."
+  }
+ ]
+}

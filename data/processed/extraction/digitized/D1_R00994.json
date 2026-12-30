@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00994",
+ "groups": [
+  {
+   "group_id": "R00994_g01",
+   "figure_id": "Fig 3B (Vehicle)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00994_Fig3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 171,
+    "v0": 0,
+    "p1": 34,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 65,
+   "err_px": 57,
+   "mean": 23.21,
+   "dispersion_value": 1.75,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "percent infarct volume",
+   "confidence_0_to_1": 0.65,
+   "note": "Y-axis label Infarct volume (%); crop-local pixels"
+  },
+  {
+   "group_id": "R00994_g02",
+   "figure_id": "Fig 3B (MCAo)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00994_Fig3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 171,
+    "v0": 0,
+    "p1": 34,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 63,
+   "err_px": 52,
+   "mean": 23.65,
+   "dispersion_value": 2.41,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "percent infarct volume",
+   "confidence_0_to_1": 0.65,
+   "note": "Y-axis label Infarct volume (%); crop-local pixels"
+  }
+ ]
+}

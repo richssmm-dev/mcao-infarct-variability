@@ -1,0 +1,269 @@
+{
+ "label": "A:b029@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01338",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO ketamine enantiomers, brain injury"
+  },
+  {
+   "id": "R01339",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO AAV-OPA1, infarct volume"
+  },
+  {
+   "id": "R01340",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO cycloastragenol, infarct volume"
+  },
+  {
+   "id": "R01341",
+   "d": "include",
+   "code": "INC",
+   "why": "Aged rat tMCAo RIPC, infarct size"
+  },
+  {
+   "id": "R01342",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO antagomiR-494 treatment"
+  },
+  {
+   "id": "R01343",
+   "d": "include",
+   "code": "INC",
+   "why": "Neonatal mouse tMCAO, injury characterised"
+  },
+  {
+   "id": "R01344",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO plus stress, IL-18 KO, ischemia injury"
+  },
+  {
+   "id": "R01345",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO ethanol vs water, I/R injury"
+  },
+  {
+   "id": "R01346",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient focal ischemia CD151 overexpression"
+  },
+  {
+   "id": "R01347",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R miR inhibitor, TTC infarct volume"
+  },
+  {
+   "id": "R01348",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO mRNA delivery vs pDNA, infarct size"
+  },
+  {
+   "id": "R01349",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO AS-IV, TTC infarct area"
+  },
+  {
+   "id": "R01350",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat M2 occlusion model PET characterisation"
+  },
+  {
+   "id": "R01351",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO CCA repair vs ligation, reperfusion"
+  },
+  {
+   "id": "R01352",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse t-MCAO vs p-MCAO outcomes"
+  },
+  {
+   "id": "R01353",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO Sirt3 KO vs WT"
+  },
+  {
+   "id": "R01354",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO miR-30a inhibitor, infarct volume"
+  },
+  {
+   "id": "R01355",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO after lighting schedules, infarct volume"
+  },
+  {
+   "id": "R01356",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat MCAO model vs treated; abstract reports flora and plasma only"
+  },
+  {
+   "id": "R01357",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO Lrrc8a cKO vs WT, infarct volume"
+  },
+  {
+   "id": "R01358",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tFCI GC7 treatment, infarct volume"
+  },
+  {
+   "id": "R01359",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO MEG8 overexpression, infarct volume"
+  },
+  {
+   "id": "R01360",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO dexamethasone, infarct volume"
+  },
+  {
+   "id": "R01361",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO I/R group vs eriocitrin, infarct volume"
+  },
+  {
+   "id": "R01362",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO sham VNS comparison, stroke volume"
+  },
+  {
+   "id": "R01363",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO Nedd4l KO, ischemic brain damage"
+  },
+  {
+   "id": "R01364",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO carveol, infarction area"
+  },
+  {
+   "id": "R01365",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO BNIP3L, carfilzomib, ischemic injury"
+  },
+  {
+   "id": "R01366",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In silico analysis of public GEO datasets only"
+  },
+  {
+   "id": "R01367",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mostly human and OGD/R; mouse tMCAO only for plasma expression"
+  },
+  {
+   "id": "R01368",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO vehicle vs morin, infarct size"
+  },
+  {
+   "id": "R01369",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO rehmapicroside, infarct sizes"
+  },
+  {
+   "id": "R01370",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO characterisation, TTC staining"
+  },
+  {
+   "id": "R01371",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO microglial HDAC3/cGAS deletion, brain injury"
+  },
+  {
+   "id": "R01372",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO infected vs control, TTC infarction volume"
+  },
+  {
+   "id": "R01373",
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic rat thromboembolic MCAO, vehicle vs DFX"
+  },
+  {
+   "id": "R01374",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO Rgs5 KO, infarct size"
+  },
+  {
+   "id": "R01375",
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic rat MCAo, PBS vs exosomes, lesion volume"
+  },
+  {
+   "id": "R01376",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO benzoinum, TTC infarction rate"
+  },
+  {
+   "id": "R01377",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO YQXN, I/R group, infarct volume"
+  },
+  {
+   "id": "R01378",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO remote conditioning, hypoxia and cell death"
+  },
+  {
+   "id": "R01379",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO uric acid vs vehicle, infarct"
+  },
+  {
+   "id": "R01380",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO chromon derivatives, infarction area"
+  },
+  {
+   "id": "R01381",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO TAT-SPK2, infarct volume"
+  }
+ ]
+}

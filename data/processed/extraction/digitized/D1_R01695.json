@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01695",
+ "groups": [
+  {
+   "group_id": "R01695_g01",
+   "figure_id": "Fig 1b Veh NAM",
+   "panel": "Infarct volume Veh (NAM panel)",
+   "image": "data/raw/pdf_pages/fig_R01695_1b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 587,
+    "v0": 0,
+    "p1": 55,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 334,
+   "err_px": 244,
+   "mean": 71.33,
+   "dispersion_value": 25.38,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle (blue) bar from zero; upper error bar read; legend does not give n for this panel (about 12-18 dots visible)."
+  },
+  {
+   "group_id": "R01695_g02",
+   "figure_id": "Fig 1b Veh NR",
+   "panel": "Infarct volume Veh (NR panel)",
+   "image": "data/raw/pdf_pages/fig_R01695_1b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 587,
+    "v0": 0,
+    "p1": 55,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 301,
+   "err_px": 206,
+   "mean": 80.64,
+   "dispersion_value": 26.76,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle (blue) bar from zero; upper error bar read; legend does not give n for this panel (about 12-18 dots visible)."
+  },
+  {
+   "group_id": "R01695_g03",
+   "figure_id": "Fig 1c Veh NAM",
+   "panel": "Infarct volume Veh (NAM panel)",
+   "image": "data/raw/pdf_pages/fig_R01695_1c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 585,
+    "v0": 0,
+    "p1": 52,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 350,
+   "err_px": 263,
+   "mean": 66.14,
+   "dispersion_value": 24.48,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle (blue) bar from zero; upper error bar read; legend does not give n for this panel (about 12-18 dots visible)."
+  },
+  {
+   "group_id": "R01695_g04",
+   "figure_id": "Fig 1c Veh NR",
+   "panel": "Infarct volume Veh (NR panel)",
+   "image": "data/raw/pdf_pages/fig_R01695_1c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 585,
+    "v0": 0,
+    "p1": 52,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 354,
+   "err_px": 266,
+   "mean": 65.01,
+   "dispersion_value": 24.76,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle (blue) bar from zero; upper error bar read; legend does not give n for this panel (about 12-18 dots visible)."
+  }
+ ]
+}

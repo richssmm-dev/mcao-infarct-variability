@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01805",
+ "groups": [
+  {
+   "group_id": "R01805_g01",
+   "figure_id": "Fig 1D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01805_p5_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 267.75,
+    "v0": 0,
+    "p1": 167,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 202,
+   "err_px": 183.25,
+   "mean": 0.1958,
+   "dispersion_value": 0.0558,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "fraction of contralateral hemisphere (axis 0-0.3, likely proportion; text says % of intact hemisphere)",
+   "confidence_0_to_1": 0.75,
+   "note": "Axis unlabelled unit; values 0-0.3 may be fraction or %. Upper error bar only."
+  },
+  {
+   "group_id": "R01805_g02",
+   "figure_id": "Fig 3D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01805_p7_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 587,
+    "v0": 0,
+    "p1": 489.5,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 549.5,
+   "err_px": 542.75,
+   "mean": 0.3077,
+   "dispersion_value": 0.0554,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "axis 'Infarct Volume (%)' scale 0-0.8 (likely fraction)",
+   "confidence_0_to_1": 0.7,
+   "note": "LV-NC bar (third bar). Axis unit ambiguous. Upper error bar only."
+  },
+  {
+   "group_id": "R01805_g03",
+   "figure_id": "Fig 4E",
+   "panel": "E",
+   "image": "data/raw/pdf_pages/fig_R01805_p8_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 574.25,
+    "v0": 0,
+    "p1": 445.5,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 518.25,
+   "err_px": 505.75,
+   "mean": 0.348,
+   "dispersion_value": 0.0776,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "axis 'Infarct Volume (%)' scale 0-0.8 (likely fraction)",
+   "confidence_0_to_1": 0.7,
+   "note": "MCAO/R untreated bar (second bar). Axis unit ambiguous. Upper error bar only."
+  }
+ ]
+}

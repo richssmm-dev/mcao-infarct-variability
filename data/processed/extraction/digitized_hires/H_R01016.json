@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01016",
+ "groups": [
+  {
+   "group_id": "R01016_g01",
+   "figure_id": "Fig 4B (Saline bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01016_g01_H.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 708.5,
+    "v0": 0,
+    "p1": 302.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 502.5,
+   "err_px": 492,
+   "mean": 30.44,
+   "dispersion_value": 1.56,
+   "dispersion_type": "error bar as reported (SEM/SD per paper), upper arm",
+   "px_per_errorbar": 10.5,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Source is a native-resolution JPG (747x750), so 600 dpi adds no detail; pixel centres measured programmatically. Convention: centre of cap line (rows 491-493) vs centre of bar-top line (502-503). Group taken as Saline bar (I/R bar also ~30.4 but its bar is ~3.4 long)."
+  }
+ ]
+}

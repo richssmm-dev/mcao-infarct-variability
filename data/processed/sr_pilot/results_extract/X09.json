@@ -1,0 +1,157 @@
+{
+ "articles": [
+  {
+   "id": "R00207",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "vehicle (0.5% CMC), dMCAO, 14 d TTC infarct, set 1",
+     "species": "mouse",
+     "occlusion": "distal",
+     "transient_or_permanent": "permanent",
+     "occlusion_min": null,
+     "unit_category": "other",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods infarct volume; Stats (mean ± SEM); Fig 2D legend n=6"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct reported as 'infarct rate/volume' by area on TTC slices; unit unclear. Vehicle in set 2 had no infarct data."
+  },
+  {
+   "id": "R00213",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "vehicle, tMCAO 3 h, 24 h TTC edema-corrected",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 180,
+     "unit_category": "other",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods animal model; Stats; Fig 6b legend n=8 per group"
+    },
+    {
+     "label": "control mouse IgG, tMCAO 3 h, 24 h TTC edema-corrected",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 180,
+     "unit_category": "other",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Fig 6a,b legend n=8 per group"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Vehicle and IgG controls counted separately (differ in control type only; could be 1). Infarct unit unstated. Exclusion criteria stated without numbers."
+  },
+  {
+   "id": "R00216",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "untreated tMCAO 2 h, 48 h reperfusion TTC (~49.84% infarct)",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "unclear",
+     "value_source": "text",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods Subjects (n=6); Results tMCAO section; Fig 1A"
+    },
+    {
+     "label": "untreated pMCAO, 28 h TTC",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "permanent",
+     "occlusion_min": null,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "unclear",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods Subjects (n=6); Fig 1B"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Stats say mean±SD or SE without specifying per figure. Infarct unit (% volume) denominator unstated. Fig 2 tMCAO control may be reused."
+  },
+  {
+   "id": "R00228",
+   "n_eligible_control_groups": 3,
+   "groups": [
+    {
+     "label": "Lrrc8a fl/fl + corn oil vehicle, 40 min MCAo, 72 h TTC",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 40,
+     "unit_category": "other",
+     "dispersion_type": "IQR",
+     "value_source": "figure",
+     "n_reported_how": "range",
+     "where": "Fig 3F legend (boxplot, N=10-11); Methods brain lesion"
+    },
+    {
+     "label": "Lrrc8a fl/+ control, 40 min MCAo, 24 h TTC",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 40,
+     "unit_category": "other",
+     "dispersion_type": "IQR",
+     "value_source": "figure",
+     "n_reported_how": "range",
+     "where": "Fig 5F legend (boxplot, n=8-13)"
+    },
+    {
+     "label": "Lrrc8a fl/fl control, 40 min MCAo, 24 h TTC",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 40,
+     "unit_category": "other",
+     "dispersion_type": "IQR",
+     "value_source": "figure",
+     "n_reported_how": "range",
+     "where": "Fig 5F legend (boxplot, n=8-13)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Boxplots; whisker definition unstated. Mortality/exclusion numbers only in supplementary figures S3-S8. fl/fl+tamoxifen not counted (active). Edema-corrected volume, unit unstated."
+  },
+  {
+   "id": "R00229",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "DMCI group (diabetic STZ + MCAO + saline), 7 d TTC",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "permanent",
+     "occlusion_min": null,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Grouping (30 per group); Fig 4B legend mean ± SD"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Control is diabetic comorbid model; infarct unit unstated; n for infarct may be a subset of 30. Rats scoring 0 excluded, number not given."
+  }
+ ]
+}

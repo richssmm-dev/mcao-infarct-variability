@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00906",
+ "groups": [
+  {
+   "group_id": "R00906_g01",
+   "figure_id": "Fig 1A (lower panel)",
+   "panel": "A lower",
+   "image": "data/raw/pdf_pages/fig_R00906_1Aq.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 610,
+    "v0": 0,
+    "p1": 65,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 297,
+   "err_px": 289,
+   "mean": 22.97,
+   "dispersion_value": 0.59,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Con bar (water). Legend gives n=10 to 18 for Con; SEM assumed per protocol extraction, legend does not state error type."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "screen_id": "R00643",
+ "groups": [
+  {
+   "group_id": "R00643_g01",
+   "figure_id": "Fig. 2",
+   "panel": "MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00643_f2a_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 1328,
+    "v0": 0,
+    "p1": 80,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 436,
+   "err_px": 378,
+   "mean": 35.74,
+   "dispersion_value": 2.32,
+   "dispersion_type": "SEM",
+   "points": [
+    41.19,
+    40.58,
+    38.78,
+    36.58,
+    29.77,
+    27.68
+   ],
+   "n": 7,
+   "unit": "% of infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Dot plot with mean line and SEM caps (upper cap 38.06, lower 33.45); 6 of 7 points visible, one hidden behind the error bar."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01802",
+ "groups": [
+  {
+   "group_id": "R01802_g01",
+   "figure_id": "Fig 7A",
+   "panel": "A (bar, MCAO)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01802_Fig7A_up_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 670,
+    "v0": 0,
+    "p1": 194,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 302,
+   "err_px": 270,
+   "mean": 30.92,
+   "dispersion_value": 2.69,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% area of cerebral infarction",
+   "confidence_0_to_1": 0.7,
+   "note": "Source jpg low resolution, upscaled 4x for reading; crop box 0.46,0,0.72,0.58 of Fig7 jpg. Error bar upward only."
+  }
+ ]
+}

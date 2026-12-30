@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00597",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"All random-assigned mice\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male mice, 8-10 weeks; no weights or group-wise baseline comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding of infarct measurement described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n per group 9 and 8; allocated numbers, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "unclear",
+   "support": "Neurological score and locomotor results mentioned as non-significant, \"data not shown\"."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear additional problem identified; information insufficient."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Permanent distal MCAO, halothane. Room temperature mentioned only for CO exposure chamber."
+}

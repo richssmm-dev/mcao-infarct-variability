@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01104",
+ "groups": [
+  {
+   "group_id": "R01104_g01",
+   "figure_id": "Figure 1D",
+   "panel": "D, Vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01104_f1D_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 206,
+    "v0": 0,
+    "p1": 34,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 61,
+   "err_px": 49,
+   "mean": 84.3,
+   "dispersion_value": 6.98,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Unit read from axis label (mm3)."
+  }
+ ]
+}

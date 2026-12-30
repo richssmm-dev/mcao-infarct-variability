@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00147",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00147_g01",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00147_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 1515,
+    "v0": 0,
+    "p1": 1151.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1212,
+   "err_px": 16,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "% infarct volume (axis reads Infact, a typo)",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Four arms: sham, MCAO/R alone marked with a dash, an agomir negative control and the miR-152-3p agomir; the dash bar is the untreated arm and the one read, with the negative-control agomir a separate group. Caption gives bars as means plus or minus SEM with n = 5 per group. Ticks at 1151.5, 1242.5, 1333.5, 1424.5 and 1515, 90.9 pixels per ten per cent. Cap at 1196 over a five-pixel stem and bar top at 1212."
+  }
+ ]
+}

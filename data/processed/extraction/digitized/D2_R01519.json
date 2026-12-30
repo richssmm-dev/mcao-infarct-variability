@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01519",
+ "groups": [
+  {
+   "group_id": "R01519_g01",
+   "figure_id": "Fig 3b",
+   "panel": "infarct volume (%)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01519/JHE2021-3097432.003.jpg",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 342,
+    "v0": 0,
+    "p1": 241,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 271.5,
+   "err_px": 261,
+   "mean": 0.279,
+   "dispersion_value": 0.042,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO + scramble shRNA (red bar). Axis max 0.4 so values are very small, as plotted."
+  }
+ ]
+}

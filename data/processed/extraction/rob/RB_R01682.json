@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01682",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into five groups (n = 18)'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 3-3.5 months, 270-290 g overall; group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described for surgery or care."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only mNSS stated as blinded; infarct volume measurement blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "18 per group, 6 per assay; rats without hemiparesis excluded; exclusions and deaths not counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Cerebrolysin dose given both as 2.5 mg/kg and 2.5 mL/kg."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment credit rests on mNSS only. Temperature reported for housing only."
+}

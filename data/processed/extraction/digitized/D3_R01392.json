@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01392",
+ "groups": [
+  {
+   "group_id": "R01392_g02",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01392_g02_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 664,
+    "v0": 0,
+    "p1": 86,
+    "v1": 3000,
+    "scale": "linear"
+   },
+   "mean_px": 381,
+   "err_px": 317,
+   "mean": 1469,
+   "dispersion_value": 618,
+   "dispersion_type": "IQR",
+   "n": null,
+   "unit": "um3",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D1",
+   "why_they_differed": "Box median line blurred; D2 read lower",
+   "note": "Box plot median; Q1 1183, Q3 1801, whiskers 971-1848; 6 points drawn"
+  },
+  {
+   "group_id": "R01392_g03",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01392_g03_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 687,
+    "v0": 0,
+    "p1": 68,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 374,
+   "err_px": 313,
+   "mean": 15.17,
+   "dispersion_value": 5.09,
+   "dispersion_type": "IQR",
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D1",
+   "why_they_differed": "D2 median ~0.6 mm3 too high on 5x blur",
+   "note": "Box plot median; Q1 13.04, Q3 18.13, whiskers 10.27-21.32"
+  }
+ ]
+}

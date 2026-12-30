@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00172",
+ "groups": [
+  {
+   "group_id": "R00172_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R00172_1B_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 251,
+    "v0": 0,
+    "p1": 57,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 71,
+   "mean": 41.49,
+   "dispersion_value": 4.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% of hemisphere volume",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

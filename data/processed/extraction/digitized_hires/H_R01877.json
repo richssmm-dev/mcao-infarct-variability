@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01877",
+ "groups": [
+  {
+   "group_id": "R01877_g02",
+   "figure_id": "Figure 4D",
+   "image": "data/raw/pdf_pages/fig_R01877_g02_H.png",
+   "page": 9,
+   "dpi": 600,
+   "calibration": {
+    "p0": 891.5,
+    "v0": 0,
+    "p1": 199.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 561.5,
+   "err_px": 541.5,
+   "mean": 23.84,
+   "dispersion_value": 1.45,
+   "dispersion_type": "SD (legend: mean+/-SD)",
+   "px_per_errorbar": 20,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "WT/Vehicle. Embedded raster (blurry at 600 dpi). Caps overlaid by dots: upper cap row 541.5, lower 581.5 (20 px each side of 561.5, midpoint taken as mean since bar outline is 4 px thick). Ticks 0@891.5, 25@544.5, 50@199.5. Mean 23.84 vs previous 23.44."
+  }
+ ]
+}

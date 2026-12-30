@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01235",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO treadmill study; infarct size explicitly not measured (limitations); only rFA, behaviour and immunohistochemistry reported.",
+ "ft_where": "Conclusion and limitations; Results",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "South Korea",
+  "journal": "",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

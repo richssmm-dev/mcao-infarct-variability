@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01051",
+ "groups": [
+  {
+   "group_id": "R01051_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B WT I/R bar (white)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01051_p8B_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 600,
+    "v0": 0,
+    "p1": 28,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 290,
+   "err_px": 219,
+   "mean": 0.4336,
+   "dispersion_value": 0.0993,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "fraction (hemisphere infarct volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "Axis 0-0.8, no % label; fraction. Bar from zero."
+  },
+  {
+   "group_id": "R01051_g03",
+   "figure_id": "Fig 6F",
+   "panel": "F I/R bar (first white bar after sham)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01051_p11F_D2.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 509,
+    "v0": 0,
+    "p1": 82,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 261,
+   "err_px": 183,
+   "mean": 0.4646,
+   "dispersion_value": 0.1462,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "fraction (hemisphere infarct volume)",
+   "confidence_0_to_1": 0.8,
+   "note": "Small panel at 500 dpi; bar from zero."
+  }
+ ]
+}

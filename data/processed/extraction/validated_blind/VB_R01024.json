@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01024",
+ "groups": [
+  {
+   "group_id": "R01024_g03",
+   "figure_id": "Fig 3C",
+   "image": "data/raw/pdf_pages/fig_R01024_g03_V.png",
+   "calibration": {
+    "p0": 616,
+    "v0": 0,
+    "p1": 121,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 486,
+   "err_px": 466,
+   "mean": 21.0,
+   "dispersion_value": 3.2,
+   "unit": "% infarct volume (SD)",
+   "confidence_0_to_1": 0.6,
+   "note": "Line chart, M (circle) at 28 d; error bar largely hidden behind overlapping markers, upper cap estimated."
+  }
+ ]
+}

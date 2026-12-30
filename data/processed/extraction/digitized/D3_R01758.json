@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01758",
+ "groups": [
+  {
+   "group_id": "R01758_g01",
+   "figure_id": "Fig 1D",
+   "panel": "red bar single MCAO",
+   "image": "data/raw/pdf_pages/fig_R01758_all_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1230,
+    "v0": 0,
+    "p1": 106,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 826,
+   "err_px": 728,
+   "mean": 17.97,
+   "dispersion_value": 4.36,
+   "dispersion_type": "unclear",
+   "n": 5,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D2",
+   "why_they_differed": "D1 error bar cap read too low",
+   "note": "Zoomed 5x; upper cap 22.33, lower cap 14.1; type not stated in legend read."
+  },
+  {
+   "group_id": "R01758_g02",
+   "figure_id": "Fig 1D",
+   "panel": "green bar reoccurred MCAO",
+   "image": "data/raw/pdf_pages/fig_R01758_all_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1230,
+    "v0": 0,
+    "p1": 106,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 395,
+   "err_px": 348,
+   "mean": 37.14,
+   "dispersion_value": 2.09,
+   "dispersion_type": "unclear",
+   "n": 5,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D2",
+   "why_they_differed": "small error bar overlapped by points",
+   "note": "Upper cap 39.23, lower cap 35.36."
+  }
+ ]
+}

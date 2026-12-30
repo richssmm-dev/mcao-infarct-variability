@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00855",
+ "ft_decision": "exclude",
+ "ft_code": "E1",
+ "ft_why": "Every page of the PDF is marked RETRACTED ARTICLE (J Physiol Biochem 2014; piroxicam in rat MCAO); retracted publication is not eligible.",
+ "ft_where": "PDF pages 1-9 header/footer watermark",
+ "study": {
+  "doi": "10.1007/s13105-014-0358-8",
+  "first_author": "Bhattacharya",
+  "year": 2014,
+  "country": "India",
+  "journal": "Journal of Physiology and Biochemistry",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "yes",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

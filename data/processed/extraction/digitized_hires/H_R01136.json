@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01136",
+ "groups": [
+  {
+   "group_id": "R01136_g01",
+   "figure_id": "Fig 2D",
+   "image": "fig_R01136_H3.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 22,
+    "v0": 60,
+    "p1": 245,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 210,
+   "err_px": 188,
+   "mean": 43.14,
+   "dispersion_value": 1.97,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 22,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Dot plot, mean line and SEM cap centre lines; upper/lower cap symmetric."
+  },
+  {
+   "group_id": "R01136_g02",
+   "figure_id": "Fig 2D",
+   "image": "fig_R01136_H3.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 22,
+    "v0": 60,
+    "p1": 245,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 230,
+   "err_px": 208,
+   "mean": 41.35,
+   "dispersion_value": 1.9,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 21,
+   "confidence_0_to_1": 0.65,
+   "agrees_with_previous": true,
+   "note": "Dot plot; upper cap 1.97, lower cap 1.80, mean 1.89 used. Cap centre lines."
+  }
+ ]
+}

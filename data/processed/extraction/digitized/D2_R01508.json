@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01508",
+ "groups": [
+  {
+   "group_id": "R01508_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B, MCAO bar 24 h",
+   "image": "data/raw/pdf_pages/fig_R01508_1B_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 291,
+    "v0": 0,
+    "p1": 31,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 113,
+   "err_px": 90,
+   "mean": 20.54,
+   "dispersion_value": 2.65,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Upper error bar only."
+  },
+  {
+   "group_id": "R01508_g02",
+   "figure_id": "Fig 1B",
+   "panel": "B, MCAO bar 48 h",
+   "image": "data/raw/pdf_pages/fig_R01508_1B_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 291,
+    "v0": 0,
+    "p1": 31,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 106,
+   "err_px": 93,
+   "mean": 21.35,
+   "dispersion_value": 1.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Upper error bar only."
+  }
+ ]
+}

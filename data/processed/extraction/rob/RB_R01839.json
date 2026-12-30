@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01839",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"rats were randomly divided into Sham, Model, and Model + DM groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 300-350 g, 8-10 weeks; no comparison of groups at baseline."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "SPF housing described; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described for surgery or drug administration."
+  },
+  "random_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"Five rats in each group were randomly selected for TTC staining\""
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neuroscore and water maze, not for TTC measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No statement on deaths or exclusions; 8 per group, 5 sampled for TTC."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported in Results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Timeline hard to reconcile with 7-day water maze; figure title names Diosmetin, not Diosmin."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Permanent distal MCA electrocoagulation. Blinded assessment credited for behavioural outcomes only."
+}

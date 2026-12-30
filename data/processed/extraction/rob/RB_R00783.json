@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00783",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Groups defined by genotype (hcn2+/+ vs hcn2-/- littermates); no random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "high",
+   "support": "Weights differed: 'hcn2+/+: 20-30 g; hcn2-/-: 15-25 g'; mixed sex, 8-20 weeks."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'Planimetric measurements ... blinded to the treatment groups'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "'5 mice from 16 died in each group'; n = 11 per group analysed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All outcomes described in Methods have reported results."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No major issue; minor Doppler n discrepancy (4 vs 3); authors declare no competing interests."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Control is hcn2+/+ littermates. 60 min occlusion abandoned for high mortality; 30 min used."
+}

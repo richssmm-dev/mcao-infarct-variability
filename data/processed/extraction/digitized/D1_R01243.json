@@ -1,0 +1,23 @@
+{
+ "screen_id": "R01243",
+ "groups": [
+  {
+   "group_id": "R01243_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": null,
+   "points": [],
+   "n": 11,
+   "unit": "% of whole coronal section area",
+   "confidence_0_to_1": 0,
+   "note": "Unreadable: figure folder file Fig4_HTML.jpg shows Sirt-1 western blot box plots (different article); Fig1-3 are software overview/protocol, no Image J vs SAT bar chart available."
+  }
+ ]
+}

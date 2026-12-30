@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01539",
+ "groups": [
+  {
+   "group_id": "R01539_g01",
+   "figure_id": "Fig 3A",
+   "panel": "infarct volume bar chart",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01539_f3A_D2c.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 108,
+    "v0": 50,
+    "p1": 447,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 182,
+   "err_px": 150,
+   "mean": 41.27,
+   "dispersion_value": 3.77,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Source image upscaled 4x (low-res JPG); third bar (AAV-shCon) read, bar from zero baseline; upper error end only."
+  }
+ ]
+}

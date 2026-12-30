@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00421",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO study of neuronal haemoglobin expression (Western blot, immunohistochemistry); no infarct volume or size quantified for any group.",
+ "ft_where": "Methods and Results, whole article",
+ "study": {
+  "doi": "10.1038/jcbfm.2008.145",
+  "first_author": "He",
+  "year": 2009,
+  "country": "USA",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "NIH grants NS-017760, NS-039866",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

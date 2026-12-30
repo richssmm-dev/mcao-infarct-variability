@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01176",
+ "groups": [
+  {
+   "group_id": "R01176_g01",
+   "figure_id": "Fig 4b",
+   "panel": "Cerebral Infarct % (MCAO bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01176_fig4b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 179,
+    "v0": 0,
+    "p1": 29,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 41,
+   "err_px": 37,
+   "mean": 55.2,
+   "dispersion_value": 1.6,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of non-ischemic brain (edema-corrected)",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution jpg; error bar small and upper end only."
+  }
+ ]
+}

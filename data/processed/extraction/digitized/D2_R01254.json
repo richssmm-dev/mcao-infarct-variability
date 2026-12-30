@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01254",
+ "groups": [
+  {
+   "group_id": "R01254_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "data/raw/pdf_pages/fig_R01254_Fig2C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 338,
+    "v0": 0,
+    "p1": 20.5,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 70,
+   "err_px": 57,
+   "mean": 422,
+   "dispersion_value": 20.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "MCAo bar (second bar; Sham empty). Crop coordinates; 0 tick slightly cut at crop edge"
+  }
+ ]
+}

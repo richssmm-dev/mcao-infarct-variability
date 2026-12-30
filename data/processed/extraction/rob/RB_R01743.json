@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01743",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Groups \"formed\" (n=10 each); no randomisation stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Wistar 350–450 g; only weight range given, no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed five per cage; random placement not mentioned."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Five TTC slices from every brain; no random selection described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding of Garcia scoring or TTC analysis stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Five EMPA/CANA rats excluded (hypoglycaemia, dehydration), reported and replaced; control unaffected."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Garcia score, damage volume, glycaemia, weight and food intake all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Replacement of excluded animals after the fact; control received saline, drug groups differed in glycaemia."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Russian-language article. Zoletil (tiletamine/zolazepam) plus xylazine anaesthesia, not counted as neuroprotection-free. Rats non-diabetic."
+}

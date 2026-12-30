@@ -1,0 +1,73 @@
+{
+ "screen_id": "R01947",
+ "groups": [
+  {
+   "group_id": "R01947_g01",
+   "figure_id": "Fig 5F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01947_5EF_D2.png",
+   "page": 7,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0,
+   "note": "Panel F shows only one bar per group (after treatment, 3 weeks); no 2-week before-treatment bar is plotted (only MR images in 5D). Unreadable."
+  },
+  {
+   "group_id": "R01947_g02",
+   "figure_id": "Fig 5F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01947_5EF_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 273,
+    "v0": 0,
+    "p1": 67,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 153,
+   "err_px": 135,
+   "mean": 233,
+   "dispersion_value": 35,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Control bar (magenta), one-sided error bar upward; assumed 'after treatment' per caption. Individual points ~125-295 visible but not read. Values in F (~233 mm3) are far larger than E (~3 mm3), unit inconsistency in source."
+  },
+  {
+   "group_id": "R01947_g03",
+   "figure_id": "Fig 5E",
+   "panel": "E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01947_5EF_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 272,
+    "v0": 0,
+    "p1": 65,
+    "v1": 4,
+    "scale": "linear"
+   },
+   "mean_px": 104,
+   "err_px": 164,
+   "mean": 3.246,
+   "dispersion_value": 1.159,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot, control (magenta). Median line coincides with Q3 (~3.25; points cluster at top). Q1=2.087 (px164), min whisker 1.932 (px172), max 3.324 (px100). dispersion_value = Q3-Q1 width; mean field is the median."
+  }
+ ]
+}

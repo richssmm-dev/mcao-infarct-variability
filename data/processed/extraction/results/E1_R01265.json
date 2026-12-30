@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01265",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Mouse MCAO with Ad-NC control, infarct only in Fig 3B; number of animals per group not reported anywhere. Article is also marked retracted.",
+ "ft_where": "Methods; Results; Fig 3B; PDF p1",
+ "study": {
+  "doi": "10.1080/21691401.2019.1626408",
+  "first_author": "Jing",
+  "year": 2019,
+  "country": "China",
+  "journal": "Artificial Cells, Nanomedicine, and Biotechnology",
+  "funding_source": "project of rapid detection reagent for acinetobacter baumannii antigen [3R218V843428]",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

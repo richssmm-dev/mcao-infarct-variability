@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01502",
+ "groups": [
+  {
+   "group_id": "R01502_g01",
+   "figure_id": "Fig 6C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01502_6C_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 241,
+    "v0": 0,
+    "p1": 40,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 103,
+   "err_px": 87,
+   "mean": 0.2746,
+   "dispersion_value": 0.03,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "Infarction Volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "MCAO bar; legend does not state error-bar type; axis 0-0.4 as printed (units suspicious, may be fraction)."
+  }
+ ]
+}

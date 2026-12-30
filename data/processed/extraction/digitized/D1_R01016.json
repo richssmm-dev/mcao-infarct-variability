@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01016",
+ "groups": [
+  {
+   "group_id": "R01016_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B (file NRR-11-1102-g006.jpg)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01016_f4b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 424,
+    "v0": 0,
+    "p1": 18,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 218,
+   "err_px": 207,
+   "mean": 30.44,
+   "dispersion_value": 1.63,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct area / whole brain area",
+   "confidence_0_to_1": 0.8,
+   "note": "Saline bar (second bar)."
+  },
+  {
+   "group_id": "R01016_g02",
+   "figure_id": "Fig 4B",
+   "panel": "B (file NRR-11-1102-g006.jpg)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01016_f4b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 424,
+    "v0": 0,
+    "p1": 18,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 218,
+   "err_px": 193,
+   "mean": 30.44,
+   "dispersion_value": 3.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct area / whole brain area",
+   "confidence_0_to_1": 0.8,
+   "note": "I/R untreated bar (first bar)."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01168",
+ "groups": [
+  {
+   "group_id": "R01168_g01",
+   "figure_id": "Fig 1C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01168_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 697.5,
+    "v0": 0,
+    "p1": 39,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 168.5,
+   "err_px": 152.7,
+   "mean": 160.7,
+   "dispersion_value": 4.8,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 15.8,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Vehicle bar, upward cap only; cap line centre 152.7 px, bar top edge 168.5 px."
+  }
+ ]
+}

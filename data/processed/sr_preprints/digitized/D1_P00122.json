@@ -1,0 +1,34 @@
+{
+ "screen_id": "P00122",
+ "groups": [
+  {
+   "group_id": "P00122_g01",
+   "figure_id": "Fig 1B",
+   "panel": "tMCAO",
+   "image": "data/raw/preprint_figures/P00122_p12.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 2903,
+    "v0": 0,
+    "p1": 2550,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "points_px": [
+    2707,
+    2718,
+    2728,
+    2740,
+    2747,
+    2770,
+    2796
+   ],
+   "dispersion_type": "SD",
+   "n": 7,
+   "unit": "% infarct size (corrected infarct volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "tMCAO alone is the control. All seven animals are plotted and the caption confirms n(tMCAO) = 7, so the SD is computed from the points. The figure's own whisker is narrower than that - about 5.2 against the 7.0 the points give - and the caption never says what the whisker represents, which is why the points are used. The figure sits on page 12 while its caption prints on page 13, above a different figure's panels. Read from a 5x crop."
+  }
+ ]
+}

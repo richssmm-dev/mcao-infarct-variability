@@ -1,0 +1,43 @@
+{
+ "screen_id": "R01028",
+ "groups": [
+  {
+   "group_id": "R01028_g01",
+   "figure_id": "Fig 5b",
+   "panel": "b Control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01028_f5z_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 922,
+    "v0": 0,
+    "p1": 63,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 480,
+   "err_px": null,
+   "mean": 77.2,
+   "dispersion_value": 34.2,
+   "dispersion_type": "individual_points",
+   "points": [
+    135.2,
+    127.3,
+    107.2,
+    88.0,
+    85.6,
+    72.6,
+    70.6,
+    68.8,
+    61.3,
+    51.0,
+    43.7,
+    16.2
+   ],
+   "n": 12,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Mean from drawn horizontal bar (77.2; mean of 12 points 77.3). dispersion_value = SD computed from the 12 digitised points."
+  }
+ ]
+}

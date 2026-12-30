@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01688",
+ "groups": [
+  {
+   "group_id": "R01688_g01",
+   "figure_id": "Fig 2F",
+   "panel": "MCAO (saline) bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01688_2Fz_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 657,
+    "v0": 0,
+    "p1": 38,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 281,
+   "err_px": 196,
+   "mean": 48.59,
+   "dispersion_value": 10.99,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from 0 baseline; upper error cap read; n=5 per legend."
+  }
+ ]
+}

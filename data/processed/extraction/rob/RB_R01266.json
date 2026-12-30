@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01266",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned to one of eight groups'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult males, 248±15 g overall; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only sectioning assistant blinded; infarct measurement blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "13 deaths reported by group; allocated n per group and per assay not given."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes all have results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Internally inconsistent values (maximal angles, percentages, figure references)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "MCAO anaesthetic not reported. Only ambient housing temperature given. Controls received intracortical siRNA-vector."
+}

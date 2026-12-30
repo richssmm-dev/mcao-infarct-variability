@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01839",
+ "groups": [
+  {
+   "group_id": "R01839_g01",
+   "figure_id": "Fig. 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01839_B_D1u.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 778,
+    "v0": 0,
+    "p1": 290,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 384,
+   "err_px": 327,
+   "mean": 48.4,
+   "dispersion_value": 7.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Dot plot with mean line and SD bars; MCAO group is the control; lower end 41.3 consistent (SD 7.1). Individual points not read."
+  }
+ ]
+}

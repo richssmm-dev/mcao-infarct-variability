@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00365",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'divided into two groups'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, same age; 'Body weight was similar in nonalcohol-fed and alcohol-fed rats'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "'singly housed'; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "24 per group fully accounted: 7 vascular, 10 ketamine, 7 isoflurane."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Arterial pressure and blood gases measured in MCAO experiments but not reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Unequal anaesthetic subgroups (10 vs 7); unclear whether run concurrently."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Anaesthetic scored 0: one control arm used ketamine/xylazine, the other isoflurane. Alcohol feeding not counted as comorbidity."
+}

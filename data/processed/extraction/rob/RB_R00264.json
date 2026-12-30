@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00264",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Sprague-Dawley rats; no weight, age or baseline comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Treating investigator 'blinded to the surgical groups' only; treatment blinding not stated."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for immunohistochemistry and behaviour, not for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Group n given as ranges (7-9); allocated numbers, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, cavitation, behaviour, immunostaining and TUNEL results all presented."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Several experiments with variable group sizes; control assignment per experiment unclear."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Supplementary methods not available in the file."
+}

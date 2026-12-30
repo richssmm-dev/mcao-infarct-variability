@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01844",
+ "groups": [
+  {
+   "group_id": "R01844_g01",
+   "figure_id": "Fig. 1C-D",
+   "image": "upscaled 5x crop of 10020_2024_995_Fig1_HTML.jpg (source JPG only 669 px wide, no true 600 dpi available)",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 802,
+    "v0": 0,
+    "p1": 268,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 341,
+   "err_px": 311,
+   "mean": 43.16,
+   "dispersion_value": 2.4,
+   "dispersion_type": "SEM or SD not stated in read; cap-to-bar mean of upper 2.81 and lower 1.96",
+   "px_per_errorbar": 5,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Vehicle group (blue). Upscaled 5x from low-resolution source JPG: bar half-length ~5 native px (25-30 upscaled px). Upper arm 2.81, lower arm 1.96, asymmetric by blur; reported mean of arms. Cap centre convention."
+  },
+  {
+   "group_id": "R01844_g02",
+   "figure_id": "Fig. 1C-D",
+   "image": "upscaled 5x crop of 10020_2024_995_Fig1_HTML.jpg (source JPG only 669 px wide)",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 802,
+    "v0": 0,
+    "p1": 268,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 322,
+   "err_px": 297,
+   "mean": 44.94,
+   "dispersion_value": 2.15,
+   "dispersion_type": "SEM or SD not stated in read; mean of upper 2.34 and lower 1.96",
+   "px_per_errorbar": 5,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "MCAO/R group (green). Same low-resolution limitation; cap centre convention."
+  }
+ ]
+}

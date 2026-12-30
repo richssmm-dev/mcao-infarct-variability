@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00062",
+ "groups": [
+  {
+   "group_id": "R00062_g01",
+   "figure_id": "Fig. 3",
+   "panel": "NG 24 h",
+   "image": "data/raw/pdf_pages/fig_R00062_f3_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 454,
+    "v0": 0,
+    "p1": 76,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 217,
+   "err_px": 210,
+   "mean": 25.08,
+   "dispersion_value": 0.74,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Error bar type not read from figure; legend says % of affected hemisphere."
+  }
+ ]
+}

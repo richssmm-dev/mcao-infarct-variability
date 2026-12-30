@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01586",
+ "groups": [
+  {
+   "group_id": "R01586_g01",
+   "figure_id": "Fig 1c",
+   "image": "data/raw/pdf_pages/fig_R01586_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 118.3,
+    "v0": 0,
+    "p1": 22.8,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 40.5,
+   "err_px": 37.3,
+   "mean": 325.9,
+   "dispersion_value": 13.4,
+   "dispersion_type": "SEM/SD (unspecified; upper cap outer edge minus bar top)",
+   "px_per_errorbar": 3.2,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Source JPG is only 708 px wide; 600 dpi gives no extra resolution. Pixels are native image px of the crop (156x130; read on a 6x upscale). Group II. Upper cap outer edge used; error bar ~3 px so the dispersion is uncertain (+/-1 px = +/-4 units)."
+  }
+ ]
+}

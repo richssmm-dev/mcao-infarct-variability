@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01168",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into MCAO + Vehicle and MCAO + EGb 761'; no method."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male SD rats, 8 weeks, 300 ± 20 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgeon/caregiver blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described for histology subsamples; MRI used all survivors."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for behaviour and cell counts, not MRI infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "10 per group, 8 survived to endpoint; all survivors analysed by MRI."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results given for described outcomes."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No evident unit-of-analysis problem; authors declare no conflict."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Temperature controlled only during MRI, not surgery. Rats without deficits excluded before randomisation, number unreported. Infarct measured day 15."
+}

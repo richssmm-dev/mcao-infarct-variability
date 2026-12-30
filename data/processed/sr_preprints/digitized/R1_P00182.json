@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00182",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00182_g01",
+   "figure_id": "Fig 2b",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00182_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 1181,
+    "v0": 0,
+    "p1": 518,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 653.0,
+   "err_px": 50.5,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "infarct area as a fraction (axis title carries no unit and runs 0 to 0.4, so 0.321 is 32.1% if read as a proportion)",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker; the automatic pass found the TTC photographs of panel a first. Panel b, the green I/R bar at x 2090 to 2177, top 653; cap rows 600 to 605 centred on 602.5, 46 pixels wide and on the bar's own centre at x 2133.5, over a five-pixel stem. The wide marks at rows 576 to 593 are the four asterisks. The first reading put the whisker at 41 pixels, which lands inside the stem rather than on the cap. The caption gives mean plus or minus standard deviation with n = 5. Calibration unchanged."
+  }
+ ]
+}

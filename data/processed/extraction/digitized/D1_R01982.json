@@ -1,0 +1,66 @@
+{
+ "screen_id": "R01982",
+ "groups": [
+  {
+   "group_id": "R01982_g01",
+   "figure_id": "Fig 1C (+Vehicle)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01982_Fig1C_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 717,
+    "v0": 0,
+    "p1": 200,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 445,
+   "err_px": 432,
+   "mean": 15.78,
+   "dispersion_value": 1.63,
+   "dispersion_type": "individual_points",
+   "points": [
+    20.43,
+    22.46,
+    11.61,
+    9.69
+   ],
+   "n": 5,
+   "unit": "infarct volume %",
+   "confidence_0_to_1": 0.5,
+   "note": "Mean from ring marker; 4 points visible, 5th probably under ring; side error bar (px 432-488) not centred on mean, dispersion=half its length, legend says SEM."
+  },
+  {
+   "group_id": "R01982_g02",
+   "figure_id": "Fig 1C (MCAO)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01982_Fig1C_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 717,
+    "v0": 0,
+    "p1": 200,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 430,
+   "err_px": 385,
+   "mean": 16.65,
+   "dispersion_value": 2.61,
+   "dispersion_type": "individual_points",
+   "points": [
+    24.89,
+    20.89,
+    14.8,
+    12.01,
+    10.79
+   ],
+   "n": 5,
+   "unit": "infarct volume %",
+   "confidence_0_to_1": 0.75,
+   "note": "Mean ring at 16.65 equals mean of the 5 points; side error bar 385-475 centred on mean, half length used (legend SEM)."
+  }
+ ]
+}

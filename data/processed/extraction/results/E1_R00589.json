@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00589",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse tMCAO with AAV-GFP and saline controls, but outcomes are CBF, microvessel density and behaviour; no infarct volume reported.",
+ "ft_where": "Results 3.3-3.5; Figs 4-6",
+ "study": {
+  "doi": "10.1007/s11684-011-0118-x",
+  "first_author": "Lu",
+  "year": 2011,
+  "country": "China",
+  "journal": "Frontiers of Medicine",
+  "funding_source": "National Basic Research Program 2011CB504405; NSFC 30973097",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

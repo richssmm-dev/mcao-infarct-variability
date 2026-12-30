@@ -1,0 +1,29 @@
+{
+ "screen_id": "P00022",
+ "pass": "D2",
+ "blind": false,
+ "groups": [
+  {
+   "group_id": "P00022_g01",
+   "figure_id": "Fig 7a",
+   "panel": "BL6",
+   "image": "data/raw/preprint_figures/P00022_p60.png",
+   "page": 60,
+   "calibration": {
+    "axis": "y",
+    "p0": 780.5,
+    "v0": 0,
+    "p1": 433.5,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 550.5,
+   "err_px": 33.5,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "% infarct volume by cresyl violet, 24 h after MCAO",
+   "confidence_0_to_1": 0.7,
+   "note": "Second reading, and not a blind one: this study was read for D1 in the same working session, so the agreement it contributes is weaker evidence than the blind readings and should be reported separately. The measurement was redone from the image: mean line at 550.5, caps at 516.5 and 583.5, markers at 485, 504.5, a blob spanning 575 to 591 and 626. The judgment call was remade and came out the same way. Four markers give a mean of 16.63 against the drawn line at 16.57 and an SEM of 2.40 against drawn caps of 2.42; five markers, splitting the blob, give 16.13 and 1.92, which match nothing. The blob is 21 pixels wide where a single marker is 15, so geometry still argues for two markers and arithmetic still argues for one."
+  }
+ ]
+}

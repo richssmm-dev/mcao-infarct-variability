@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00641",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animals were randomly assigned to different experimental groups.\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 300-350 g; group weights not compared (only blood gases, haematology)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for analytic and outcome procedures."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"experimenters were blinded to the treatment groups when performing analytic and outcome procedures\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Premature deaths reported (3 normothermia, 12 hyperthermia); analysed numbers stated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Unequal mortality with apparent replacement of dead animals; possible survivor bias."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "'Declaration of interest' gives only funding and author responsibility, no conflict statement; scored 0."
+}

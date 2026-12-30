@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01948",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO/R with saline control, but no infarct volume reported; only ELISA cytokines and western blots (TTC mentioned only for earlier studies).",
+ "ft_where": "Results 2.1-2.2, Figures 2-3, Methods 4.1-4.2",
+ "study": {
+  "doi": "10.1002/cbdv.202500277",
+  "first_author": "Tao",
+  "year": 2025,
+  "country": "China",
+  "journal": "Chemistry & Biodiversity",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "Kunming Medical University Animal Care and Use Committee (kmmu20220023)",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

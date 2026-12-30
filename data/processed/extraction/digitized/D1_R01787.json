@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01787",
+ "groups": [
+  {
+   "group_id": "R01787_g01",
+   "figure_id": "Fig. 3B",
+   "panel": "B, I/R bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01787_F3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 675,
+    "v0": 0,
+    "p1": 53,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 250,
+   "err_px": 226,
+   "mean": 47.83,
+   "dispersion_value": 2.7,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.6,
+   "note": "Image g0003.jpg upscaled 5x for reading; upper error cap partly hidden by markers, estimated; I/R bar used as vehicle control."
+  }
+ ]
+}

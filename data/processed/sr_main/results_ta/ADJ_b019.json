@@ -1,0 +1,17 @@
+{
+ "label": "ADJ:b019@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00885",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Dissertation, not listed in E1; mouse MCAo WT vs KO plausibly eligible"
+  },
+  {
+   "id": "R00913",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse focal ischemia behaviour protocol; model not stated, MCAO not confirmed"
+  }
+ ]
+}

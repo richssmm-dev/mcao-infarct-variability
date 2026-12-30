@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01295",
+ "groups": [
+  {
+   "group_id": "R01295_g01",
+   "figure_id": "Fig 3",
+   "panel": "b (cortex, HCHF+MCAO+vehicle, first non-zero bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01295_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 920,
+    "v0": 10,
+    "p1": 99,
+    "v1": 90,
+    "scale": "linear"
+   },
+   "mean_px": 337,
+   "err_px": 240,
+   "mean": 66.8,
+   "dispersion_value": 9.5,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D2 mis-calibrated axis (62 vs 67); ticks give 66.8",
+   "note": "Cortex only; 5x upscaled crop. Striatum ~37, hippocampus ~7 not digitised."
+  }
+ ]
+}

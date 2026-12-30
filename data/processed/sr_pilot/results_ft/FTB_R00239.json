@@ -1,0 +1,12 @@
+{
+ "label": "FTB:R00239@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00239",
+   "d": "exclude",
+   "code": "E5",
+   "why": "Inter-rater neuroscore study; infarct volume only in pooled mixed-duration neuroscore correlation (n=15), no control-group infarct volume or dispersion.",
+   "where": "Results, Figure 2(e) legend; Methods, Measurement of the ischemic volume"
+  }
+ ]
+}

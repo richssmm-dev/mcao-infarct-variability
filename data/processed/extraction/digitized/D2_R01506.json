@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01506",
+ "groups": [
+  {
+   "group_id": "R01506_g01",
+   "figure_id": "Fig 3b",
+   "panel": "b, male Neg siRNA (grey bar)",
+   "image": "data/raw/pdf_pages/fig_R01506_3b_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 242,
+    "v0": 0,
+    "p1": 34,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 99,
+   "err_px": 72,
+   "mean": 41.25,
+   "dispersion_value": 7.79,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 12,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Individual dots visible but not read."
+  },
+  {
+   "group_id": "R01506_g02",
+   "figure_id": "Fig 3b",
+   "panel": "b, female Neg siRNA (grey bar)",
+   "image": "data/raw/pdf_pages/fig_R01506_3b_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 242,
+    "v0": 0,
+    "p1": 34,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 105,
+   "err_px": 79,
+   "mean": 39.52,
+   "dispersion_value": 7.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Individual dots visible but not read."
+  }
+ ]
+}

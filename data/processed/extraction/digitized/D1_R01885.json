@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01885",
+ "groups": [
+  {
+   "group_id": "R01885_g01",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01885_fig1c_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 252,
+    "v0": 0,
+    "p1": 39,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 122,
+   "err_px": 98,
+   "mean": 24.41,
+   "dispersion_value": 4.51,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "Small low-res panel; error cap partly hidden by points, estimated. Bar-height bar (n=8-10 per legend; SD likely by spread, legend does not state). Error bar size (~4.5) is too large for SEM with n=8, probably SD."
+  }
+ ]
+}

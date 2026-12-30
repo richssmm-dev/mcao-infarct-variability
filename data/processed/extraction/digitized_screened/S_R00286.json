@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00286",
+ "groups": [
+  {
+   "group_id": "R00286_g03",
+   "figure_id": "Fig 3",
+   "panel": "180 min vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00286_g34_S.png",
+   "page": 4,
+   "calibration": {
+    "p0": 643,
+    "v0": 0,
+    "p1": 100,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean": 68.5,
+   "dispersion_value": 5.9,
+   "dispersion_type": "SEM (not stated)",
+   "unit": "mm3",
+   "value_source": "text",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Text: permanent MCAO range 68.5±5.9 to 87.1±6.3; figure 67.8; difference vs transient group is model (permanent vs transient), not error"
+  },
+  {
+   "group_id": "R00286_g04",
+   "figure_id": "Fig 3",
+   "panel": "240 min vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00286_g34_S.png",
+   "page": 4,
+   "calibration": {
+    "p0": 643,
+    "v0": 0,
+    "p1": 100,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean": 78.8,
+   "dispersion_value": 7.0,
+   "dispersion_type": "SEM (not stated)",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Permanent MCAO; consistent with text range"
+  },
+  {
+   "group_id": "R00286_g07",
+   "figure_id": "Fig 4",
+   "panel": "240 min, necrosis (core) bar, control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00286_g07_S.png",
+   "page": 5,
+   "calibration": {
+    "p0": 1170,
+    "v0": 0,
+    "p1": 196,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 296.9,
+   "dispersion_value": 29.4,
+   "dispersion_type": "SEM (not stated)",
+   "unit": "Volume, mm3",
+   "value_source": "figure",
+   "verdict": "corrected",
+   "what_was_wrong": "Previous 399.8 was the total (core+penumbra) bar, not core infarct.",
+   "confidence_0_to_1": 0.8,
+   "note": "Total damage bar = 399.2 (text 400±24); core bar read 297. Core is the infarct measure used for 120/180 min."
+  }
+ ]
+}

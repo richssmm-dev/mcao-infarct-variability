@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01694",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Mice were randomly chosen\"; no random allocation method; groups defined by chimera genotype."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8-12 weeks, weight at least 20 g; no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Group-housed; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"Investigators were blinded to mouse strains for stroke surgery, behavioral testing\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Investigators blinded to strains for \"infarct, and inflammation analysis\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Overall mortality 20% and CBF criterion stated; deaths and exclusions per group not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, several in supplement."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Eight irradiated chimera groups; no clear additional problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "MCAO under isoflurane; ketamine-xylazine used only for irradiation weeks earlier. Controls are irradiated flox chimeras."
+}

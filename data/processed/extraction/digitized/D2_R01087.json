@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01087",
+ "groups": [
+  {
+   "group_id": "R01087_g01",
+   "figure_id": "Fig 1D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01087_1D_D2x.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 670,
+    "v0": 0,
+    "p1": 30,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 327,
+   "err_px": 295,
+   "mean": 21.44,
+   "dispersion_value": 2.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Wild-type MCAO bar (white), 3x upscaled crop of source JPG (pixels on upscaled scale); bar from zero, upper error end read."
+  }
+ ]
+}

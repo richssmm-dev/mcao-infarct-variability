@@ -1,0 +1,101 @@
+group_id,study_id,true_mean,digitised_mean,rel_err_mean,signed_err_mean,true_dispersion,digitised_dispersion,rel_err_dispersion,unit_reported,figure,note,blind_ok,reread_blind
+R00001_g04,R00001,24.0,38.6,0.6083,0.6083,25.0,16.4,0.344,% of contralateral structure (edema-corrected),Fig. 1 legend / Results text,"Cortex pair; legend masked so vehicle vs ICI bar identity assumed: hatched (left) bar taken as vehicle, open bar (mean ~27) is the alternative. Error bar one-sided (upper cap 55.0 minus mean).",True,True
+R00003_g01,R00003,65.8,65.9,0.0015,0.0015,21.2,21.1,0.0047,mm3,Fig. 3 / text,"Vehicle, Total (black) bar of Infarct Volume panel; error = upper cap 86.9 minus mean.",True,True
+R00009_g01,R00009,95.0,94.9,0.0011,-0.0011,7.4,7.5,0.0135,mm3,Fig. 1,Saline ischemic control (grey bar); error = upper cap 102.4 minus mean.,True,True
+R00043_g03,R00043,206.0,206.4,0.0019,0.0019,38.0,243.6,5.4105,mm3,Results text; Fig 2,"dispersion_value is error-bar end (mean+err), not SD",True,True
+R00047_g01,R00047,93.0,91.2,0.0194,-0.0194,12.0,103.2,7.6,mm3 (edema-corrected); also % of ipsilateral hemisphere,Results text; Fig 1-4,C57Bl/6 transient control bar; error-bar end; duration not visible,True,True
+R00047_g02,R00047,73.0,72.7,0.0041,-0.0041,7.0,83.0,10.8571,mm3 (edema-corrected); also % of ipsilateral hemisphere,Results text; Fig 1-4,129SvEv transient control bar; error-bar end; duration not visible,True,True
+R00053_g01,R00053,261.3,260.1,0.0046,-0.0046,45.8,45.5,0.0066,mm3,Results text; Table 1; Fig 3,Dispersion = SD,True,False
+R00053_g02,R00053,216.6,217.2,0.0028,0.0028,73.6,73.7,0.0014,mm3,Results text; Table 1; Fig 4,Dispersion = SD,True,False
+R00055_g01,R00055,135.0,134.9,0.0007,-0.0007,31.0,39.5,0.2742,mm3,Results text; Fig 1,Dispersion = SEM,True,False
+R00057_g01,R00057,166.7,166.7,0.0,0.0,21.0,189.2,8.0095,mm3,Abstract; Fig 1A,vehicle 0 min hemisphere; error-bar end,True,True
+R00057_g02,R00057,173.2,174.3,0.0064,0.0064,32.4,32.6,0.0062,mm3,Abstract; Fig 1A,Dispersion = SD; zero baseline extrapolated,True,False
+R00072_g01,R00072,322.0,65.85,0.7955,-0.7955,111.0,3.35,0.9698,mm3,Fig. 2 (per-slice),"Per-slice plot (slices 1-8); no single group value. Reported value is non-treated slice 4 (peak) with its visible upper error cap (overlapped by HBO error bar, so dispersion uncertain). Approx non-treated per-slice means: 5,30.5,46,65.8,65.5,46.5,28.7,31.7 (sum ~320, mean ~40).",True,True
+R00076_g02,R00076,4.5,8.5,0.8889,0.8889,0.8,,,mm3,Fig 1,"Total-infarct circle in time-course; early points crowded and overlapping, x-axis time of this point (about 3-5 h by pixel position) uncertain; error bar not resolvable.",True,True
+R00079_g01,R00079,44.2,44.19,0.0002,-0.0002,13.2,13.05,0.0114,% of contralateral hemispheric volume,Fig 2A,,True,False
+R00079_g02,R00079,32.0,31.9,0.0031,-0.0031,16.1,16.5,0.0248,% of contralateral hemispheric volume,Fig 2B,Vehicle bar; dispersion = cap minus mean (48.4-31.9).,True,True
+R00103_g01,R00103,223.0,223.2,0.0009,0.0009,62.0,62.2,0.0032,mm3,Results text; Fig 4,,True,False
+R00150_g03,R00150,79.8,80.3,0.0063,0.0063,13.9,12.7,0.0863,mm3,Results text; Fig 1C,First bar (Control); error bar upper cap read as mean+dispersion (SD/SEM not stated in figure).,True,True
+R00152_g03,R00152,29.6,29.65,0.0017,0.0017,3.6,3.6,0.0,% hemispheric lesion volume (of contralateral hemisphere),Fig 3A,"DMEM white bar, Day 14 (final time point). Also Day 2: 38.7 (err top 43.7, d=5.0); Day 7: 32.7 (err top 36.4, d=3.7).",True,True
+R00159_g01,R00159,258.8,259.3,0.0019,0.0019,14.8,8.3,0.4392,mm3,Results text; Fig 2,Control (diamond) at 24 h; error bar type (SD/SEM) not stated in figure panel read. Page render showed some article text (no lesion volumes seen).,True,False
+R00159_g02,R00159,289.4,289.7,0.001,0.001,22.0,10.3,0.5318,mm3,Results text; Fig 2,"Control (diamond) at 48 h; upper error cap at ~600 px approx. at the 300 gridline, so dispersion approximate.",True,False
+R00161_g01,R00161,258.0,253.5,0.0174,-0.0174,55.0,43.4,0.2109,mm3,"Fig 2 (C), text 3.1","Control (C) non-transplanted bar. Axis ticks only at 100 and 200 (baseline 0 at px 836 is not exactly collinear), calibrated on 100/200 ticks. Error bar type not stated in the panel. Page render also showed text with some other group values (not this group).",True,False
+R00176_g01,R00176,28.1,28.4,0.0107,0.0107,2.2,1.9,0.1364,mm3,Fig. 2A,"BALB/c black bar, Day 1; error bar upper cap only.",True,True
+R00181_g01,R00181,13.1,13.2,0.0076,0.0076,3.0,6.9,1.3,"% of contralateral hemisphere (tissue loss, Swanson)",Fig 2a,"Dot plot, n=6 WKY points, horizontal line = mean (13.2); no error bars; dispersion = SD computed from 6 digitised points (20.6,19.0,15.9,11.7,11.5,0.5).",True,True
+R00181_g06,R00181,16.5,16.78,0.017,0.017,3.0,8.9,1.9667,"% of contralateral hemisphere (tissue loss, Swanson)",Fig 4a,"Dot plot with mean line, no error bars; dispersion = SD from 11 digitised dots (n=11). Lower figure on page 6 (crop box 0.45-0.95).",True,False
+R00202_g01,R00202,23.8,23.68,0.005,-0.005,7.7,7.78,0.0104,mm3,Fig 6C; text,Err bar end 31.46; dispersion = end minus mean (SD/SEM unspecified in figure).,True,False
+R00206_g01,R00206,87.4,78.6,0.1007,-0.1007,9.4,13.42,0.4277,mm3,Fig 3C; text 3.4,Err bar end 92.02; caption states SEM. Vehicle bar. Panel unit labelled 'Mean Infarction'.,True,False
+R00216_g01,R00216,6.3,30.0,3.7619,3.7619,1.5,3.8,1.5333,% of left (contralateral) hemisphere volume,Fig 3,NS bar; error bar upper end only (SEM/SD unspecified).,True,True
+R00227_g01,R00227,100.8,100.0,0.0079,-0.0079,8.2,8.5,0.0366,mm3,Abstract; Fig. 1,"Day 7 panel A used (Abstract day not seen); day 21 panel B pre-vehicle would be mean 47.5, err 5.2.",True,False
+R00231_g01,R00231,354.0,61.8,0.8254,-0.8254,283.0,29.4,0.8961,mm3,text; Fig 2C,"T2 bar of Transient MCAO (24hr) group; panel is lesion area as % contralateral, not mm3.",True,False
+R00238_g01,R00238,39.0,38.99,0.0003,-0.0003,4.9,4.8,0.0204,% volume of contralateral hemisphere,Fig 7B,Wt (grey) bar.,True,False
+R00258_g01,R00258,179.0,100.0,0.4413,-0.4413,10.0,5.4,0.46,mm3,Fig. 1,"Figure axis is % of control, not mm3 (control bar = 100 by construction). The caption, seen incidentally, states a control mean in mm3; not used. Dispersion is the upper error bar (SEM) in % units.",True,False
+R00261_g01,R00261,306.5,307.1,0.002,0.002,48.5,48.1,0.0082,mm3,Fig. 2A; Table 1,,True,False
+R00266_g01,R00266,32.6,33.0,0.0123,0.0123,1.9,2.7,0.4211,% (lesion area / whole brain section area),Fig 1B,Oil bar; error bar upper end only.,True,True
+R00286_g01,R00286,76.0,75.8,0.0026,-0.0026,14.0,4.4,0.6857,mm3,Fig 3,,True,False
+R00286_g05,R00286,359.0,358.9,0.0003,-0.0003,28.0,27.9,0.0036,mm3,Fig 4,"Core (necrosis, cross-hatched) vehicle bar in 120 min panel; error bar is upper cap.",True,False
+R00289_g02,R00289,316.4,317.5,0.0035,0.0035,17.9,17.5,0.0223,mm3,Fig 2D,MCAO (black) bar of 72 h panel; error bar upper whisker only.,True,True
+R00293_g02,R00293,66.43,115.7,0.7417,0.7417,0.38,1.2,2.1579,% total area (damaged/pallid area as % of ipsilateral hemisphere volume),Fig 1,Figure shows volumes in mm3 (not % area). N.E.<12 bar: white (ischemic cortex) top = 115.7; grey (non-ischemic cortex) segment top ~49.8 (err ~1.2). Which segment matches the group is ambiguous.,True,True
+R00375_g02,R00375,72.0,72.8,0.0111,0.0111,10.0,9.0,0.1,mm3,Fig 2,"Striatum, Group II (black dotted) bar; upper whisker only.",True,True
+R00403_g04,R00403,107.5,107.2,0.0028,-0.0028,2.7,3.1,0.1481,% of contralateral structure,Fig 4 caudate-putamen,"Sham PC vehicle bar, caudate-putamen, panel with vehicle/PPT/DPN; dispersion is upper error-bar length (SEM assumed).",True,True
+R00439_g03,R00439,74.0,74.34,0.0046,0.0046,6.0,6.58,0.0967,% of the hemisphere,Results text; Fig. 6E,Grey 'ischemic area' bar at 72 h reperfusion (hematoxylin). Upward error bar only.,True,False
+R00455_g04,R00455,106.5,106.8,0.0028,0.0028,6.0,5.6,0.0667,mm3,Fig 2A,"Legend masked; 28-day survival has 6 bars (3 black, 3 white). Assumed group VI = TAT-HA bar of the two-injection (white) series, i.e. the middle white bar. Identity of bar uncertain (alternatives: first white bar ~96, black bars ~106/97/42). Dispersion = upper error-bar length.",True,True
+R00455_g05,R00455,96.0,96.09,0.0009,0.0009,9.0,8.7,0.0333,mm3,Fig 2A,First open bar. Printed text values seen inadvertently on the page (see g04); measurement from the figure.,True,False
+R00471_g01,R00471,104.0,105.1,0.0106,0.0106,42.0,41.5,0.0119,mm3,Fig 2A,"Control (filled) bar, direct lesion, total lesion panel.",True,False
+R00480_g01,R00480,19.3,19.37,0.0036,0.0036,3.5,3.45,0.0143,% (infarct weight / brain weight x 100),Fig 6; Table 1,Vehicle marker at 0 h; error bar upward end.,True,False
+R00485_g01,R00485,28.2,28.22,0.0007,0.0007,8.5,3.2,0.6235,mm3,Fig 3A; Table 1,Vehicle bar in Fig 3A; upper error-bar length (SEM assumed). Individual dots visible (n=6).,True,True
+R00575_g01,R00575,77.1,77.6,0.0065,0.0065,19.1,18.9,0.0105,mm3,Fig 5A,Ctrl bar (first). Dispersion = upward error end 96.4 minus mean. Locating page showed caption and nearby text (not the Fig 5A infarct value).,True,False
+R00596_g01,R00596,203.3,203.4,0.0005,0.0005,13.41,13.4,0.0007,mm3,Fig 1C,"Veh bar. Axis is relative difference in infarct volume, not mm3 as hinted.",True,False
+R00616_g01,R00616,35.6,,,,4.1,,,percentage of the cerebral infarction area,Results text; Fig. 1A,"Fig 1A is a TTC photograph only (caption: representative pictures), no bar or point to digitise. Unreadable. Page render also showed some adjacent text.",True,False
+R00652_g01,R00652,56.45,56.6,0.0027,0.0027,1.55,1.3,0.1613,% of the non-ischemic side (hemispheric infarct volume),Fig. 1b,,True,True
+R00661_g01,R00661,24.28,24.31,0.0012,0.0012,11.31,8.09,0.2847,% infarct area of total hemispheric area,Results 2.5 / Fig. 4B,"cMCAO bar. Figure error bars are 95% CI (stated in figure); dispersion_value is the CI half-width (upper 32.40, lower 16.17), not SD/SEM.",True,False
+R00663_g01,R00663,42.0,42.0,0.0,0.0,3.76,3.8,0.0106,% of total area of brain section (single section 1 mm posterior to bregma),Results 3.1 / Fig. 1B,,True,True
+R00684_g01,R00684,42.0,41.8,0.0048,-0.0048,12.0,12.2,0.0167,% of ipsilateral hemisphere volume,Results text; Fig. 2a,,True,True
+R00685_g04,R00685,40.28,39.94,0.0084,-0.0084,3.61,3.77,0.0443,% contralateral hemisphere (Swanson-corrected),Fig. 4N,dispersion_value is error-bar end minus mean (one-sided length),True,True
+R00688_g01,R00688,128.6,129.1,0.0039,0.0039,6.6,5.3,0.197,mm3,Fig 2A,"First bar (WT male, tMCAO day 1) measured by pixel analysis of source image; error bar upper cap.",True,False
+R00767_g01,R00767,43.5,43.6,0.0023,0.0023,2.7,2.23,0.1741,"% of contralateral cortex (cortical infarct volume, corrected for swelling)",Fig 1d,dispersion_value is error-bar end minus mean (one-sided length),True,True
+R00816_g01,R00816,23.08,23.16,0.0035,0.0035,9.39,9.71,0.0341,percentage of corrected infarct volume / corrected cerebral volume (%),text; Fig 3,dispersion_value is error-bar end minus mean (one-sided length),True,True
+R00861_g02,R00861,43.9,43.57,0.0075,-0.0075,3.1,3.41,0.1,% contralateral hemisphere,Fig 2B; text,err bar assumed upper cap; dispersion = cap minus mean,True,True
+R00861_g03,R00861,34.9,34.65,0.0072,-0.0072,3.9,4.2,0.0769,% contralateral hemisphere,Fig 2B; text,err bar assumed upper cap; dispersion = cap minus mean,True,True
+R00861_g06,R00861,47.16,47.25,0.0019,0.0019,3.54,3.3,0.0678,% contralateral hemisphere,Fig 2C; text,err bar assumed upper cap; dispersion = cap minus mean,True,True
+R00861_g07,R00861,31.48,31.43,0.0016,-0.0016,4.31,4.62,0.0719,% contralateral hemisphere,Fig 2C; text,err bar assumed upper cap; dispersion = cap minus mean,True,True
+R00861_g10,R00861,53.7,52.97,0.0136,-0.0136,1.6,2.33,0.4562,% contralateral hemisphere,Fig 6B; text,err bar assumed upper cap; dispersion = cap minus mean,True,True
+R00861_g11,R00861,46.3,45.48,0.0177,-0.0177,3.3,3.88,0.1758,% contralateral hemisphere,Fig 6B; text,err bar assumed upper cap; dispersion = cap minus mean,True,True
+R00924_g02,R00924,42.6,42.0,0.0141,-0.0141,2.2,3.6,0.6364,mm3,Fig 5A,Grey bar (ANXA1+/+) in NCH; page-level legend text seen incidentally.,True,False
+R00938_g01,R00938,340.0,340.13,0.0004,0.0004,21.0,20.73,0.0129,mm3,Fig 2A,err bar assumed upper cap; dispersion = cap minus mean,True,True
+R00939_g01,R00939,341.0,342.4,0.0041,0.0041,20.0,23.7,0.185,mm3,Fig. 3A; Results text,"Page thumbnails showed legend/text incidentally; measured from figure. Bar A (EP-, MCAO+).",True,False
+R00949_g02,R00949,28.91,28.9,0.0003,-0.0003,1.428,1.4,0.0196,mm3,Fig 8,err bar assumed upper cap; dispersion = cap minus mean,True,True
+R00951_g02,R00951,33.0,14.56,0.5588,-0.5588,7.0,2.17,0.69,% of ipsilateral cortex (edema-corrected); Fig 2c volume in mm3 is figure only,Results text; Fig 2c,"Fig 2c 5 days, black bar = mTNF wt/wt (per legend); volume in mm3 (figure only).",True,False
+R00972_g01,R00972,15.2,15.14,0.0039,-0.0039,1.9,1.92,0.0105,not stated,Fig 1B; Table 1,Mean line and SEM cap read on 4x upsampled crop.,True,False
+R00972_g02,R00972,15.9,15.81,0.0057,-0.0057,1.2,1.18,0.0167,not stated,Fig 1E; Table 1,Mean line and SEM cap read on 4x upsampled crop.,True,False
+R00981_g02,R00981,42.7,42.64,0.0014,-0.0014,6.11,6.08,0.0049,% (mean direct infarct volume),Fig 2,Third bar (I/R+sham aVNS).,True,False
+R01005_g01,R01005,42.9,42.95,0.0012,0.0012,4.8,4.89,0.0187,% (infarct size; (contralateral hemisphere volume - non-infarcted ipsilateral volume)/contralateral hemisphere volume),Fig 3b,error bar read as upper whisker minus bar top,True,False
+R01024_g03,R01024,21.03,21.0,0.0014,-0.0014,3.54,3.2,0.096,"relative infarct volume (%), [RV - (LV - MV)]/RV x 100",Results text; Fig 3c,"Line chart, M (circle) at 28 d; error bar largely hidden behind overlapping markers, upper cap estimated.",True,True
+R01051_g02,R01051,43.7,0.474,0.9892,-0.9892,11.0,0.096,0.9913,%,Fig 6I,"Bar I/R+vehicle; error bar upward, SD/SEM not stated in figure.",True,True
+R01051_g04,R01051,20.5,,,,5.4,,,%,Suppl Fig 2,Supplemental figure not provided; unreadable.,True,False
+R01074_g03,R01074,84.4,85.0,0.0071,0.0071,3.9,4.1,0.0513,mm3,Fig. 2a,"day 3 panel, WT; error bar assumed SEM (half-width of bars); calibration px refer to 6x upscaled crop",True,False
+R01106_g01,R01106,20.1,20.3,0.01,0.01,2.3,22.4,8.7391,mm3,Fig 3B,"dispersion_value is the error-bar end (upper cap), not SEM width; SEM about 2.1",True,False
+R01146_g01,R01146,92.0,92.0,0.0,0.0,6.0,98.0,15.3333,mm3,Fig. 2A,dispersion_value is the error-bar end (upper cap); SEM about 6.0,True,False
+R01178_g01,R01178,157.0,156.3,0.0045,-0.0045,10.0,165.9,15.59,mm3 (corrected for edema),Fig. 2,Fig 2a PBS bar; dispersion_value is the error-bar end (upper cap); SEM about 9.6,True,False
+R01224_g01,R01224,34.9,,,,3.7,,,% (ipsilateral infarct volume / contralateral hemisphere volume),Fig 2 (TTC image),"Fig 2 is only photographs of TTC-stained slices with no value axis, bars or points; no quantitative value can be read.",True,False
+R01228_g01,R01228,37.9,37.95,0.0013,0.0013,6.2,6.2,0.0,% of contralateral hemisphere,Fig 1A-B,PBS bar; one-sided error bar.,True,True
+R01246_g01,R01246,22.77,22.7,0.0031,-0.0031,0.61,0.6,0.0164,"% of contralateral hemisphere, edema-corrected",Fig 1b,First bar (n=29),True,False
+R01246_g03,R01246,22.33,22.3,0.0013,-0.0013,0.98,0.85,0.1327,"% of contralateral hemisphere, edema-corrected",Fig 8b,First bar (n=12),True,False
+R01267_g01,R01267,32.96,32.9,0.0018,-0.0018,4.52,4.5,0.0044,% of total volume,Fig 1b; Table 2,Right (MCAO) bar; sham bar near zero.,True,False
+R01272_g01,R01272,30.99,30.9,0.0029,-0.0029,1.77,1.5,0.1525,%,Fig 1b,"Dot plot, mean line with error bars (upper end 32.4); coordinates from the 787x458 full figure image.",True,False
+R01315_g01,R01315,45.92,44.8,0.0244,-0.0244,4.3,2.8,0.3488,corrected percent infarcted area,Fig 1C,Bar labelled MCAO (vehicle) in the % Infarcted Area panel on page 4; dispersion is error-bar end minus bar top; SD/SEM not stated in figure.,True,True
+R01370_g03,R01370,35.64,35.54,0.0028,-0.0028,8.93,8.92,0.0011,% of left (contralateral) hemisphere volume,Fig. 1B,"13d dot plot; mean line orange, purple whiskers assumed SD (half-width).",True,False
+R01381_g01,R01381,57.9,56.08,0.0314,-0.0314,3.7,1.98,0.4649,% (ipsilateral hemisphere),Fig 1A,Vehicle cluster dense; mean/whisker caps read at overlapping symbols; whisker assumed SD or SEM.,True,False
+R01417_g01,R01417,52.0,51.38,0.0119,-0.0119,12.0,11.17,0.0692,% (infarct percentage; cumulated as percentage of total volume),Fig 1B,,True,False
+R01441_g02,R01441,65.85,102.42,0.5554,0.5554,4.37,7.25,0.659,mm3,Fig 7,"black bar (WT/M untreated), 3 d",True,False
+R01441_g03,R01441,37.44,71.01,0.8966,0.8966,3.49,4.35,0.2464,mm3,Fig 7,"black bar, 7 d",True,False
+R01534_g01,R01534,224.99,,,,45.77,,,mm3,Fig. 1 / text,"Fig 1 shows coronal T2WI MRI images only; no bar/point plot with a value axis, unreadable",True,False
+R01648_g01,R01648,23.13,23.04,0.0039,-0.0039,4.26,4.29,0.007,infarct volume (%),Fig 5B,vehicle bar,True,False
+R01723_g01,R01723,25.1,25.23,0.0052,0.0052,1.4,1.44,0.0286,%,Fig 2a,"PBS-FL black bar, day 3",True,False
+R01723_g02,R01723,20.4,20.52,0.0059,0.0059,1.0,1.05,0.05,%,Fig 2a,day 6,True,False
+R01723_g03,R01723,14.2,14.25,0.0035,0.0035,2.1,2.09,0.0048,%,Fig 2a,day 14,True,False
+R01732_g01,R01732,28.46,28.4,0.0021,-0.0021,0.63,0.7,0.1111,mm3,Fig 3,Black bar (ischemic brain injury group) of the cerebral infarction volume panel on page 7; dispersion is error-bar end minus bar top; SD/SEM not stated in figure.,True,True
+R01857_g01,R01857,42.55,42.2,0.0082,-0.0082,11.43,11.6,0.0149,"% (corrected infarct volume, Swanson's correction)",Fig 4D,Error bar read as SD (upper whisker minus mean).,True,False
+R01900_g02,R01900,40.63,40.2,0.0106,-0.0106,2.45,2.7,0.102,"% (corrected infarct volume, toluidine blue)",Fig. 1H-I,Error bars appear to be SEM; dispersion = upper whisker minus mean.,True,False
+R01971_g02,R01971,38.7,38.6,0.0026,-0.0026,1.8,2.1,0.1667,% of left hemisphere (infarction rate),Fig 3C,Error bars appear to be SEM; dispersion = upper whisker minus mean.,True,False
+R01986_g02,R01986,6.69,6.76,0.0105,0.0105,0.46,1.55,2.3696,% (infarct/(contra+ipsi+infarct)),Figure 1c',"Panel is a box-and-whisker plot with 8 points; centre taken as median line (mean not shown); dispersion = half range of whiskers (min 5.07 to max 8.31), not SEM.",True,False

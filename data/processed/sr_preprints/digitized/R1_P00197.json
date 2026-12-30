@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00197",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00197_g01",
+   "figure_id": "Fig 1d (day 3)",
+   "panel": "Vehicle (the red curve - see note)",
+   "image": "data/raw/preprint_figures/P00197_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 1753,
+    "v0": 0,
+    "p1": 1460,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 1507.0,
+   "err_px": 16.0,
+   "dispersion_type": "SD",
+   "n": 4,
+   "unit": "% area of tissue loss on MRI",
+   "confidence_0_to_1": 0.7,
+   "note": "Hand re-reading of the whisker. The first reading's judgement about which curve is which is kept: panel d's legend marks the upper red curve EDB and the lower black one Veh, which would mean the treatment enlarged the lesion, while the magnitudes in panel b say the opposite, so the red curve is read as the vehicle group. Day 3 is kept too. This is a line plot, so the red line runs diagonally through the point and contaminates any row profile; a 14x crop separates the parts. Marker centre 1507, upper cap 1490, lower cap 1522.5, giving 17 pixels above and 15.5 below, so 16 was taken. The first reading's twelve pixels fall short of both caps. The caption gives n = 4 for panel d and mean plus or minus SD. Calibration unchanged. This group was already flagged for adjudication over the legend and that still stands."
+  }
+ ]
+}

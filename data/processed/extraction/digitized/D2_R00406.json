@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00406",
+ "groups": [
+  {
+   "group_id": "R00406_g01",
+   "figure_id": "Fig 3C",
+   "panel": "Infarct only (control)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00406_f3c_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 557,
+    "v0": 60,
+    "p1": 50,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 255,
+   "err_px": 217,
+   "mean": 83.83,
+   "dispersion_value": 2.99,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralateral cortical area",
+   "confidence_0_to_1": 0.8,
+   "note": "Y axis starts at 60 (truncated baseline); bar drawn from 60. Control = Infarct only bar (right)."
+  }
+ ]
+}

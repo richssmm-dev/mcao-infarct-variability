@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01446",
+ "groups": [
+  {
+   "group_id": "R01446_g01",
+   "figure_id": "Fig 4B (Group 1, day 7)",
+   "image": "fig_R01446_H2.png (1200 dpi)",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 213,
+    "v0": 300,
+    "p1": 545,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 251,
+   "err_px": 209,
+   "mean": 294.3,
+   "dispersion_value": 6.3,
+   "dispersion_type": "error bar (SD/SEM as reported)",
+   "px_per_errorbar": 42,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Measured at 1200 dpi; 250 tick position derived from 600 dpi scale (6.64 px/unit). Cap centre line used."
+  },
+  {
+   "group_id": "R01446_g02",
+   "figure_id": "Fig 4B (Group 2, day 7)",
+   "image": "fig_R01446_H2.png (1200 dpi)",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 213,
+    "v0": 300,
+    "p1": 545,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 291,
+   "err_px": 248,
+   "mean": 288.3,
+   "dispersion_value": 6.4,
+   "dispersion_type": "error bar (SD/SEM as reported)",
+   "px_per_errorbar": 43,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Measured at 1200 dpi; 250 tick position derived from 600 dpi scale. Cap centre line used. Previous dispersion 7.2 vs 6.4 now."
+  }
+ ]
+}

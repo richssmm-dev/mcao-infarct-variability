@@ -1,0 +1,19 @@
+{
+ "screen_id": "P00169",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00169_g01",
+   "figure_id": "NA",
+   "panel": "Zea Longa method",
+   "mean_value": 18.36,
+   "dispersion_value": 4.93,
+   "dispersion_type": "SD",
+   "n": 15,
+   "unit": "% (infarction area / total slice area)",
+   "value_source": "text",
+   "confidence_0_to_1": 0.6,
+   "note": "D3 adjudication, from the text reading. The sentence reports 18.36 plus or minus 4.93 per cent after naming two MCAO arms, and no n is attached to the TTC panel. The value belongs to the Zea Longa arm, which is the group drawn here: the full sentence reads 18.36 plus or minus 4.93 per cent in the Zea longa group and 23.75 plus or minus 2.96 per cent in the optimization group. The statistics section says values are described by the mean and standard deviation, so the type is SD. For n the paper contradicts itself, allocating fifteen rats to the Zea longa group in one paragraph and reporting forty-five used with thirty-five successful in another; fifteen is taken, the smaller and so the more conservative, and the contradiction is why the confidence is 0.6."
+  }
+ ]
+}

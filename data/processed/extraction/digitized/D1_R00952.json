@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00952",
+ "groups": [
+  {
+   "group_id": "R00952_g01",
+   "figure_id": "Fig 3b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00952_fig3_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 888,
+    "v0": 0,
+    "p1": 640,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 706,
+   "err_px": 693,
+   "mean": 146.8,
+   "dispersion_value": 10.5,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Scramble miRNA MCAO bar (first bar); legend not available in image so error type unclear; bar from zero. Unit read from axis (mm3)."
+  }
+ ]
+}

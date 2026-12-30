@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00051",
+ "groups": [
+  {
+   "group_id": "P00051_g01",
+   "figure_id": "Fig 3B",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00051_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 548,
+    "v0": 0,
+    "p1": 196,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 310,
+   "err_px": 56,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% infarct rate",
+   "confidence_0_to_1": 0.9,
+   "note": "Three bars; MCAO/R is the untreated control. Text states mean +/- SD, n = 8. The extraction had written Fig 3A; the quantification is panel B, 15 days after MCAO/R."
+  }
+ ]
+}

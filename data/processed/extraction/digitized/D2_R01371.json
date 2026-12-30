@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01371",
+ "groups": [
+  {
+   "group_id": "R01371_g01",
+   "figure_id": "Fig. 3C",
+   "panel": "Fig. 3C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01371_g01_D2.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 583,
+    "v0": 0,
+    "p1": 46,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 271,
+   "err_px": 252,
+   "mean": 23.24,
+   "dispersion_value": 1.42,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 19,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Dot plot, WT; mean line and SEM caps read."
+  },
+  {
+   "group_id": "R01371_g02",
+   "figure_id": "Fig. 6E",
+   "panel": "Fig. 6E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01371_g02_D2.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 592,
+    "v0": 0,
+    "p1": 87,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 257,
+   "err_px": 237,
+   "mean": 0.2653,
+   "dispersion_value": 0.0159,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 14,
+   "unit": "infarct volume (axis 0-0.4 labelled %; probably fraction, unit uncertain)",
+   "confidence_0_to_1": 0.75,
+   "note": "Axis 0-0.4 labelled '%' unlike other panels (likely fraction of hemisphere); value reported as read."
+  },
+  {
+   "group_id": "R01371_g03",
+   "figure_id": "Fig. 6M",
+   "panel": "Fig. 6M",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01371_g03_D2.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 601,
+    "v0": 0,
+    "p1": 95,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 172,
+   "err_px": 142,
+   "mean": 33.91,
+   "dispersion_value": 2.37,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle group."
+  }
+ ]
+}

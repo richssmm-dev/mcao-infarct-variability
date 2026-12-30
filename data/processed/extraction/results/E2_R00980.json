@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00980",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "tMCAO rat study of delayed MMP inhibitor; TTC used only to locate peri-infarct tissue; no infarct volume reported for any group.",
+ "ft_where": "Methods (Tissue Sampling); Results; whole article",
+ "study": {
+  "doi": "10.1093/jnen/nlw011",
+  "first_author": "Nardai",
+  "year": 2016,
+  "country": "Hungary",
+  "journal": "J Neuropathol Exp Neurol",
+  "funding_source": "Hungarian Scientific Research Fund OTKA K100319 and K112565, NAP_B program, Bolyai Janos Fellowship",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

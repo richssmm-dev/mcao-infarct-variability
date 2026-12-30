@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01555",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 10-12 weeks, 20-25 g overall; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgeon and caregiver blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of animals for each assay not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for mNSS, Nissl, TUNEL; not for TTC infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No total animal number, deaths or exclusions reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in methods are all reported in results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Group n varies (5, 10, 25) without explanation of animal allocation."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Ketamine/xylazine anaesthesia. Body temperature measured before surgery only; no control described."
+}

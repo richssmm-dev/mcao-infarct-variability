@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00924",
+ "groups": [
+  {
+   "group_id": "R00924_g02",
+   "figure_id": "Fig 5A",
+   "image": "data/raw/pdf_pages/fig_R00924_g02_V.png",
+   "calibration": {
+    "p0": 486,
+    "v0": 0,
+    "p1": 123,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 232,
+   "err_px": 210,
+   "mean": 42.0,
+   "dispersion_value": 3.6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Grey bar (ANXA1+/+) in NCH; page-level legend text seen incidentally."
+  }
+ ]
+}

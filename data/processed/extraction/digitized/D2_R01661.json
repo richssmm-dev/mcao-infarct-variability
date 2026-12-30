@@ -1,0 +1,61 @@
+{
+ "screen_id": "R01661",
+ "groups": [
+  {
+   "group_id": "R01661_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01661_3B_D2.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 737,
+    "v0": 0,
+    "p1": 92,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 247,
+   "err_px": 232,
+   "mean": 45.58,
+   "dispersion_value": 1.4,
+   "dispersion_type": "SEM",
+   "points": [
+    49.21,
+    48.09,
+    45.3,
+    43.26,
+    42.14
+   ],
+   "n": 6,
+   "unit": "Infarction (% hemisphere)",
+   "confidence_0_to_1": 0.8,
+   "note": "Neg. control = first column; mean line 45.58, SEM caps 46.98/44.19; only 5 of n=6 points distinguishable."
+  },
+  {
+   "group_id": "R01661_g02",
+   "figure_id": "Fig 4",
+   "panel": "",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01661_4_D2.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 966,
+    "v0": 0,
+    "p1": 132,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 405,
+   "err_px": 345,
+   "mean": 20.18,
+   "dispersion_value": 2.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "Infarct size (% whole brain)",
+   "confidence_0_to_1": 0.8,
+   "note": "si. Control wild-type = first open bar, from zero baseline; SEM caps 22.34/18.31 (avg 2.0). About 11 points visible, more than n=6 stated, so points not listed."
+  }
+ ]
+}

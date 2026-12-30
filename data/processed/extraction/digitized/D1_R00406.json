@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00406",
+ "groups": [
+  {
+   "group_id": "R00406_g01",
+   "figure_id": "Fig 3C",
+   "panel": "C, Infarct only (right bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00406_p6_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 920,
+    "v0": 60,
+    "p1": 564,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 708,
+   "err_px": 681,
+   "mean": 83.82,
+   "dispersion_value": 3.03,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% cortical area of infarct site relative to contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "y axis truncated, starts at 60 (bars drawn from 60); upper error bar read"
+  }
+ ]
+}

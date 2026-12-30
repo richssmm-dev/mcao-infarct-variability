@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01663",
+ "groups": [
+  {
+   "group_id": "R01663_g01",
+   "figure_id": "Fig 1b",
+   "panel": "b (infarct volume, No-per control, 48 h)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01663/41598_2023_29475_Fig1_HTML.jpg",
+   "page": 1,
+   "calibration": {
+    "p0": 467,
+    "v0": 0,
+    "p1": 92,
+    "v1": 800,
+    "scale": "linear"
+   },
+   "mean": 508,
+   "dispersion_value": 52,
+   "dispersion_type": "SEM (n=5)",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Axis plotted in mm3 (infarct area x 2 mm slice thickness summed), not a percentage; value matches bar top for No-per group (pixel coords on 2x upscale)."
+  }
+ ]
+}

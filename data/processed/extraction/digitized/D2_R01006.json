@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01006",
+ "groups": [
+  {
+   "group_id": "R01006_g01",
+   "figure_id": "Fig 6a",
+   "panel": "a vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01006_6a_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 570,
+    "v0": 0,
+    "p1": 102,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 234,
+   "err_px": 165,
+   "mean": 71.79,
+   "dispersion_value": 14.75,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Image is a 4x upscale of the low-res figure JPG (R01006/zns9991687760006.jpg, region 0-200 x 0-160); pixel coords refer to the upscaled PNG. Bar from zero; upper error bar only. About 13-14 individual dots visible, n not stated, left null. SD per text."
+  },
+  {
+   "group_id": "R01006_g02",
+   "figure_id": "Fig 6c",
+   "panel": "c Rag1-/- vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01006_6c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 626,
+    "v0": 0,
+    "p1": 158,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 408,
+   "err_px": 301,
+   "mean": 46.58,
+   "dispersion_value": 22.86,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "4x upscale of region 0-200 x 170-340 of the figure JPG. Bar from zero; n=6 counted from dots. Dispersion type assumed SD (not stated in legend read)."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01381",
+ "groups": [
+  {
+   "group_id": "R01381_g01",
+   "figure_id": "Fig 1A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01381_g01_Vz.png",
+   "calibration": {
+    "p0": 946,
+    "v0": 40,
+    "p1": 257,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 669,
+   "err_px": 635,
+   "mean": 56.08,
+   "dispersion_value": 1.98,
+   "unit": "% ipsilateral hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "Vehicle cluster dense; mean/whisker caps read at overlapping symbols; whisker assumed SD or SEM."
+  }
+ ]
+}

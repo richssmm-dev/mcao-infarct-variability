@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01169",
+ "groups": [
+  {
+   "group_id": "R01169_g01",
+   "figure_id": "Fig 3B (Model)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01169_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 944.5,
+    "v0": 0,
+    "p1": 113.5,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 233,
+   "err_px": 209.5,
+   "mean": 29.97,
+   "dispersion_value": 0.99,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 23.5,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Model bar (black, lower cap hidden in bar); upper cap centre 209.5 px, bar top 233 px."
+  },
+  {
+   "group_id": "R01169_g02",
+   "figure_id": "Fig 3B (Vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01169_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 944.5,
+    "v0": 0,
+    "p1": 113.5,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 343,
+   "err_px": 17.0,
+   "mean": 25.33,
+   "dispersion_value": 0.72,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 17,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Vehicle bar; caps at 325.5 and 359.5 px (symmetric), bar top 343 px. SEM 0.72 vs previous 0.68."
+  }
+ ]
+}

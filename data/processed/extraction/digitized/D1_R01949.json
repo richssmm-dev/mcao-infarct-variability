@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01949",
+ "groups": [
+  {
+   "group_id": "R01949_g01",
+   "figure_id": "Fig. 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01949_3B_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 284,
+    "v0": 0,
+    "p1": 42,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 92,
+   "err_px": 70,
+   "mean": 23.8,
+   "dispersion_value": 2.73,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct ratio",
+   "confidence_0_to_1": 0.75,
+   "note": "MCAO bar (second bar after sham)."
+  }
+ ]
+}

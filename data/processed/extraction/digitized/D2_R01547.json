@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01547",
+ "groups": [
+  {
+   "group_id": "R01547_g01",
+   "figure_id": "Figure 1B",
+   "panel": "MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01547_f1b_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 77,
+    "v0": 50,
+    "p1": 575,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 189,
+   "err_px": 166,
+   "mean": 38.76,
+   "dispersion_value": 2.3,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "cerebral infarction area (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; upper error end only."
+  },
+  {
+   "group_id": "R01547_g02",
+   "figure_id": "Figure 2D",
+   "panel": "MCAO+si-NC bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01547_f2d_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 69,
+    "v0": 80,
+    "p1": 469,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 270,
+   "err_px": 259,
+   "mean": 39.8,
+   "dispersion_value": 2.2,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "cerebral infarction area (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "First bar; zero baseline."
+  },
+  {
+   "group_id": "R01547_g03",
+   "figure_id": "Figure 2D",
+   "panel": "MCAO+pAAV-MC bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01547_f2d_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 69,
+    "v0": 80,
+    "p1": 469,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 262,
+   "err_px": 249,
+   "mean": 41.4,
+   "dispersion_value": 2.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "cerebral infarction area (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Third bar; zero baseline."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01844",
+ "groups": [
+  {
+   "group_id": "R01844_g01",
+   "figure_id": "Fig. 1D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01844_fig1D_D1.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 595,
+    "v0": 0,
+    "p1": 165,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 225,
+   "err_px": 202,
+   "mean": 43.02,
+   "dispersion_value": 2.68,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.6,
+   "note": "Vehicle bar (3rd); upscaled 4x low-res image; error-bar type per text SD but legend not re-checked."
+  },
+  {
+   "group_id": "R01844_g02",
+   "figure_id": "Fig. 1D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01844_fig1D_D1.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 595,
+    "v0": 0,
+    "p1": 165,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 209,
+   "err_px": 189,
+   "mean": 44.88,
+   "dispersion_value": 2.33,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.6,
+   "note": "MCAO/R untreated bar (2nd); upscaled 4x low-res image."
+  }
+ ]
+}

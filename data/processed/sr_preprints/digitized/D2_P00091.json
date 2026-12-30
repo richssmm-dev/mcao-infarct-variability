@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00091",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00091_g01",
+   "figure_id": "Fig 1B",
+   "panel": "Model",
+   "image": "data/raw/preprint_figures/P00091_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 867.5,
+    "v0": 0,
+    "p1": 264.5,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 368,
+   "err_px": 49.5,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct volume (axis reads volum, a typo)",
+   "confidence_0_to_1": 0.9,
+   "note": "Second reading. Three arms: sham, model and edaravone; the model bar is the untreated control. Ticks at 264.5, 465.5, 666.5 and 867.5, 201 pixels per five per cent, which is a generous scale and makes this one of the easier panels in the set. Hash glyphs at 290 to 297, cap at 318.5, bar top at 368."
+  }
+ ]
+}

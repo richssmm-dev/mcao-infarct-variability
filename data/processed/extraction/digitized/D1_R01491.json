@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01491",
+ "groups": [
+  {
+   "group_id": "R01491_g01",
+   "figure_id": "Fig 1D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01491_1D_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 240,
+    "v0": 0,
+    "p1": 35,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 75,
+   "err_px": 54,
+   "mean": 48.29,
+   "dispersion_value": 6.15,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% of whole cerebral tissue",
+   "confidence_0_to_1": 0.6,
+   "note": "MCAO bar (2nd bar); low-res crop"
+  }
+ ]
+}

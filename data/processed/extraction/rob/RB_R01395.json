@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01395",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"the animals were grouped randomly\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats, 300-400 g overall; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed in groups of 5; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "TTC subset selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "7 of 60 died, groups not given; TTC n=6 vehicle, 5 treated, unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported, open field in supplement."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "TTC at 7 days; infarct measured as area ratio although described as volume."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Ketamine/xylazine. Temperature credit rests on post-surgery heating lamp only. Permanent distal MCAO."
+}

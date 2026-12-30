@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01170",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO PET tracer study; lesion shown qualitatively on T2/DWI images only, no infarct volume quantified.",
+ "ft_where": "Results 3.2, Fig 4",
+ "study": {
+  "doi": "10.1016/j.nucmedbio.2018.04.002",
+  "first_author": "Zhou",
+  "year": 2018,
+  "country": "China",
+  "journal": "Nuclear Medicine and Biology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "yes",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

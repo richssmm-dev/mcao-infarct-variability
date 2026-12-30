@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00394",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"animals were randomly divided into three groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Female SD rats, 230-250 g; no difference among ischaemic groups before cell injection."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "\"housed under standard conditions\"; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding of surgeons or caregivers described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "\"Three rats from each group were killed\"; random selection not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding of infarct or behavioural assessment described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "15-17 allocated per group, infarct measured in three; remaining animals and deaths not accounted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described methods."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Day-2 infarct data absent from Methods; company co-authors without conflict statement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "MCAO anaesthetic not reported (scored 0). Infarct timing stated as both 16 and 18 days."
+}

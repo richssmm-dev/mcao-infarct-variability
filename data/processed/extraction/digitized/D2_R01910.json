@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01910",
+ "groups": [
+  {
+   "group_id": "R01910_g01",
+   "figure_id": "Fig 1B",
+   "panel": "Infarction volume, MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01910_1B_D2.png",
+   "page": 25,
+   "calibration": {
+    "axis": "y",
+    "p0": 725,
+    "v0": 0,
+    "p1": 45,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 173,
+   "err_px": 103,
+   "mean": 40.59,
+   "dispersion_value": 5.15,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarction volume (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; upper error bar only drawn. Error-type from batch (SD); figure legend not rechecked."
+  },
+  {
+   "group_id": "R01910_g02",
+   "figure_id": "Fig 5B",
+   "panel": "cerebral infarct volume, MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01910_5B_D2.png",
+   "page": 29,
+   "calibration": {
+    "axis": "y",
+    "p0": 652,
+    "v0": 0,
+    "p1": 118,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 200,
+   "err_px": 155,
+   "mean": 50.79,
+   "dispersion_value": 5.05,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "cerebral infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; upper error bar only drawn."
+  }
+ ]
+}

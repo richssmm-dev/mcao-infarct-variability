@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01409",
+ "groups": [
+  {
+   "group_id": "R01409_g01",
+   "figure_id": "Fig. 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01409_f1B_D1.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 239,
+    "v0": 0,
+    "p1": 21,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 155,
+   "err_px": 148,
+   "mean": 0.1541,
+   "dispersion_value": 0.013,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "ratio of infarct volume to total volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Ischemia bar; small image, low resolution; error bar upward only"
+  },
+  {
+   "group_id": "R01409_g02",
+   "figure_id": "Fig. 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01409_f1B_D1.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 239,
+    "v0": 0,
+    "p1": 21,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 71,
+   "err_px": 55,
+   "mean": 0.3083,
+   "dispersion_value": 0.029,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "ratio of infarct volume to total volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Ischemia/reperfusion bar; low resolution"
+  }
+ ]
+}

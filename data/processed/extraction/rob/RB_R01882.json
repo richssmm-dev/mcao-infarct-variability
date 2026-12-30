@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01882",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Pumps \"randomly assigned\" to vehicle or melatonin; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8-12 weeks, 20-25 g; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"investigators were blinded to group assignments throughout experimentation and data analysis\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "n = 8 histology, n = 12 behaviour; selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"Histological evaluations were performed independently by two blinded researchers\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths, exclusions and allocated numbers not reported over 56 days."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results presented for described behavioural, histological and molecular outcomes."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Declared potential interests are public research funding only; no other clear problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "No infarct volume; atrophy measured by cresyl violet. Blinded induction rests on the blanket blinding statement; allocation occurred 72 h post-MCAO."
+}

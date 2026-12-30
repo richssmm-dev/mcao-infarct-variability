@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00036",
+ "groups": [
+  {
+   "group_id": "R00036_g01",
+   "figure_id": "Fig 3A",
+   "panel": "Young, Oil bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00036_Fig3_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 322,
+    "v0": 0,
+    "p1": 50,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 98,
+   "err_px": 75,
+   "mean": 247.1,
+   "dispersion_value": 25.3,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; upper error bar only; legend: mean +/- SE."
+  },
+  {
+   "group_id": "R00036_g02",
+   "figure_id": "Fig 3B",
+   "panel": "Middle-aged, Oil bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00036_Fig3_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 322,
+    "v0": 0,
+    "p1": 50,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 94,
+   "err_px": 70,
+   "mean": 251.5,
+   "dispersion_value": 26.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; upper error bar only; legend: mean +/- SE."
+  }
+ ]
+}

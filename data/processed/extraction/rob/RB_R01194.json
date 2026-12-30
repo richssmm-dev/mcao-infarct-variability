@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01194",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Lewis rats 275-325 g; 6-OHDA animals had lower pre-MCAO blood pressure, temperature."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgeon and caregiver blinding not stated."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "72 h subset selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Masking stated under behavioral outcomes; not for infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mortality reported for 28-day cohort only; 72 h deaths and exclusions not described."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported; T-maze stated as no difference, data not shown."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Two different vehicle control groups (6-OHDA and labetalol) pooled into one."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment scored for behavior only. Sample sizes based on prior immune data, no calculation. Table 1/2 labetalol n differ (16 vs 17)."
+}

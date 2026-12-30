@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01715",
+ "groups": [
+  {
+   "group_id": "R01715_g01",
+   "figure_id": "Fig. 5F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01715_g01_H2.png",
+   "page": 7,
+   "dpi": 1500,
+   "calibration": {
+    "p0": 545,
+    "v0": 0,
+    "p1": 13,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 124,
+   "err_px": 97,
+   "mean": 31.65,
+   "dispersion_value": 2.03,
+   "dispersion_type": "error bar as published (SD/SEM per paper)",
+   "px_per_errorbar": 27,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "MCAO/R bar; cap centre read; bar border centre taken as top. Previous 31.71/2.25."
+  }
+ ]
+}

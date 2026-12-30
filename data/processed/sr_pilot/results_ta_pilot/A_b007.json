@@ -1,0 +1,131 @@
+{
+ "label": "A:b007@71e8c97f9e9574febcc8d1a48a36894e587258a9bc300563c5180fb38864b76d",
+ "decisions": [
+  {
+   "id": "R00230",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAo, randomized MCAo vs MCAo+EMS"
+  },
+  {
+   "id": "R00231",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/reperfusion, phytoceramide vs control, infarction measured"
+  },
+  {
+   "id": "R00232",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, infarct volume with inhibitors vs compound C"
+  },
+  {
+   "id": "R00233",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO study with post-stroke animals compared to sham"
+  },
+  {
+   "id": "R00234",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO model characterisation with MRI"
+  },
+  {
+   "id": "R00235",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO with vehicle group versus pretreatments"
+  },
+  {
+   "id": "R00236",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model, PGK1 silencing in vivo"
+  },
+  {
+   "id": "R00237",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAO model description, model characterisation"
+  },
+  {
+   "id": "R00238",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Focal ischaemia in mice, MCAO not stated; multiple models"
+  },
+  {
+   "id": "R00239",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "MCAO rodents but neuroscore harmonization only; control and brain outcome unclear"
+  },
+  {
+   "id": "R00240",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model testing 5-HT1A agonist"
+  },
+  {
+   "id": "R00241",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat reversible MCAO, periinfarct transporter expression, model characterisation"
+  },
+  {
+   "id": "R00242",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 60 min MCAO, Treg treatment, infarct assessed"
+  },
+  {
+   "id": "R00243",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse t/pMCAO, FXII-deficient vs wildtype, MRI infarction"
+  },
+  {
+   "id": "R00244",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2 h MCAO with hyperglycemic vs control rats"
+  },
+  {
+   "id": "R00245",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model, MSC transplantation therapy study"
+  },
+  {
+   "id": "R00246",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/r, enriched environment vs standard cages"
+  },
+  {
+   "id": "R00247",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse focal MCAO, MMP-9 knockout vs control"
+  },
+  {
+   "id": "R00248",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO MRSI, model characterisation over time"
+  },
+  {
+   "id": "R00249",
+   "d": "include",
+   "code": "INC",
+   "why": "P10 rat transient MCAO, MRI vs histology injury volume"
+  },
+  {
+   "id": "R00250",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO plus CUMS model, antagonist versus control"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00197",
+ "groups": [
+  {
+   "group_id": "P00197_g01",
+   "figure_id": "Fig 1d (day 3)",
+   "panel": "Vehicle (the red curve - see note)",
+   "image": "data/raw/preprint_figures/P00197_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 1753,
+    "v0": 0,
+    "p1": 1460,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 1504,
+   "err_px": 12,
+   "dispersion_type": "SD",
+   "n": 4,
+   "unit": "% area of tissue loss on MRI",
+   "confidence_0_to_1": 0.6,
+   "note": "Needs adjudication at D3. Panel d's legend appears swapped: it marks the upper red curve EDB and the lower black curve Veh, which would mean the treatment enlarged the lesion, the opposite of the paper's claim and of panel b. The magnitudes settle it the other way - at day 3 panel b's TTC gives Veh about 20-23% and EDB about 10-14%, while panel d gives red 21.2 and black 14.0 - so red is the vehicle group. The red curve is read here on that basis. Day 3 is taken rather than day 1 because the day-1 whisker is almost invisible (an SD near 0.4 on a mean of 19.9, a CV of 0.02 on n = 4) and day 3 is also the time point panel b uses. Caption gives n = 4 for panel d, mean +/- SD. Read from a 9x crop."
+  }
+ ]
+}

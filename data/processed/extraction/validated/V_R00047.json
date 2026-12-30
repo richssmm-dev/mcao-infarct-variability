@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00047",
+ "groups": [
+  {
+   "group_id": "R00047_g01",
+   "figure_id": "Fig 1 right panel, control",
+   "image": "data/raw/pdf_pages/fig_R00047_g01_V.png",
+   "calibration": {
+    "p0": 817,
+    "v0": 0,
+    "p1": 16,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 209,
+   "err_px": 128,
+   "mean": 91.1,
+   "dispersion_value": 12.1,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Results text of page was visible in the page render (printed values seen); measured from figure regardless. Dispersion = SEM."
+  },
+  {
+   "group_id": "R00047_g02",
+   "figure_id": "Fig 2 right panel, control",
+   "image": "data/raw/pdf_pages/fig_R00047_g02_V.png",
+   "calibration": {
+    "p0": 836,
+    "v0": 0,
+    "p1": 162,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 225,
+   "err_px": 137,
+   "mean": 72.5,
+   "dispersion_value": 10.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Dispersion = SEM. Page 3 results text was visible in render for g01 page; this panel on page 4 had no values in view."
+  }
+ ]
+}

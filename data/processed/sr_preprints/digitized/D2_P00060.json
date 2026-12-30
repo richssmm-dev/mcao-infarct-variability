@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00060",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00060_g01",
+   "figure_id": "Fig 1B",
+   "panel": "model",
+   "image": "data/raw/preprint_figures/P00060_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 1868.5,
+    "v0": 0,
+    "p1": 1461,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 1541,
+   "err_px": 8,
+   "dispersion_type": "SD",
+   "n": 15,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.8,
+   "note": "Second reading. Five arms: sham, model and three ELA32 doses; the model bar is the untreated control. Ticks at 1461, 1597.5, 1732 and 1868.5, 135.8 pixels per twenty per cent. The row profile separates the hash glyphs at 1490 to 1513 from the error cap at 1533 and the bar top at 1541, so the whisker is eight pixels and the CV comes out near 0.02 on a declared SD. That is among the tightest in the stratum and worth adjudicating against the first reading."
+  }
+ ]
+}

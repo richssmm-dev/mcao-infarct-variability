@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01872",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into five groups'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 250-300 g, 7 weeks; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "'housed under a standard condition'; position randomisation not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgery and care not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Six brains per group per assay; random selection not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for neurological scoring, not for TTC infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=18 per group analysed; deaths and exclusions never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described outcomes."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear unit-of-analysis problem; treatment lasted 7 days; no other information."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment credited for neurological score only. Infarct reported as percentage area."
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01687",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Rats 'divided into the following six groups'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats, 250-280 g; no group comparison at baseline."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Controlled environment; housing order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neurological assessment only, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Only Longa 1-3 rats included; number excluded or died not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes appear in results and figures."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Inconsistent group counts (60 rats, 15/group) and AAV timing (24 h vs two weeks)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment applies to neurological scoring only. Chloral hydrate anaesthesia. Infarct n per group not clearly stated."
+}

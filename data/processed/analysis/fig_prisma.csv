@@ -1,0 +1,29 @@
+phase,step,n
+Identification,records identified in five databases,90420
+Identification,duplicate records removed,65380
+Identification,unique records,25040
+Identification,"not eligible for sampling (outside 2000-2025, preprints, automated rule)",5857
+Screening,not selected for screening (random sample),17183
+Screening,records randomly sampled and screened on title and abstract,2000
+Screening,excluded on title and abstract,131
+Screening,advanced to full-text retrieval,1869
+Eligibility,not sampled (two-phase subsampling),536
+Eligibility,not sought (journal restriction),6
+Eligibility,full texts sought,1327
+Eligibility,not retrieved,116
+Eligibility,no retrieval outcome recorded,2
+Eligibility,stratum B full texts obtained outside the draw (sensitivity only),273
+Included,full texts held,1482
+Included,file is not the article,5
+Included,full texts assessed,1477
+Included,excluded at full text,392
+Included,duplicate publications removed,1
+Included,included in the review,1084
+Included,excluded from the synthesis: no usable control-group data,26
+Included,included in the synthesis,1058
+Included,control groups extracted,2039
+Included,secondary measures of the same animals,135
+Included,groups from studies not included in the synthesis,10
+Included,control groups analysed,1894
+Included,not in the primary analysis,1283
+Included,control groups in the primary analysis,611

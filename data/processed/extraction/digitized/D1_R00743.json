@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00743",
+ "groups": [
+  {
+   "group_id": "R00743_g01",
+   "figure_id": "Figure 1",
+   "panel": "Ischemia",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00743_F1_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 330,
+    "v0": 0,
+    "p1": 38,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 120,
+   "err_px": 116,
+   "mean": 179.8,
+   "dispersion_value": 3.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Error bar very small; legend does not state error type (SD per batch metadata)."
+  }
+ ]
+}

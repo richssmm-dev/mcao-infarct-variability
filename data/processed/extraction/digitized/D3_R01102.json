@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01102",
+ "groups": [
+  {
+   "group_id": "R01102_g01",
+   "figure_id": "Figure 10",
+   "panel": "Vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01102_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 384.5,
+    "v0": 0,
+    "p1": 103.75,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 146.25,
+   "err_px": 120.75,
+   "mean": 33.94,
+   "dispersion_value": 3.64,
+   "dispersion_type": "SEM",
+   "n": 10,
+   "unit": "% total infarct",
+   "confidence_0_to_1": 0.9,
+   "closer_to": "D2",
+   "why_they_differed": "D1 read mean at wrong height (30.1 vs 34)",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01024",
+ "groups": [
+  {
+   "group_id": "R01024_g01",
+   "figure_id": "Fig 3c (M, 1 day)",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01024_Fig3c_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 286,
+    "v0": 0,
+    "p1": 40,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 3,
+   "unit": "%",
+   "confidence_0_to_1": 0.0,
+   "note": "At 1 day the M, IM, EM and IEM markers and error bars overlap; cannot attribute error bar to M. Marker approx 43%, but not read."
+  }
+ ]
+}

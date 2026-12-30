@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00544",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"blinded and randomized manner\"; no random method given."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Body weight similar between genotypes (Table 1); all male."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"Surgeries and animal behavior were conducted in a blinded and randomized manner.\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for surgery and behaviour, not for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Exclusions (about 8%) with criteria; 7-day deaths 6/19 WT, 2/11 KO."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Wide age range (8-36 weeks); day-7 infarct measured only in survivors."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Blinded assessment credited for behaviour only. Exclusions not broken down by genotype."
+}

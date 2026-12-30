@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01869",
+ "groups": [
+  {
+   "group_id": "R01869_g01",
+   "figure_id": "Fig 7C",
+   "panel": "Vector (2nd bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01869_7C_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 265,
+    "v0": 0,
+    "p1": 14,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 101,
+   "err_px": 72,
+   "mean": 32.67,
+   "dispersion_value": 5.78,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero baseline."
+  },
+  {
+   "group_id": "R01869_g02",
+   "figure_id": "Fig 7C",
+   "panel": "MCAO/R untreated '-' (1st bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01869_7C_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 265,
+    "v0": 0,
+    "p1": 14,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 97,
+   "err_px": 69,
+   "mean": 33.47,
+   "dispersion_value": 5.57,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero baseline."
+  }
+ ]
+}

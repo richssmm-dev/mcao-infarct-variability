@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01094",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "TTC infarct volume measured but no numeric infarct value reported in text or tables; only qualitative statements (volume decreased) and presumably images.",
+ "ft_where": "Results 2.2 (cerebral infarct volume); Methods 1.2.4",
+ "study": {
+  "doi": "10.3969/j.issn.1673-4254.2017.08.08",
+  "first_author": "Tan",
+  "year": 2017,
+  "country": "China",
+  "journal": "Nan Fang Yi Ke Da Xue Xue Bao (J Southern Medical University)",
+  "funding_source": "National Natural Science Foundation of China Youth Project (81603523); Anhui University Natural Science Key Project (KJ2016A404); National Science and Technology Support Program (2012BAI26B00)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

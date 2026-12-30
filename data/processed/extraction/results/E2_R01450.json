@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01450",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Mouse MCAO electroacupuncture-pretreatment study; all main-figure ischaemic groups (vehicle, WT) received EA. Untreated sham-EA control infarct data only in supplementary figures (sFig 1, 3), not provided.",
+ "ft_where": "Results; Figs 1-6; sFigure 1-3 referenced",
+ "study": {
+  "doi": "10.1177/0271678X21994395",
+  "first_author": "Yang",
+  "year": 2021,
+  "country": "China",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "NSFC 81420108013 and 81701362; Guangdong Provincial Key Laboratory of Brain Connectome and Behavior; CAS Key Laboratory of Brain Connectome and Manipulation",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

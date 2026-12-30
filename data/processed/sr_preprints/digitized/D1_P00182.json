@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00182",
+ "groups": [
+  {
+   "group_id": "P00182_g01",
+   "figure_id": "Fig 2b",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00182_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 1181,
+    "v0": 0,
+    "p1": 518,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 649,
+   "err_px": 41,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "infarct area as a fraction (axis title carries no unit and runs 0 to 0.4, so 0.321 is 32.1% if read as a proportion)",
+   "confidence_0_to_1": 0.8,
+   "note": "I/R is the untreated control. Caption gives n = 5 for the infarct panels (n = 7 for the neurological score) and says data are mean +/- standard deviation. Species needs care: the caption says mice while the caption's own first sentence and the title say rats - the methods settle it as adult C57/BL6 male mice, 20 to 30 g."
+  }
+ ]
+}

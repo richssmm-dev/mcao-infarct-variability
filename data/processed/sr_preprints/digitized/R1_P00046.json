@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00046",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00046_g01",
+   "figure_id": "Fig 2C",
+   "panel": "WT, MCAO",
+   "image": "data/raw/preprint_figures/P00046_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 1469,
+    "v0": 0,
+    "p1": 1190,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 1328.5,
+   "err_px": 22.0,
+   "dispersion_type": "SD",
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Hand re-reading of the whisker. Panel C is a scatter with a mean line and caps, not a bar chart, which is why the automatic pass found nothing. The WT column holds exactly three horizontal runs: the upper cap at rows 1305 to 1308 centred on 1306.5, the mean line, the widest at 69 pixels, at rows 1327 to 1330 centred on 1328.5, and the lower cap at 1349 to 1352 centred on 1350.5. The caps are 22 pixels either side of the mean, symmetric, which confirms the right runs were taken. The caption gives n = 7 for this panel and does not say whether the bars are SD or SEM. Calibration unchanged from the first reading."
+  }
+ ]
+}

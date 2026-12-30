@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01917",
+ "groups": [
+  {
+   "group_id": "R01917_g01",
+   "figure_id": "Fig 4A",
+   "panel": "Fig 4A",
+   "image": "fig_R01917_Fig4A_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 174,
+    "v0": 0,
+    "p1": 62,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 74.4,
+   "err_px": 72.4,
+   "mean": 88.93,
+   "dispersion_value": 1.78,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% of hemisphere volume",
+   "confidence_0_to_1": 0.45,
+   "note": "Low resolution; error bar mostly hidden by data points."
+  }
+ ]
+}

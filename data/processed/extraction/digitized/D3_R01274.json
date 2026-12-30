@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01274",
+ "groups": [
+  {
+   "group_id": "R01274_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B (M box)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01274_g01_D3.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 842,
+    "v0": 0,
+    "p1": 213,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 501,
+   "err_px": 374,
+   "mean": 32.53,
+   "dispersion_value": 22.32,
+   "dispersion_type": "IQR (Q3-Q1)",
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D2",
+   "why_they_differed": "D1 reported half-IQR (median-Q1); D2 full Q3-Q1 width",
+   "note": "Median 32.5, Q1 22.3 (px 608), Q3 44.6 (px 374); whiskers 13.1-61.0. Box plot, dispersion given as full IQR width."
+  }
+ ]
+}

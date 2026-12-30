@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01077",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"WT mice (C57BL/6) were randomly assigned to each treatment\"; randomized blocks design."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 3-6 months, 25-32 g; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Vehicle and drug aliquots coded by an independent researcher. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "Coded injections; exclusions decided prior to unblinding."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"blinded analysis was of outcomes completed by the participating researcher\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Exclusions counted by group and reason; six analysed per group."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "KO mice and purchased Harlan WT maintained as separate lines; genotype comparison not randomised."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Randomisation and blinding judgements apply to the drug arm; WT vehicle controls. Exclusions include mice with low initial deficits."
+}

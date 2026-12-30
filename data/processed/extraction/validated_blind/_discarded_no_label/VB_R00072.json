@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00072",
+ "groups": [
+  {
+   "group_id": "R00072_g01",
+   "figure_id": "Fig. 2 (per-slice)",
+   "image": "data/raw/pdf_pages/fig_R00072_g01_V.png",
+   "calibration": {
+    "p0": 489,
+    "v0": 0,
+    "p1": 40,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 303,
+   "err_px": 67,
+   "mean": 41.35,
+   "dispersion_value": 15,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.3,
+   "note": "Group label empty; two series (non-treated, HBO-treated) with one-sided whiskers. Measured HBO-treated filled squares per slice (7.1,26.5,48.8,73.9,70.6,43.7,33.6,26.5 mm3); mean is average over 8 slices; dispersion is approximate mean whisker half-length. Series choice ambiguous."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "screen_id": "R01371",
+ "groups": [
+  {
+   "group_id": "R01371_g01",
+   "figure_id": "Fig. 3C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01371_g01_H.png",
+   "page": 10,
+   "dpi": 600,
+   "calibration": {
+    "p0": 875,
+    "v0": 0,
+    "p1": 68,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 407,
+   "err_px": 30,
+   "mean": 23.2,
+   "dispersion_value": 1.48,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 30,
+   "confidence_0_to_1": 0.75,
+   "agrees_with_previous": true,
+   "note": "WT group. Mean line centre 407, upper cap centre 377; cap centre convention."
+  },
+  {
+   "group_id": "R01371_g02",
+   "figure_id": "Fig. 6E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01371_g02_H.png",
+   "page": 15,
+   "dpi": 600,
+   "calibration": {
+    "p0": 440,
+    "v0": 0.2,
+    "p1": 62,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 318,
+   "err_px": 30,
+   "mean": 0.2646,
+   "dispersion_value": 0.0158,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 30,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "WT group. Mean line centre 318, upper cap centre 288; points overlap the bar but upper cap is clear. Cap centre convention."
+  },
+  {
+   "group_id": "R01371_g03",
+   "figure_id": "Fig. 6M",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01371_g03_H.png",
+   "page": 15,
+   "dpi": 600,
+   "calibration": {
+    "p0": 625,
+    "v0": 20,
+    "p1": 241,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 357.2,
+   "err_px": 43.5,
+   "mean": 33.95,
+   "dispersion_value": 2.27,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 43.5,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Vehicle group. Mean line centre ~357.2; upper cap 313.5, lower cap 400.5 (symmetric). Cap centre convention."
+  }
+ ]
+}

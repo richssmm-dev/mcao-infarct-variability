@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01083",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Rats were divided into' groups; no randomisation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats, 160-180 g; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed individually; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "'double-blinded' stated for immunohistochemistry only, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Survival fell to day 4; infarct n=8, but numbers operated, dead or excluded not given."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described in vivo outcomes all have reported results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Early unedited manuscript; neuroscore and infarct methods only cited from earlier work."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Anaesthetic not stated. Blinded assessment credited for immunohistochemistry only. Vehicle group mortality shown only in survival curve."
+}

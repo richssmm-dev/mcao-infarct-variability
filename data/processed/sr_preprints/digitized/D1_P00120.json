@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00120",
+ "groups": [
+  {
+   "group_id": "P00120_g01",
+   "figure_id": "Fig 1C",
+   "panel": "I/R (mvc -)",
+   "image": "data/raw/preprint_figures/P00120_p12.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 1684,
+    "v0": 0,
+    "p1": 1260,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 1409,
+   "err_px": 46,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% of hemispheric infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "The bars are labelled by an I/R and mvc plus-minus grid rather than by name; the control is I/R positive, mvc negative. Methods say all data are mean +/- SEM and the bar graphs represent six brains per group. Worth keeping for the discussion: this paper states its own limitation, that the number of mice per group was relatively small and may cause bias. Read from a 6x crop."
+  }
+ ]
+}

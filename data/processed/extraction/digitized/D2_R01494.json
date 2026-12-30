@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01494",
+ "groups": [
+  {
+   "group_id": "R01494_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01494_Fig1B_D2c.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 227,
+    "v0": 0,
+    "p1": 31,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 102,
+   "err_px": 80,
+   "mean": 25.5,
+   "dispersion_value": 4.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 4,
+   "unit": "% infarcted area",
+   "confidence_0_to_1": 0.7,
+   "note": "Vehicle bar (checkered, 2nd after sham); low-resolution figure, 4 px ~1 unit"
+  }
+ ]
+}

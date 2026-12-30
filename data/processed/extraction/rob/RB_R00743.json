@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00743",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"rats were randomly divided into five groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Sex and overall weight 280±20 g given; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct n=6 of 12 per group; selection method not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths reported; unconscious or score-0 rats discarded and replaced, numbers not given."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, infarct volume, RT-PCR and western blot results all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Multiple t-tests; anaesthetic misnamed; Hemin timing contradicts between Methods and Discussion."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Anaesthetic written as \"10% hydrochloride (0.3 mg/kg)\", agent unidentifiable, so item scored 0."
+}

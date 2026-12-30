@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01348",
+ "groups": [
+  {
+   "group_id": "R01348_g01",
+   "figure_id": "Fig 7B",
+   "image": "data/raw/pdf_pages/fig_R01348_g01_H.png",
+   "page": 8,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1298,
+    "v0": 0,
+    "p1": 77,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 261,
+   "err_px": 240,
+   "mean": 42.47,
+   "dispersion_value": 0.86,
+   "dispersion_type": "upper error bar (SD/SEM not stated; one-sided cap)",
+   "px_per_errorbar": 21,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Outer cap centre read; bar top at line centre."
+  }
+ ]
+}

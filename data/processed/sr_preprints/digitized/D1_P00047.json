@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00047",
+ "groups": [
+  {
+   "group_id": "P00047_g01",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00047_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 2186,
+    "v0": 0,
+    "p1": 1892,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 2013,
+   "err_px": 11,
+   "dispersion_type": "SD",
+   "n": 9,
+   "unit": "% focal infarction volume (oedema-corrected)",
+   "confidence_0_to_1": 0.7,
+   "note": "Five bars; MCAO is the untreated control (AAV(Vector) is a sham-surgery vector arm with no infarct). Text declares mean +/- SD and n = 9 for the infarct panel. The panel is small, so the error bar in particular is read coarsely."
+  }
+ ]
+}

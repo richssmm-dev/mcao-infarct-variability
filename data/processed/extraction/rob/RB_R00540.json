@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00540",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation of mice described; only imaging regions selected at random."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Both sexes, 3 to 6 months; distribution across groups not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection applies to image regions, not animals."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct volume assessment blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths and exclusions not reported; animals allocated not stated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, some in supplementary material."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Neurons and dendritic segments used as analysis units from few mice (26 neurons, 6 mice)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Temperature credit rests on water recirculating blanket; no target temperature stated. Infarct volume estimated about 3 months after permanent distal MCAO."
+}

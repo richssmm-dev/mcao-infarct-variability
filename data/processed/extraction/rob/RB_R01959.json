@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01959",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'rats were randomly divided into eight groups'; no method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 280-320 g overall; no per-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "SPF housing; order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "'single-blinded' applies to mNSS only; infarct quantification blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "12 rats per group allocated, infarct n = 6; deaths and exclusions unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have corresponding results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "How the 12 rats per group were split across assays is not stated."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "MCAO anaesthetic not reported; temperature control only during day-7 echocardiography. No competing interest statement in the extracted text."
+}

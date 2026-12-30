@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01663",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Rats were assigned to four groups'; randomisation not mentioned."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 7 weeks, 240-270 g; no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed in pairs; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct volume analysed 'by two people blinded to the grouping'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "28 rats used, 20 in the four groups; deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "H.E. histological evaluation described; no result in main text."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Group labels P-10/5 and P-5/10 inconsistent between text and legends."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Some of the 8 extra rats may be in supplementary 5/5 experiment (not available). Competing-interests statement taken from sibling XML."
+}

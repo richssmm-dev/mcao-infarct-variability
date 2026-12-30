@@ -1,0 +1,34 @@
+{
+ "screen_id": "P00078",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00078_g01",
+   "figure_id": "NA",
+   "panel": "aged rats, permanent occlusion",
+   "mean_value": 96.5,
+   "dispersion_value": null,
+   "dispersion_type": "NA",
+   "n": null,
+   "unit": "mm3",
+   "value_source": "text",
+   "confidence_0_to_1": null,
+   "excluded": true,
+   "note": "D3 adjudication, excluded. No dispersion is reported, and the values are averaged across sex and across LIF-treated and untreated animals. Excluded on both counts. The protocol requires a measure of dispersion and a group size alongside the central value, and this group has neither. Beyond that it is not a control group at all in the sense the review needs: pooling treated with untreated animals means the number does not describe any one arm."
+  },
+  {
+   "group_id": "P00078_g02",
+   "figure_id": "NA",
+   "panel": "aged rats, transient occlusion",
+   "mean_value": 31.46,
+   "dispersion_value": null,
+   "dispersion_type": "NA",
+   "n": null,
+   "unit": "mm3",
+   "value_source": "text",
+   "confidence_0_to_1": null,
+   "excluded": true,
+   "note": "D3 adjudication, excluded. Same as the permanent-occlusion group: no dispersion, and pooled across sex and treatment. Excluded for the same two reasons. Neither a dispersion nor a group size is reported, and the pooling of treated with untreated animals means the transient-occlusion number describes no single arm."
+  }
+ ]
+}

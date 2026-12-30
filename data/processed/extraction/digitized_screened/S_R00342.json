@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00342",
+ "groups": [
+  {
+   "group_id": "R00342_g04",
+   "figure_id": "Fig 2B",
+   "panel": "B (24 h, white bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00342_f2_S.png",
+   "page": null,
+   "calibration": {
+    "p0": 473,
+    "v0": 0,
+    "p1": 279,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 235.1,
+   "dispersion_value": 30.9,
+   "dispersion_type": "unclear",
+   "unit": "Infarct volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-res JPG; MRI Tr(D) lesion volume in permanent MCAO; white=vehicle (asterisk on black treated bar)"
+  },
+  {
+   "group_id": "R00342_g05",
+   "figure_id": "Fig 2B",
+   "panel": "B (2 h, white bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00342_f2_S.png",
+   "page": null,
+   "calibration": {
+    "p0": 473,
+    "v0": 0,
+    "p1": 279,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 140.2,
+   "dispersion_value": 33.0,
+   "dispersion_type": "unclear",
+   "unit": "Infarct volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-res JPG"
+  },
+  {
+   "group_id": "R00342_g06",
+   "figure_id": "Fig 2B",
+   "panel": "B (48 h, white bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00342_f2_S.png",
+   "page": null,
+   "calibration": {
+    "p0": 473,
+    "v0": 0,
+    "p1": 279,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 286.6,
+   "dispersion_value": 59.8,
+   "dispersion_type": "unclear",
+   "unit": "Infarct volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-res JPG; consistent with forest-plot saline values 118-296 mm3"
+  }
+ ]
+}

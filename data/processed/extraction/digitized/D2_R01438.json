@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01438",
+ "groups": [
+  {
+   "group_id": "R01438_g01",
+   "figure_id": "Fig 3C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01438_C_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 362,
+    "v0": 0,
+    "p1": 110,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 212,
+   "err_px": 193,
+   "mean": 29.76,
+   "dispersion_value": 3.77,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.6,
+   "note": "Panel C, I/R bar (second bar); low-resolution crop; error bar upward only."
+  },
+  {
+   "group_id": "R01438_g02",
+   "figure_id": "Fig 3C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01438_C_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 362,
+    "v0": 0,
+    "p1": 110,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 141,
+   "err_px": 127,
+   "mean": 43.85,
+   "dispersion_value": 2.78,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.6,
+   "note": "Panel C, I/R+HG bar (third bar); low-resolution crop; error bar upward only."
+  }
+ ]
+}

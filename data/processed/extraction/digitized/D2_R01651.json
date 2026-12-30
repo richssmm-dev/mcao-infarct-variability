@@ -1,0 +1,103 @@
+{
+ "screen_id": "R01651",
+ "groups": [
+  {
+   "group_id": "R01651_g01",
+   "figure_id": "Fig 1C",
+   "panel": "Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01651_1C_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 266,
+    "v0": 0,
+    "p1": 25,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 118,
+   "err_px": 75,
+   "mean": 18.42,
+   "dispersion_value": 5.36,
+   "dispersion_type": "SD",
+   "points": [
+    27.14,
+    21.54,
+    19.67,
+    18.42,
+    15.31,
+    12.95
+   ],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R01651_g02",
+   "figure_id": "Fig 2C",
+   "panel": "Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01651_2C_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 241,
+    "v0": 0,
+    "p1": 30,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 104,
+   "err_px": 77,
+   "mean": 25.97,
+   "dispersion_value": 5.12,
+   "dispersion_type": "SD",
+   "points": [
+    35.45,
+    32.42,
+    29.0,
+    27.11,
+    25.97,
+    24.45,
+    22.56,
+    20.66
+   ],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Points read by eye, 8 markers partly overlapping."
+  },
+  {
+   "group_id": "R01651_g03",
+   "figure_id": "Fig 5C",
+   "panel": "tMCAO (no ICT, no U0126)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01651_5C_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 254,
+    "v0": 0,
+    "p1": 25,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 101,
+   "err_px": 72,
+   "mean": 20.04,
+   "dispersion_value": 3.8,
+   "dispersion_type": "SD",
+   "points": [
+    25.02,
+    21.35,
+    20.17,
+    18.73,
+    16.51,
+    14.67
+   ],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "First bar (tMCAO+, ICT-, U0126-)."
+  }
+ ]
+}

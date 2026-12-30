@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00703",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Permanent MCAO rats with vehicle group, but outcomes are FDG PET glucose-uptake ratio, rotarod and histology of grafted cells; no infarct volume reported.",
+ "ft_where": "Results; Figs 1-6",
+ "study": {
+  "doi": "10.2967/jnumed.112.109017",
+  "first_author": "Miyamoto",
+  "year": 2013,
+  "country": "Japan",
+  "journal": "Journal of Nuclear Medicine",
+  "funding_source": "Ministry of Education, Science and Culture of Japan; MEXT Project for Developing Innovation Systems",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

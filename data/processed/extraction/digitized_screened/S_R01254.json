@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01254",
+ "groups": [
+  {
+   "group_id": "R01254_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C (MCAo bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01254_g01_S.png",
+   "page": null,
+   "calibration": {
+    "p0": 337,
+    "v0": 0,
+    "p1": 20,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean": 421.1,
+   "dispersion_value": 20.5,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Rat pMCAo MRI infarcted volume, axis mm3; high vs unit median is genuine (rat vs mouse)"
+  }
+ ]
+}

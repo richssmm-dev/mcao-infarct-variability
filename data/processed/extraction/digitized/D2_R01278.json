@@ -1,0 +1,39 @@
+{
+ "screen_id": "R01278",
+ "groups": [
+  {
+   "group_id": "R01278_g01",
+   "figure_id": "Fig 1a",
+   "panel": "a (Vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01278_1a_D2c.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 1090,
+    "v0": 0,
+    "p1": 102,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 499,
+   "err_px": 373,
+   "mean": 59.82,
+   "dispersion_value": 12.75,
+   "dispersion_type": "SD",
+   "points": [
+    84.51,
+    71.56,
+    58.81,
+    60.02,
+    55.36,
+    52.13,
+    50.91,
+    43.83
+   ],
+   "n": 8,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.9,
+   "note": "Dot plot, mean line px 499; SD bar 46.86 to 72.57 (px 627 and 373). 8 individual points read."
+  }
+ ]
+}

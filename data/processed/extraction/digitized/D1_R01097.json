@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01097",
+ "groups": [
+  {
+   "group_id": "R01097_g01",
+   "figure_id": "Figure 2D",
+   "panel": "A (infarct area; image panel lettering differs from legend), tMCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01097_f2A_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 166,
+    "v0": 0,
+    "p1": 7,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 63,
+   "err_px": 51,
+   "mean": 25.91,
+   "dispersion_value": 3.02,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total (infarct area)",
+   "confidence_0_to_1": 0.8,
+   "note": "Only upper error bar drawn; low-resolution image."
+  }
+ ]
+}

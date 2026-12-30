@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00162",
+ "groups": [
+  {
+   "group_id": "R00162_g01",
+   "figure_id": "Fig 5",
+   "panel": "Total, vehicle (white)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00162_f5_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 398,
+    "v0": 0,
+    "p1": 41,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 125,
+   "err_px": 42,
+   "mean": 22.94,
+   "dispersion_value": 6.98,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline"
+  }
+ ]
+}

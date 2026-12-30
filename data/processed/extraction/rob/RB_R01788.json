@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01788",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into four groups'; method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All male Sprague Dawley rats, 210-220 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "'observer-blinded' stated for damaged-neuron counting; not for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "40 rats, behaviour n=10, histology n=5; deaths and exclusions not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes have reported results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct 'volume' derived from area at single level (bregma 1.20 mm)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Zoletil (tiletamine, NMDA antagonist) treated like ketamine. Blinded assessment applies to cell counts. No competing-interest statement in supplied text."
+}

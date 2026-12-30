@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01941",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Random grouping was conducted\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All adult male SD rats, 250–300 g; pretreatment mNSS similar."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Three per cage; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"independent observer blinded to group allocation\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Six per group, infarct N=3; deaths and non-enrolled rats not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "mNSS and infarct results reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Timing inconsistent: injury evaluated at 24 h versus tissue collection at day 7."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Zoletil contains tiletamine, an NMDA antagonist like ketamine. Text sometimes calls the rats mice."
+}

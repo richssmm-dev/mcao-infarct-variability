@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01868",
+ "groups": [
+  {
+   "group_id": "R01868_g01",
+   "figure_id": "Fig 2C",
+   "panel": "MCAO bar (red)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01868_2C_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 369.33,
+    "v0": 0,
+    "p1": 239.67,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 254.67,
+   "err_px": 248.33,
+   "mean": 35.37,
+   "dispersion_value": 1.96,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D2",
+   "why_they_differed": "D1 read error bar too long; D2 low-res",
+   "note": "Upscaled 6x of original jpg; error bar type per legend not verified, assumed bar with caps"
+  }
+ ]
+}

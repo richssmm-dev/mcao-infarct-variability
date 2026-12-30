@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00906",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Allocation method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 10-12 weeks; no significant baseline glucose or body weight differences."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding statement in main article."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Infarct 'n=10 to 18'; allocated numbers, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes reported, partly in online supplement."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Unexplained unequal group sizes; detailed methods only in supplement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 3,
+ "notes": "Anaesthetic and temperature control not stated in main text; online supplement not available for judgement."
+}

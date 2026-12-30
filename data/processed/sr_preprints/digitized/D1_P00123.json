@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00123",
+ "groups": [
+  {
+   "group_id": "P00123_g01",
+   "figure_id": "Fig 3B",
+   "panel": "Model",
+   "image": "data/raw/preprint_figures/P00123_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 624,
+    "v0": 0,
+    "p1": 191,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 330,
+   "err_px": 38,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Seven bars. Model is the untreated MCAO/R control and is taken here; Vehicle is a separate solvent arm. Caption gives n = 3 for this quantification (n = 5 for the behavioural panels) and mean +/- SD. Read from a 5x crop."
+  }
+ ]
+}

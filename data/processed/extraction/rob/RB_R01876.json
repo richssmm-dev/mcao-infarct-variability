@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01876",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Mice were randomly assigned to one of three groups\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8-10 weeks; weights and group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding of surgeons or caregivers described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of animals for outcome assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct measurements \"conducted by an investigator who was blinded to the experimental groups\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "\"No mice died\"; n = 10-12 per group, but allocated numbers and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results presented for described outcomes, including infarct size, mNSS and brain water."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Group n given only as a range (10-12); exact infarct n not stated."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Body temperature during surgery not mentioned."
+}

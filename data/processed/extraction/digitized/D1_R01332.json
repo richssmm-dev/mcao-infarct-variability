@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01332",
+ "groups": [
+  {
+   "group_id": "R01332_g01",
+   "figure_id": "Fig 5a",
+   "panel": "wt box plot",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01332_5a_D1.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 201,
+    "v0": 0,
+    "p1": 37,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 158,
+   "err_px": 120,
+   "mean": 15.73,
+   "dispersion_value": 21.58,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 21,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot: median 15.73, Q1 8.05 (px179), Q3 29.63 (px120), whisker max ~57.1 (px45), min 0. 'mean' field holds the median; dispersion_value = Q3-Q1. Legend says mean+-SD but plot is box-whisker."
+  }
+ ]
+}

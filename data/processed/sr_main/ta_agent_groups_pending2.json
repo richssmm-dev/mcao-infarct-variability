@@ -1,0 +1,68 @@
+{
+ "H1": [
+  {
+   "label": "A:b007@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/A_b007.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/A_b007.json"
+  },
+  {
+   "label": "A:b024@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/A_b024.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/A_b024.json"
+  }
+ ],
+ "S1": [
+  {
+   "label": "ADJ:b003@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/ADJ_b003.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/ADJ_b003.json"
+  },
+  {
+   "label": "ADJ:b005@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/ADJ_b005.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/ADJ_b005.json"
+  },
+  {
+   "label": "ADJ:b009@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/ADJ_b009.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/ADJ_b009.json"
+  },
+  {
+   "label": "ADJ:b013@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/ADJ_b013.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/ADJ_b013.json"
+  },
+  {
+   "label": "ADJ:b017@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/ADJ_b017.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/ADJ_b017.json"
+  }
+ ],
+ "S2": [
+  {
+   "label": "ADJ:b021@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/ADJ_b021.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/ADJ_b021.json"
+  },
+  {
+   "label": "ADJ:b022@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/ADJ_b022.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/ADJ_b022.json"
+  },
+  {
+   "label": "ADJ:b033@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/ADJ_b033.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/ADJ_b033.json"
+  },
+  {
+   "label": "ADJ:b035@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/ADJ_b035.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/ADJ_b035.json"
+  },
+  {
+   "label": "ADJ:b038@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+   "prompt": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_pending2/ADJ_b038.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/results_ta/ADJ_b038.json"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00238",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "12-week mice; weight and sex comparability not reported; transgenics had lower blood pressure."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding of infarct measurement described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Group sizes vary by experiment; allocated numbers and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported; some BrdU results noted as data not shown."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No conflict of interest statement; no other clear bias identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "2 h MCAO had 0% survival at day 7; infarct assessed at 24 h. Controls are wild-type mice."
+}

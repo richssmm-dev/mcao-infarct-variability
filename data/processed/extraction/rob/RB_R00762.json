@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00762",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Mice were randomly divided into heparin-treated group and saline-treated group.\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 30-35 g overall; group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only neurological score stated as examined blindly."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Zero deaths stated, but 72 mice not traceable to analysed subgroups; exclusions unmentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes have results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Saline controls split post hoc by reperfusion success for infarct volume."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Ketamine/xylazine. Control infarct reported separately for failed (n=4) and successful (n=4) reperfusion. Blinding covers neurological score only."
+}

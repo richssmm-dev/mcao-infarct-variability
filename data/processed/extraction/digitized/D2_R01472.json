@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01472",
+ "groups": [
+  {
+   "group_id": "R01472_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01472_b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 606,
+    "v0": 0,
+    "p1": 60,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 223,
+   "err_px": null,
+   "mean": 175.4,
+   "dispersion_value": null,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot, Model group: value is MEDIAN 175.4 (not mean); Q1 130.0, Q3 185.9; whiskers 123.6 to 187.3. Text says SD/ratio to whole brain but figure shows volume in mm3 as box plot. Pixels from 3x upscaled view."
+  }
+ ]
+}

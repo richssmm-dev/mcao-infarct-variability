@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00323",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Allocation method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Sprague-Dawley, 250-300 g; group similarity not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No allocated numbers, deaths or exclusions; infarct n given as 'four independent experiments'."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume, neurologic deficits and expression outcomes all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Control described as saline, but infarct result compared with 'DMSO-treated animals'."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Infarct data reported as mean +/- SEM."
+}

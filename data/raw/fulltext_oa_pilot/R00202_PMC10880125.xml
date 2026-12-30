@@ -1,0 +1,936 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="cns14637" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style superscripted?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">CNS Neurosci Ther</journal-id><journal-id journal-id-type="iso-abbrev">CNS Neurosci Ther</journal-id><journal-id journal-id-type="pmc-domain-id">3640</journal-id><journal-id journal-id-type="pmc-domain">cnsneurosci</journal-id><journal-id journal-id-type="nlm-id">101473265</journal-id><journal-id journal-id-type="publisher-id">CNS</journal-id><journal-title-group><journal-title>CNS Neuroscience &amp; Therapeutics</journal-title></journal-title-group><issn pub-type="ppub">1755-5930</issn><issn pub-type="epub">1755-5949</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10880125</article-id><article-id pub-id-type="pmcid-ver">PMC10880125.1</article-id><article-id pub-id-type="pmcaid">10880125</article-id><article-id pub-id-type="pmcaiid">10880125</article-id><article-id pub-id-type="pmid">38380702</article-id><article-id pub-id-type="doi">10.1111/cns.14637</article-id><article-id pub-id-type="publisher-id">CNS14637</article-id><article-id pub-id-type="other">CNSNT-2023-328.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Articles</subject></subj-group></article-categories><title-group><article-title>Alleviating sleep disturbances and modulating neuronal activity after ischemia: Evidence for the benefits of zolpidem in stroke recovery</article-title><alt-title alt-title-type="left-running-head">Zhong et al.</alt-title></title-group><contrib-group><contrib id="cns14637-cr-0001" contrib-type="author"><name name-style="western"><surname>Zhong</surname><given-names initials="ZG">Zhi‐Gang</given-names></name><xref rid="cns14637-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="cns14637-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cns14637-cr-0002" contrib-type="author"><name name-style="western"><surname>Tao</surname><given-names initials="GJ">Gui‐Jin</given-names></name><xref rid="cns14637-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="cns14637-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cns14637-cr-0003" contrib-type="author"><name name-style="western"><surname>Hao</surname><given-names initials="SM">Shu‐Mei</given-names></name><xref rid="cns14637-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="cns14637-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cns14637-cr-0004" contrib-type="author"><name name-style="western"><surname>Ben</surname><given-names initials="H">Hui</given-names></name><xref rid="cns14637-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="cns14637-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cns14637-cr-0005" contrib-type="author"><name name-style="western"><surname>Qu</surname><given-names initials="WM">Wei‐Min</given-names></name><xref rid="cns14637-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cns14637-cr-0006" contrib-type="author"><name name-style="western"><surname>Sun</surname><given-names initials="FY">Feng‐Yan</given-names></name><xref rid="cns14637-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cns14637-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Huang</surname><given-names initials="ZL">Zhi‐Li</given-names></name><xref rid="cns14637-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>huangzl@fudan.edu.cn</email></address></contrib><contrib id="cns14637-cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Qiu</surname><given-names initials="MH">Mei‐Hong</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3462-1724</contrib-id><xref rid="cns14637-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="cns14637-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>mhqiu@shmu.edu.cn</email></address></contrib></contrib-group><aff id="cns14637-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Neurobiology, Institute for Basic Research on Aging and Medicine, School of Basic Medical Sciences</named-content>
+<institution>Fudan University</institution>
+<city>Shanghai</city>
+<country country="CN">China</country>
+</aff><aff id="cns14637-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pharmacology, School of Basic Medical Sciences, State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science</named-content>
+<institution>Fudan University</institution>
+<city>Shanghai</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Mei‐Hong Qiu and Zhi‐Li Huang, Department of Neurobiology, Department of Pharmacology, School of Basic Medical Sciences, State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Fudan University, Shanghai 200032, China.<break/>
+Email: <email>mhqiu@shmu.edu.cn</email> and <email>huangzl@fudan.edu.cn</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>21</day><month>2</month><year>2024</year></pub-date><pub-date pub-type="collection"><month>2</month><year>2024</year></pub-date><volume>30</volume><issue seq="1240">2</issue><issue-id pub-id-type="pmc-issue-id">455336</issue-id><issue-id pub-id-type="doi">10.1002/cns.v30.2</issue-id><elocation-id>e14637</elocation-id><history>
+<date date-type="rev-recd"><day>01</day><month>1</month><year>2024</year></date>
+<date date-type="received"><day>15</day><month>3</month><year>2023</year></date>
+<date date-type="accepted"><day>20</day><month>1</month><year>2024</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>21</day><month>02</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>21</day><month>02</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-02-14 19:25:13.007"><day>14</day><month>02</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Authors. <italic toggle="yes">CNS Neuroscience &amp; Therapeutics</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="CNS-30-e14637.pdf"><?pdf-name CNS-30-e14637.pdf?><?pdf-size 10309176?><?pdf-md5 626b145e9eb235d550cc98f5ac21f2c6?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:ade0/10880125/626b145e9eb2/CNS-30-e14637.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:CNS-30-e14637.pdf"/><abstract><title>Abstract</title><sec id="cns14637-sec-0001"><title>Aims</title><p>Sleep disorders are prevalent among stroke survivors and impede stroke recovery, yet they are still insufficiently considered in the management of stroke patients, and the mechanisms by which they occur remain unclear. There is evidence that boosting phasic GABA signaling with zolpidem during the repair phase improves stroke recovery by enhancing neural plasticity; however, as a non‐benzodiazepine hypnotic, the effects of zolpidem on post‐stroke sleep disorders remain unclear.</p></sec><sec id="cns14637-sec-0002"><title>Method</title><p>Transient ischemic stroke in male rats was induced with a 30‐minute middle cerebral artery occlusion. Zolpidem or vehicle was intraperitoneally delivered once daily from 2 to 7 days after the stroke, and the electroencephalogram and electromyogram were recorded simultaneously. At 24 h after ischemia, c‐Fos immunostaining was used to assess the effect of transient ischemic stroke and acute zolpidem treatment on neuronal activity.</p></sec><sec id="cns14637-sec-0003"><title>Results</title><p>In addition to the effects on reducing brain damage and mitigating behavioral deficits, repeated zolpidem treatment during the subacute phase of stroke quickly ameliorated circadian rhythm disruption, alleviated sleep fragmentation, and increased sleep depth in ischemic rats. Immunohistochemical staining showed that in contrast to robust activation in para‐infarct and some remote areas by 24 h after the onset of focal ischemia, the activity of the ipsilateral suprachiasmatic nucleus, the biological rhythm center, was strongly suppressed. A single dose of zolpidem significantly upregulated c‐Fos expression in the ipsilateral suprachiasmatic nucleus to levels comparable to the contralateral side.</p></sec><sec id="cns14637-sec-0004"><title>Conclusion</title><p>Stroke leads to suprachiasmatic nucleus dysfunction. Zolpidem restores suprachiasmatic nucleus activity and effectively alleviates post‐stroke sleep disturbances, indicating its potential to promote stroke recovery.</p></sec></abstract><abstract abstract-type="graphical"><p>Sleep disorders are prevalent among stroke survivors and impede stroke recovery, yet the mechanisms are unclear and no approved drugs in stroke care. We found stoke causes dysfunction of the suprachiasmatic nucleus (SCN). The hypnotic drug zolpidem restores SCN activity, and rapidly relieves post‐stroke sleep problems, implying its therapeutic promise.<boxed-text position="anchor" content-type="graphic" id="cns14637-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="CNS-30-e14637-g001.jpg"><?image-name CNS-30-e14637-g001.jpg?><?image-size 39654?><?image-md5 4d70943969ac1edced0b224cd2457849?><?image-image-server-status NEVER_LOAD?><?image-original-height 245?><?image-original-width 461?><?image-scaled-height 245?><?image-scaled-width 461?><?image-cloudpmc-urn urn:cdn:blobs/ade0/10880125/4d70943969ac/CNS-30-e14637-g001.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="cns14637-kwd-0001">c‐Fos</kwd><kwd id="cns14637-kwd-0002">circadian rhythm</kwd><kwd id="cns14637-kwd-0003">MCAO</kwd><kwd id="cns14637-kwd-0004">sleep disorder</kwd><kwd id="cns14637-kwd-0005">suprachiasmatic nucleus</kwd><kwd id="cns14637-kwd-0006">zolpidem</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>National Key Research and Development Program of China
+</institution><institution-id institution-id-type="doi">10.13039/501100012166</institution-id></institution-wrap></funding-source><award-id>2023YFC2306500</award-id></award-group><award-group id="funding-0002"><funding-source><institution-wrap><institution>National Natural Science Foundation of China
+</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap></funding-source><award-id>81771430</award-id><award-id>81971239</award-id><award-id>82020108014</award-id></award-group><award-group id="funding-0003"><funding-source>National Major Project of China Science and Technology Innovation 2030 for Brain Science and Brain‐Inspired Technology</funding-source><award-id>2021ZD0203400</award-id></award-group></funding-group><counts><fig-count count="9"/><table-count count="0"/><page-count count="14"/><word-count count="8890"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>February 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.3.8 mode:remove_FC converted:21.02.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="CNS14637-cit-2001">
+<string-name name-style="western">
+<surname>Zhong</surname>
+<given-names>Z‐G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tao</surname>
+<given-names>G‐J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hao</surname>
+<given-names>S‐M</given-names>
+</string-name>, et al. <article-title>Alleviating sleep disturbances and modulating neuronal activity after ischemia: Evidence for the benefits of zolpidem in stroke recovery</article-title>. <source>CNS Neurosci Ther</source>. <year>2024</year>;<volume>30</volume>:<elocation-id>e14637</elocation-id>. doi:<pub-id pub-id-type="doi">10.1111/cns.14637</pub-id>
+<pub-id pub-id-type="pmcid">PMC10880125</pub-id><pub-id pub-id-type="pmid">38380702</pub-id></mixed-citation>
+</p><fn-group id="cns14637-ntgp-0001"><fn id="cns14637-note-0001"><p>Zhi‐Gang Zhong, Gui‐Jin Tao, and Shu‐Mei Hao contributed equally to this work.</p></fn></fn-group></notes></front><body id="cns14637-body-0001"><sec id="cns14637-sec-0005"><label>1</label><title>INTRODUCTION</title><p>Ischemic stroke is one of the primary diseases that endanger human health. Despite significant improvements in managing acute stroke with thrombolysis and thrombectomy, stroke remains the most common cause of long‐term adult disability worldwide.<xref rid="cns14637-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="cns14637-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> It is of paramount relevance to promote the rehabilitation of stroke survivors, improve their quality of life and reduce the burden on their families. Though existing evidence from human studies supports at least two classes of monoaminergic drugs, serotonergic and dopaminergic, have the possibility for enhancing motor outcomes<xref rid="cns14637-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="cns14637-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="cns14637-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="cns14637-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>; however, there are currently no approved drugs to promote functional recovery after a stroke.</p><p>A large body of clinical data shows that sleep disorders are highly prevalent among stroke survivors; more than half of stroke victims have trouble sleeping in the months following. Severe abnormalities in the quantity and quality of sleep or circadian rhythm disorders occur during the hyper‐acute phase.<xref rid="cns14637-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="cns14637-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="cns14637-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="cns14637-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="cns14637-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="cns14637-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="cns14637-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="cns14637-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="cns14637-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Observational studies have shown that poor sleep quality is associated with poor functional status, which has a detrimental effect on stroke course and outcome.<xref rid="cns14637-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="cns14637-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Therefore, in the absence of effective means to promote stroke recovery, active interventions to improve sleep may be a promising strategy to enhance functional recovery after stroke. However, except for obstructive sleep apnea, sleep–wake disorders in stroke survivors are still often neglected in stroke patient care.<xref rid="cns14637-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><p>Given the high prevalence of sleep disorders in stroke survivors and their negative impact on post‐stroke recovery, medications that improve sleep may benefit post‐stroke rehabilitation. Many clinical cases have shown that zolpidem, a non‐benzodiazepine hypnotic commonly prescribed to treat insomnia,<xref rid="cns14637-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="cns14637-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> is beneficial in a large variety of neurologic disorders, though most often related to movement and consciousness disorders.<xref rid="cns14637-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="cns14637-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Evidence from animal studies also points to a role for zolpidem in improving behavioral recovery by modulating post‐stroke neuroplasticity,<xref rid="cns14637-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="cns14637-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> strongly indicating the potential role of zolpidem in stroke rehabilitation. However, despite being a fast‐acting sleep‐promoting drug with few side effects, little attention has been paid to its hypnotic effect on stroke subjects. To the best of our knowledge, available data on the effects of zolpidem on sleep in patients with brain injury are from patients years after brain damage.<xref rid="cns14637-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="cns14637-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="cns14637-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="cns14637-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="cns14637-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> The latest data were published by Hao et al.,<xref rid="cns14637-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> in which the authors reported zolpidem‐induced EEG spectral features in eight patients (four stroke survivors) 4.5 months after brain injury. Thus, in both animal models and clinical trials, there is currently little data available on the effects of zolpidem on sleep characteristics and sleep efficiency in stroke victims during the subacute phase, a critical stage for reducing neuronal death and boosting brain repair. Furthermore, given the excitotoxic mechanism of ischemic injury, it is crucial to understand how zolpidem, a GABA signaling‐enhancing drug, affects the excitability of the ischemic neurons during the post‐stroke subacute phase.</p><p>The reason why sleep problems are so prevalent among stroke survivors is still a mystery. A study by Meng et al. in rats revealed that cortical and basal ganglia infarction resulted in immediate shifts in melatonin timing, implying that the hypothalamic suprachiasmatic nucleus (SCN), the principal circadian pacemaker in the mammalian brain, which controls the rhythmic secretion of melatonin, may be affected by transient cerebral ischemia. However, there is still a lack of direct evidence to support the notion.</p><p>Hence, the main aim of the present study was to evaluate the effects of zolpidem on sleep architecture and the EEG spectrum in rats during the subacute phase after a 30‐min middle cerebral artery occlusion (MCAO) to clarify whether zolpidem could alleviate post‐stroke sleep disturbances. Furthermore, we observed the effects of transient cerebral ischemia and zolpidem on brain activity to identify possible mechanisms by which ischemia triggers sleep disturbances and how zolpidem affects post‐stroke neuronal excitability.</p></sec><sec sec-type="materials-and-methods" id="cns14637-sec-0006"><label>2</label><title>MATERIALS AND METHODS</title><sec id="cns14637-sec-0007"><label>2.1</label><title>Animals, experimental procedures, and treatment</title><p>Male Sprague–Dawley rats (Shanghai Experimental Animal Center) weighing 250–300 g at the time of surgery were used for all experiments. Rats were individually housed under a 12:12‐h light/dark cycle (lights on at 7 a.m.), at an ambient temperature of 22°C ± 0.5°C and a relative humidity of 60% ± 2%, with ad libitum access to food and water.</p><p>All experimental protocols were approved by the Committee on the Ethics of Animal Experiments in the School of Basic Medical Science at Fudan University (Permit number: 20170223‐043). Every effort was made to minimize the number of experimental animals used and any pain and discomfort experienced by the subjects. For the continuous zolpidem administration experiment, EEG and EMG of the rats were recorded before the MCAO procedure, and EEG/EMG was continuously recorded for a further 6 days from ischemic/reperfusion day 2 (I/R d2) to I/R d7 after MCAO. Freshly prepared zolpidem or vehicle was intraperitoneally administered to the rats at 9 a.m. each day during these 6 days. Neurobehavioral tests were performed on rats during I/R d8–d10 after MCAO. Following completion of the behavioral test, the rats were euthanized, and their brain tissues were collected and assessed for brain damage (Figure <xref rid="cns14637-fig-0001" ref-type="fig">1A</xref>). In acute administration studies, zolpidem was administered at 22.5 h after the stroke. The rats in the control group were injected with the saline vehicle simultaneously, and brains were then harvested 90 min later for infarction and neuronal activity assessment.</p><fig position="float" fig-type="FIGURE" id="cns14637-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Zolpidem reduces infarct volume and improves motor functions after ischemic injury. (A) Timeline of procedures for treatments in rats. (B) Representative Fluoro‐Jade B staining in coronal sections of rats at day 10 after middle cerebral artery occlusion (MCAO). The bright green areas circled by white dotted lines indicate infarct areas. (C) Zolpidem significantly reduced the infarct volume in ischemic injured rats on day 10 after MCAO (<italic toggle="yes">n</italic> = 6). (D) and (E) The wire test (<italic toggle="yes">n</italic> = 12) and rotarod test (<italic toggle="yes">n</italic> = 8) revealed that the latencies to fall in zolpidem‐treated rats were significantly increased compared to those of the vehicle‐treated group at day 10 after MCAO. Data are presented as the mean ± SEM, <italic toggle="yes">n</italic> = 6–12/group. *<italic toggle="yes">p</italic> &lt; 0.05, assessed by two‐tailed unpaired Student's <italic toggle="yes">t</italic>‐test. Vehi, vehicle; Zol, zolpidem.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="CNS-30-e14637-g005.jpg"><?image-name CNS-30-e14637-g005.jpg?><?image-size 91629?><?image-md5 93a59b71a4ee36e84691318a8d54b826?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 831?><?image-original-width 1064?><?image-scaled-height 554?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ade0/10880125/93a59b71a4ee/CNS-30-e14637-g005.jpg?><?thumb-name CNS-30-e14637-g005.gif?><?thumb-size 4109?><?thumb-md5 1b0ee096682d86b93ae9c3cf20c2fede?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 102?><?thumb-cloudpmc-urn urn:cdn:blobs/ade0/10880125/1b0ee096682d/CNS-30-e14637-g005.gif?></graphic></fig></sec><sec id="cns14637-sec-0008"><label>2.2</label><title>EEG/EMG recordings and analysis</title><p>Rats were implanted with electrodes for EEG/EMG recordings under chloral hydrate anesthesia as previously described.<xref rid="cns14637-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="cns14637-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Five days after electrode implantation, each rat was transferred to the recording chamber to habituate to the recording cable and conditions for 2 days. Then, the EEG and EMG signals were continuously recorded for 48 h (serving as baseline sleep data). Each rat was then subjected to transient MCAO for 30 min, and EEG/EMG recordings were obtained from 1 to 7 days after the ischemic stroke. The recordings started at 7:00 a.m. (onset of light period). EEG/EMG signals were amplified and filtered (EEG: 0.5–30 Hz; EMG: 20–200 Hz), digitized at a sampling rate of 128 Hz, and recorded using VitalRecorder (Kissei Comtec, Nagano, Japan). When completed, EEG/EMG data were automatically scored offline in 10‐s epochs as wakefulness, non‐REM (NREM) sleep, or REM sleep in SleepSign (Kissei Comtec, Nagano, Japan). After automatic scoring, sleep–wake stages were examined and manually corrected. The durations spent in wakefulness, NREM sleep, and REM sleep were determined from the scored EEG/EMG data. EEG power spectra for each epoch were analyzed offline using fast Fourier transformation (256 points, Hanning window, 0–24.5 Hz with 0.5 Hz resolution). The circadian amplitude of wakefulness was calculated using the following formula: circadian index of wakefulness (CI<sub>wakefulness</sub>) = (mean<sub>dark wakefulness</sub> − mean<sub>light wakefulness</sub>)/mean<sub>24 h wakefulness</sub>.<xref rid="cns14637-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+</p></sec><sec id="cns14637-sec-0009"><label>2.3</label><title>Transient focal ischemia</title><p>Transient focal ischemia was produced by 30 min of MCAO under chloral hydrate anesthesia, as previously described.<xref rid="cns14637-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Body temperature was monitored via a rectal probe and was maintained at 37°C ± 0.5°C throughout the surgeries using a controlled heating pad, and arterial blood samples were collected to measure pCO<sub>2</sub>, pO<sub>2</sub>, and pH via an i‐STAT blood‐gas analyzer (Abbott Laboratories, Chicago, USA). Rats with normal physiological indicators were subjected to MCAO surgery. MCAO was performed mainly according to the method described by Longa et al.<xref rid="cns14637-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> In brief, the left common carotid artery, external carotid artery (ECA), and internal carotid artery (ICA) were isolated. A 4‐0 nylon monofilament was introduced into the ECA lumen and was gently advanced into the ICA until slight resistance was felt. The filament was left in place for 30 min and was then withdrawn to allow reperfusion of the ischemic brain. After recovering from anesthesia, rats were returned to the recording chamber for EEG/EMG acquisition, during which they were provided food and water ad libitum.</p></sec><sec id="cns14637-sec-0010"><label>2.4</label><title>Zolpidem treatment</title><p>Zolpidem (CAS NO: 99294‐93‐6, Jiaxing Aisen Chemical Co., Ltd. Jiaxing, China) was dissolved in saline and administered intraperitoneally at a dose of 10 mg/kg. In chronic administration studies, in view of sleep disturbances mainly occurring in the first week after 30‐min MCAO in our ischemic model,<xref rid="cns14637-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> zolpidem was administered at 9 a.m. daily for 6 days, starting the second day after the ischemic stroke procedure (I/R d2). In acute administration studies, zolpidem was administered at 22.5 h after stroke.</p></sec><sec id="cns14637-sec-0011"><label>2.5</label><title>Fluoro‐Jade B staining</title><p>Upon completing the Neurobehavioral tests, the rats were deeply anesthetized and transcardially perfused with ~50 mL saline, followed by 500 mL ice‐cold 4% phosphate‐buffered paraformaldehyde. The brains were removed, immersed in 30% sucrose at 4°C, and then sliced into four series of 40 μm coronal sections on a freezing microtome (Model 820‐II, Leica, Germany).</p><p>Fluoro‐Jade B staining was used to reveal the infarct area of each ischemic brain in chronic administration studies. In brief, brain sections from Bregma +2.0 mm to −2.0 mm, as per the atlas of Paxinos and Watson,<xref rid="cns14637-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> were immersed in the following: 80% ethanol containing 1% sodium hydroxide for 5 min; 70% ethanol for 2 min; 0.06% potassium permanganate for 10 min; and Fluoro‐Jade B (4 mg/L in 0.1% acetic acid, Millipore, USA) for 20 min. The fluorescent signals were detected at an excitation wavelength of 488 nm via an Olympus VS120 slide‐scanner microscope. The infarct area of each section was measured and calculated using ImageJ software (National Institute of Health, USA). The infarction volumes are expressed as a percentage of the volume of the contralateral hemisphere.<xref rid="cns14637-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+</p></sec><sec id="cns14637-sec-0012"><label>2.6</label><title>Wire hang test</title><p>The wire hang test was used to assess motor function, particularly muscle strength, endurance, and grip strength. On day eight after the MCAO operation, each rat was placed on a wire cage lid (30 cm width × 45 cm length) and was allowed to grasp the wire cage with all four limbs. Then, the cage was turned upside down, and each rat hung on top of the cage. The time until each rat fell from the top of the cage was recorded as the latency to falling. The procedure was repeated five times, with intervals of 15 min between each session. The average falling latency of the five trials was taken as the test data.</p></sec><sec id="cns14637-sec-0013"><label>2.7</label><title>Rotarod test</title><p>The rotarod test was used to evaluate motor coordination and balance. The rats were trained on I/R d8 and I/R d9 and were tested on I/R d10. Rats were placed on a rotarod (Med Associates, Georgia, VT, USA) accelerating from 4 to 40 rpm over a 5‐min period. The procedure was repeated for three trials, each separated by a 15‐min inter‐trial interval. Each trial started at the onset of acceleration and ended when the rat fell off the rotarod. The latency to fall from the rotarod of each trial was recorded, and the test data are presented as the mean latency of the three trials.</p></sec><sec id="cns14637-sec-0014"><label>2.8</label><title>Immunohistochemical staining</title><p>At 24 h after MCAO, the rats' brain slices were obtained as described in the Fluoro‐Jade B staining method. After assessing the lesion size by Cresyl violet staining, immunostaining was performed as previously described.<xref rid="cns14637-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> One series of sections were processed for anti‐c‐Fos staining. The primary antibody was rabbit anti‐c‐Fos (1:5000, ab190289, Abcam), and the final step peroxidase reaction was visualized with 0.05% 3,3‐diaminobenzidine tetrahydrochloride (D5637, Sigma) in PBS and 0.01% H<sub>2</sub>O<sub>2</sub> and strengthened with 0.002% Ni, 0.001% CoCl<sub>2</sub>. Sections of the striatum from another series of sections were stained with a rabbit polyclonal primary antibody against neuronal nuclei (NeuN, 1:2000, ABN78, Millipore) to value the ischemic neuronal injury, and the process was the same as the c‐Fos staining except that the peroxidase reaction was not strengthened.</p><p>For immunofluorescence labeling, brain sections of the SCN were double stained with primary rabbit anti‐c‐Fos (1:5000, ab190289, Abcam) and mouse anti‐vasoactive intestinal polypeptide (VIP, 1:500, sc‐25347, Santa Cruz). The secondary antibodies were Alexa Fluor‐488 conjugated donkey anti‐rabbit antibody (1:1000, A21206, Invitrogen) and Alexa Fluor‐594 conjugated donkey anti‐mouse antibody (1:1000, A21203, Invitrogen), respectively. The sections were then counterstained with DAPI, and fluorescence images were captured with an Olympus VS120 slide scanner microscope. The border of the SCN was determined with the aid of DAPI and VIP‐stained images.</p></sec><sec id="cns14637-sec-0015"><label>2.9</label><title>Inclusion and exclusion criteria</title><p>A total of 40 rats were used in the experiment. Following the MCAO surgery and recovery from anesthesia, all rats except those with neurological scores of 0 (3 out of 37) were subjected to subsequent treatments.<xref rid="cns14637-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> For the experiments with EEG/EMG monitoring, the baseline EEG of each rat was analyzed first, and those with normal sleep–wake circadian rhythms were included in subsequent experiments. One rat was excluded from the EEG spectrum analysis due to its unstable EEG drift.</p></sec><sec id="cns14637-sec-0016"><label>2.10</label><title>Statistical analysis</title><p>Animals were randomly assigned into two groups and numbered individually. Data analysis was performed using GraphPad Prism 9 Software. The normality of the data was confirmed by the D'Agostino‐Pearson test, and equal variance tests were done automatically by Prism as part of the statistical analysis. All values are expressed as mean ± standard error of the mean (SEM). Statistical significance was assessed via the two‐tailed Student's <italic toggle="yes">t</italic>‐test, or one‐way ANOVA followed by Turkey's post hoc test, with <italic toggle="yes">p</italic> &lt; 0.05 taken as the threshold of significance.</p></sec></sec><sec sec-type="results" id="cns14637-sec-0017"><label>3</label><title>RESULTS</title><sec id="cns14637-sec-0018"><label>3.1</label><title>Zolpidem reduces infarct volume and promotes post‐stroke functional recovery</title><p>We first determined whether zolpidem administration for six consecutive days starting from I/R d2 affected stroke recovery. Fluoro‐Jade B staining was applied to reveal infarct volume on day 10 after transient cerebral ischemia. As shown in Figure <xref rid="cns14637-fig-0001" ref-type="fig">1B</xref>, the bright green staining indicated the infarct areas. The infarct volume of the vehicle‐treated ischemic group and the zolpidem‐treated ischemic group was 39.6% ± 2.9% and 24.2% ± 5.5%, respectively (Figure <xref rid="cns14637-fig-0001" ref-type="fig">1C</xref>). The results suggest that zolpidem treatment in the subacute phase after ischemia could significantly reduce the infarct area in rats with a 30‐min MCAO (<italic toggle="yes">p</italic> = 0.034).</p><p>Sensorimotor outcomes assessed during I/R d8–10 showed significant differences in rats' forelimb strength and motor coordination between the two treatment groups. Compared to vehicle‐treated ischemic rats, zolpidem‐treated effects exhibited a longer time in the wire hanging (zolpidem group: 6.9 ± 10 s vs. vehicle group: 4.2 ± 0.7 s, <italic toggle="yes">p</italic> = 0.029, Figure <xref rid="cns14637-fig-0001" ref-type="fig">1D</xref>) and rotarod (zolpidem group: 232.0 ± 21.3 s vs. vehicle group: 158.9 ± 21.9 s, <italic toggle="yes">p</italic> = 0.031, Figure <xref rid="cns14637-fig-0001" ref-type="fig">1E</xref>) performance. These findings indicate that neurological deficits induced by cerebral ischemia were significantly less pronounced after zolpidem treatment.</p></sec><sec id="cns14637-sec-0019"><label>3.2</label><title>Zolpidem induces sleep in stroke rats and corrects post‐stroke circadian rhythm disruptions</title><p>To investigate the effects of zolpidem on the sleep–wake cycles of rats suffered an acute ischemic stroke, rats were randomly assigned into two groups and daily intraperitoneally (i.p.) administered zolpidem or vehicle at 9 a.m. (inactive phase) for six consecutive days, from I/R d2 to I/R d7. The EEG/EMG of the rats were recorded simultaneously. We found that intraperitoneal injection of zolpidem at 10 mg/kg had a significant sleep‐promoting effect on ischemic rats; the rats rapidly entered NREM sleep within a few minutes and spent more time in NREM sleep than the vehicle‐treated ones. The sleep‐promoting effect of zolpidem was maintained for approximately 2–3 h (Figure <xref rid="cns14637-fig-0002" ref-type="fig">2A</xref>).</p><fig position="float" fig-type="FIGURE" id="cns14637-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Effects of Zolpidem on the vigilance states of rats with 30‐min middle cerebral artery occlusion (MCAO) following different ischemic/reperfusion (I/R) days. (A) Examples of the relative EEG power, EEG/EMG traces, and corresponding hypnograms following vehicle or zolpidem injection at 9 a.m. in MCAO rats on I/R d3. (B) Hourly time course of wakefulness of rats in basal states, and on I/R d1–d7 after a 30 min‐MCAO. During I/R d2–d7, vehicle and zolpidem were administrated daily at 9 a.m. Each circle represents the mean hourly amount of wakefulness. The horizontal open and filled bars on the <italic toggle="yes">x</italic>‐axis indicate 12‐h light and 12‐h dark period, respectively. The gray‐shaded areas represent dark periods. (C) The changes in the CI of wakefulness (Δ CI<sub>wakefulness</sub> = treatment CI<sub>wakefulness</sub> − baseline CI<sub>wakefulness</sub>) in ischemic rats after vehicle or zolpidem treatment on I/R d2–d7. (D) non‐rapid eye movement sleep latency of ischemic rats after vehicle or zolpidem administration at 9 a.m. on I/R d2–d7. Data are presented as the mean ± SEM, <italic toggle="yes">n</italic> = 6/group. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, assessed by two‐tailed unpaired Student's <italic toggle="yes">t</italic>‐test between vehicle‐ and zolpidem‐treated stroke animals at each time point.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="CNS-30-e14637-g002.jpg"><?image-name CNS-30-e14637-g002.jpg?><?image-size 142055?><?image-md5 bd2dc90d49eb9936501ca78d9754d19b?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 970?><?image-original-width 1064?><?image-scaled-height 646?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ade0/10880125/bd2dc90d49eb/CNS-30-e14637-g002.jpg?><?thumb-name CNS-30-e14637-g002.gif?><?thumb-size 4603?><?thumb-md5 c650cf411797d618a1a698b10a217cb5?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 91?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/ade0/10880125/c650cf411797/CNS-30-e14637-g002.gif?></graphic></fig><p>The effects of 30‐min MCAO on sleep in rats were consistent with our previous report,<xref rid="cns14637-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> showing an increase and decrease in wakefulness during light and dark periods, respectively (with the most pronounced changes on I/R d1), which resulted in a flattened diurnal amplitude of the circadian rhythm, that is, a decrease of CI in stroke rats (Figure <xref rid="cns14637-fig-0002" ref-type="fig">2B,C</xref> and Figure <xref rid="cns14637-supitem-0001" ref-type="supplementary-material">S1A–D</xref>). As shown in Figure <xref rid="cns14637-fig-0002" ref-type="fig">2C</xref>, starting from the second dose, the reduction in diurnal amplitude in the zolpidem group was significantly smaller than that of the vehicle group (<italic toggle="yes">p</italic> &lt; 0.05 or &lt;0.01, unpaired <italic toggle="yes">t</italic>‐test, individual comparisons at each time point), indicating that zolpidem could relieve circadian rhythm disturbances in ischemic rats. We assessed zolpidem's impact on sleep latency as well. As shown in Figure <xref rid="cns14637-fig-0002" ref-type="fig">2D</xref>, the latency to NREM sleep in ischemic rats following zolpidem injection on I/R d2–d7 was 3.2, 2.7, 2.9, 2.9, 3.9, and 4.1 min, respectively, which were markedly shorter than the latency of 15.1, 18.6, 21.1, 19.6, 16.0 and 18.3 min in the vehicle‐treated group on corresponding I/R day (<italic toggle="yes">p</italic> &lt; 0.01, unpaired <italic toggle="yes">t</italic>‐test, individual comparisons at each time point). Indicates that zolpidem could also accelerate the initiation of NREM sleep in rats with ischemic brain injury.</p><p>We further analyzed the changes in total wakefulness, NREM sleep, and REM sleep amount during the day, night, and entire 24‐h cycle. As shown in Figure <xref rid="cns14637-fig-0003" ref-type="fig">3</xref>, during the light phase, the Δ amount of wakefulness at each I/R day in the vehicle group was far above the zero level. In contrast, during the dark phase, the Δ amount of wakefulness values was mainly negative, especially from I/R d2–d4, and returned to the baseline level on I/R d5–d7. The opposite trends were observed in the Δ amount of NREM and REM sleep (Figure <xref rid="cns14637-fig-0003" ref-type="fig">3</xref>, left and middle columns). This finding further demonstrated that 30‐min MCAO resulted in circadian rhythm disturbance in rats. The total Δ amount of each stage during the dark phase did not differ significantly between vehicle‐ and zolpidem‐treated ischemic rats (Figure <xref rid="cns14637-fig-0003" ref-type="fig">3</xref>, middle column). However, during the light period, the total Δ amount of wakefulness in zolpidem‐treated ischemic rats was markedly reduced on I/R d2 after the first dose of zolpidem and was significantly lower than that of the vehicle‐treated group from I/R d3 to I/R d7 (Figure <xref rid="cns14637-fig-0003" ref-type="fig">3</xref>, left column, upper panel). Correspondingly, the Δ amount of NREM sleep in zolpidem‐treated ischemic rats shows an opposite trend (Figure <xref rid="cns14637-fig-0003" ref-type="fig">3</xref>, left column, middle panel). The results further indicate that zolpidem quickly and effectively corrects circadian rhythm disturbance in ischemic rats.</p><fig position="float" fig-type="FIGURE" id="cns14637-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Effects of Zolpidem on changes in the amounts of each sleep/wake stage in rats with 30‐min middle cerebral artery occlusion following different I/R days. Total Δ amounts of wakefulness, REM sleep, and non‐rapid eye movement sleep during the light period, dark period, and over the 24‐h period of each I/R day, with vehicle or zolpidem daily administration at 9 a.m. Data are presented as the mean ± SEM, <italic toggle="yes">n</italic> = 6/group. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, assessed by two‐tailed unpaired Student's <italic toggle="yes">t</italic>‐test between vehicle‐ and zolpidem‐treated stroke animals at each time point.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="CNS-30-e14637-g003.jpg"><?image-name CNS-30-e14637-g003.jpg?><?image-size 71850?><?image-md5 126d4c854f1d46815054ca2a605dd8ae?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 724?><?image-original-width 1064?><?image-scaled-height 482?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ade0/10880125/126d4c854f1d/CNS-30-e14637-g003.jpg?><?thumb-name CNS-30-e14637-g003.gif?><?thumb-size 3402?><?thumb-md5 aa8575e884041a27e2a1eefb58fa4559?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 117?><?thumb-cloudpmc-urn urn:cdn:blobs/ade0/10880125/aa8575e88404/CNS-30-e14637-g003.gif?></graphic></fig></sec><sec id="cns14637-sec-0020"><label>3.3</label><title>Zolpidem alleviates post‐stroke sleep fragmentation</title><p>To further understand the effects of zolpidem on sleep–wake characteristics of ischemic rats, we analyzed the stage transitions, bout numbers, and mean durations of wakefulness, NREM, and REM sleep at each experimental day and calculated the changes in these indicators of sleep (treatment value–corresponding baseline value). As shown in Figure <xref rid="cns14637-fig-0004" ref-type="fig">4A</xref>, the transitions from NREM sleep to wakefulness (N → W) in the vehicle group were significantly higher than the baseline levels in both light and dark periods from the second day after ischemia, suggesting severe sleep fragmentation in ischemic rats. There were noticeable decreases in the ΔN → W transitions in the zolpidem‐treated group during the light period, while during the dark period, both the changes in transitions from N → W and those of W → N in the zolpidem group were basically lower than the corresponding baseline level, which were completely opposite to that of the vehicle‐treated ischemic group. The changes in the numbers of wakefulness and NREM sleep bouts were roughly the same as the changes in stage transitions described above, that is, daily administration of zolpidem significantly decreased the number of stages in ischemic rats from I/R d2 to I/R d7 (Figure <xref rid="cns14637-fig-0004" ref-type="fig">4B</xref>). In contrast to the changes in stage transitions and bout numbers, the changes in the mean duration of wakefulness and NREM sleep in the vehicle‐treated ischemic rats were overall obviously lower than the baseline levels (Figure <xref rid="cns14637-fig-0004" ref-type="fig">4C</xref>). After daily administration of zolpidem, the Δ mean durations of wakefulness returned to baseline levels, and the mean duration of NREM sleep decreased much less than that of the vehicle group during the light phase, returned to the baseline level on I/R d5–d7, while during the dark period, the Δ mean durations of NREM sleep were above the baseline levels from the first dose of zolpidem.</p><fig position="float" fig-type="FIGURE" id="cns14637-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Effects of zolpidem on the characteristics of sleep–wake episodes in rats with 30‐min middle cerebral artery occlusion following different I/R days. (A) The total amount of Δ non‐rapid eye movement (NREM) sleep to wake transitions (upper panel) and Δ wake to NREM sleep transitions (lower panel) during the light period, dark period, and over the 24‐h period of each I/R day with vehicle or zolpidem daily administration at 9 a.m. (B) Total Δ number of wake, NREM sleep, and REM sleep bouts during the light, the dark period, and over the 24‐h period of each I/R day with vehicle or zolpidem daily administration at 9 a.m. (C) Δ mean duration of wake, NREM sleep, and REM sleep during the light period, dark period, and over the 24‐h period of each I/R day with vehicle or zolpidem daily administration at 9 a.m. Data are presented as the mean ± SEM, <italic toggle="yes">n</italic> = 6/group. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, assessed by two‐tailed unpaired Student's <italic toggle="yes">t</italic>‐test between vehicle‐ and zolpidem‐treated stroke animals at each time point.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="CNS-30-e14637-g006.jpg"><?image-name CNS-30-e14637-g006.jpg?><?image-size 201736?><?image-md5 50954f5b0dcb475547fa9f3c42dbdf19?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1873?><?image-original-width 1064?><?image-scaled-height 1248?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ade0/10880125/50954f5b0dcb/CNS-30-e14637-g006.jpg?><?thumb-name CNS-30-e14637-g006.gif?><?thumb-size 6119?><?thumb-md5 54ae5f282d5eb12c630f1854c0761770?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 176?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/ade0/10880125/54ae5f282d5e/CNS-30-e14637-g006.gif?></graphic></fig><p>Altogether, 30‐min MCAO resulted in severe sleep fragmentation in rats. The reductions in stage transitions and stage bouts and increases in stage durations indicated that zolpidem significantly alleviated sleep fragmentation in ischemic rats.</p></sec><sec id="cns14637-sec-0021"><label>3.4</label><title>Zolpidem increases post‐stroke sleep depth</title><p>Spectral analysis of EEG power after zolpidem administration showed an increase in slow waves and a decline in theta‐alpha activity in both healthy men and patients with severe brain injury.<xref rid="cns14637-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="cns14637-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="cns14637-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="cns14637-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="cns14637-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> To determine whether zolpidem also affected the EEG spectrum of ischemic rats, we evaluated changes in EEG spectral power in ischemic rats treated with the vehicle‐ or zolpidem. Data from both groups of rats showed that 30‐min MCAO significantly increased the NREM sleep power in the delta range (0–4 Hz) during the dark period of I/R d1 (Figure <xref rid="cns14637-supitem-0001" ref-type="supplementary-material">S2</xref>, lower panel). Consistent with our previous work, in vehicle‐treated rats, NREM sleep power in the delta range remained noticeably increased at I/R d2 and I/R d3 and returned to the baseline level by and large from I/R d4 onward (Figure <xref rid="cns14637-fig-0005" ref-type="fig">5A</xref>). Daily Zolpidem administered at 9 a.m. did not further affect the NREM sleep delta power (Figure <xref rid="cns14637-fig-0005" ref-type="fig">5A</xref>).</p><fig position="float" fig-type="FIGURE" id="cns14637-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Effects of zolpidem on EEG spectral power of non‐rapid eye movement (NREM) sleep in rats with 30‐min middle cerebral artery occlusion following different I/R days. (A) Δ EEG power density of NREM sleep during light and dark periods of each I/R day, with daily administration of vehicle or zolpidem at 9 a.m. The changes in power in each frequency bin were obtained by subtracting the corresponding baseline value from the treatment value. (B) Averaged EEG power density of NREM sleep in 2 h after vehicle or zolpidem administration (9 a.m., i.p.) on each I/R day. (C) Percentage of NREM sleep power density at 0–4, 6–10, and 12–24.5 Hz within 2 h after vehicle or zolpidem administration (9 a.m., i.p.) on each I/R day. Data represented as mean ± SEM. <italic toggle="yes">n</italic> = 5/group. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, assessed by two‐tailed unpaired <italic toggle="yes">t</italic>‐test.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="CNS-30-e14637-g007.jpg"><?image-name CNS-30-e14637-g007.jpg?><?image-size 101231?><?image-md5 8c5a733500bb2fff23f96d408cbb3077?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 772?><?image-original-width 1064?><?image-scaled-height 514?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ade0/10880125/8c5a733500bb/CNS-30-e14637-g007.jpg?><?thumb-name CNS-30-e14637-g007.gif?><?thumb-size 3957?><?thumb-md5 da0ffbb2dc1498c1aedc90a8bb6deb90?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 110?><?thumb-cloudpmc-urn urn:cdn:blobs/ade0/10880125/da0ffbb2dc14/CNS-30-e14637-g007.gif?></graphic></fig><p>Given that the half‐life of zolpidem ranges from 1.5 to 3.2 h,<xref rid="cns14637-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> and as shown in Figure <xref rid="cns14637-fig-0002" ref-type="fig">2A</xref>, a rapid enhancement of delta activity persisted for approximately 2 h after i.p. administration of zolpidem. Therefore, we further analyzed the NREM sleep spectrum of ischemic rats within 2 h after zolpidem or vehicle administration. From I/R d2 to I/R d7, the delta activity of NREM sleep ranged from 38.6% to 45.1% after vehicle treatment at 9 a.m. The proportion of delta activity was notably higher in the zolpidem treatment group, ranging from 51.5% to 55.6% (Figure <xref rid="cns14637-fig-0005" ref-type="fig">5B,C</xref>), indicating that zolpidem plays a role in improving sleep quality in MCAO rats. The relative theta activity (6–10 Hz), in contrast, significantly decreased within 2 h after zolpidem treatment as compared to the vehicle‐treated group (from 27.6% to 18.1%, 25.2% to 19.7%, 25.0% to 20.5%, 27.6% to 19.6%, 28.1% to 17.6%, and 28.3% to 19.0%, respectively. <italic toggle="yes">p</italic> &lt; 0.05 or &lt;0.01, unpaired <italic toggle="yes">t</italic>‐test). Finally, the relative alpha‐beta activity (12–24.5 Hz) did not change significantly after zolpidem treatment.</p></sec><sec id="cns14637-sec-0022"><label>3.5</label><title>30‐min of MCAO inhibits the ipsilateral SCN activity</title><p>In our studies, the most notable alteration in MCAO rats' sleep–wake patterns is the flattened circadian rhythm, especially on the first day after ischemia. In order to uncover the underlying mechanisms, we observed the expression of immediate early gene <italic toggle="yes">c‐Fos</italic> in the whole brain of the ischemic rats on I/R d1, with particular attention to the SCN. As shown in Figure <xref rid="cns14637-fig-0007" ref-type="fig">7</xref>, C‐Fos immunoreactivity (black) was strongly upregulated in the ipsilateral cortex and striatum around the infarct area at 24 h after 30 min MCAO (Figure <xref rid="cns14637-fig-0006" ref-type="fig">6A–C</xref>), indicating strong neuronal activation in the surrounding regions of the infarct, thus contrast out the “white‐colored” ischemic area (Figure <xref rid="cns14637-fig-0006" ref-type="fig">6A</xref>). The infarcts revealed by c‐Fos immunostaining are almost identical to the ischemic neuronal loss area assessed by NeuN immunostaining (Figure <xref rid="cns14637-fig-0006" ref-type="fig">6D–F</xref>). In addition, robust c‐Fos immunoreactivity was also found in the ipsilateral thalamus (including medial and lateral geniculate nuclei), subthalamic nucleus, and substantia nigra reticulata, which are not supplied by the MCA (Figure <xref rid="cns14637-supitem-0001" ref-type="supplementary-material">S3</xref>). In contrast, c‐Fos immunoreactivity in the ipsilateral SCN was significantly down‐regulated (Figure <xref rid="cns14637-fig-0007" ref-type="fig">7</xref>), indicating that 30‐min MCAO leads to abnormal activity of ipsilateral SCN neurons, which results in dysfunction of the central clock located in the SCN.</p><fig position="float" fig-type="FIGURE" id="cns14637-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>c‐Fos and NeuN immunostaining in adjacent brain slices at striatum level reveal neuronal loss in the ischemia‐involved region of rats with 30‐min middle cerebral artery occlusion (MCAO) following 24 h reperfusion. (A–C) Representative images of c‐Fos immunostaining (black) from a coronal section at the level of the striatum. The black dotted lines indicate the infarct boundary. The boxed regions in (A) are enlarged in (B) and (C), showing the cortex and striatal ischemic border zone after MCAO, respectively. (D–F) Representative images of NeuN immunostaining (brown) from an adjacent brain slice of (A), NeuN‐expression (brown color) was significantly reduced in the infarct area. The black dotted lines indicate the infarct boundary. The boxed regions in (D) are enlarged in (E) and (F), showing the cortex and striatal ischemic border zone after MCAO, respectively. Note that the infarcts elucidated by c‐Fos and NeuN immunostaining are very similar. <italic toggle="yes">n</italic> = 4. CPu, caudate putamen; gcc, genu of the corpus callosum; LV, lateral ventricle.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="CNS-30-e14637-g009.jpg"><?image-name CNS-30-e14637-g009.jpg?><?image-size 109189?><?image-md5 8784d3251d34bb07f3e73fa3a9ea8a65?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 507?><?image-original-width 1064?><?image-scaled-height 338?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ade0/10880125/8784d3251d34/CNS-30-e14637-g009.jpg?><?thumb-name CNS-30-e14637-g009.gif?><?thumb-size 10191?><?thumb-md5 5e02512fdb0ca841c39efe3664e2a1e2?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 167?><?thumb-cloudpmc-urn urn:cdn:blobs/ade0/10880125/5e02512fdb0c/CNS-30-e14637-g009.gif?></graphic></fig><fig position="float" fig-type="FIGURE" id="cns14637-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>Changes of c‐Fos expression in the SCN of rats with 30‐min middle cerebral artery occlusion (MCAO) following 24 h reperfusion. Representative images of c‐Fos (green) and VIP (red) immunostaining and DAPI (blue) from a coronal section at SCN level of a rat with 30‐min MCAO following 24 h reperfusion. The border of the SCN was determined with the aid of VIP and DAPI‐stained images. Scale bars = 100 μm. <italic toggle="yes">n</italic> = 4. 3V, third ventricle; och, optic chiasm; SCN, suprachiasmatic nucleus; VIP, vasoactive intestinal polypeptide.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="CNS-30-e14637-g004.jpg"><?image-name CNS-30-e14637-g004.jpg?><?image-size 162355?><?image-md5 c383fb38aef6f5103095ff12c53f96f0?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 671?><?image-original-width 1064?><?image-scaled-height 447?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ade0/10880125/c383fb38aef6/CNS-30-e14637-g004.jpg?><?thumb-name CNS-30-e14637-g004.gif?><?thumb-size 8203?><?thumb-md5 ad4aeefaaa82f6739a0c2ef44efc32b7?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 126?><?thumb-cloudpmc-urn urn:cdn:blobs/ade0/10880125/ad4aeefaaa82/CNS-30-e14637-g004.gif?></graphic></fig></sec><sec id="cns14637-sec-0023"><label>3.6</label><title>Zolpidem restores the activity of the ischemic ipsilateral SCN</title><p>Given that zolpidem is a GABA<sub>A</sub>‐positive allosteric modulator that promotes GABA signal transmission, we hypothesized that it might affect neuronal activity in the ischemic brain. CV staining showed no significant effect on ischemic infarct with a single dose of zolpidem administered within 24 h after 30‐min MCAO (Figure <xref rid="cns14637-fig-0008" ref-type="fig">8A,D</xref>). To our surprise, the c‐Fos expression in the ipsilateral SCN was dramatically increased after zolpidem treatment, with no more discernible difference from that in the contralateral side (Figure <xref rid="cns14637-fig-0008" ref-type="fig">8E,G</xref>). The results indicate that zolpidem could restore SCN activity in ischemic rats. Additionally, significantly more neurons express c‐Fos in the ipsi and contralateral paraventricular nucleus (PVN) after zolpidem administration (Figure <xref rid="cns14637-fig-0008" ref-type="fig">8F,G</xref>), which is consistent with a previous report.<xref rid="cns14637-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+</p><fig position="float" fig-type="FIGURE" id="cns14637-fig-0008" orientation="portrait"><label>FIGURE 8</label><caption><p>Zolpidem increases the expression of c‐Fos in the SCN and PVN in rats with 30‐min middle cerebral artery occlusion following 24 h reperfusion. Representative images of cresyl violet staining and c‐Fos immunostaining from a vehicle‐treated (A–C) or a zolpidem‐treated (D–F) rat, respectively. Vehicle or zolpidem was administrated 90 min before brain harvest at 24 h after stroke. (G) The number of c‐Fos‐immunoreactive neurons in ipsilateral/contralateral SCN and PVN after vehicle or zolpidem administration. Data are presented as the mean ± SEM, <italic toggle="yes">n</italic> = 3/group, three slices of the SCN or PVN per animal, respectively. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, assessed by one‐way ANOVA followed by Turkey's test (For SCN: <italic toggle="yes">F</italic>(3, 32) = 4.25, <italic toggle="yes">p</italic> = 0.0123, Turkey's Test: *<italic toggle="yes">p</italic> &lt; 0.05. For PVN: <italic toggle="yes">F</italic>(3, 32) = 8.85, <italic toggle="yes">p</italic> = 0.0002, Turkey's Test: *<italic toggle="yes">p</italic> &lt; 0.05 and **<italic toggle="yes">p</italic> &lt; 0.01). 3V, third ventricle; aca, anterior commissure, anterior part; gcc, genu of the corpus callosum; contra, contralateral; ipsi, ipsilateral; LV, lateral ventricle; och, optic chiasm; PVN, paraventricular nucleus; SCN, suprachiasmatic nucleus.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-17" orientation="portrait" xlink:href="CNS-30-e14637-g008.jpg"><?image-name CNS-30-e14637-g008.jpg?><?image-size 109821?><?image-md5 77f817cc0001f42639091ae42b76693a?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 883?><?image-original-width 1064?><?image-scaled-height 588?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ade0/10880125/77f817cc0001/CNS-30-e14637-g008.jpg?><?thumb-name CNS-30-e14637-g008.gif?><?thumb-size 4721?><?thumb-md5 4c66eb0fe1089ba321d93e165f24ef01?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 83?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/ade0/10880125/4c66eb0fe108/CNS-30-e14637-g008.gif?></graphic></fig></sec></sec><sec sec-type="discussion" id="cns14637-sec-0024"><label>4</label><title>DISCUSSION</title><p>Sleep–wake disorders are highly prevalent among stroke survivors and negatively impact functional and structural outcomes,<xref rid="cns14637-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="cns14637-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="cns14637-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> strongly implying that sleep‐improving medications should benefit post‐stroke rehabilitation. However, systematic studies that support this viewpoint are lacking. To our knowledge, this study is the first to investigate the effects of the hypnotic drug zolpidem on sleep disorders in transiently ischemic rats. We found that daily zolpidem administration during the subacute phase after a stroke quickly alleviated ischemia‐induced sleep disturbances, reduced infarct volume, and accelerated functional recovery. In addition, our study provides the first evidence of functional impairment of the SCN, the biological rhythm center located in the hypothalamus, following stroke, offering an explanation for the manifestation of disturbed sleep–wake circadian rhythms in stroke patients.</p><p>Emerging evidence reveals positive effects of GABA‐mediated inhibition on stroke outcomes in the repair phase, as demonstrated in two studies that boost phasic GABA with zolpidem, a positive allosteric GABA<sub>A</sub>‐α1 modulator, in the repair phase of stroke significantly enhanced functional recovery in ischemic rodents,<xref rid="cns14637-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="cns14637-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> suggests the substantial therapeutic implications of zolpidem for stroke recovery. The two studies both focused on the influence of zolpidem on brain plasticity after ischemia and demonstrated that the beneficial effects of zolpidem on behavioral recovery were related to its promotion of neural plasticity. However, neither study addressed the impact of zolpidem on sleep in ischemic rats or mice, despite the fact that zolpidem is a commonly prescribed hypnotic drug. Our study provides the first EEG‐based evidence for the effect of zolpidem on sleep disorders in rats suffered a transient cerebral ischemia. We found that daily zolpidem administration during the sub‐acute phase of stroke not only reduced infarct volume and improved functional recovery but also rapidly alleviated ischemia‐induced sleep disturbances.</p><p>Sleep is increasingly recognized as one of the most critical factors in successful recovery following a stroke. Sleep promotion is neuroprotective during the acute phase of stroke, whereas sleep disruption after ischemia impairs functional and structural outcomes.<xref rid="cns14637-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="cns14637-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="cns14637-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> We have previously shown that supplementation with melatonin, a hormone that helps control the internal clock and natural cycle of sleeping and wakefulness, reduced infarct volume and restored brain function, as well as ameliorated ischemia‐induced sleep disturbances. However, it had little effect on either the quantity or the latency of sleep.<xref rid="cns14637-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> In the present study, we ascertained that the fast sleep promotor zolpidem could also rapidly induce NREM sleep in ischemic rats. After daily administration of zolpidem for six consecutive days, the circadian rhythm disturbances and sleep fragmentation in MCAO rats were significantly alleviated (Figures <xref rid="cns14637-fig-0002" ref-type="fig">2</xref>, <xref rid="cns14637-fig-0003" ref-type="fig">3</xref>, <xref rid="cns14637-fig-0004" ref-type="fig">4</xref>). Though zolpidem did not increase the power density of NREM sleep as much as melatonin did during both the light and the dark periods on I/R d2‐d5 (Figure <xref rid="cns14637-fig-0005" ref-type="fig">5</xref>), it did enhance NREM sleep delta power within 2 h after each i.p. administration (Figure <xref rid="cns14637-fig-0006" ref-type="fig">6</xref>). Strongly suggests a role for the phasic GABA signaling boosting drug zolpidem in improving sleep quality in MCAO rats. Thus, our study further supports the therapeutic implications of zolpidem in stroke management, which is associated with sleep‐related as well as plasticity‐related recovery.</p><p>The current study used immunohistochemical staining to probe changes in protein levels of immediate early gene <italic toggle="yes">c‐Fos</italic>, a neuronal activity marker, in the whole brain of rats after focal cerebral ischemic injury. Despite the difference in the temporal pattern of c‐Fos expression, the results confirm the findings of previous investigators that c‐Fos expression was increased following focal cerebral ischemic injury.<xref rid="cns14637-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>, <xref rid="cns14637-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>, <xref rid="cns14637-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> These researchers observed c‐Fos expression after transient or permanent MCAO and found that it peaked between 1 and 4 h and returned to baseline level at 24 h after the artery occlusion. Our findings differ from these previous studies in that we show sustained, robust expression of the c‐Fos protein remained at 24 h after the onset of ischemic injury (Figure <xref rid="cns14637-fig-0006" ref-type="fig">6</xref>, Figure <xref rid="cns14637-supitem-0001" ref-type="supplementary-material">S3</xref>). The differences between our findings and previous studies could be attributed to differences in the severity of the ischemic injury and the post‐operative environment. A substantial body of literature supports that the entire ipsilateral hemispheric c‐Fos induction outside the infarct core is linked to cortical spreading depolarization,<xref rid="cns14637-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> a phenomenon brought on by the excessive buildup of glutamic acid in the extracellular fluid after cerebral ischemia, which contributes to the expansion of ischemic infarction beyond the ischemic core.<xref rid="cns14637-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> In addition, a recent study by Mehta et al. showed that the induction of c‐Fos expression after stroke could worsen ischemic brain damage by inducing the expression of many inflammatory genes. In contrast, the knockout of Fos downstream transcript could significantly lessen ischemic brain damage and facilitate neurologic recovery.<xref rid="cns14637-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> These findings suggest that the strategies of inhibiting the overexcited neurons after a stroke benefit rehabilitation. Therefore, the GABA‐signaling enhancing drug zolpidem may protect ischemic penumbra in the early post‐stroke phase by counteracting glutamate‐induced excitatory toxicity.</p><p>The flattened circadian rhythm reflected by the reduction in CI of wakefulness was one of the most striking sleep–wake alterations in our MCAO ischemic model (Figure <xref rid="cns14637-fig-0002" ref-type="fig">2C</xref> and Figure <xref rid="cns14637-supitem-0001" ref-type="supplementary-material">S1C</xref>), which is consistent with human data on the impact of stroke on the sleep–wake cycle.<xref rid="cns14637-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref> What causes the abnormal circadian rhythm after a stroke is still unknown. Immediate shifts in the timing of pineal melatonin secretion in rats following MCAO,<xref rid="cns14637-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref> and lower melatonin concentrations in serum and urine in patients with ischemic stroke outside the retinohypothalamic pathway,<xref rid="cns14637-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> suggest that, in addition to the caudate/putamen and parietal cortex, MCAO injury may also affect the hypothalamic SCN—the principal circadian pacemaker in the mammalian brain, which controls the rhythmic secretion of melatonin. However, the fact that the SCN is not supplied by the MCA leaves the assumption speculative. By in situ hybridization, Kinouchi et al.<xref rid="cns14637-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> showed that immediate early genes like <italic toggle="yes">c‐fos</italic> were heavily induced in the thalamus, substantia nigra, and hippocampus of rats after MCAO, which demonstrates that widespread gene expression changes in regions far remote from the infarction and supports the above speculation on the cause of circadian rhythm disturbance after stroke. Hence, we further assess the possible changes in SCN gene expression 24 h after MCAO (the time points with the most severe circadian disturbance in our ischemic model). To our surprise, in contrast to hyperactivity in the peri‐infarct regions, the number of c‐Fos positive cells was significantly decreased in the ipsilateral SCN without significant neuronal loss following 24 h reperfusion (Figure <xref rid="cns14637-fig-0007" ref-type="fig">7</xref>). The c‐Fos protein has been demonstrated to be rhythmically expressed (higher during the day than at night) in the SCN of nocturnal rodents housed in a 12:12‐h light/dark cycle<xref rid="cns14637-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="cns14637-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="cns14637-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>, <xref rid="cns14637-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> (Figure <xref rid="cns14637-supitem-0001" ref-type="supplementary-material">S4</xref>). Thus, our present data suggest that the function of the circadian pacemaker SCN is indeed disturbed under ischemia/reperfusion conditions and is responsible for post‐stroke sleep disturbances. The actual mechanism of c‐Fos inhibition in SCN following MCAO in this study is uncertain. Since the SCN locates far from the MCA territory, one possible explanation could be part of the diffuse neurovascular injury and inflammatory responses that occur during a stroke, as evidence suggests that the immune system can modulate the circadian clock, and cytokines such as TNF‐alpha can inhibit neuronal activity in SCN.<xref rid="cns14637-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref> Also, given the strong induction of c‐Fos expression in peri‐infarct and remote areas in the ischemic hemisphere, it is reasonable to speculate that the decrease in the number of c‐Fos cells in ipsilateral SCN was largely attributable to the increased inhibition from its upstream. The specific upstream that may be involved needs to be further investigated.</p><p>Another surprising finding of this study was that instead of further inhibition, the GABA‐signaling‐enhancing drug zolpidem activated the ipsilateral SCN in ischemic rats (Figure <xref rid="cns14637-fig-0008" ref-type="fig">8B,E</xref>). This may be the reason why zolpidem corrects circadian rhythm disturbance in MCAO rats faster than melatonin (Figure <xref rid="cns14637-fig-0002" ref-type="fig">2C</xref>),<xref rid="cns14637-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> and also suggests that zolpidem de‐inhibits SCN and restores its rhythm‐regulating function by inhibiting the SCN upstream. In addition to SCN, we also found that c‐Fos expression was significantly decreased in the ipsilateral PVN (Figure <xref rid="cns14637-fig-0008" ref-type="fig">8C,G</xref>) 24 h after the onset of MCAO; the effect of zolpidem on PVN activity was similar to but more robust than that on the SCN, as the c‐Fos expression was enormously increased in both the ipsilateral and contralateral PVN (Figure <xref rid="cns14637-fig-0008" ref-type="fig">8F,G</xref>). Recently, the neurohormone oxytocin, which is produced mainly in the PVN and acts as a neurotransmitter in the CNS, has been reported as a neuroprotective agent in ischemic injury and significantly reduces infarct in the cortex and striatum with its anti‐inflammatory and antioxidant properties,<xref rid="cns14637-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref>, <xref rid="cns14637-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref> suggest the prospective positive effects of oxytocin on the outcomes of stroke. Although we did not examine the activity of oxytocin neurons in the PVN of MCAO rats after zolpidem treatment in the present study, as in agreement with the data reported by Kiss et al.,<xref rid="cns14637-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> the results of double immunostaining for c‐Fos and oxytocin in our other study showed significant activation of oxytocin neurons in the PVN by zolpidem (unpublished data). Thus, the result suggests that zolpidem can stimulate endogenous oxytocin release and raise its levels in the ischemic brain. Considering the positive effects of oxytocin on the brain, the modulation of PVN neuroactivity by zolpidem further indicates its great promise as a treatment agent for stroke rehabilitation.</p></sec><sec sec-type="conclusions" id="cns14637-sec-0025"><label>5</label><title>CONCLUSION</title><p>In summary, our study demonstrates for the first time that enhancing phasic GABA signaling with zolpidem during the subacute phase of stroke rapidly alleviates post‐stroke sleep disturbances and speeds up functional recovery. Moreover, the results reveal for the first time that there is significant suppression of SCN neuronal activity following stroke and that such stroke‐induced suppression of the clock center can be reversed by zolpidem. Taken together, our findings shed light on the mechanisms underlying the prevalence of sleep disorders among stroke survivors, further support that GABA transmission‐enhancing drugs as a plausible strategy for improving clinical outcomes in acute stroke victims, and underscore the necessity of sleep interventions in stroke management.</p></sec><sec sec-type="COI-statement" id="cns14637-sec-0027"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors report no competing interests. &lt;Sun, Fengyan&gt; is an Editorial Board member of CNS Neuroscience and Therapeutics and a co‐author of this article. To minimize bias, she was excluded from all editorial decision‐making related to the acceptance of this article for publication.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="cns14637-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Figure S1.–S4.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CNS-30-e14637-s001.pdf" position="float" orientation="portrait"><?suppdata-name CNS-30-e14637-s001.pdf?><?suppdata-size 685200?><?suppdata-md5 e50e636c2a664256a9f0ce330c1481d1?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:ade0/10880125/e50e636c2a66/CNS-30-e14637-s001.pdf?></media></supplementary-material></sec></body><back><ack id="cns14637-sec-0026"><title>ACKNOWLEDGMENTS</title><p>This work was supported by grants from the National Natural Science Foundation of China (81771430, 81971239, 82020108014), the National Major Project of China Science and Technology Innovation 2030 for Brain Science and Brain‐Inspired Technology (2021ZD0203400), and the National Key Research and Development Program of China (2023YFC2306500).</p></ack><sec sec-type="data-availability" id="cns14637-sec-0029"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are available from the corresponding author, upon reasonable request.</p></sec><ref-list content-type="cited-references" id="cns14637-bibl-0001"><title>REFERENCES</title><ref id="cns14637-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cns14637-cit-0001">
+<string-name name-style="western">
+<surname>Dabrowska‐Bender</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Milewska</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Golabek</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duda‐Zalewska</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Staniszewska</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>The impact of ischemic cerebral stroke on the quality of life of patients based on clinical, social, and psychoemotional factors</article-title>. <source>J Stroke Cerebrovasc Dis</source>. <year>2017</year>;<volume>26</volume>(<issue>1</issue>):<fpage>101</fpage>‐<lpage>107</lpage>.<pub-id pub-id-type="pmid">27746082</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jstrokecerebrovasdis.2016.08.036</pub-id></mixed-citation></ref><ref id="cns14637-bib-0002"><label>2</label><mixed-citation publication-type="book" id="cns14637-cit-0002">
+<string-name name-style="western">
+<surname>Khaku</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tadi</surname>
+<given-names>P</given-names>
+</string-name>. <part-title>Cerebrovascular disease</part-title>. In <source>StatPearls</source>. <publisher-name>Statpearls Publishing</publisher-name>; <year>2021</year>.<pub-id pub-id-type="pmid">28613677</pub-id></mixed-citation></ref><ref id="cns14637-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cns14637-cit-0003">
+<string-name name-style="western">
+<surname>Cramer</surname>
+<given-names>SC</given-names>
+</string-name>. <article-title>Drugs to enhance motor recovery after stroke</article-title>. <source>Stroke</source>. <year>2015</year>;<volume>46</volume>(<issue>10</issue>):<fpage>2998</fpage>‐<lpage>3005</lpage>.<pub-id pub-id-type="pmid">26265126</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/STROKEAHA.115.007433</pub-id><pub-id pub-id-type="pmcid">PMC4589468</pub-id></mixed-citation></ref><ref id="cns14637-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cns14637-cit-0004">
+<string-name name-style="western">
+<surname>Viale</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Catoira</surname>
+<given-names>NP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Di Girolamo</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gonzalez</surname>
+<given-names>CD</given-names>
+</string-name>. <article-title>Pharmacotherapy and motor recovery after stroke</article-title>. <source>Expert Rev Neurother</source>. <year>2018</year>;<volume>18</volume>(<issue>1</issue>):<fpage>65</fpage>‐<lpage>82</lpage>.<pub-id pub-id-type="pmid">29124985</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/14737175.2018.1400910</pub-id></mixed-citation></ref><ref id="cns14637-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cns14637-cit-0005">
+<string-name name-style="western">
+<surname>Mortensen</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andersen</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Potential role of selective serotonin reuptake inhibitors in improving functional outcome after stroke</article-title>. <source>CNS Drugs</source>. <year>2018</year>;<volume>32</volume>(<issue>10</issue>):<fpage>895</fpage>‐<lpage>903</lpage>.<pub-id pub-id-type="pmid">30225777</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s40263-018-0573-x</pub-id></mixed-citation></ref><ref id="cns14637-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cns14637-cit-0006">
+<string-name name-style="western">
+<surname>Gower</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tiberi</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>The intersection of central dopamine system and stroke: potential avenues aiming at enhancement of motor recovery</article-title>. <source>Front Synaptic Neurosci</source>. <year>2018</year>;<volume>10</volume>:<fpage>18</fpage>.<pub-id pub-id-type="pmid">30034335</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnsyn.2018.00018</pub-id><pub-id pub-id-type="pmcid">PMC6043669</pub-id></mixed-citation></ref><ref id="cns14637-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cns14637-cit-0007">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bi</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zu</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Research of sleep disorders in patients with acute cerebral infarction</article-title>. <source>J Stroke Cerebrovasc Dis</source>. <year>2015</year>;<volume>24</volume>(<issue>11</issue>):<fpage>2508</fpage>‐<lpage>2513</lpage>.<pub-id pub-id-type="pmid">26316356</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jstrokecerebrovasdis.2015.06.033</pub-id></mixed-citation></ref><ref id="cns14637-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cns14637-cit-0008">
+<string-name name-style="western">
+<surname>Glozier</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moullaali</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sivertsen</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>The course and impact of Poststroke insomnia in stroke survivors aged 18 to 65 years: results from the psychosocial outcomes in StrokE (POISE) study</article-title>. <source>Cerebrovasc Dis Extra</source>. <year>2017</year>;<volume>7</volume>(<issue>1</issue>):<fpage>9</fpage>‐<lpage>20</lpage>.<pub-id pub-id-type="pmid">28161702</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1159/000455751</pub-id><pub-id pub-id-type="pmcid">PMC5346918</pub-id></mixed-citation></ref><ref id="cns14637-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cns14637-cit-0009">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>KT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moon</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>JG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sohn</surname>
+<given-names>SI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hong</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cho</surname>
+<given-names>YW</given-names>
+</string-name>. <article-title>The prevalence and clinical significance of sleep disorders in acute ischemic stroke patients‐a questionnaire study</article-title>. <source>Sleep Breath</source>. <year>2017</year>;<volume>21</volume>(<issue>3</issue>):<fpage>759</fpage>‐<lpage>765</lpage>.<pub-id pub-id-type="pmid">28064431</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11325-016-1454-5</pub-id></mixed-citation></ref><ref id="cns14637-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cns14637-cit-0010">
+<string-name name-style="western">
+<surname>Leppavuori</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pohjasvaara</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vataja</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaste</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Erkinjuntti</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Insomnia in ischemic stroke patients</article-title>. <source>Cerebrovasc Dis</source>. <year>2002</year>;<volume>14</volume>(<issue>2</issue>):<fpage>90</fpage>‐<lpage>97</lpage>.<pub-id pub-id-type="pmid">12187012</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1159/000064737</pub-id></mixed-citation></ref><ref id="cns14637-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cns14637-cit-0011">
+<string-name name-style="western">
+<surname>Pajediene</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pajeda</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Urnieziute</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Subjective and objective features of sleep disorders in patients with acute ischemic or haemorrhagic stroke: it is not only sleep apnoea which is important</article-title>. <source>Med Hypotheses</source>. <year>2020</year>;<volume>136</volume>:<elocation-id>109512</elocation-id>.<pub-id pub-id-type="pmid">31837521</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.mehy.2019.109512</pub-id></mixed-citation></ref><ref id="cns14637-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cns14637-cit-0012">
+<string-name name-style="western">
+<surname>Seiler</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Camilo</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Korostovtseva</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Prevalence of sleep‐disordered breathing after stroke and TIA: a meta‐analysis</article-title>. <source>Neurology</source>. <year>2019</year>;<volume>92</volume>(<issue>7</issue>):<fpage>e648</fpage>‐<lpage>e654</lpage>.<pub-id pub-id-type="pmid">30635478</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1212/WNL.0000000000006904</pub-id></mixed-citation></ref><ref id="cns14637-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cns14637-cit-0013">
+<string-name name-style="western">
+<surname>Hermann</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bassetti</surname>
+<given-names>CL</given-names>
+</string-name>. <article-title>Role of sleep‐disordered breathing and sleep‐wake disturbances for stroke and stroke recovery</article-title>. <source>Neurology</source>. <year>2016</year>;<volume>87</volume>(<issue>13</issue>):<fpage>1407</fpage>‐<lpage>1416</lpage>.<pub-id pub-id-type="pmid">27488603</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1212/WNL.0000000000003037</pub-id><pub-id pub-id-type="pmcid">PMC5047039</pub-id></mixed-citation></ref><ref id="cns14637-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cns14637-cit-0014">
+<string-name name-style="western">
+<surname>Hofmeijer</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Kaam</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vermeer</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Putten</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Severely disturbed sleep in patients with acute ischemic stroke on stroke units: a pilot study</article-title>. <source>Front Neurol</source>. <year>2019</year>;<volume>10</volume>:<fpage>1109</fpage>.<pub-id pub-id-type="pmid">31708856</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fneur.2019.01109</pub-id><pub-id pub-id-type="pmcid">PMC6824098</pub-id></mixed-citation></ref><ref id="cns14637-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cns14637-cit-0015">
+<string-name name-style="western">
+<surname>Kojic</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dostovic</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vidovic</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ibrahimagic</surname>
+<given-names>OC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hodzic</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iljazovic</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Sleep disorders in acute stroke</article-title>. <source>Mater Sociomed</source>. <year>2022</year>;<volume>34</volume>(<issue>1</issue>):<fpage>14</fpage>‐<lpage>24</lpage>.<pub-id pub-id-type="pmid">35801067</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.5455/msm.2022.33.14-24</pub-id><pub-id pub-id-type="pmcid">PMC9229359</pub-id></mixed-citation></ref><ref id="cns14637-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cns14637-cit-0016">
+<string-name name-style="western">
+<surname>Fleming</surname>
+<given-names>MK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smejka</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Henderson Slater</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Sleep disruption after brain injury is associated with worse motor outcomes and slower functional recovery</article-title>. <source>Neurorehabil Neural Repair</source>. <year>2020</year>;<volume>34</volume>(<issue>7</issue>):<fpage>661</fpage>‐<lpage>671</lpage>.<pub-id pub-id-type="pmid">32508249</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1545968320929669</pub-id><pub-id pub-id-type="pmcid">PMC7327954</pub-id></mixed-citation></ref><ref id="cns14637-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cns14637-cit-0017">
+<string-name name-style="western">
+<surname>Sonmez</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karasel</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Poor sleep quality I related to impaired functional status following stroke</article-title>. <source>J Stroke Cerebrovasc Dis</source>. <year>2019</year>;<volume>28</volume>(<issue>11</issue>):<elocation-id>104349</elocation-id>.<pub-id pub-id-type="pmid">31492629</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jstrokecerebrovasdis.2019.104349</pub-id></mixed-citation></ref><ref id="cns14637-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cns14637-cit-0018">
+<string-name name-style="western">
+<surname>Khot</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morgenstern</surname>
+<given-names>LB</given-names>
+</string-name>. <article-title>Sleep and stroke</article-title>. <source>Stroke</source>. <year>2019</year>;<volume>50</volume>(<issue>6</issue>):<fpage>1612</fpage>‐<lpage>1617</lpage>.<pub-id pub-id-type="pmid">31043150</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/STROKEAHA.118.023553</pub-id><pub-id pub-id-type="pmcid">PMC6640639</pub-id></mixed-citation></ref><ref id="cns14637-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cns14637-cit-0019">
+<string-name name-style="western">
+<surname>Dang</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garg</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rataboli</surname>
+<given-names>PV</given-names>
+</string-name>. <article-title>Role of zolpidem in the management of insomnia</article-title>. <source>CNS Neurosci Ther</source>. <year>2011</year>;<volume>17</volume>(<issue>5</issue>):<fpage>387</fpage>‐<lpage>397</lpage>.<pub-id pub-id-type="pmid">20553305</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1755-5949.2010.00158.x</pub-id><pub-id pub-id-type="pmcid">PMC6493830</pub-id></mixed-citation></ref><ref id="cns14637-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cns14637-cit-0020">
+<string-name name-style="western">
+<surname>Machado</surname>
+<given-names>FV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Louzada</surname>
+<given-names>LL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cross</surname>
+<given-names>NE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Camargos</surname>
+<given-names>EF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dang‐Vu</surname>
+<given-names>TT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nobrega</surname>
+<given-names>OT</given-names>
+</string-name>. <article-title>More than a quarter century of the most prescribed sleeping pill: systematic review of zolpidem use by older adults</article-title>. <source>Exp Gerontol</source>. <year>2020</year>;<volume>136</volume>:<elocation-id>110962</elocation-id>.<pub-id pub-id-type="pmid">32360985</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.exger.2020.110962</pub-id></mixed-citation></ref><ref id="cns14637-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cns14637-cit-0021">
+<string-name name-style="western">
+<surname>Sutton</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clauss</surname>
+<given-names>RP</given-names>
+</string-name>. <article-title>A review of the evidence of zolpidem efficacy in neurological disability after brain damage due to stroke, trauma and hypoxia: a justification of further clinical trials</article-title>. <source>Brain Inj</source>. <year>2017</year>;<volume>31</volume>(<issue>8</issue>):<fpage>1019</fpage>‐<lpage>1027</lpage>.<pub-id pub-id-type="pmid">28534652</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/02699052.2017.1300836</pub-id></mixed-citation></ref><ref id="cns14637-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cns14637-cit-0022">
+<string-name name-style="western">
+<surname>Bomalaski</surname>
+<given-names>MN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Claflin</surname>
+<given-names>ES</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Townsend</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peterson</surname>
+<given-names>MD</given-names>
+</string-name>. <article-title>Zolpidem for the treatment of neurologic disorders: a systematic review</article-title>. <source>JAMA Neurol</source>. <year>2017</year>;<volume>74</volume>(<issue>9</issue>):<fpage>1130</fpage>‐<lpage>1139</lpage>.<pub-id pub-id-type="pmid">28655027</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamaneurol.2017.1133</pub-id></mixed-citation></ref><ref id="cns14637-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cns14637-cit-0023">
+<string-name name-style="western">
+<surname>Hiu</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farzampour</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paz</surname>
+<given-names>JT</given-names>
+</string-name>, et al. <article-title>Enhanced phasic GABA inhibition during the repair phase of stroke: a novel therapeutic target</article-title>. <source>Brain</source>. <year>2016</year>;<volume>139</volume>(<issue>Pt 2</issue>):<fpage>468</fpage>‐<lpage>480</lpage>.<pub-id pub-id-type="pmid">26685158</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/brain/awv360</pub-id><pub-id pub-id-type="pmcid">PMC4805083</pub-id></mixed-citation></ref><ref id="cns14637-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cns14637-cit-0024">
+<string-name name-style="western">
+<surname>Oh</surname>
+<given-names>MK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoon</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>YT</given-names>
+</string-name>, et al. <article-title>Effect of zolpidem on functional recovery in a rat model of ischemic stroke</article-title>. <source>J Int Med Res</source>. <year>2018</year>;<volume>46</volume>(<issue>1</issue>):<fpage>249</fpage>‐<lpage>257</lpage>.<pub-id pub-id-type="pmid">28831822</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0300060517723799</pub-id><pub-id pub-id-type="pmcid">PMC6011331</pub-id></mixed-citation></ref><ref id="cns14637-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cns14637-cit-0025">
+<string-name name-style="western">
+<surname>Williams</surname>
+<given-names>ST</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conte</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goldfine</surname>
+<given-names>AM</given-names>
+</string-name>, et al. <article-title>Common resting brain dynamics indicate a possible mechanism underlying zolpidem response in severe brain injury</article-title>. <source>Elife</source>. <year>2013</year>;<volume>2</volume>:<elocation-id>e01157</elocation-id>.<pub-id pub-id-type="pmid">24252875</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.7554/eLife.01157</pub-id><pub-id pub-id-type="pmcid">PMC3833342</pub-id></mixed-citation></ref><ref id="cns14637-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cns14637-cit-0026">
+<string-name name-style="western">
+<surname>Sripad</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenberg</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boers</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Effect of zolpidem in the aftermath of traumatic brain injury: an MEG study</article-title>. <source>Case Rep Neurol Med</source>. <year>2020</year>;<volume>2020</volume>:<elocation-id>8597062</elocation-id>.<pub-id pub-id-type="pmid">32257474</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1155/2020/8597062</pub-id><pub-id pub-id-type="pmcid">PMC7109561</pub-id></mixed-citation></ref><ref id="cns14637-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cns14637-cit-0027">
+<string-name name-style="western">
+<surname>Hao</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xia</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bai</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dou</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>EEG evidence reveals zolpidem‐related alterations and prognostic value in disorders of consciousness</article-title>. <source>Front Neurosci</source>. <year>2022</year>;<volume>16</volume>:<elocation-id>863016</elocation-id>.<pub-id pub-id-type="pmid">35573300</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnins.2022.863016</pub-id><pub-id pub-id-type="pmcid">PMC9093050</pub-id></mixed-citation></ref><ref id="cns14637-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cns14637-cit-0028">
+<string-name name-style="western">
+<surname>Hall</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamawaki</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fisher</surname>
+<given-names>AE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clauss</surname>
+<given-names>RP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Woodhall</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stanford</surname>
+<given-names>IM</given-names>
+</string-name>. <article-title>GABA(a) alpha‐1 subunit mediated desynchronization of elevated low frequency oscillations alleviates specific dysfunction in stroke – a case report</article-title>. <source>Clin Neurophysiol</source>. <year>2010</year>;<volume>121</volume>(<issue>4</issue>):<fpage>549</fpage>‐<lpage>555</lpage>.<pub-id pub-id-type="pmid">20097125</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.clinph.2009.11.084</pub-id></mixed-citation></ref><ref id="cns14637-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cns14637-cit-0029">
+<string-name name-style="western">
+<surname>Arnts</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Erp</surname>
+<given-names>WS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boon</surname>
+<given-names>LI</given-names>
+</string-name>, et al. <article-title>Awakening after a sleeping pill: restoring functional brain networks after severe brain injury</article-title>. <source>Cortex</source>. <year>2020</year>;<volume>132</volume>:<fpage>135</fpage>‐<lpage>146</lpage>.<pub-id pub-id-type="pmid">32979847</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cortex.2020.08.011</pub-id></mixed-citation></ref><ref id="cns14637-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cns14637-cit-0030">
+<string-name name-style="western">
+<surname>Qiu</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vetrivelan</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuller</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Basal ganglia control of sleep‐wake behavior and cortical activation</article-title>. <source>Eur J Neurosci</source>. <year>2010</year>;<volume>31</volume>(<issue>3</issue>):<fpage>499</fpage>‐<lpage>507</lpage>.<pub-id pub-id-type="pmid">20105243</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9568.2009.07062.x</pub-id><pub-id pub-id-type="pmcid">PMC3928571</pub-id></mixed-citation></ref><ref id="cns14637-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cns14637-cit-0031">
+<string-name name-style="western">
+<surname>Hao</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhong</surname>
+<given-names>ZG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qu</surname>
+<given-names>WM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>ZL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>
+<given-names>FY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qiu</surname>
+<given-names>MH</given-names>
+</string-name>. <article-title>Melatonin supplementation in the subacute phase after ischemia alleviates postischemic sleep disturbances in rats</article-title>. <source>Brain Behav</source>. <year>2021</year>;<volume>11</volume>(<issue>10</issue>):<elocation-id>e2366</elocation-id>.<pub-id pub-id-type="pmid">34520636</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/brb3.2366</pub-id><pub-id pub-id-type="pmcid">PMC8553311</pub-id></mixed-citation></ref><ref id="cns14637-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cns14637-cit-0032">
+<string-name name-style="western">
+<surname>Longa</surname>
+<given-names>EZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weinstein</surname>
+<given-names>PR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carlson</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cummins</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Reversible middle cerebral artery occlusion without craniectomy in rats</article-title>. <source>Stroke</source>. <year>1989</year>;<volume>20</volume>(<issue>1</issue>):<fpage>84</fpage>‐<lpage>91</lpage>.<pub-id pub-id-type="pmid">2643202</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/01.str.20.1.84</pub-id></mixed-citation></ref><ref id="cns14637-bib-0033"><label>33</label><mixed-citation publication-type="book" id="cns14637-cit-0033">
+<string-name name-style="western">
+<surname>Paxinos</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watson</surname>
+<given-names>C</given-names>
+</string-name>. <source>The Rat Brain in Stereotaxic Coordinates</source>. <edition designator="6">6th ed.</edition>
+<publisher-name>Academic Press</publisher-name>; <year>2007</year>.</mixed-citation></ref><ref id="cns14637-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cns14637-cit-0034">
+<string-name name-style="western">
+<surname>Swanson</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morton</surname>
+<given-names>MT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsao‐Wu</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Savalos</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davidson</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharp</surname>
+<given-names>FR</given-names>
+</string-name>. <article-title>A semiautomated method for measuring brain infarct volume</article-title>. <source>J Cereb Blood Flow Metab</source>. <year>1990</year>;<volume>10</volume>(<issue>2</issue>):<fpage>290</fpage>‐<lpage>293</lpage>.<pub-id pub-id-type="pmid">1689322</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/jcbfm.1990.47</pub-id></mixed-citation></ref><ref id="cns14637-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cns14637-cit-0035">
+<string-name name-style="western">
+<surname>Qiu</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuller</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Stimulation of the pontine parabrachial nucleus promotes wakefulness via extra‐thalamic forebrain circuit nodes</article-title>. <source>Curr Biol</source>. <year>2016</year>;<volume>26</volume>(<issue>17</issue>):<fpage>2301</fpage>‐<lpage>2312</lpage>.<pub-id pub-id-type="pmid">27546576</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cub.2016.07.054</pub-id><pub-id pub-id-type="pmcid">PMC5025760</pub-id></mixed-citation></ref><ref id="cns14637-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cns14637-cit-0036">
+<string-name name-style="western">
+<surname>Patat</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trocherie</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thebault</surname>
+<given-names>JJ</given-names>
+</string-name>, et al. <article-title>EEG profile of intravenous zolpidem in healthy volunteers</article-title>. <source>Psychopharmacology (Berl)</source>. <year>1994</year>;<volume>114</volume>(<issue>1</issue>):<fpage>138</fpage>‐<lpage>146</lpage>.<pub-id pub-id-type="pmid">7846196</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/BF02245455</pub-id></mixed-citation></ref><ref id="cns14637-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cns14637-cit-0037">
+<string-name name-style="western">
+<surname>Salva</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Costa</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Clinical pharmacokinetics and pharmacodynamics of zolpidem. Therapeutic implications</article-title>. <source>Clin Pharmacokinet</source>. <year>1995</year>;<volume>29</volume>(<issue>3</issue>):<fpage>142</fpage>‐<lpage>153</lpage>.<pub-id pub-id-type="pmid">8521677</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2165/00003088-199529030-00002</pub-id></mixed-citation></ref><ref id="cns14637-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cns14637-cit-0038">
+<string-name name-style="western">
+<surname>Kiss</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soderman</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bundzikova</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pirnik</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mikkelsen</surname>
+<given-names>JD</given-names>
+</string-name>. <article-title>Zolpidem, a selective GABA(a) receptor alpha1 subunit agonist, induces comparable Fos expression in oxytocinergic neurons of the hypothalamic paraventricular and accessory but not supraoptic nuclei in the rat</article-title>. <source>Brain Res Bull</source>. <year>2006</year>;<volume>71</volume>(<issue>1–3</issue>):<fpage>200</fpage>‐<lpage>207</lpage>.<pub-id pub-id-type="pmid">17113947</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.brainresbull.2006.09.004</pub-id></mixed-citation></ref><ref id="cns14637-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cns14637-cit-0039">
+<string-name name-style="western">
+<surname>Duss</surname>
+<given-names>SB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seiler</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>MH</given-names>
+</string-name>, et al. <article-title>The role of sleep in recovery following ischemic stroke: a review of human and animal data</article-title>. <source>Neurobiol Sleep Circadian Rhythm</source>. <year>2017</year>;<volume>2</volume>:<fpage>94</fpage>‐<lpage>105</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.nbscr.2016.11.003</pub-id><pub-id pub-id-type="pmcid">PMC6575180</pub-id><pub-id pub-id-type="pmid">31236498</pub-id></mixed-citation></ref><ref id="cns14637-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cns14637-cit-0040">
+<string-name name-style="western">
+<surname>Shimazu</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mizushima</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sasaki</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Expression of c‐fos in the rat cerebral cortex after focal ischemia and reperfusion</article-title>. <source>Brain Res Bull</source>. <year>1994</year>;<volume>33</volume>(<issue>6</issue>):<fpage>689</fpage>‐<lpage>697</lpage>.<pub-id pub-id-type="pmid">8193923</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0361-9230(94)90234-8</pub-id></mixed-citation></ref><ref id="cns14637-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cns14637-cit-0041">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deguchi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamashita</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Temporal and spatial differences of multiple protein expression in the ischemic penumbra after transient MCAO in rats</article-title>. <source>Brain Res</source>. <year>2010</year>;<volume>1343</volume>:<fpage>143</fpage>‐<lpage>152</lpage>.<pub-id pub-id-type="pmid">20417628</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.brainres.2010.04.027</pub-id></mixed-citation></ref><ref id="cns14637-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cns14637-cit-0042">
+<string-name name-style="western">
+<surname>Kinouchi</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharp</surname>
+<given-names>FR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chan</surname>
+<given-names>PH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koistinaho</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagar</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoshimoto</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Induction of c‐fos, junB, c‐jun, and hsp70 mRNA in cortex, thalamus, basal ganglia, and hippocampus following middle cerebral artery occlusion</article-title>. <source>J Cereb Blood Flow Metab</source>. <year>1994</year>;<volume>14</volume>(<issue>5</issue>):<fpage>808</fpage>‐<lpage>817</lpage>.<pub-id pub-id-type="pmid">8063876</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/jcbfm.1994.101</pub-id></mixed-citation></ref><ref id="cns14637-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cns14637-cit-0043">
+<string-name name-style="western">
+<surname>Kiessling</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gass</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Stimulus‐transcription coupling in focal cerebral ischemia</article-title>. <source>Brain Pathol</source>. <year>1994</year>;<volume>4</volume>(<issue>1</issue>):<fpage>77</fpage>‐<lpage>83</lpage>.<pub-id pub-id-type="pmid">7912981</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1750-3639.1994.tb00813.x</pub-id></mixed-citation></ref><ref id="cns14637-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cns14637-cit-0044">
+<string-name name-style="western">
+<surname>Hartings</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shuttleworth</surname>
+<given-names>CW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirov</surname>
+<given-names>SA</given-names>
+</string-name>, et al. <article-title>The continuum of spreading depolarizations in acute cortical lesion development: examining Leao's legacy</article-title>. <source>J Cereb Blood Flow Metab</source>. <year>2017</year>;<volume>37</volume>(<issue>5</issue>):<fpage>1571</fpage>‐<lpage>1594</lpage>.<pub-id pub-id-type="pmid">27328690</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0271678X16654495</pub-id><pub-id pub-id-type="pmcid">PMC5435288</pub-id></mixed-citation></ref><ref id="cns14637-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="cns14637-cit-0045">
+<string-name name-style="western">
+<surname>Mehta</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chokkalla</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Long noncoding RNA Fos downstream transcript is developmentally dispensable but vital for shaping the Poststroke functional outcome</article-title>. <source>Stroke</source>. <year>2021</year>;<volume>52</volume>(<issue>7</issue>):<fpage>2381</fpage>‐<lpage>2392</lpage>.<pub-id pub-id-type="pmid">33940958</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/STROKEAHA.120.033547</pub-id><pub-id pub-id-type="pmcid">PMC8238840</pub-id></mixed-citation></ref><ref id="cns14637-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="cns14637-cit-0046">
+<string-name name-style="western">
+<surname>Hepburn</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bollu</surname>
+<given-names>PC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>French</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sahota</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Sleep medicine: stroke and sleep</article-title>. <source>Mo Med</source>. <year>2018</year>;<volume>115</volume>(<issue>6</issue>):<fpage>527</fpage>‐<lpage>532</lpage>.<pub-id pub-id-type="pmid">30643347</pub-id>
+<pub-id pub-id-type="pmcid">PMC6312177</pub-id></mixed-citation></ref><ref id="cns14637-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="cns14637-cit-0047">
+<string-name name-style="western">
+<surname>Meng</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Borjigin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>MM</given-names>
+</string-name>. <article-title>Ischemic stroke destabilizes circadian rhythms</article-title>. <source>J Circadian Rhythms</source>. <year>2008</year>;<volume>6</volume>:<fpage>9</fpage>.<pub-id pub-id-type="pmid">18922153</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1740-3391-6-9</pub-id><pub-id pub-id-type="pmcid">PMC2584098</pub-id></mixed-citation></ref><ref id="cns14637-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="cns14637-cit-0048">
+<string-name name-style="western">
+<surname>Adamczak‐Ratajczak</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kupsz</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Owecki</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Circadian rhythms of melatonin and cortisol in manifest Huntington's disease and in acute cortical ischemic stroke</article-title>. <source>J Physiol Pharmacol</source>. <year>2017</year>;<volume>68</volume>(<issue>4</issue>):<fpage>539</fpage>‐<lpage>546</lpage>.<pub-id pub-id-type="pmid">29151070</pub-id>
+</mixed-citation></ref><ref id="cns14637-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="cns14637-cit-0049">
+<string-name name-style="western">
+<surname>Earnest</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iadarola</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yeh</surname>
+<given-names>HH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olschowka</surname>
+<given-names>JA</given-names>
+</string-name>. <article-title>Photic regulation of c‐fos expression in neural components governing the entrainment of circadian rhythms</article-title>. <source>Exp Neurol</source>. <year>1990</year>;<volume>109</volume>(<issue>3</issue>):<fpage>353</fpage>‐<lpage>361</lpage>.<pub-id pub-id-type="pmid">1698652</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0014-4886(05)80027-5</pub-id></mixed-citation></ref><ref id="cns14637-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="cns14637-cit-0050">
+<string-name name-style="western">
+<surname>Colwell</surname>
+<given-names>CS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foster</surname>
+<given-names>RG</given-names>
+</string-name>. <article-title>Photic regulation of Fos‐like immunoreactivity in the suprachiasmatic nucleus of the mouse</article-title>. <source>J Comp Neurol</source>. <year>1992</year>;<volume>324</volume>(<issue>2</issue>):<fpage>135</fpage>‐<lpage>142</lpage>.<pub-id pub-id-type="pmid">1430326</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/cne.903240202</pub-id></mixed-citation></ref><ref id="cns14637-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="cns14637-cit-0051">
+<string-name name-style="western">
+<surname>Sumova</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Travnickova</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mikkelsen</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Illnerova</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Spontaneous rhythm in c‐Fos immunoreactivity in the dorsomedial part of the rat suprachiasmatic nucleus</article-title>. <source>Brain Res</source>. <year>1998</year>;<volume>801</volume>(<issue>1–2</issue>):<fpage>254</fpage>‐<lpage>258</lpage>.<pub-id pub-id-type="pmid">9729414</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0006-8993(98)00619-2</pub-id></mixed-citation></ref><ref id="cns14637-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="cns14637-cit-0052">
+<string-name name-style="western">
+<surname>Collins</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pierre‐Ferrer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muheim</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Circadian VIPergic neurons of the Suprachiasmatic nuclei sculpt the sleep‐wake cycle</article-title>. <source>Neuron</source>. <year>2020</year>;<volume>108</volume>(<issue>3</issue>):<fpage>486</fpage>‐<lpage>499 e5</lpage>.<pub-id pub-id-type="pmid">32916091</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2020.08.001</pub-id><pub-id pub-id-type="pmcid">PMC7803671</pub-id></mixed-citation></ref><ref id="cns14637-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="cns14637-cit-0053">
+<string-name name-style="western">
+<surname>Ertosun</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kocak</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ozes</surname>
+<given-names>ON</given-names>
+</string-name>. <article-title>The regulation of circadian clock by tumor necrosis factor alpha</article-title>. <source>Cytokine Growth Factor Rev</source>. <year>2019</year>;<volume>46</volume>:<fpage>10</fpage>‐<lpage>16</lpage>.<pub-id pub-id-type="pmid">31000463</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cytogfr.2019.04.001</pub-id></mixed-citation></ref><ref id="cns14637-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="cns14637-cit-0054">
+<string-name name-style="western">
+<surname>Etehadi Moghadam</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Azami Tameh</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vahidinia</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Atlasi</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hassani Bafrani</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naderian</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Neuroprotective effects of oxytocin hormone after an experimental stroke model and the possible role of Calpain‐1</article-title>. <source>J Stroke Cerebrovasc Dis</source>. <year>2018</year>;<volume>27</volume>(<issue>3</issue>):<fpage>724</fpage>‐<lpage>732</lpage>.<pub-id pub-id-type="pmid">29249590</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jstrokecerebrovasdis.2017.10.020</pub-id></mixed-citation></ref><ref id="cns14637-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="cns14637-cit-0055">
+<string-name name-style="western">
+<surname>Saklani</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gupta</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaur</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>TG</given-names>
+</string-name>. <article-title>Neuropeptides: potential neuroprotective agents in ischemic injury</article-title>. <source>Life Sci</source>. <year>2022</year>;<volume>288</volume>:<elocation-id>120186</elocation-id>.<pub-id pub-id-type="pmid">34852271</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.lfs.2021.120186</pub-id></mixed-citation></ref></ref-list></back></article>

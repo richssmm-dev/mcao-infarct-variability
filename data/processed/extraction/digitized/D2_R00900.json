@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00900",
+ "groups": [
+  {
+   "group_id": "R00900_g01",
+   "figure_id": "Fig 6B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00900_f6b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 186,
+    "v0": 0,
+    "p1": 21,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 75,
+   "err_px": 64,
+   "mean": 26.91,
+   "dispersion_value": 2.8,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot, control: median 26.9, Q1 24.0 (px87), Q3 29.6 (px64); IQR half-width ~2.8. Low-res."
+  },
+  {
+   "group_id": "R00900_g02",
+   "figure_id": "Fig 6F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00900_f6f_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 192,
+    "v0": 0,
+    "p1": 40,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 85,
+   "mean": 26.84,
+   "dispersion_value": 1.4,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.55,
+   "note": "Box plot, control: median 26.8, Q1 25.5 (px95), Q3 28.2 (px85). Low-res."
+  }
+ ]
+}

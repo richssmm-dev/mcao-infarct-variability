@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00121",
+ "groups": [
+  {
+   "group_id": "R00121_g01",
+   "figure_id": "Fig 4 right, Series I, TOTAL corr.",
+   "panel": "Series I total corr.",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00121_s1_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 502,
+    "v0": 0,
+    "p1": 67,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 222,
+   "err_px": 99,
+   "mean": 64.37,
+   "dispersion_value": 28.27,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline; error bar upward only. First bar (black, DMSO)."
+  },
+  {
+   "group_id": "R00121_g02",
+   "figure_id": "Fig 4 right, Series II, TOTAL corr.",
+   "panel": "Series II total corr.",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00121_s2_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 488,
+    "v0": 0,
+    "p1": 55,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 210,
+   "err_px": 104,
+   "mean": 128.4,
+   "dispersion_value": 49.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline; error bar upward only. First bar (black, DMSO)."
+  },
+  {
+   "group_id": "R00121_g03",
+   "figure_id": "Fig 4 right, Series III, TOTAL corr.",
+   "panel": "Series III total corr. (DMSO, black, 2nd bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00121_s3_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 495,
+    "v0": 0,
+    "p1": 107,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 244,
+   "err_px": 158,
+   "mean": 129.4,
+   "dispersion_value": 44.3,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero baseline; error bar upward only. Second bar of triplet (saline grey, DMSO black, STAZN light)."
+  },
+  {
+   "group_id": "R00121_g04",
+   "figure_id": "Fig 4 right, Series III, TOTAL corr.",
+   "panel": "Series III total corr. (saline, dark grey, 1st bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00121_s3_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 495,
+    "v0": 0,
+    "p1": 107,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 200,
+   "err_px": 60,
+   "mean": 152.1,
+   "dispersion_value": 72.1,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero baseline; error bar upward only. First bar of triplet; error bar reaches the plot frame top so end may be clipped (dispersion possibly underestimated)."
+  }
+ ]
+}

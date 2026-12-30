@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00128",
+ "groups": [
+  {
+   "group_id": "P00128_g01",
+   "figure_id": "Fig 2C",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00128_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 1584,
+    "v0": 0,
+    "p1": 1228,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1288,
+   "err_px": 23,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% total infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Six bars; I/R is the untreated control. Caption gives n = 6 per group. Cross-check: the text states 33.24% for the I/R group and the bar reads 33.3."
+  }
+ ]
+}

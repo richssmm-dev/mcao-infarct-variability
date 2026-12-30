@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00767",
+ "groups": [
+  {
+   "group_id": "R00767_g01",
+   "figure_id": "Fig 1d",
+   "image": "data/raw/pdf_pages/fig_R00767_V.png",
+   "calibration": {
+    "p0": 1006,
+    "v0": 0,
+    "p1": 172,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 98,
+   "err_px": 51,
+   "mean": 43.55,
+   "dispersion_value": 2.25,
+   "unit": "% cortical infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle bar. Rendered page text was glimpsed while locating the figure; printed value was visible. Error bar is upper cap (SEM)."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00121",
+ "groups": [
+  {
+   "group_id": "P00121_g01",
+   "figure_id": "Fig 1B",
+   "panel": "tMCAO + Vehicle",
+   "image": "data/raw/preprint_figures/P00121_p12.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 2176,
+    "v0": 0,
+    "p1": 1693,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1785,
+   "err_px": 26,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Three bars; tMCAO+Vehicle is the control. The Figure 1 caption states mean +/- SD and n = 8 per group, which supersedes the extraction's SEM - that came from the paper's general statistics sentence."
+  }
+ ]
+}

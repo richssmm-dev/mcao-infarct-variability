@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01337",
+ "groups": [
+  {
+   "group_id": "R01337_g01",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO 24h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01337_1c_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 237,
+    "v0": 0,
+    "p1": 48,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 83,
+   "err_px": 70,
+   "mean": 24.44,
+   "dispersion_value": 2.07,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (% of whole brain)",
+   "confidence_0_to_1": 0.8,
+   "note": "Individual points shown; error bars look like SD of points (legend per batch: SEM); bar from 0"
+  },
+  {
+   "group_id": "R01337_g02",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO 3h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01337_1c_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 237,
+    "v0": 0,
+    "p1": 48,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 135,
+   "err_px": 112,
+   "mean": 16.19,
+   "dispersion_value": 3.65,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (% of whole brain)",
+   "confidence_0_to_1": 0.8,
+   "note": "Individual points shown; error bars look like SD of points (legend per batch: SEM); bar from 0"
+  },
+  {
+   "group_id": "R01337_g03",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO 5m",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01337_1c_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 237,
+    "v0": 0,
+    "p1": 48,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 237,
+   "err_px": 237,
+   "mean": 0,
+   "dispersion_value": 0,
+   "dispersion_type": "individual_points",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (% of whole brain)",
+   "confidence_0_to_1": 0.8,
+   "note": "All points at 0; no infarct"
+  }
+ ]
+}

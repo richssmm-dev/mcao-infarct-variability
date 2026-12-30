@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01407",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Diabetic rat MCAO/Re with melatonin; outcomes are GSH, MDA, NO, cytokines, histology scores and IHC; no infarct volume or size reported.",
+ "ft_where": "Methods; Tables 1-4, Figures 1-5",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "",
+  "journal": "",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

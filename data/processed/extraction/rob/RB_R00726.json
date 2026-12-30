@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00726",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Randomly divided... according to neurobehavioral function'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Groups had similar neurological deficit scores after ischaemia, before treatment."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only behavioural examiner and histology observers stated blind."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Subsets taken for TTC and histology; random selection not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct measured 'by an investigator blinded to the treatment groups'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Exclusion rule (score <2) stated; numbers excluded and deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Tau-1 antibody and oligodendrocyte assessment mentioned, but no result reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Three randomised groups stated, but sham group also reported; sham allocation unclear."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Surgical anaesthetic and body temperature not reported; no competing-interests statement in the text file."
+}

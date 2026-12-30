@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00909",
+ "groups": [
+  {
+   "group_id": "R00909_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00909_p4_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 1022,
+    "v0": 0,
+    "p1": 768,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 818,
+   "err_px": 806,
+   "mean": 0.4819,
+   "dispersion_value": 0.0283,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "infarction volume (fraction, axis 0-0.6 labelled 100%)",
+   "confidence_0_to_1": 0.9,
+   "note": "Control bar first; bar from zero; upward error bar only; SD per Methods."
+  }
+ ]
+}

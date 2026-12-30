@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00076",
+ "groups": [
+  {
+   "group_id": "R00076_g02",
+   "figure_id": "Fig 1",
+   "image": "data/raw/pdf_pages/fig_R00076_g02_V.png",
+   "calibration": {
+    "p0": 583,
+    "v0": 0,
+    "p1": 87,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 186,
+   "err_px": 104,
+   "mean": 112.0,
+   "dispersion_value": 23.0,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.3,
+   "note": "Group label empty; figure has Total, Cortex, Basal ganglia curves over time. Measured Total infarct volume at 168 h (peak); dispersion = upper whisker minus mean (error type unknown). Time point/series choice ambiguous."
+  }
+ ]
+}

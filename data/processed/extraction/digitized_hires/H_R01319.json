@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01319",
+ "groups": [
+  {
+   "group_id": "R01319_g01",
+   "figure_id": "Fig 3B (I/R bar)",
+   "image": "fig_R01319_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 72,
+    "v0": 40,
+    "p1": 758,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 324,
+   "err_px": 269,
+   "mean": 28.98,
+   "dispersion_value": 2.4,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 55,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Outer edge of cap used; mean at bar top outer edge. Upper bar only (lower half hidden by bar). Ticks read at tick centres."
+  }
+ ]
+}

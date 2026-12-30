@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01589",
+ "groups": [
+  {
+   "group_id": "R01589_g01",
+   "figure_id": "Fig 9D",
+   "panel": "MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01589_9D_D2.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 672,
+    "v0": 0,
+    "p1": 117,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 503,
+   "err_px": 450,
+   "mean": 30.45,
+   "dispersion_value": 9.55,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "% infarcted area of whole brain",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; one-sided error bar; type not stated in legend."
+  },
+  {
+   "group_id": "R01589_g02",
+   "figure_id": "Fig 9D",
+   "panel": "MCAO+NC+Scramble bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01589_9D_D2.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 672,
+    "v0": 0,
+    "p1": 117,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 486,
+   "err_px": 418,
+   "mean": 33.51,
+   "dispersion_value": 12.26,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "% infarcted area of whole brain",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; one-sided error bar; type not stated in legend."
+  }
+ ]
+}

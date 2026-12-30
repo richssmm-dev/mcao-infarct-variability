@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01022",
+ "groups": [
+  {
+   "group_id": "R01022_g01",
+   "figure_id": "Fig 1e",
+   "panel": "e CTX Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01022_g01_D3b.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 614,
+    "v0": 0,
+    "p1": 97,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 265,
+   "err_px": 254,
+   "mean": 10.13,
+   "dispersion_value": 0.31,
+   "dispersion_type": "SEM",
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D2",
+   "why_they_differed": "Small SEM cap differences; D2 closer.",
+   "note": "cortex vehicle bar"
+  }
+ ]
+}

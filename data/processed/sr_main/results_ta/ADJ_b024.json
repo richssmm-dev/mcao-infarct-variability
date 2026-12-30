@@ -1,0 +1,17 @@
+{
+ "label": "ADJ:b024@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01119",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse distal MCAO, plasma metabolomics; brain outcome and control group not stated"
+  },
+  {
+   "id": "R01122",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat MCAO drug metabolomics; brain outcome and comparison group not stated in abstract"
+  }
+ ]
+}

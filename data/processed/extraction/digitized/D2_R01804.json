@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01804",
+ "groups": [
+  {
+   "group_id": "R01804_g01",
+   "figure_id": "Fig 1F",
+   "panel": "F (bar, Model)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01804_Fig1F_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 237,
+    "v0": 0,
+    "p1": 25,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 94,
+   "err_px": 79,
+   "mean": 53.96,
+   "dispersion_value": 5.66,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% corrected infarct volume (label: Infarction volume %)",
+   "confidence_0_to_1": 0.7,
+   "note": "Legend: SD, n=3 for TTC (E-F). Low-resolution render."
+  }
+ ]
+}

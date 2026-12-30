@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00139",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00139_g01",
+   "figure_id": "Fig 2a",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00139_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 800.5,
+    "v0": 0,
+    "p1": 233,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 591,
+   "err_px": 152,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "fraction of cerebral infarction (axis reads % but runs 0.0 to 0.6, so 0.222 means 22.2%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Five arms: sham, I/R and three treatment arms; the plain I/R bar is the control. The axis carries no tick marks, so the calibration comes from the seven label bands, evenly spaced 94.6 pixels apart from 233 for 0.6 down to 800.5 for zero. The error bar is one-sided, as the caption's mean plus SD implies: a narrow cap at 439 over a long stem down to the bar top at 591, giving a whisker of 152 pixels. That is the widest CV in this stratum, near 0.72, and both readings agree on it. Caption gives n = 5 for this panel."
+  }
+ ]
+}

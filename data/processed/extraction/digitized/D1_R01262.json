@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01262",
+ "groups": [
+  {
+   "group_id": "R01262_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01262_2C_D1b.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 227,
+    "v0": 0,
+    "p1": 38,
+    "v1": 18,
+    "scale": "linear"
+   },
+   "mean_px": 175,
+   "err_px": 170,
+   "mean": 4.95,
+   "dispersion_value": 0.48,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-resolution source image; pixel reading approximate. 24 h siRNA-NC."
+  },
+  {
+   "group_id": "R01262_g02",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01262_2C_D1b.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 227,
+    "v0": 0,
+    "p1": 38,
+    "v1": 18,
+    "scale": "linear"
+   },
+   "mean_px": 143,
+   "err_px": 137,
+   "mean": 8.0,
+   "dispersion_value": 0.57,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-resolution source image; pixel reading approximate. 72 h siRNA-NC."
+  }
+ ]
+}

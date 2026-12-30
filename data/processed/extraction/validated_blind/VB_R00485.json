@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00485",
+ "groups": [
+  {
+   "group_id": "R00485_g01",
+   "figure_id": "Fig 3A; Table 1",
+   "image": "data/raw/pdf_pages/fig_R00485_g01_V.png",
+   "calibration": {
+    "p0": 720,
+    "v0": 0,
+    "p1": 87,
+    "v1": 45,
+    "scale": "linear"
+   },
+   "mean_px": 323,
+   "err_px": 278,
+   "mean": 28.22,
+   "dispersion_value": 3.2,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Vehicle bar in Fig 3A; upper error-bar length (SEM assumed). Individual dots visible (n=6)."
+  }
+ ]
+}

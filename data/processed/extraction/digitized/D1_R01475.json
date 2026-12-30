@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01475",
+ "groups": [
+  {
+   "group_id": "R01475_g02",
+   "figure_id": "Fig 3C",
+   "panel": "C MCAO untreated",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01475_3C_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 247,
+    "v0": 0,
+    "p1": 20,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 169,
+   "err_px": 161,
+   "mean": 20.6,
+   "dispersion_value": 2.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarcted area (edema adjusted)",
+   "confidence_0_to_1": 0.8,
+   "note": "Individual points plotted with mean+-SEM line; text reports 20.66"
+  }
+ ]
+}

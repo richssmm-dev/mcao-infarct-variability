@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01117",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animals were randomly allocated to one of eight groups\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Table 1: \"no significant intergroup difference\" in physiological parameters; males 250-300 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mortality 11/167 not broken down by group; CBF exclusions not counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes (infarct, mNSS, rota-rod, neutrophils) are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Ketamine/xylazine anaesthesia for intranasal dosing; infarct n given as 4-6 and 5."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Isoflurane for MCAO, but ketamine given for intranasal delivery, so anaesthetic item scored 0. Cell counts use sections as units (n=21, 3 animals)."
+}

@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01689",
+ "groups": [
+  {
+   "group_id": "R01689_g03",
+   "figure_id": "Fig 3g",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01689_g03_H.png",
+   "page": 8,
+   "dpi": 900,
+   "calibration": {
+    "p0": 1094,
+    "v0": 0,
+    "p1": 238,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 139,
+   "err_px": 83,
+   "mean": 22.31,
+   "dispersion_value": 1.31,
+   "dispersion_type": "SD/SEM as previous",
+   "px_per_errorbar": 56,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Bar C (Tween model). Bar B reads 22.1 +/- 2.0, so previous values match C. Bar top = centre of border line, cap centre used. Dispersion 1.31 vs previous 1.21."
+  },
+  {
+   "group_id": "R01689_g04",
+   "figure_id": "Fig 3f",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01689_g04_H.png",
+   "page": 8,
+   "dpi": 900,
+   "calibration": {
+    "p0": 1097,
+    "v0": 0,
+    "p1": 367,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 518,
+   "err_px": 485,
+   "mean": 15.86,
+   "dispersion_value": 0.91,
+   "dispersion_type": "SD/SEM as previous",
+   "px_per_errorbar": 33,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Bar C (Tween model) of the weight method panel; bar B reads ~16.5 +/- 1.6, so previous matches C. Cap centre used."
+  }
+ ]
+}

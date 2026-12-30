@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01641",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Transient MCAO rats (30/45 min) but only qualitative H&E histology; no infarct volume or size quantified; outcome is somatosensory evoked potentials.",
+ "ft_where": "Methods; Results p5; Fig 2",
+ "study": {
+  "doi": "10.29413/ABS.2022-7.4.22",
+  "first_author": "Sysoev",
+  "year": 2022,
+  "country": "Russia",
+  "journal": "Acta Biomedica Scientifica",
+  "funding_source": "Russian Science Foundation grant 22-15-00092; SPbU project; Ministry of Science",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes (random number method)",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes (bioethics committee recommendations)",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

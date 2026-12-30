@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01643",
+ "groups": [
+  {
+   "group_id": "R01643_g01",
+   "figure_id": "Fig 3",
+   "panel": "Total, MCAO control",
+   "image": "data/raw/pdf_pages/fig_R01643_fig3z_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 351,
+    "v0": 0,
+    "p1": 36,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 152,
+   "err_px": 103,
+   "mean": 315.9,
+   "dispersion_value": 77.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-res; crop coords. Legend says n=5 per group."
+  }
+ ]
+}

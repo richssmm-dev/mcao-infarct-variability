@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01372",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Mice \"divided into\" two groups; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "7-week ICR mice, 30-33 g; \"no significant difference in body temperature and weight\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"infarct volume was calculated by a blinded tester\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "18 per group; survivors 8 control, 11 infected; 2 excluded each; analysed 6 and 9."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, behaviour and expression outcomes described are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "High differential mortality (survivor bias), no temperature control; two brain slices diverted from volumetry."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Surgical anaesthetic not named. Authors state protocol lacked temperature control. Control mortality 10/18."
+}

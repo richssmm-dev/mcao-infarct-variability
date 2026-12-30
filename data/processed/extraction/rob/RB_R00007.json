@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00007",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"animals were randomly assigned to one of the following treatments\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Physiological parameters not significantly different between groups; 2 h neurological scores comparable."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described for surgery or treatment."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"the images were analyzed blindly\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Two control deaths reported (8 to 6); number excluded for behaviour score below 2 not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, infarct volume, physiology and haemorrhage all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "High-dose urokinase infarct volume differs between abstract (18.4) and Results (19.3)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Both control deaths were from severe infarction and oedema, so control mean (n=6) may underestimate infarct volume."
+}

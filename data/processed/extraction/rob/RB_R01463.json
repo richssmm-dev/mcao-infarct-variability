@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01463",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Rats were randomly divided'; randomisation method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male adult rats (250 g); group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "ImageJ quantification; blinding not mentioned."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "75 rats: 6 sham, 3 failed modelling, 66 modelled; n=6 per group."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "CD68 and TNF-a immunohistochemistry described; results not reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Treatment 'from day 3 until day 10' conflicts with sacrifice after 24 h reperfusion."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Text says seven groups but lists twelve. Three-week inhibitor dosing also incompatible with 24 h endpoint."
+}

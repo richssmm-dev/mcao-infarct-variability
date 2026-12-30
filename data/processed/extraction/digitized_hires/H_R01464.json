@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01464",
+ "groups": [
+  {
+   "group_id": "R01464_g01",
+   "figure_id": "Fig 1B (MCAO)",
+   "image": "fig_R01464_g01_H2.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 154.3,
+    "v0": 0.1,
+    "p1": 61.0,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 72.8,
+   "err_px": 70.6,
+   "mean": 0.4494,
+   "dispersion_value": null,
+   "dispersion_type": "error bar (type not stated)",
+   "px_per_errorbar": 2.2,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": true,
+   "note": "Native low-resolution JPG (708 px wide); bar is a gray bar with ~1-2 px cap. Cap centre ~2.2 px above bar top (est. dispersion ~0.0094, previous 0.0081) but fewer than 4 px, so dispersion left null. Mean 0.449 agrees with previous 0.4504."
+  }
+ ]
+}

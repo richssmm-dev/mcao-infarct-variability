@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01378",
+ "groups": [
+  {
+   "group_id": "R01378_g01",
+   "figure_id": "Fig 2b",
+   "panel": "b (MCAO)",
+   "image": "data/raw/pdf_pages/fig_R01378_F2b_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 542,
+    "v0": 0,
+    "p1": 152,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 250,
+   "err_px": 181,
+   "mean": 18.72,
+   "dispersion_value": 4.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Mean line with error bars (upper 23.14, lower 14.23, mean 18.72); low-resolution raster."
+  },
+  {
+   "group_id": "R01378_g02",
+   "figure_id": "Fig 6b",
+   "panel": "b (MCAO+NS)",
+   "image": "data/raw/pdf_pages/fig_R01378_F6b_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 573,
+    "v0": 0,
+    "p1": 178,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 281,
+   "err_px": 251,
+   "mean": 29.57,
+   "dispersion_value": 3.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Mean line with error bars (upper 32.61, lower 26.63, mean 29.57); low-resolution raster. Page 9 of PDF (journal p1285)."
+  }
+ ]
+}

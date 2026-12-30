@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01161",
+ "groups": [
+  {
+   "group_id": "R01161_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01161_3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 202,
+    "v0": 0,
+    "p1": 18,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 96,
+   "err_px": 75,
+   "mean": 23.04,
+   "dispersion_value": 4.57,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar M (MCAO, no LIPUS)."
+  }
+ ]
+}

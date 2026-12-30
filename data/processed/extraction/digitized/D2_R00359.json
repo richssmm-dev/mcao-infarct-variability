@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00359",
+ "groups": [
+  {
+   "group_id": "R00359_g02",
+   "figure_id": "Fig 1G",
+   "panel": "I/R bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00359_g_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 234,
+    "v0": 0,
+    "p1": 34,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 88,
+   "err_px": 71,
+   "mean": 292,
+   "dispersion_value": 34,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 13,
+   "unit": "arbitrary units (hyperintense lesion area)",
+   "confidence_0_to_1": 0.6,
+   "note": "Panel G y-axis is 'Hyper intense lesion area' (0-400, not %); unit does not match '% hemisphere lesion area' - needs reviewer decision. Legend n=13 for MRI. I/R group is the control (untreated)."
+  }
+ ]
+}

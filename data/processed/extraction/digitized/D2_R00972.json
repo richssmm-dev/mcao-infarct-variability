@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00972",
+ "groups": [
+  {
+   "group_id": "R00972_g04",
+   "figure_id": "Fig 5B",
+   "panel": "B vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00972_F5B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 262,
+    "v0": 0,
+    "p1": 46,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 128,
+   "err_px": 117,
+   "mean": 18.61,
+   "dispersion_value": 1.53,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of brain",
+   "confidence_0_to_1": 0.8,
+   "note": "Dot plot with mean line and SEM bars; JPG figure from PMC."
+  }
+ ]
+}

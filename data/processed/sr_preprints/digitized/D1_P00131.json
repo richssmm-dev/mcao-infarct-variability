@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00131",
+ "groups": [
+  {
+   "group_id": "P00131_g01",
+   "figure_id": "Fig 2C",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00131_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 1518,
+    "v0": 0,
+    "p1": 1083,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 1156,
+   "err_px": 29,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% infarct volume of whole cerebral tissue (axis reads '% of control')",
+   "confidence_0_to_1": 0.8,
+   "note": "I/R is the untreated control. The caption has its panel letters crossed: it calls B the percentage of infarct volume and C the TTC staining, while the figure prints the TTC plate as B and the bar chart as C. The value is read from the bar chart, whichever letter it carries; the n = 3 that the caption attaches to the quantification is taken with it. Axis is labelled '% of control' but the caption calls it the percentage of infarct volume in whole cerebral tissue, and the sham bar sits at zero, so it is not a normalisation to the control group. Read from a 6x crop."
+  }
+ ]
+}

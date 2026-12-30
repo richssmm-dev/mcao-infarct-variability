@@ -1,0 +1,109 @@
+{
+ "articles": [
+  {
+   "id": "R00025",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO vehicle, 3 d TTC, male C57BL/6J",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods MCAO and Infarct Volume; Figure 2C legend (n=6 per group)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "MCAO model group presumed to receive vehicle (vehicle named in abstract). Long-term cohort reports no infarct. Mean only in figure."
+  },
+  {
+   "id": "R00026",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO vehicle (Veh), TTC after 7 d treatment, C57BL/6",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods TTC staining and statistics; Figure 1B-C legend (n=5 per group)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "TTC timepoint not stated explicitly (after 7 d dosing). Pre-treatment experiment in Supplement has no TTC data in legend; counted once."
+  },
+  {
+   "id": "R00027",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO/reperfusion model group, 24 h TTC, male SD rats",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Results quantitative analysis (n=5 per analysis); Methods TTC; Figure 2B legend"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "no",
+   "note": "Model group untreated (no vehicle named). Deaths per group stated (5 in model) but 'sixty included' is contradictory; n=5 for TTC."
+  },
+  {
+   "id": "R00032",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO/R + PBS, 7 d TTC, male SD rats",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "not_reported",
+     "where": "Methods 2.1, 2.3, 2.5; Figure 2b legend"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "no",
+   "note": "Survival rates per group stated (MCAO/R 50%); n for TTC not given (mNSS table implies about 8). Exclusion criteria listed without counts."
+  },
+  {
+   "id": "R00033",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO without prior exercise, 48 h TTC, male SD rats",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "mm3",
+     "dispersion_type": "SD",
+     "value_source": "text",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods 3.2 (n=12/group); Results 2.3 (175.9 +/- 13.5 mm3); Figure 2 legend"
+    }
+   ],
+   "mortality_reported": "zero_stated",
+   "exclusions_reported": "no",
+   "note": "Control is no-exercise MCAO (inactive procedure). 'All animals completed the study' read as zero mortality; edema-corrected volume."
+  }
+ ]
+}

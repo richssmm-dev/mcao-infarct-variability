@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01973",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat tMCAO with vehicle control, but only behaviour and cytokine mRNA reported; no infarct volume or size measured.",
+ "ft_where": "Results 2.11-2.12; Methods 4.16-4.18; Fig 7",
+ "study": {
+  "doi": "10.3390/ph18121852",
+  "first_author": "",
+  "year": 2025,
+  "country": "China",
+  "journal": "Pharmaceuticals",
+  "funding_source": "Non-profit Central Research Institute Fund of CAMS; NSFC; CIFMS",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

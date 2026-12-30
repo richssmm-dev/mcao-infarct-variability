@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01119",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Distal MCA compression in mice, plasma metabolomics study; injury shown by caspase-3/GFAP immunostaining images only, no infarct volume or size quantified.",
+ "ft_where": "Results, Assessment of Ischemic Injury; Fig 1",
+ "study": {
+  "doi": "10.1007/s12035-017-0827-5",
+  "first_author": "Cambray",
+  "year": 2018,
+  "country": "Spain",
+  "journal": "Molecular Neurobiology",
+  "funding_source": "Autonomous Government of Catalonia; Marato TV3 Foundation; Spanish Minister of Health; FEDER",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00849",
+ "groups": [
+  {
+   "group_id": "R00849_g01",
+   "figure_id": "Fig 7B",
+   "panel": "B (MCAO+Saline bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00849_fig7B_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 363,
+    "v0": 0,
+    "p1": 22,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 119,
+   "err_px": 103,
+   "mean": 100.18,
+   "dispersion_value": 6.57,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of MCAO+saline mean",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01565",
+ "ft_decision": "exclude",
+ "ft_code": "E3",
+ "ft_why": "Rat 'MCAO' made by clamping the internal carotid artery for 180 min, not MCA occlusion; outcome is CD206 Allred score, no infarct volume (also E5).",
+ "ft_where": "Methods: Middle cerebral artery occlusion model; Table 1",
+ "study": {
+  "doi": "10.4103/0028-3886.344631",
+  "first_author": "Machin",
+  "year": 2022,
+  "country": "Indonesia",
+  "journal": "Neurology India",
+  "funding_source": "Ministry of Education and Culture, Universitas Airlangga Institute for Research and Innovation (281/UN3.14/PT/2020)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

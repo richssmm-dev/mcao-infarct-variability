@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00467",
+ "groups": [
+  {
+   "group_id": "R00467_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00467_1B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 250,
+    "v0": 0,
+    "p1": 41,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 53,
+   "err_px": 44,
+   "mean": 471.3,
+   "dispersion_value": 21.5,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-res crop; bar from zero baseline."
+  }
+ ]
+}

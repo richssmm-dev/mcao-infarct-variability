@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00047",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00047_g01",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00047_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 2186,
+    "v0": 0,
+    "p1": 1892,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 2020.0,
+   "err_px": 12.0,
+   "dispersion_type": "SD",
+   "n": 9,
+   "unit": "% focal infarction volume (oedema-corrected)",
+   "confidence_0_to_1": 0.8,
+   "note": "Hand re-reading of the whisker. Bar x 570 to 615, width 46, top 2020; cap rows 2006 to 2010 centred on 2008 over a four-pixel stem. The cap is only nine pixels wide against a bar of 46, narrower than this figure's other caps, which is why the confidence is not higher. Panel, control group and calibration unchanged from the first reading."
+  }
+ ]
+}

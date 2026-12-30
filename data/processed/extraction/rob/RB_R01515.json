@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01515",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, weight ranges given; groups not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Vectors coded; concealment of animal allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"coded to blind the surgeon performing both the virus injections and stroke models\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct \"measured by a person who was blinded to the animal's condition\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=6-8 ranges; no deaths or exclusions reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Exact n per group for infarct unclear; dMCAO rats and MCAO mice."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Surgical anaesthetic not stated in main text."
+}

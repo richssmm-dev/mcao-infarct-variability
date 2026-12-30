@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01654",
+ "groups": [
+  {
+   "group_id": "R01654_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B MCAO box",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01654_g01_D3.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 994,
+    "v0": 0,
+    "p1": 183,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 329,
+   "err_px": 288,
+   "mean": 32.8,
+   "dispersion_value": 4.54,
+   "dispersion_type": "IQR",
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D2",
+   "why_they_differed": "D1 misread Q1 (30.2 whisker end vs box bottom); dispersion IQR=Q3-Q1",
+   "note": "Box plot; mean=median 32.8; Q1 30.28 (px380), Q3 34.82 (px288), whiskers 30.14-37.14; mean not shown"
+  }
+ ]
+}

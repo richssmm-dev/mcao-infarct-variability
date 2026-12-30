@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00694",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "MCAO + buffer control infarct shown only as bar in Fig 7E (SEM stated); group n not given anywhere in text or figure legend.",
+ "ft_where": "Methods p3; Fig 7E p6",
+ "study": {
+  "doi": "10.1096/fj.12-206896",
+  "first_author": "Pekcec",
+  "year": 2013,
+  "country": "USA",
+  "journal": "FASEB J",
+  "funding_source": "NIH",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

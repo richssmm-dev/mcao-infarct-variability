@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01171",
+ "groups": [
+  {
+   "group_id": "R01171_g01",
+   "figure_id": "Fig 1d",
+   "panel": "D hemisphere",
+   "image": "data/raw/pdf_pages/fig_R01171_f1d_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 205,
+    "v0": 0,
+    "p1": 40,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 118,
+   "err_px": 113,
+   "mean": 52.73,
+   "dispersion_value": 3.03,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.6,
+   "note": "WT hemisphere bar assumed as total; low-res image; cortex/striatum also shown."
+  },
+  {
+   "group_id": "R01171_g02",
+   "figure_id": "Fig 5d",
+   "panel": "D hemisphere",
+   "image": "data/raw/pdf_pages/fig_R01171_f5d_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 148,
+    "v0": 0,
+    "p1": 13,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 56,
+   "err_px": 51,
+   "mean": 54.52,
+   "dispersion_value": 2.96,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.6,
+   "note": "WT hemisphere bar assumed as total; low-res image; px in cropped image."
+  }
+ ]
+}

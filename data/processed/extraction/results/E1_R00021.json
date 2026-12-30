@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00021",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Rat permanent electrocoagulation MCAO, vehicle control infarct reported (111.1 ± 6.6 mm3 SEM, 24 h) but number of animals for infarct analysis never stated; n given only for biochemical assays.",
+ "ft_where": "Results (Fig. 2 legend); Methods; Figs 3-6 legends",
+ "study": {
+  "doi": "10.1523/JNEUROSCI.20-12-04398.2000",
+  "first_author": "Rabuffetti",
+  "year": 2000,
+  "country": "Italy",
+  "journal": "Journal of Neuroscience",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

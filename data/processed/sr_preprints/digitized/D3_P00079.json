@@ -1,0 +1,19 @@
+{
+ "screen_id": "P00079",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00079_g01",
+   "figure_id": "NA",
+   "panel": "wildtype littermate control",
+   "mean_value": 36.66,
+   "dispersion_value": 13.64,
+   "dispersion_type": "SD",
+   "n": 10,
+   "unit": "mm3",
+   "value_source": "text",
+   "confidence_0_to_1": 0.65,
+   "note": "D3 adjudication, from the text reading. The caption says data are presented as median plus or minus range, which is not a pairing that converts, and the abstract garbles the companion figure as 3415 per cent plus or minus 1.56 per cent. The 13.64 is treated as an SD and the value kept at 36.66 cubic millimetres with n = 10. A range is a single interval and does not come with a plus or minus, so the label is a misnomer; the paper tested with Student's t test, which compares means. Read as a SEM it would imply an SD of 43 on a mean of 36.66, a CV of 1.2, which a bounded positive quantity cannot have. Read as an SD the CV is 0.37, and the companion measure in the same sentence, percent parenchyma loss at 34.15 plus or minus 13.56, gives 0.40 by the same reading. The confidence is 0.65 to carry the label's wording, and the group is worth dropping in a sensitivity check."
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "screen_id": "R00578",
+ "groups": [
+  {
+   "group_id": "R00578_g02",
+   "figure_id": "Fig 2B",
+   "panel": "control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00578_f2b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 213,
+    "v0": 20,
+    "p1": 18,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 77,
+   "err_px": null,
+   "mean": 47.9,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [
+    53.44,
+    52.82,
+    49.74,
+    49.33,
+    48.92,
+    48.51,
+    48.1,
+    41.95,
+    39.28
+   ],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.5,
+   "note": "mean_px is the horizontal median bar (figure reports median); 9 of 10 dots distinguishable, points approximate; low-resolution image"
+  },
+  {
+   "group_id": "R00578_g03",
+   "figure_id": "Fig 3B",
+   "panel": "control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00578_f3b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 285,
+    "v0": 20,
+    "p1": 20,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 92,
+   "err_px": null,
+   "mean": 49.13,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [
+    53.51,
+    53.06,
+    49.43,
+    48.98,
+    48.53,
+    47.92,
+    43.7,
+    39.17
+   ],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.5,
+   "note": "mean_px is median bar; overlapping dots, only 8 of 10 read; points approximate"
+  },
+  {
+   "group_id": "R00578_g04",
+   "figure_id": "Fig 3B",
+   "panel": "vehicle (Vehicle, '-')",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00578_f3b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 285,
+    "v0": 20,
+    "p1": 20,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": null,
+   "mean": 45.66,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [
+    50.64,
+    50.34,
+    49.43,
+    48.98,
+    43.85,
+    40.83,
+    40.68,
+    34.94
+   ],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.5,
+   "note": "mean_px is median bar; 8 of 10 dots read; points approximate"
+  }
+ ]
+}

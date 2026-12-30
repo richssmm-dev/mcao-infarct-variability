@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01965",
+ "groups": [
+  {
+   "group_id": "R01965_g01",
+   "figure_id": "Fig 6D (left)",
+   "panel": "6D young vehicle (orange)",
+   "image": "data/raw/pdf_pages/fig_R01965_6D_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 668,
+    "v0": 1000000,
+    "p1": 152,
+    "v1": 5000000,
+    "scale": "linear"
+   },
+   "mean_px": 380,
+   "err_px": 354,
+   "mean": 3233000,
+   "dispersion_value": 201000,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "um2 (axis Area um2; not % of slice)",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D2",
+   "why_they_differed": "low-res image; D1 axis calibration/bar top slightly off",
+   "note": "Calibrated 1e6 and 5e6 ticks on 4x upscale of source JPG; bar from zero."
+  },
+  {
+   "group_id": "R01965_g02",
+   "figure_id": "Fig 6D (right)",
+   "panel": "6D aged vehicle (red)",
+   "image": "data/raw/pdf_pages/fig_R01965_6D_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 668,
+    "v0": 1000000,
+    "p1": 152,
+    "v1": 5000000,
+    "scale": "linear"
+   },
+   "mean_px": 388,
+   "err_px": 343,
+   "mean": 3171000,
+   "dispersion_value": 348000,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "um2 (axis Area um2; not % of slice)",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D2",
+   "why_they_differed": "low-res image; D1 axis calibration/bar top slightly off",
+   "note": "Same calibration; bar from zero."
+  }
+ ]
+}

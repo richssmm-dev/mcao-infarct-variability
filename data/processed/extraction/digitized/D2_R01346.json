@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01346",
+ "groups": [
+  {
+   "group_id": "R01346_g01",
+   "figure_id": "Fig 4b",
+   "panel": "b (Lenti box)",
+   "image": "data/raw/pdf_pages/fig_R01346_F4b_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 750,
+    "v0": 0,
+    "p1": 100,
+    "v1": 1.0,
+    "scale": "linear"
+   },
+   "mean_px": 336,
+   "err_px": 461,
+   "mean": 0.637,
+   "dispersion_value": 0.406,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 6,
+   "unit": "relative infarct area",
+   "confidence_0_to_1": 0.9,
+   "note": "Box plot: median 0.637 (mean field holds median), Q1 0.445 (px 461), Q3 0.851 (px 197), IQR width 0.406; whiskers min 0.269 (px 575), max 0.888 (px 173)."
+  }
+ ]
+}

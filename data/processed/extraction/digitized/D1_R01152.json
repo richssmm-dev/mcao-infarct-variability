@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01152",
+ "groups": [
+  {
+   "group_id": "R01152_g01",
+   "figure_id": "Fig. 1A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01152_1_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 305,
+    "v0": 0,
+    "p1": 15,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 125,
+   "err_px": 77,
+   "mean": 310.3,
+   "dispersion_value": 82.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle bar; SD caps at 77 px (393) and 175 px (224); individual points shown (hollow = no/low infarct)."
+  }
+ ]
+}

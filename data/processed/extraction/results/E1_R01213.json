@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01213",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Methods study on planimetry reliability in MCAO rats; only inter/intra-rater agreement reported, no infarct volume mean or dispersion for any group.",
+ "ft_where": "Results; Table 1; Figure 1",
+ "study": {
+  "doi": "10.1016/j.jneumeth.2018.11.012",
+  "first_author": "Braun",
+  "year": 2018,
+  "country": "Germany",
+  "journal": "Journal of Neuroscience Methods",
+  "funding_source": "none (no funding)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

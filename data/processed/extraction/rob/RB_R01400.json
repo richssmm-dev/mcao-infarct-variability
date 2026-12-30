@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01400",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into four groups'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8 weeks, 280-300 g; no between-group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of the n=8 for TTC not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for neurological scoring, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "76 of 80 survived (MCAO 17/20); causes and TTC subset selection (n=8) unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Methods list serum TNF-α, IL-1β, IL-8, MCP-1 in rats; only IL-6 reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "'Representative data from three independent experiments' for in vivo results; pooling unclear."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment applies to neuroscore only. Only room temperature reported."
+}

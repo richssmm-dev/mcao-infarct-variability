@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00807",
+ "groups": [
+  {
+   "group_id": "R00807_g01",
+   "figure_id": "Fig 2C",
+   "image": "C:/Users/06444876907/AppData/Local/Temp/claude/s/866623745113/scratchpad/g01.png",
+   "page": null,
+   "dpi": "upscaled 5x raster",
+   "calibration": {
+    "p0": 940,
+    "v0": 0,
+    "p1": 40,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 197,
+   "err_px": 176,
+   "mean": 66.04,
+   "dispersion_value": 1.87,
+   "dispersion_type": "SEM (upper arm, cap centre)",
+   "px_per_errorbar": 21,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source is a low-resolution raster JPG (no PDF); upscaled 5-6x with Lanczos for reading, so px are upscaled px (~native px x factor). Bar top edge centre vs outer cap centre; error bar read to cap centre line (upper arm only). Native bar ~4 px; resolution-limited."
+  },
+  {
+   "group_id": "R00807_g02",
+   "figure_id": "Fig 4B",
+   "image": "C:/Users/06444876907/AppData/Local/Temp/claude/s/866623745113/scratchpad/g02.png",
+   "page": null,
+   "dpi": "upscaled 5x raster",
+   "calibration": {
+    "p0": 800,
+    "v0": 0,
+    "p1": 85,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 293,
+   "err_px": 271,
+   "mean": 35.45,
+   "dispersion_value": 1.54,
+   "dispersion_type": "SEM (upper arm, cap centre)",
+   "px_per_errorbar": 22,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source is a low-resolution raster JPG (no PDF); upscaled 5-6x with Lanczos for reading, so px are upscaled px (~native px x factor). Bar top edge centre vs outer cap centre; error bar read to cap centre line (upper arm only). WT bar; previous mean 35.29 vs 35.45 now."
+  },
+  {
+   "group_id": "R00807_g03",
+   "figure_id": "Fig 6",
+   "image": "C:/Users/06444876907/AppData/Local/Temp/claude/s/866623745113/scratchpad/g03.png",
+   "page": null,
+   "dpi": "upscaled 3x raster",
+   "calibration": {
+    "p0": 615,
+    "v0": 30,
+    "p1": 90,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 505,
+   "err_px": 457,
+   "mean": 34.19,
+   "dispersion_value": 1.83,
+   "dispersion_type": "SEM (upper arm, cap centre)",
+   "px_per_errorbar": 48,
+   "confidence_0_to_1": 0.75,
+   "agrees_with_previous": true,
+   "note": "Source is a low-resolution raster JPG (no PDF); upscaled 5-6x with Lanczos for reading, so px are upscaled px (~native px x factor). Bar top edge centre vs outer cap centre; error bar read to cap centre line (upper arm only). WT vehicle bar, 3x upscale."
+  }
+ ]
+}

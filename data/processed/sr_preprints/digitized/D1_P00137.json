@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00137",
+ "groups": [
+  {
+   "group_id": "P00137_g01",
+   "figure_id": "Fig 1A",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00137_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 2385,
+    "v0": 0,
+    "p1": 1783,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1924,
+   "err_px": 67,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% cerebral infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO is the untreated control; both bar panels spell its tick label MACO. Caption gives mean +/- SD with n = 6. Read from a 5x crop."
+  }
+ ]
+}

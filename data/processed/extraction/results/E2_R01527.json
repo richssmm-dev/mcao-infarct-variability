@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01527",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 60 min filament MCAO study of hippocampal corticosterone and neurotrophins; no infarct volume or size measured or reported.",
+ "ft_where": "Methods and Results, whole article",
+ "study": {
+  "doi": "10.1134/S1819712421020124",
+  "first_author": "Onufriev",
+  "year": 2021,
+  "country": "Russia",
+  "journal": "Neurochemical Journal",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

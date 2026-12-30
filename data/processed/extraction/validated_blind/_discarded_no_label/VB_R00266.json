@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00266",
+ "groups": [
+  {
+   "group_id": "R00266_g01",
+   "figure_id": "Fig 1B",
+   "image": "fig_R00266_g01_V.png",
+   "calibration": {
+    "p0": 415,
+    "v0": 0,
+    "p1": 24,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 155,
+   "err_px": 134,
+   "mean": 33.3,
+   "dispersion_value": 2.7,
+   "unit": "% lesion area",
+   "confidence_0_to_1": 0.7,
+   "note": "group_label empty; first group (Oil) measured. Estrogen would be mean ~11.0, err ~1.0."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01710",
+ "groups": [
+  {
+   "group_id": "R01710_g01",
+   "figure_id": "Fig 4d",
+   "panel": "d, 3 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01710_fig4d_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 356,
+    "v0": 0,
+    "p1": 77,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 201,
+   "err_px": 178,
+   "mean": 0.167,
+   "dispersion_value": 0.025,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% (adjusted infarct volume; axis 0-0.3 as printed)",
+   "confidence_0_to_1": 0.7,
+   "note": "Error bars drawn upward only; type not stated in legend; axis values are tiny (0.17-0.30) though labelled %"
+  },
+  {
+   "group_id": "R01710_g02",
+   "figure_id": "Fig 4d",
+   "panel": "d, 6 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01710_fig4d_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 356,
+    "v0": 0,
+    "p1": 77,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 112,
+   "err_px": 77,
+   "mean": 0.262,
+   "dispersion_value": 0.038,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% (adjusted infarct volume; axis 0-0.3 as printed)",
+   "confidence_0_to_1": 0.7,
+   "note": "Error bars drawn upward only; type not stated in legend; axis values are tiny (0.17-0.30) though labelled %"
+  },
+  {
+   "group_id": "R01710_g03",
+   "figure_id": "Fig 4d",
+   "panel": "d, 10 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01710_fig4d_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 356,
+    "v0": 0,
+    "p1": 77,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 102,
+   "err_px": 80,
+   "mean": 0.273,
+   "dispersion_value": 0.024,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% (adjusted infarct volume; axis 0-0.3 as printed)",
+   "confidence_0_to_1": 0.7,
+   "note": "Error bars drawn upward only; type not stated in legend; axis values are tiny (0.17-0.30) though labelled %"
+  },
+  {
+   "group_id": "R01710_g04",
+   "figure_id": "Fig 4d",
+   "panel": "d, 24 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01710_fig4d_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 356,
+    "v0": 0,
+    "p1": 77,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 77,
+   "err_px": 42,
+   "mean": 0.3,
+   "dispersion_value": 0.038,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% (adjusted infarct volume; axis 0-0.3 as printed)",
+   "confidence_0_to_1": 0.7,
+   "note": "Error bars drawn upward only; type not stated in legend; axis values are tiny (0.17-0.30) though labelled %"
+  }
+ ]
+}

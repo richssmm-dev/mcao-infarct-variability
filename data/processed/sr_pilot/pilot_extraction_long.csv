@@ -1,0 +1,131 @@
+extractor,id,universe,label,species,occlusion,transient_or_permanent,occlusion_min,unit_category,dispersion_type,value_source,n_reported_how,where
+X,R00002,A,"AAV9-Control (null vector) + 60 min tMCAO, infarct volume by T2-MRI at 7 d",mouse,filament,transient,60,mm3,SD,figure,exact,"Methods 'Focal ischemia'; Figure 4D legend (n = 9/group, mean ± SD)"
+X,R00007,A,"vehicle, 24 h MRI T2WI infarct volume",mouse,filament,transient,,mm3,SEM,text,exact,Results text (97.96 mm3); Figure 4C legend n = 9
+X,R00007,A,"vehicle, 24 h MRI ADC infarct volume",mouse,filament,transient,,mm3,SEM,text,exact,Results text (101.0 mm3); Figure 4C legend n = 9
+X,R00007,A,"vehicle, 24 h TTC infarct volume (%)",mouse,filament,transient,,other,SEM,text,exact,Results text (28.99%); Figure 4E legend n = 13
+X,R00008,A,"control (no intervention), 60 min MCAO, 24 h TTC infarct ratio",rat,filament,transient,60,pct_hemisphere,IQR,figure,exact,"Methods; Abstract (10 per group); Fig. 1 legend (box plots, median and IQR)"
+X,R00010,A,"ECA-ligation model, 45 min tMCAO, 7 d TTC lesion volume (%)",mouse,filament,transient,45,other,SD,text,exact,"Results 'lesion volume' (24.0348 ± 14.65661%); n = 23 analysed, Results mortality section"
+X,R00010,A,"CCA-repair model, 45 min tMCAO, 7 d TTC lesion volume (%)",mouse,filament,transient,45,other,SD,text,exact,"Results 'lesion volume' (28.9981 ± 12.69814%); n = 27 analysed, Results mortality section"
+X,R00014,A,"vehicle, distal FeCl3 MCAo, 24 h cresyl violet lesion volume",mouse,other,permanent,,mm3,SD,figure,exact,Methods 'Distal FeCl3 MCAo'; Figure 2C legend n = 7; Figure 2F legend (mean ± SD)
+X,R00014,A,"vehicle, 30 min tMCAo + IL-1beta, 6 h infarct volume",mouse,filament,transient,30,mm3,SD,figure,range,Methods 'Transient MCAo'; Figure 5B legend n = 8-10; Figure 5D-E legend
+X,R00025,A,"MCAO model group (no EA; vehicle-treated), 3 d TTC, short-term experiment",mouse,filament,transient,60,pct_hemisphere,SEM,figure,per_group_statement,"Methods MCAO, Infarct Volume; Figure 2C legend (n=6 per group, mean ± SEM)"
+X,R00026,A,"MCAO + vehicle (Veh), TTC after 7 d treatment, post-treatment experiment",mouse,filament,transient,60,pct_hemisphere,SD,figure,per_group_statement,"Methods MCAO, TTC, Statistics (mean ± SD); Figure 1B-C legend (n=5 for each group)"
+X,R00027,A,"MCAO model group (no treatment), 24 h TTC",rat,filament,transient,120,pct_hemisphere,SEM,figure,per_group_statement,"Methods Materials, TTC; Results Quantitative analysis (n=5 per analysis); Figure 2B legend"
+X,R00032,A,"MCAO/R + PBS, TTC at day 7",rat,filament,transient,90,pct_brain,SD,figure,not_reported,"Methods 2.1, 2.3, 2.5, 2.10 (mean ± SD); Figure 2b legend"
+X,R00033,A,"MCAO without prior exercise, 48 h TTC, edema-corrected",rat,filament,transient,120,mm3,SD,text,per_group_statement,Results 2.3 (175.9 ± 13.5 mm3); Methods 3.2 (n=12/group); Figure 2 legend (mean ± SD)
+X,R00034,A,"MCAO/R untreated, 1 h/24 h TTC, Fig 1 (sham-comparison experiment)",mouse,filament,transient,60,pct_brain,SD,figure,exact,"Methods TTC; Results 1; Figure 1A,B legend (n = 6, mean ± SD)"
+X,R00034,A,"MCAO/R + shRNA-NEG (negative lentivirus), 1 h/24 h TTC, Fig 2",mouse,filament,transient,60,pct_brain,SD,figure,per_group_statement,"Results 2; Figure 2C,D legend (n = 6 stated at end of legend)"
+X,R00038,A,"MCAO model group (untreated), 24 h TTC infarct ratio",rat,filament,transient,120,pct_brain,SD,figure,exact,"Methods model establishment, statistics; Figure 2C legend (n = 5)"
+X,R00046,A,"MCAO (thrombin-induced embolic), vehicle, 24 h histology infarct volume",mouse,embolic,unclear,,mm3,SEM,text,range,"Methods Thromboembolic Stroke, Statistics; Results 'Effect of rt-PA on Infarct Volume' (38.4 ± 7.5 mm3); Figure 3 legend n = 5-9"
+X,R00065,A,"MCAO control (embolic clot), 24 h TTC total infarct volume",rat,embolic,unclear,,pct_hemisphere,SD,text,per_group_statement,Results (42.41% ± 7.59%); Abstract and Methods (eight rats per group); Figure 1 legend
+X,R00070,A,"MCAO/R untreated, T2 MRI infarct, day 15",rat,filament,transient,90,pct_brain,SD,text,exact,"Methods 2.1, 2.6; Results 3.2 (12.70 ± 3.51%); Figure 4 legend n = 6"
+X,R00070,A,"MCAO/R untreated, T2 MRI infarct, day 1",rat,filament,transient,90,pct_brain,SD,figure,exact,Results 3.2 (day 1 comparison P = 0.684); Figure 4 legend n = 6
+X,R00074,A,"Model + shNC (vector control), 24 h TTC infarct",mouse,filament,transient,60,other,SD,figure,derivable,"Methods Animal experiments (24 mice, 4 groups); Statistics (mean ± SD); Figure 4B legend"
+X,R00076,A,"MCAO + PBS, 24 h TTC infarct",rat,filament,transient,90,pct_brain,SEM,figure,per_group_statement,Methods; Figure 1b legend (n=6 per group)
+X,R00076,A,"MCAO + PBS, 72 h TTC infarct",rat,filament,transient,90,pct_brain,SEM,figure,per_group_statement,Results; Figure 1b legend (n=6 per group)
+X,R00077,A,"MCAO 7 d + scrambled control siRNA, TTC infarct at 7 d",mouse,filament,transient,90,pct_brain,SEM,figure,exact,Methods TTC staining; Figure 3f-g legend (n=5)
+X,R00082,A,"T1DM stroke + PBS, H&E lesion at 14 d",rat,filament,transient,120,pct_hemisphere,SEM,figure,exact,Methods Animal model (PBS n=7); Statistics (mean ± SE); Figure 1B legend
+X,R00082,A,"non-diabetic stroke + control, H&E lesion at 14 d",rat,filament,transient,120,pct_hemisphere,SEM,figure,exact,Methods Animal model (Control n=5); Results; Figure S1B (supplement)
+X,R00091,A,"DMSO vehicle + 60 min MCAO, 24 h TTC infarct volume (core, penumbra, subcortex)",rat,filament,transient,60,mm3,SEM,figure,exact,Methods IV assessment; Figures 2 and 3 legends (n=7)
+X,R00096,A,"tMCAO 1.5 h + vehicle (PBS), 24 h MAP2-negative infarct area %",mouse,filament,transient,90,pct_brain,SEM,figure,range,"Methods Mice, Image Analysis; Figure 5B legend (N = 5-6/group)"
+X,R00097,A,"MCAO/R untreated (anesthesia only), 72 h TTC infarct ratio",rat,other,transient,,pct_brain,SD,figure,per_group_statement,"Methods 2.1 (n = 25/group), 2.3, 2.10 (mean ± SD); Results 3.1, Figure 2(c,d)"
+X,R00098,A,"WT + vehicle (2% DMSO), 48 h TTC infarct volume",mouse,distal,permanent,,mm3,SEM,figure,per_group_statement,Methods Infarct volume quantification (n = 6/group); Figure 1b legend
+X,R00098,A,"AHRflx/flx littermate (Cre-negative) untreated, 48 h TTC infarct volume",mouse,distal,permanent,,mm3,SEM,figure,per_group_statement,"Methods Infarct volume quantification; Figure 1b legend (n = 6/group, SEM)"
+X,R00106,A,"untreated males, 2 h MCAO, 24 h TTC infarct %",rat,filament,transient,120,pct_hemisphere,SEM,text,exact,Methods; Results 'Infarct volume and extent of swelling' (51.2±3.8%); Figure 2B legend (n=6)
+X,R00106,A,"untreated females, 2 h MCAO, 24 h TTC infarct %",rat,filament,transient,120,pct_hemisphere,SEM,text,exact,Results (46.0±3.2%); Figure 2B legend (n=6)
+X,R00110,A,"SPF AB(-/-) conventional microbiota, MCAo, MRI infarct day 1",mouse,filament,unclear,,other,IQR,figure,exact,"Results first section; Figure 1B legend (n=18, box plot min-max whiskers)"
+X,R00118,A,"untreated embolic stroke (ES) model, 72 h H&E",rat,embolic,permanent,,pct_hemisphere,IQR,table,exact,Methods Experimental groups; Results Animal models; Table 3 (n = 6)
+X,R00118,A,"untreated pMCAO (distal ligation + 180 min bilateral CCA occlusion) model, 72 h H&E",rat,distal,permanent,,pct_hemisphere,IQR,table,exact,Methods pMCAO; Table 3 (n = 6); Figure 2A legend
+X,R00122,A,"untreated MCAO, TTC day 15",rat,filament,transient,60,pct_hemisphere,SEM,text,exact,Methods TTC staining (N = 5 per group); Results last section (53.8 +/- 2.1%); Figure 8b legend
+X,R00141,A,"MCAO/R vehicle (solvent) group, 24 h TTC",mouse,filament,transient,60,other,SD,figure,exact,"Methods 2.7, 2.8, 2.11, 2.17; Figure 8E legend (n = 6)"
+X,R00144,A,"placebo, 72 h toluidine blue, SH rats",rat,filament,transient,60,mm3,SD,text,range,Methods Animals (placebo n = 19); Results Infarct volumes; Figure 1 legend (n = 15-16/group)
+X,R00153,F_minus_A,"untreated MCAO, TTC infarct area (time not stated)",rat,filament,unclear,,area_slice,SD,figure,range,"Methods Experiments (10/group), MCAO surgery, TTC assay; Figure 2B legend (n = 4-5)"
+X,R00166,F_minus_A,"MCAO + saline, 14 d TTC infarct (SC herb pair study)",rat,filament,transient,120,other,SD,figure,per_group_statement,"Methods 2.3, 2.4, 2.5, 2.16; Figure 2C legend (n = 10)"
+X,R00175,F_minus_A,"MCAO + saline vehicle at 24 h post-ischemia, infarct volume 72 h post-sepsis, cresyl violet",mouse,filament,transient,20,other,SD,figure,per_group_statement,Methods; Results; Figure 2B legend (n = 6 per group)
+X,R00175,F_minus_A,"MCAO + saline vehicle 24 h before MCAO (preconditioning), infarct volume 3 d after MCAO",mouse,filament,transient,20,other,SD,figure,per_group_statement,Supplementary Figure S2 legend (n = 4 per group)
+X,R00177,F_minus_A,"MCAO/R + PBS, 7 d TTC infarct volume (%)",rat,filament,transient,90,pct_brain,SD,figure,exact,"Methods 2.4, 2.6, 2.15; Figure 1H legend (n = 3)"
+X,R00178,F_minus_A,"wildtype MCAO + vehicle (delayed start 24 h), infarct volume at 14 d, cresyl violet",mouse,filament,transient,20,mm3,SD,text,range,Results section 1 (3.38 +/- 1.22 mm3); Methods statistics (mean +/- SD); Fig 2 legend n = 6-8
+X,R00179,F_minus_A,"MCAO + vehicle (glycol 6000/4000), 24 h TTC infarct",rat,filament,transient,90,pct_hemisphere,SEM,text,per_group_statement,"Methods (Cerebral Ischemia-Reperfusion Model, Infarct); Results 39.89 +/- 2.43%; Figure 1B legend n = 8 per group"
+X,R00182,F_minus_A,"MCAO + saline, TTC infarct area, day 7",rat,filament,unclear,,area_slice,SD,figure,exact,Methods Brain TTC Staining; Stats (mean ± SD); Figure 1b legend n = 5
+X,R00186,F_minus_A,"tMCAO untreated, MRI infarct at 72 h",rat,filament,transient,90,pct_brain,SEM,figure,exact,Methods MRI; Stats; Figure 2J-K legend n = 10
+X,R00186,F_minus_A,"tMCAO + AAV-Empty vector, MRI infarct at 72 h",rat,filament,transient,90,pct_brain,SEM,figure,exact,Results section 2; Figure 2K legend n = 10
+X,R00201,F_minus_A,"MCAO/R, no active stimulation (device worn), MRI day 2",mouse,filament,transient,45,other,SEM,figure,exact,Results Effects of Hybrid...; Figure 3c legend n = 4
+X,R00201,F_minus_A,"MCAO/R, no active stimulation, MRI day 4",mouse,filament,transient,45,other,SEM,figure,exact,Figure 3c legend n = 4
+X,R00201,F_minus_A,"MCAO/R, no active stimulation, MRI day 6",mouse,filament,transient,45,other,SEM,figure,exact,Figure 3c legend n = 4
+X,R00201,F_minus_A,"MCAO/R, no active stimulation, MRI day 16",mouse,filament,transient,45,other,SEM,figure,exact,Figure 3c legend n = 4
+X,R00202,F_minus_A,"MCAO 30 min + vehicle, Fluoro-Jade B infarct, day 10",rat,filament,transient,30,pct_hemisphere,SEM,text,exact,Results 3.1 (39.6% ± 2.9%); Figure 1C legend n = 6; Stats SEM
+X,R00205,F_minus_A,"MCAO/R 120 min, untreated, TTC infarct at 24 h",mouse,filament,transient,120,other,SD,figure,exact,Methods Infarct volume measurement; Figure 7A legend n = 5; Stats mean ± SD
+X,R00207,F_minus_A,"vehicle (0.5% CMC), dMCAO, 14 d TTC infarct, set 1",mouse,distal,permanent,,other,SEM,figure,exact,Methods infarct volume; Stats (mean ± SEM); Fig 2D legend n=6
+X,R00213,F_minus_A,"vehicle, tMCAO 3 h, 24 h TTC edema-corrected",rat,filament,transient,180,other,SEM,figure,per_group_statement,Methods animal model; Stats; Fig 6b legend n=8 per group
+X,R00213,F_minus_A,"control mouse IgG, tMCAO 3 h, 24 h TTC edema-corrected",rat,filament,transient,180,other,SEM,figure,per_group_statement,"Fig 6a,b legend n=8 per group"
+X,R00216,F_minus_A,"untreated tMCAO 2 h, 48 h reperfusion TTC (~49.84% infarct)",rat,filament,transient,120,pct_hemisphere,unclear,text,per_group_statement,Methods Subjects (n=6); Results tMCAO section; Fig 1A
+X,R00216,F_minus_A,"untreated pMCAO, 28 h TTC",rat,filament,permanent,,pct_hemisphere,unclear,figure,per_group_statement,Methods Subjects (n=6); Fig 1B
+X,R00228,F_minus_A,"Lrrc8a fl/fl + corn oil vehicle, 40 min MCAo, 72 h TTC",mouse,filament,transient,40,other,IQR,figure,range,"Fig 3F legend (boxplot, N=10-11); Methods brain lesion"
+X,R00228,F_minus_A,"Lrrc8a fl/+ control, 40 min MCAo, 24 h TTC",mouse,filament,transient,40,other,IQR,figure,range,"Fig 5F legend (boxplot, n=8-13)"
+X,R00228,F_minus_A,"Lrrc8a fl/fl control, 40 min MCAo, 24 h TTC",mouse,filament,transient,40,other,IQR,figure,range,"Fig 5F legend (boxplot, n=8-13)"
+X,R00229,F_minus_A,"DMCI group (diabetic STZ + MCAO + saline), 7 d TTC",rat,filament,permanent,,other,SD,figure,per_group_statement,Grouping (30 per group); Fig 4B legend mean ± SD
+Y,R00002,A,"AAV9-Control (null/GFP) + 60 min tMCAO, 7 d T2-MRI infarct volume",mouse,filament,transient,60,mm3,SD,figure,exact,Methods Focal ischemia; Figure 4C-D legend (n = 9/group)
+Y,R00007,A,"vehicle, 24 h, T2WI MRI infarct volume",mouse,filament,transient,,mm3,SEM,text,exact,Results RG108 section (97.96 mm3); Figure 4C legend n = 9
+Y,R00007,A,"vehicle, 24 h, ADC MRI infarct volume",mouse,filament,transient,,mm3,SEM,text,exact,Results RG108 section (101.0 mm3); Figure 4C legend n = 9
+Y,R00007,A,"vehicle, 24 h, TTC infarct volume",mouse,filament,transient,,other,SEM,text,exact,Results RG108 section (28.99%); Figure 4E legend n = 13
+Y,R00008,A,"control (no intervention), 60 min MCAO, 24 h TTC infarct ratio",rat,filament,transient,60,pct_hemisphere,IQR,figure,exact,Methods; Results Fig. 1; Abstract (10 rats per group)
+Y,R00010,A,"ECA-ligation model, untreated MCAO, 7 d TTC lesion volume",mouse,filament,transient,45,pct_hemisphere,SD,text,exact,"Results lesion volume (24.03 +/- 14.66%, n = 23); Figure 6A"
+Y,R00010,A,"CCA-repair model, untreated MCAO, 7 d TTC lesion volume",mouse,filament,transient,45,pct_hemisphere,SD,text,exact,"Results lesion volume (29.00 +/- 12.70%, n = 27); Figure 6A"
+Y,R00014,A,"vehicle, distal FeCl3 MCAo, 24 h lesion volume (cresyl violet)",mouse,distal,unclear,,other,SD,figure,exact,Figure 2F legend; Figure 2C legend n = 7
+Y,R00014,A,"vehicle, tMCAo + IL-1beta, 30 min, 6 h infarct volume",mouse,filament,transient,30,other,SD,figure,range,Methods tMCAo; Figure 5B and 5D legend (n = 8-10)
+Y,R00025,A,"MCAO vehicle, 3 d TTC, male C57BL/6J",mouse,filament,transient,60,pct_hemisphere,SEM,figure,per_group_statement,Methods MCAO and Infarct Volume; Figure 2C legend (n=6 per group)
+Y,R00026,A,"MCAO vehicle (Veh), TTC after 7 d treatment, C57BL/6",mouse,filament,transient,60,pct_hemisphere,SD,figure,per_group_statement,Methods TTC staining and statistics; Figure 1B-C legend (n=5 per group)
+Y,R00027,A,"MCAO/reperfusion model group, 24 h TTC, male SD rats",rat,filament,transient,120,pct_hemisphere,SEM,figure,per_group_statement,Results quantitative analysis (n=5 per analysis); Methods TTC; Figure 2B legend
+Y,R00032,A,"MCAO/R + PBS, 7 d TTC, male SD rats",rat,filament,transient,90,pct_brain,SD,figure,not_reported,"Methods 2.1, 2.3, 2.5; Figure 2b legend"
+Y,R00033,A,"MCAO without prior exercise, 48 h TTC, male SD rats",rat,filament,transient,120,mm3,SD,text,per_group_statement,Methods 3.2 (n=12/group); Results 2.3 (175.9 +/- 13.5 mm3); Figure 2 legend
+Y,R00034,A,"IS/R + shRNA-NEG lentivirus control, 1 h tMCAO / 24 h TTC (untreated IS/R group in Fig 1/2 not counted separately)",mouse,filament,transient,60,pct_brain,SD,figure,exact,"Methods TTC; Results 'PEG11as silencing reduces acute neuronal damage'; Figure 2C,D legend (n = 6)"
+Y,R00038,A,"MCAO model group (untreated), 2 h ischemia, 24 h TTC",rat,filament,transient,120,pct_brain,SD,figure,exact,Methods model establishment and statistics; Fig 2 legend (n = 5)
+Y,R00046,A,"MCAO (thrombin-induced clot, no rt-PA), 24 h silver-stain histology",mouse,embolic,unclear,,mm3,SEM,text,range,Results 'Effect of rt-PA on Infarct Volume' (38.4+/-7.5 mm3); Figure 3 legend n = 5-9; Statistics s.e.m.
+Y,R00065,A,"MCAO control (no sneezing), clot embolism, 24 h TTC",rat,embolic,unclear,,pct_hemisphere,SD,text,exact,Results (42.41% +/- 7.59%); Figure 1 legend; n = 8 per group in Results
+Y,R00070,A,"MCAO/R untreated, 90 min, T2 MRI infarct day 15",rat,filament,transient,90,pct_brain,SD,text,exact,Results 3.2 (12.70 +/- 3.51%); Figure 4 legend n = 6
+Y,R00070,A,"MCAO/R untreated, 90 min, T2 MRI infarct day 1",rat,filament,transient,90,pct_brain,SD,figure,exact,Methods 2.6; Results 3.2; Figure 4(a) legend n = 6
+Y,R00074,A,"Model (untreated MCAO), 24 h TTC",mouse,filament,transient,60,other,SD,figure,derivable,"Methods Animal experiments (24 mice, 4 groups); Figure 4B legend"
+Y,R00074,A,"Model + shNC (control lentivirus), 24 h TTC",mouse,filament,transient,60,other,SD,figure,derivable,Methods Animal experiments; Figure 4B legend
+Y,R00076,A,"MCAO + PBS, 24 h TTC",rat,filament,transient,90,pct_brain,SEM,figure,per_group_statement,Methods; Results; Figure 1b legend (n=6 per group)
+Y,R00076,A,"MCAO + PBS, 72 h TTC",rat,filament,transient,90,pct_brain,SEM,figure,per_group_statement,Methods; Results; Figure 1b legend (n=6 per group)
+Y,R00077,A,"MCAO 7 d only (untreated), TTC at 7 d",mouse,filament,transient,90,pct_brain,SEM,figure,exact,"Methods MCAO, TTC; Figure 3f-g legend (n=5)"
+Y,R00077,A,"MCAO + scrambled control siRNA, TTC at 7 d",mouse,filament,transient,90,pct_brain,SEM,figure,exact,Figure 3g legend (n=5)
+Y,R00082,A,"T1DM rats, MCAo + PBS, H&E lesion at 14 d",rat,filament,transient,120,pct_hemisphere,SEM,figure,exact,Methods Animal model (n=7); Figure 1B legend
+Y,R00082,A,"non-diabetic rats, MCAo control, H&E lesion at 14 d",rat,filament,transient,120,pct_hemisphere,SEM,figure,exact,Methods Animal model (n=5); Results; Figure S1B (supplement)
+Y,R00091,A,"vehicle (DMSO) + MCAO 60 min, 24 h TTC; core/penumbra/subcortex values",rat,filament,transient,60,mm3,SEM,figure,exact,Methods IV assessment; Figures 2 and 3 legends (n=7)
+Y,R00096,A,"tMCAO 1.5 h + vehicle (PBS), 24 h MAP2 infarct area, male BALB/c",mouse,filament,transient,90,pct_brain,SEM,figure,range,Methods Image Analysis; Results NA-1 Reduces Infarction Volume; Figure 5B legend (N = 5-6/group)
+Y,R00097,A,"MCAO/R group (anesthetic injection only, no TENS), 72 h TTC infarct ratio, male SD rats",rat,filament,transient,,pct_brain,SD,figure,per_group_statement,"Methods 2.1 (n = 25/group), 2.3, 2.5, 2.10; Results 3.1; Figure 2(c,d)"
+Y,R00098,A,"WT + vehicle (2% DMSO), 48 h TTC infarct volume, permanent distal MCAO",mouse,distal,permanent,,mm3,SEM,figure,exact,Methods Infarct volume quantification (n = 6/group); Figure 1b legend
+Y,R00098,A,"AHRflx/flx littermates (genotype control for AHRcKO), no treatment, 48 h TTC infarct volume",mouse,distal,permanent,,mm3,SEM,figure,exact,Methods Infarct volume quantification; Figure 1b legend (n = 6/group)
+Y,R00106,A,"untreated ischaemic males, 1 day TTC infarct, 2 h MCAO",rat,filament,transient,120,pct_hemisphere,SEM,text,exact,Results first section (51.2% +/- 3.8%); Figure 2B legend (n = 6 males)
+Y,R00106,A,"untreated ischaemic females, 1 day TTC infarct, 2 h MCAO",rat,filament,transient,120,pct_hemisphere,SEM,text,exact,Results first section (46.0% +/- 3.2%); Figure 2B legend (n = 6 females)
+Y,R00110,A,"SPF AB(-/-) MCAo, conventional microbiota, no antibiotic, MRI infarct day 1, female mice",mouse,filament,unclear,,other,range,figure,exact,Results first section; Figure 1B legend (SPF AB(-/-) n = 18; box plot min to max)
+Y,R00122,A,"untreated MCAO, TTC day 15",rat,filament,transient,60,pct_hemisphere,SEM,text,exact,Methods TTC staining (N=5 each group); Results 53.8 +/- 2.1%; Figure 8b legend
+Y,R00141,A,"MCAO/R (solvent), TTC 24 h reperfusion",mouse,filament,transient,60,other,SD,figure,per_group_statement,"Methods 2.8, 2.11, 2.17; Figure 8E legend (n=6)"
+Y,R00144,A,"placebo, SH rats, toluidine blue day 3",rat,filament,transient,60,mm3,SD,text,range,Results Infarct volumes (150.55 +/- 23.11 mm3); Figure 1 legend n=15-16/group; Methods n=19 randomized
+Y,R00153,F_minus_A,"untreated MCAO, TTC infarct area",rat,filament,unclear,,pct_brain,SD,figure,range,Methods TTC staining; Figure 2B legend (n=4-5)
+Y,R00166,F_minus_A,"MCAO + saline, 14 d TTC",rat,filament,transient,120,other,SD,figure,per_group_statement,"Methods 2.3, 2.5, 2.16; Figure 2C legend (n = 10)"
+Y,R00175,F_minus_A,"MCAO + saline vehicle at 24 h post-ischemia, cresyl violet at 72 h post-sepsis",mouse,filament,transient,20,other,SD,figure,exact,Methods; Figure 2 legend (n = 6)
+Y,R00175,F_minus_A,"MCAO + saline vehicle 24 h before MCAO (preconditioning experiment), 3 d after MCAO",mouse,filament,transient,20,other,SD,figure,exact,Supplementary Figure S2 legend (n = 4)
+Y,R00177,F_minus_A,"MCAO/R + PBS injection, 7 d TTC",rat,filament,transient,90,pct_brain,SD,figure,exact,"Methods 2.4, 2.6, 2.15; Figure 1H legend (n = 3)"
+Y,R00178,F_minus_A,"wildtype MCAO + vehicle from 24 h, infarct at 14 d",mouse,filament,transient,40,mm3,SD,text,range,Results section 1 (3.38 ± 1.22 mm3); Methods; Fig 2 legend (n = 6-8)
+Y,R00179,F_minus_A,"MCAO + vehicle (glycol 6000/4000), 24 h TTC",rat,filament,transient,90,pct_hemisphere,SEM,text,exact,"Methods; Results (39.89% ± 2.43%); Figure 1 legend (n = 8, SEM)"
+Y,R00182,F_minus_A,"MCAO + saline, TTC day 7 infarct area",rat,filament,unclear,,area_slice,SD,figure,exact,Methods Brain TTC Staining; Figure 1b legend (n = 5); Statistics (mean ± SD)
+Y,R00186,F_minus_A,"tMCAO untreated, MRI 72 h infarct %",rat,filament,transient,90,pct_brain,SEM,figure,exact,Methods MRI; Figure 2J-K legend (n = 10)
+Y,R00186,F_minus_A,"tMCAO + AAV-Empty, MRI 72 h infarct %",rat,filament,transient,90,pct_brain,SEM,figure,exact,Methods MRI; Figure 2J-K legend (n = 10)
+Y,R00201,F_minus_A,"MCAO/R untreated, MRI day 2",mouse,filament,transient,45,other,SEM,figure,exact,Results; Figure 3c legend (n = 4 per group)
+Y,R00201,F_minus_A,"MCAO/R untreated, MRI day 4",mouse,filament,transient,45,other,SEM,figure,exact,Figure 3c legend (n = 4 per group)
+Y,R00201,F_minus_A,"MCAO/R untreated, MRI day 6",mouse,filament,transient,45,other,SEM,figure,exact,Figure 3c legend (n = 4 per group)
+Y,R00201,F_minus_A,"MCAO/R untreated, MRI day 16",mouse,filament,transient,45,other,SEM,figure,exact,Figure 3c legend (n = 4 per group)
+Y,R00202,F_minus_A,"vehicle (saline), 30 min MCAO, Fluoro-Jade B infarct day 10",rat,filament,transient,30,pct_hemisphere,SEM,text,exact,Results 39.6 ± 2.9%; Figure 1C legend (n = 6); Statistics SEM
+Y,R00205,F_minus_A,"MCAO (untreated), TTC 24 h, edema-corrected infarct volume",mouse,filament,transient,120,other,SD,figure,exact,Methods Infarct volume measurement; Figure 7A legend (n = 5); Statistics mean ± SD
+Y,R00207,F_minus_A,"vehicle (0.5% CMC), dMCAO, 14 d TTC, exp 1",mouse,distal,permanent,,other,SEM,figure,exact,Methods 2.4 and 2.9; Fig 2C-D legend n=6; Statistics SEM
+Y,R00213,F_minus_A,"control mouse IgG 100 ug iv, 3 h tMCAO, 24 h TTC",rat,filament,transient,180,other,SEM,figure,per_group_statement,Methods animal model; Fig 6a-b legend n=8 rats per group
+Y,R00213,F_minus_A,"vehicle, 3 h tMCAO, 24 h TTC",rat,filament,transient,180,other,SEM,figure,per_group_statement,Results Effect of M4M in stroke; Fig 6 legend
+Y,R00216,F_minus_A,"tMCAO 2 h, untreated stroke group, TTC (24/48 h reperfusion)",rat,filament,transient,120,other,unclear,text,per_group_statement,Subjects (n=6 per timepoint); Results: ~49.84% infarct volume; Fig 1A legend
+Y,R00216,F_minus_A,"pMCAO 28 h, untreated stroke group, TTC",rat,filament,permanent,,other,unclear,figure,per_group_statement,Subjects (n=6); Fig 1A-B legend
+Y,R00228,F_minus_A,"Lrrc8a fl/fl + oil, 40 min MCAo, 72 h TTC (astrocyte KO exp)",mouse,filament,transient,40,other,individual_points,figure,range,Results Fig 3F legend N=10-11; Brain lesion measurements
+Y,R00228,F_minus_A,"iaKO (Aldh1l1CreERT2;fl/fl) + oil, no deletion, 72 h TTC",mouse,filament,transient,40,other,individual_points,figure,range,Fig 3F legend N=10-11
+Y,R00228,F_minus_A,"fl/+ control, 40 min MCAo, 24 h TTC (brain-wide KO exp)",mouse,filament,transient,40,other,individual_points,figure,range,Fig 5F legend n=8-13/group
+Y,R00228,F_minus_A,"fl/fl control, 40 min MCAo, 24 h TTC (brain-wide KO exp)",mouse,filament,transient,40,other,individual_points,figure,range,Fig 5F legend n=8-13/group
+Y,R00229,F_minus_A,"DMCI (diabetic + pMCAO, saline), 7 d TTC",rat,filament,permanent,,other,SD,figure,per_group_statement,Grouping and Treatment (30 per group); Fig 4B legend mean+/-SD

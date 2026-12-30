@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01368",
+ "groups": [
+  {
+   "group_id": "R01368_g01",
+   "figure_id": "Fig 2B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01368_g01_H8.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 1162,
+    "v0": 0,
+    "p1": 210,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 349,
+   "err_px": 27,
+   "mean": 34.16,
+   "dispersion_value": 1.13,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 27,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Source is a 669 px wide JPEG (no PDF); upscaled 8x with Lanczos, so 600 dpi is not applicable (dpi null). Vehicle bar: mean line at 349, lower cap centre 376 (upper cap merged with squares, taken symmetric at 322); err 27 px on the 8x image = 3.4 native px. Cap centre convention. SD/SEM type not stated in figure; assumed SEM as in previous reading."
+  }
+ ]
+}

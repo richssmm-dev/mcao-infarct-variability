@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00036",
+ "ft_decision": "exclude",
+ "ft_code": "E3",
+ "ft_why": "Called dMCAo in abstract, but Methods describe Rose Bengal photothrombosis ('Photothrombotic Stroke Model'); not MCA occlusion.",
+ "ft_where": "Methods: Photothrombotic Stroke Model; Abstract",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "USA",
+  "journal": "Frontiers in Immunology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes (randomly divided into groups)",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "Institutional Animal Care and Use Committee of Henry Ford Health System",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

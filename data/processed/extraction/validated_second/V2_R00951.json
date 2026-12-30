@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00951",
+ "groups": [
+  {
+   "group_id": "R00951_g02",
+   "figure_id": "Fig 2c (infarct volume mm3, 5 days, black bar mTNF wt/wt)",
+   "image": "data/raw/pdf_pages/fig_R00951_g02_V.png",
+   "calibration": {
+    "p0": 745,
+    "v0": 0,
+    "p1": 229,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 370,
+   "err_px": 314,
+   "mean": 14.53,
+   "dispersion_value": 2.18,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "dispersion = upper error-bar length (SD/SEM unknown). Figure shows mm3, not % of cortex."
+  }
+ ]
+}

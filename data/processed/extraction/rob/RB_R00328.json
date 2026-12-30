@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00328",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"30 male SD rats were randomly divided into 3 groups\"; method not specified. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 10 months, 300-350 g stated overall; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing arrangement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for outcome assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "30 rats in 3 groups, but infarct figure reports n=6; unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct rate and amino acid outcomes of ischaemic groups are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Only rats with neurological score 2 accepted; microdialysis probes implanted before MCAO."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Journal supplement. Chloral hydrate anaesthesia at MCAO. Temperature only reported for post-implantation recovery room."
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00938",
+ "groups": [
+  {
+   "group_id": "R00938_g01",
+   "figure_id": "Fig 2A",
+   "image": "fig_R00938_V.png",
+   "calibration": {
+    "p0": 538,
+    "v0": 0,
+    "p1": 72,
+    "v1": 440,
+    "scale": "linear"
+   },
+   "mean_px": 178,
+   "err_px": 157,
+   "mean": 339.9,
+   "dispersion_value": 19.8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "error bar assumed upper whisker; SD/SEM not distinguished"
+  }
+ ]
+}

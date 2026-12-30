@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01202",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 250-300 g; body weight by group not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "high",
+   "support": "Study 'did not completely fulfill the standard of good laboratory in allocation concealment'."
+  },
+  "random_housing": {
+   "judgement": "high",
+   "support": "Dehydration rats housed singly; euhydration rats housed in pairs."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Manual ROI measurement; blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Deaths reported by group and timepoint: dehydration 7/15; control 3/10 before 4 h."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Control n differs between 1 h (10) and 4 h (7)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Deaths are accounted for, but authors warn of attrition bias (large infarcts lost). Zoletil (tiletamine, NMDA antagonist) scored as ketamine."
+}

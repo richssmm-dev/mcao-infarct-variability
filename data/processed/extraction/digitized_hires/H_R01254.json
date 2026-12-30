@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01254",
+ "groups": [
+  {
+   "group_id": "R01254_g01",
+   "figure_id": "Fig 2B,C",
+   "image": "fig_R01254_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 325.5,
+    "v0": 0,
+    "p1": 7.5,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 58,
+   "err_px": 44.5,
+   "mean": 420.6,
+   "dispersion_value": 21.2,
+   "dispersion_type": "SEM (assumed from caption/figure; cap-outer-edge convention)",
+   "px_per_errorbar": 13.5,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source JPG is native low-res (no gain from 600 dpi); MCAo bar; ticks and bar rows located by pixel scan; cap centre. Agrees with previous (mean 0.9% diff)."
+  }
+ ]
+}

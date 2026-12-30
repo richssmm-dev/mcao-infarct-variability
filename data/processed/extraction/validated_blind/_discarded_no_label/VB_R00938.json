@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00938",
+ "groups": [
+  {
+   "group_id": "R00938_g01",
+   "figure_id": "Fig 2A",
+   "image": "fig_R00938_2A_V.png",
+   "calibration": {
+    "p0": 612,
+    "v0": 0,
+    "p1": 52,
+    "v1": 440,
+    "scale": "linear"
+   },
+   "mean_px": 181,
+   "err_px": 154,
+   "mean": 338.6,
+   "dispersion_value": 359.9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "group_label empty; bar assigned by group order (assumed): Saline"
+  }
+ ]
+}

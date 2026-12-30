@@ -1,0 +1,130 @@
+{
+ "screen_id": "R01796",
+ "groups": [
+  {
+   "group_id": "R01796_g01",
+   "figure_id": "Fig 5b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01796_5bz_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 308,
+    "v0": 0,
+    "p1": 39,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 134,
+   "err_px": 107,
+   "mean": 0.3234,
+   "dispersion_value": 0.0502,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "fraction (axis labelled %; 0-0.5)",
+   "confidence_0_to_1": 0.7,
+   "note": "Vehicle bar. Axis labelled % but scale 0-0.5, likely fraction (x100 = %)."
+  },
+  {
+   "group_id": "R01796_g02",
+   "figure_id": "Fig 5b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01796_5bz_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 308,
+    "v0": 0,
+    "p1": 39,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 131,
+   "err_px": 93,
+   "mean": 0.329,
+   "dispersion_value": 0.0706,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "fraction (axis labelled %; 0-0.5)",
+   "confidence_0_to_1": 0.7,
+   "note": "MCAO untreated bar. Axis labelled % but scale 0-0.5."
+  },
+  {
+   "group_id": "R01796_g03",
+   "figure_id": "Fig 2c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01796_2cz_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 258,
+    "v0": 0,
+    "p1": 35,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 87,
+   "err_px": 63,
+   "mean": 0.3067,
+   "dispersion_value": 0.0431,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "fraction (axis labelled %; 0-0.4)",
+   "confidence_0_to_1": 0.7,
+   "note": "WT MCAO bar."
+  },
+  {
+   "group_id": "R01796_g04",
+   "figure_id": "Fig 4b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01796_4bz_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 246,
+    "v0": 0,
+    "p1": 46,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 70,
+   "err_px": 63,
+   "mean": 0.264,
+   "dispersion_value": 0.0105,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "fraction (axis labelled %; 0-0.3)",
+   "confidence_0_to_1": 0.6,
+   "note": "MCAO+Vehicle bar, small error bar."
+  },
+  {
+   "group_id": "R01796_g05",
+   "figure_id": "Fig 4b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01796_4bz_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 246,
+    "v0": 0,
+    "p1": 46,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 65,
+   "err_px": 57,
+   "mean": 0.2715,
+   "dispersion_value": 0.012,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "fraction (axis labelled %; 0-0.3)",
+   "confidence_0_to_1": 0.6,
+   "note": "MCAO bar, small error bar."
+  }
+ ]
+}

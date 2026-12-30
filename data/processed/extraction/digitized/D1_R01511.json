@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01511",
+ "groups": [
+  {
+   "group_id": "R01511_g01",
+   "figure_id": "Fig 5E",
+   "panel": "PBS bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01511_fig5e_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 652,
+    "v0": 0,
+    "p1": 95,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 239,
+   "err_px": 183,
+   "mean": 37.07,
+   "dispersion_value": 5.03,
+   "dispersion_type": "SD",
+   "points": [
+    45.33,
+    40.04,
+    36.71,
+    35.91,
+    33.57,
+    32.05
+   ],
+   "n": 6,
+   "unit": "% of whole brain",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from 0 baseline; 6 points read individually."
+  }
+ ]
+}

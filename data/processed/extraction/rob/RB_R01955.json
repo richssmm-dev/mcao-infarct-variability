@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01955",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned to five experimental groups'; no method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 25-30 g overall; no per-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Cage conditions only."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding of TTC quantification described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Only range 'n = 5-8 per group'; deaths and exclusions not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, behaviour, oxidative stress, blot and proteomic outcomes all have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Figure legend says NFPS given before MCAO, text says 24 h after."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Permanent distal MCAO plus CCA occlusion, ketamine/xylazine. Temperature control is the post-operative 25-27 C recovery chamber only."
+}

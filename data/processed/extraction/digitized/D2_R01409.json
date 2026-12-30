@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01409",
+ "groups": [
+  {
+   "group_id": "R01409_g01",
+   "figure_id": "Fig. 1B",
+   "panel": "B (Ischemia)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01409_F1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 239,
+    "v0": 0,
+    "p1": 19,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 155,
+   "err_px": 148,
+   "mean": 0.1527,
+   "dispersion_value": 0.0128,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "ratio",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-res image (~55 px per 0.1); control sham bar is zero."
+  },
+  {
+   "group_id": "R01409_g02",
+   "figure_id": "Fig. 1B",
+   "panel": "B (Ischemia/reperfusion)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01409_F1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 239,
+    "v0": 0,
+    "p1": 19,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 71,
+   "err_px": 55,
+   "mean": 0.3055,
+   "dispersion_value": 0.029,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "ratio",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-res image."
+  }
+ ]
+}

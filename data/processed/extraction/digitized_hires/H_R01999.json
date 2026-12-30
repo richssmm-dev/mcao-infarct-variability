@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01999",
+ "groups": [
+  {
+   "group_id": "R01999_g01",
+   "figure_id": "Fig 1d (I/R)",
+   "image": "data/raw/pdf_pages/fig_R01999_g01_H.png",
+   "page": 3,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 490.5,
+    "v0": 30,
+    "p1": 74.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 505,
+   "err_px": 458.5,
+   "mean": 29.65,
+   "dispersion_value": 1.12,
+   "dispersion_type": "SEM/SD (type not re-verified; as previously extracted)",
+   "px_per_errorbar": 46.5,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Embedded raster (about 4 px blocks at 1200 dpi). Ticks 30 and 40 (centres of tick strokes); bar top = outer edge of the bar (~y 503-507). Upper-only error bar; its cap is a thick horizontal line (rows 447-470, 24 px, thicker than the 16 px axis ticks, so it may merge with another element). Centre of the cap used (458.5); using its outer edge would give 1.40 and its lower edge 0.84. Dispersion 1.12 vs previous 1.25 (within 10%, mean 29.65 vs 29.52)."
+  }
+ ]
+}

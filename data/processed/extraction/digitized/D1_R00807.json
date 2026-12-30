@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00807",
+ "groups": [
+  {
+   "group_id": "R00807_g01",
+   "figure_id": "Fig 2C",
+   "panel": "GFP bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00807_2C_D1.png (3x upscaled crop of f2.jpg)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 683,
+    "v0": 0,
+    "p1": 144,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 238,
+   "err_px": 226,
+   "mean": 66.05,
+   "dispersion_value": 1.78,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "% of cortex",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline."
+  },
+  {
+   "group_id": "R00807_g02",
+   "figure_id": "Fig 4B",
+   "panel": "WT bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00807_4B_D1.png (4x upscaled crop of f4.jpg)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 683,
+    "v0": 0,
+    "p1": 103,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 274,
+   "err_px": 257,
+   "mean": 35.26,
+   "dispersion_value": 1.46,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline."
+  },
+  {
+   "group_id": "R00807_g03",
+   "figure_id": "Fig 6",
+   "panel": "WT Vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00807_f6_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 525,
+    "v0": 0,
+    "p1": 91,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 229,
+   "err_px": 211,
+   "mean": 34.1,
+   "dispersion_value": 2.08,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; WT vehicle (lenti-GFP) bar."
+  }
+ ]
+}

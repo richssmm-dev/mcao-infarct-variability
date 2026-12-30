@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01436",
+ "groups": [
+  {
+   "group_id": "R01436_g01",
+   "figure_id": "Fig 1c",
+   "panel": "Stroke+Saline (first group)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01436_f1c_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 746,
+    "v0": 10,
+    "p1": 42,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 296,
+   "err_px": 173,
+   "mean": 35.57,
+   "dispersion_value": 6.99,
+   "dispersion_type": "SD",
+   "points": [
+    43.75,
+    39.26,
+    36.76,
+    36.76,
+    34.15,
+    23.12
+   ],
+   "n": 6,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Scatter with mean line and SD whiskers; lower whisker 28.69 (SD 6.88). Two points at about 36.8 are at the same height (left and right). Page 3 crop box limited to first group."
+  }
+ ]
+}

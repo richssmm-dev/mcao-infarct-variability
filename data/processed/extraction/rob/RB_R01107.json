@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01107",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 10-12 weeks, 250-300 g; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding during surgery or care not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "\"some animals were euthanized\" for TTC; selection method not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct area \"measured under observer blinded conditions\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "N=6 per group for TTC; animals used, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Author holds patent on phenserine use; TTC timing conflicts (24 h versus two days)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Chloral hydrate anaesthesia. Vehicle contains DMSO. Author manuscript version."
+}

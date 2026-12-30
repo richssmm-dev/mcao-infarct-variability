@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00527",
+ "groups": [
+  {
+   "group_id": "R00527_g01",
+   "figure_id": "Fig 3b",
+   "image": "fig_R00527_g01_H.png",
+   "page": 7,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1294,
+    "v0": 0,
+    "p1": 91,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 210,
+   "err_px": 126,
+   "mean": 54.06,
+   "dispersion_value": 4.19,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 84,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Vector figure; bar top line centre vs cap line centre."
+  }
+ ]
+}

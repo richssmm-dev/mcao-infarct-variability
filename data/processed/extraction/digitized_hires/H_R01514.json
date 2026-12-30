@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01514",
+ "groups": [
+  {
+   "group_id": "R01514_g01",
+   "figure_id": "Fig 2B",
+   "image": "fig_R01514_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 670,
+    "v0": 0,
+    "p1": 115,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 271,
+   "err_px": 246,
+   "mean": 28.76,
+   "dispersion_value": 1.8,
+   "dispersion_type": "error bar (upper cap; SD/SEM not stated in the panel)",
+   "px_per_errorbar": 25,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "MCAO+sh-NC bar (green); bar top at centre of thick black border, cap centre."
+  }
+ ]
+}

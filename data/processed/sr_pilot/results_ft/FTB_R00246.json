@@ -1,0 +1,12 @@
+{
+ "label": "FTB:R00246@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00246",
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat suture MCAO with standard-cage control, but no infarct volume measured; only Rogers score, Western blots, CD34/VEGF/eNOS immunostaining.",
+   "where": "Results 3.1-3.4 and Figures 1-8 legends; Methods 2.2-2.6"
+  }
+ ]
+}

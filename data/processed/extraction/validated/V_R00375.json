@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00375",
+ "groups": [
+  {
+   "group_id": "R00375_g02",
+   "figure_id": "Fig 2",
+   "image": "data/raw/pdf_pages/fig_R00375_V.png",
+   "calibration": {
+    "p0": 777,
+    "v0": 50,
+    "p1": 35,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 693,
+   "err_px": 656,
+   "mean": 72.6,
+   "dispersion_value": 10.0,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Striatum, solid black bar (Group II), upper error bar only. Page render also showed article text with printed values (seen inadvertently); measurement is from the figure."
+  }
+ ]
+}

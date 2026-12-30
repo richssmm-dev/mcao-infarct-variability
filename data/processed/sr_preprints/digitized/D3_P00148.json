@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00148",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00148_g01",
+   "figure_id": "Fig 1D",
+   "panel": "NC siRNA",
+   "image": "data/raw/preprint_figures/P00148_p19.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 1732,
+    "v0": 0,
+    "p1": 1228,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 1490,
+   "dispersion_type": "unreadable_at_posted_resolution",
+   "n": 6,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.7,
+   "note": "D3 adjudication, excluded. The figure is illegible at the resolution the preprint was posted at, so no error bar could be measured. Excluded from the synthesis. The protocol requires a dispersion alongside the central value and none can be obtained: the mean is readable and the whisker is not. The group stays on record, and the study would come back if a legible version of the figure ever appeared.",
+   "excluded": true
+  }
+ ]
+}

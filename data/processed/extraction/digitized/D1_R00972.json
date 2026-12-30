@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00972",
+ "groups": [
+  {
+   "group_id": "R00972_g04",
+   "figure_id": "Fig 5B",
+   "panel": "B vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00972_5Bz_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 262,
+    "v0": 0,
+    "p1": 45,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 128,
+   "err_px": 116,
+   "mean": 18.53,
+   "dispersion_value": 1.65,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of brain",
+   "confidence_0_to_1": 0.8,
+   "note": "Mean line at 128px; upper SEM end 116px, lower 139px (symmetric ~1.65). Dispersion type SEM assumed from plot convention (legend gives none; batch says SEM)."
+  }
+ ]
+}

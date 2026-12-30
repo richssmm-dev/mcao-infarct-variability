@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01016",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Forty-two rats were randomized'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 12 weeks, about 300 g overall; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described for animals."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "'Rats scoring 0 and 4 points were excluded from the study and replaced'; numbers not given."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Longa neurological scoring at 24 hours described, but no scores reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "TTC methods say one rat per group; Figure 4 reports n=6."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Outcome is infarct area percentage, not volume. Temperature reported only for housing."
+}

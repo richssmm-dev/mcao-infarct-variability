@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01451",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Mice \"were randomly allocated to 3 groups\"; method not specified. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 20-25 g; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed 5 per cage; no random placement described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons/caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All data were evaluated or quantified in a completely blind manner\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "22 of 130 mice died of haemorrhage and were excluded; not given per group."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All methods described have reported results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Group sizes differ by assay (n=3-6); 24 h and 72 h groups are separate animals."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Isoflurane; core temperature 36.8-37.2 C; 1 h MCAO; infarct by TTC, % of slices, n=6 per group."
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00159",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00159_g01",
+   "figure_id": "Fig 2B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00159_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 990,
+    "v0": 0,
+    "p1": 464,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 717.0,
+   "err_px": 31.5,
+   "dispersion_type": "SD",
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker; the automatic pass took the brain photographs in panel A for bars. Panel B, the MCAO bar, is white with a black outline: walls at x 1004 to 1011 and 1122 to 1128, a top line seven pixels thick at rows 717 to 723, and nothing but the walls below it. Bar top 717, cap rows 683 to 688 centred on 685.5 and 61 pixels wide, over an eight-pixel stem. The 65-pixel mark at rows 656 to 671 is the four asterisks. This confirms the first reading rather than changing it. The caption of the figure above says the error bars are the standard error of the mean. Calibration unchanged from the first reading."
+  }
+ ]
+}

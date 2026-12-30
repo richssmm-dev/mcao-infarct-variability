@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00772",
+ "groups": [
+  {
+   "group_id": "R00772_g01",
+   "figure_id": "Fig 1A",
+   "panel": "A (WT-MCAo)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00772_f1_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 170,
+    "v0": 0,
+    "p1": 42,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 95,
+   "err_px": 83,
+   "mean": 23.44,
+   "dispersion_value": 3.75,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 12,
+   "unit": "% (lesion volume)",
+   "confidence_0_to_1": 0.7,
+   "note": "Axis title '% of lesion volume (±SE)'; small image, calibration from full-figure grid."
+  }
+ ]
+}

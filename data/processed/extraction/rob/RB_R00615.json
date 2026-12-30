@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00615",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "'Male, 8-14 weeks old C57BL/6 mice, weighing 25-30 g'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "high",
+   "support": "'induction of ischaemia blinded to treatment groups was not fully possible'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "'done in a blinded manner whenever it was possible'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Survival percentages reported, but per-group allocated and analysed numbers not given."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported, some as 'data not shown'."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct measured only in 24 h survivors; group sizes given as ranges."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment was only 'whenever possible'."
+}

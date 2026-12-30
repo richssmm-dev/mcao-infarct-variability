@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00003",
+ "groups": [
+  {
+   "group_id": "R00003_g01",
+   "figure_id": "Fig. 3 / text",
+   "image": "fig_vb1_R00003_g01.png",
+   "calibration": {
+    "p0": 601,
+    "v0": 0,
+    "p1": 13,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 213,
+   "err_px": 88,
+   "mean": 65.99,
+   "dispersion_value": 21.25,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "group_label empty; assumed Vehicle Total bar (err top 87.24). dispersion_value=err-bar length."
+  }
+ ]
+}

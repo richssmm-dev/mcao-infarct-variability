@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00656",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animals were randomly assigned to NOS inhibitors or vehicle groups\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "P7 pups, 17-21 g, both sexes; no between-group baseline comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing arrangement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding of surgeons or caregivers described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"Two investigators, who were blind to the treatment group, determined the size of the lesion\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "PBS n=14 for Doppler but 12 for infarct, unexplained; L-NAME mortality mentioned, not quantified."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "One PBS group apparently shared across inhibitor experiments; litter not considered."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Three L-NIO male pups died; neonatal (P7) model."
+}

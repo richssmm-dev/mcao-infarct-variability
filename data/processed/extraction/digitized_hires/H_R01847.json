@@ -1,0 +1,97 @@
+{
+ "screen_id": "R01847",
+ "groups": [
+  {
+   "group_id": "R01847_g01",
+   "figure_id": "Fig. 1C",
+   "image": "data/raw/pdf_pages/fig_R01847_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 394,
+    "v0": 0,
+    "p1": 309,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 331,
+   "err_px": 326,
+   "mean": 37.06,
+   "dispersion_value": 2.94,
+   "dispersion_type": "SD (assumed; legend not re-read)",
+   "px_per_errorbar": 5,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": true,
+   "note": "Day-3 tMCAO. Source JPG is only 759 px wide (native resolution, no vector data); upsampled 6x, values read from native pixel rows. Dot-plot with mean+/-error bar overlaid by 3-px data dots; caps read as centre of cap line; error taken as top cap to mean, bottom cap agrees. Error bar rests on only ~5 native px, so +/-0.3 units is within one-pixel uncertainty."
+  },
+  {
+   "group_id": "R01847_g03",
+   "figure_id": "Fig. 1C",
+   "image": "data/raw/pdf_pages/fig_R01847_g03_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 394,
+    "v0": 0,
+    "p1": 309,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 334.5,
+   "err_px": 330.0,
+   "mean": 35.0,
+   "dispersion_value": 2.65,
+   "dispersion_type": "SD (assumed; legend not re-read)",
+   "px_per_errorbar": 4.5,
+   "confidence_0_to_1": 0.35,
+   "agrees_with_previous": true,
+   "note": "Day-14 tMCAO. Top cap at row 330.5, bottom cap at 339.5 (4 vs 5 px), averaged to 4.5 px. Source JPG is only 759 px wide (native resolution, no vector data); upsampled 6x, values read from native pixel rows. Dot-plot with mean+/-error bar overlaid by 3-px data dots; caps read as centre of cap line; error taken as top cap to mean, bottom cap agrees. Error bar rests on only ~5 native px, so +/-0.3 units is within one-pixel uncertainty."
+  },
+  {
+   "group_id": "R01847_g04",
+   "figure_id": "Fig. 5E",
+   "image": "data/raw/pdf_pages/fig_R01847_g04_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 512.5,
+    "v0": 0,
+    "p1": 359.5,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 399.5,
+   "err_px": 392.5,
+   "mean": 22.16,
+   "dispersion_value": 1.47,
+   "dispersion_type": "SEM (mean+/-error bar, 6 dots; not re-checked in legend)",
+   "px_per_errorbar": 7.5,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "tMCAO control. Caps at rows 392.5 and 407.5 around mean line at 399.5 (7 and 8 px); dispersion from top half = 1.37, bottom half 1.57, mean of both 1.47. Native JPG 740 px wide."
+  },
+  {
+   "group_id": "R01847_g06",
+   "figure_id": "Fig. 6C",
+   "image": "data/raw/pdf_pages/fig_R01847_g06_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 333.5,
+    "v0": 0,
+    "p1": 203.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 279,
+   "err_px": 276,
+   "mean": 20.96,
+   "dispersion_value": 1.15,
+   "dispersion_type": "SEM/SD (not re-checked)",
+   "px_per_errorbar": 3,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": true,
+   "note": "Day-7 tMCAO (3 dots). Mean line at row 279, caps at 276 and 281.5 (3 and 2.5 px), mostly hidden by 5-px square markers. Native JPG 754 px wide. Mean differs 0.3 from previous."
+  }
+ ]
+}

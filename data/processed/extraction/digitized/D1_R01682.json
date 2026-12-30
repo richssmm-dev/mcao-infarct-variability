@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01682",
+ "groups": [
+  {
+   "group_id": "R01682_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01682_p6_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 1156,
+    "v0": 0,
+    "p1": 820,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 923,
+   "err_px": 897,
+   "mean": 34.67,
+   "dispersion_value": 3.87,
+   "dispersion_type": "individual_points",
+   "points": [
+    40.48,
+    38.24,
+    36.16,
+    33.18,
+    32.44,
+    29.17
+   ],
+   "n": 6,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Box plot: median 34.67, Q3 38.54, Q1 31.70, whiskers 40.48/29.17; mean computed from points = 34.95; dispersion_value = Q3-median"
+  }
+ ]
+}

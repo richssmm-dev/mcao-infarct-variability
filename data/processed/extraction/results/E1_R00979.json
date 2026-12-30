@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00979",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 90-min filament MCAo with PBS control; MRI lesion volume only stated as similar between groups ('data not shown'), no values reported.",
+ "ft_where": "Results, Human BM-MSC Therapy Improved Recovery",
+ "study": {
+  "doi": "10.3727/096368916X691132",
+  "first_author": "Moisan",
+  "year": 2016,
+  "country": "France",
+  "journal": "Cell Transplantation",
+  "funding_source": "Inserm/DHOS grant; Joseph Fourier University UJF-Vivier de la Recherche Medicale; French National Research Agency (ANR-11-INBS-0005, ANR-11-INBS-0006); Fondation ARC",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

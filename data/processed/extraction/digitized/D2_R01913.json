@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01913",
+ "groups": [
+  {
+   "group_id": "R01913_g01",
+   "figure_id": "Fig 2a",
+   "panel": "Fig 2a",
+   "image": "fig_R01913_Fig2a_D2b.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 272.5,
+    "v0": 0,
+    "p1": 72,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 123.25,
+   "err_px": 111.75,
+   "mean": 59.55,
+   "dispersion_value": 4.59,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; vehicle = tMCAO bar."
+  },
+  {
+   "group_id": "R01913_g02",
+   "figure_id": "Fig 3a",
+   "panel": "Fig 3a",
+   "image": "fig_R01913_Fig3a_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 338.25,
+    "v0": 12,
+    "p1": 168.25,
+    "v1": 22,
+    "scale": "linear"
+   },
+   "mean_px": 215.5,
+   "err_px": 189.25,
+   "mean": 19.22,
+   "dispersion_value": 1.54,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Y axis starts at 12 (non-zero baseline), bar drawn from 12; dMCAO bar."
+  }
+ ]
+}

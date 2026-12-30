@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00158",
+ "groups": [
+  {
+   "group_id": "R00158_g04",
+   "figure_id": "Fig 2 (vehicle bar, 2 h delay)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00158_g04_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1440,
+    "v0": 0,
+    "p1": 97,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 241,
+   "err_px": 182,
+   "mean": 125.0,
+   "dispersion_value": 6.1,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 59,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap centre."
+  },
+  {
+   "group_id": "R00158_g05",
+   "figure_id": "Fig 2 (vehicle bar, 3 h delay)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00158_g04_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1440,
+    "v0": 0,
+    "p1": 97,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 296,
+   "err_px": 213,
+   "mean": 119.3,
+   "dispersion_value": 8.6,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 83,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap centre."
+  },
+  {
+   "group_id": "R00158_g08",
+   "figure_id": "Fig 3b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00158_g08_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1168,
+    "v0": 0,
+    "p1": 32,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 229,
+   "err_px": 164,
+   "mean": 99.19,
+   "dispersion_value": 6.91,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 65,
+   "confidence_0_to_1": 0.92,
+   "agrees_with_previous": true,
+   "note": "Cap centre."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00042",
+ "groups": [
+  {
+   "group_id": "R00042_g01",
+   "figure_id": "Fig 3A",
+   "panel": "A, 0.5 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00042_S3A.png",
+   "page": 4,
+   "calibration": {
+    "p0": 620,
+    "v0": 0,
+    "p1": 290,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean": 5.6,
+   "dispersion_value": 5.8,
+   "dispersion_type": "SEM",
+   "unit": "% cortex infarcted",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Text: only 1 of 6 animals infarcted at 0.5 d, so low mean is expected"
+  },
+  {
+   "group_id": "R00042_g03",
+   "figure_id": "Fig 3A",
+   "panel": "A, 2 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00042_S3A.png",
+   "page": 4,
+   "calibration": {
+    "p0": 620,
+    "v0": 0,
+    "p1": 290,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean": 47.1,
+   "dispersion_value": 11.9,
+   "dispersion_type": "SEM",
+   "unit": "% cortex infarcted",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Text: infarct grew to ~50% of ipsilateral cortex by day 2"
+  },
+  {
+   "group_id": "R00042_g04",
+   "figure_id": "Fig 3A",
+   "panel": "A, 14 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00042_S3A.png",
+   "page": 4,
+   "calibration": {
+    "p0": 620,
+    "v0": 0,
+    "p1": 290,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean": 43.2,
+   "dispersion_value": 6.0,
+   "dispersion_type": "SEM",
+   "unit": "% cortex infarcted",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

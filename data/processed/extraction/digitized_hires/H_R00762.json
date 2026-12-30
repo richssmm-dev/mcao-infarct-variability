@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00762",
+ "groups": [
+  {
+   "group_id": "R00762_g01",
+   "figure_id": "Fig. 5B",
+   "image": "fig_R00762_g01_H.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 1219,
+    "v0": 35,
+    "p1": 48,
+    "v1": 55,
+    "scale": "linear"
+   },
+   "mean_px": 1015,
+   "err_px": null,
+   "mean": 38.48,
+   "dispersion_value": 1.16,
+   "dispersion_type": "IQR/1.35 (box plot, no SD shown)",
+   "px_per_errorbar": 18,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": false,
+   "note": "Box plot on a native 667x362 JPEG (cannot be rendered at 600 dpi; read at 5x nearest-neighbour upscale, pixels given are in that 5x image, 18 native px for IQR). Median 38.48; Q1 37.29, Q3 38.86; whiskers 36.57-39.94. Previous 38.77/2.04 differs; the previous dispersion is larger than IQR/1.35 and than range/4 (0.84)."
+  },
+  {
+   "group_id": "R00762_g02",
+   "figure_id": "Fig. 5B",
+   "image": "fig_R00762_g02_H.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 1219,
+    "v0": 35,
+    "p1": 48,
+    "v1": 55,
+    "scale": "linear"
+   },
+   "mean_px": 150,
+   "err_px": null,
+   "mean": 53.26,
+   "dispersion_value": 1.5,
+   "dispersion_type": "IQR/1.35 (box plot, no SD shown)",
+   "px_per_errorbar": 24,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": false,
+   "note": "Box plot, native JPEG, 5x upscale; pixels in that 5x image (24 native px for IQR). Median 53.26; Q1 52.20, Q3 54.23; whiskers 51.41-54.66. Previous 53.055/0.99 differs."
+  }
+ ]
+}

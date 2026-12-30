@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01107",
+ "groups": [
+  {
+   "group_id": "R01107_g01",
+   "figure_id": "Fig 3B",
+   "image": "fig_R01107_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 375.3,
+    "v0": 0,
+    "p1": 59.7,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 112,
+   "err_px": 101,
+   "mean": 250.3,
+   "dispersion_value": 10.4,
+   "dispersion_type": "SEM (upper whisker, cap centre)",
+   "px_per_errorbar": 11,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Source is a native raster JPG (986 px wide), so 600 dpi adds no resolution; pixels measured programmatically on the original. Upper cap centre line used."
+  }
+ ]
+}

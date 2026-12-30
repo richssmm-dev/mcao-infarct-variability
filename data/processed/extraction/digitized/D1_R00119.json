@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00119",
+ "groups": [
+  {
+   "group_id": "R00119_g03",
+   "figure_id": "Fig. 2f",
+   "panel": "2h/3h normothermia (black)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00119_p7_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 625,
+    "v0": 0,
+    "p1": 210,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 479,
+   "err_px": 439,
+   "mean": 123.1,
+   "dispersion_value": 33.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "one-sided error bar"
+  },
+  {
+   "group_id": "R00119_g04",
+   "figure_id": "Fig. 2f",
+   "panel": "2h/8h normothermia (black)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00119_p7_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 625,
+    "v0": 0,
+    "p1": 210,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 329,
+   "err_px": 272,
+   "mean": 249.6,
+   "dispersion_value": 48.1,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "one-sided error bar"
+  }
+ ]
+}

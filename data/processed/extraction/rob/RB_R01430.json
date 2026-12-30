@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01430",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"simple randomization using a random number table in SPSS\""
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male SD rats, 8-9 weeks, 260-280 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"infarct areas were measured by two blinded investigators\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "MCAO: 8/10 survived, 6/10 used; exclusion criteria only \"successfully operated\"."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported in Results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Per-outcome n given only as range 3-10."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Only room temperature controlled; animal body temperature not reported."
+}

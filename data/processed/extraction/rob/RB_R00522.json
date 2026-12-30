@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00522",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Weight 350-400 g; 24 h pre-treatment deficits showed \"no significant differences among the groups\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only outcome observers described as blinded."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for functional tests only, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths and exclusions not mentioned; n for infarct volume not stated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No major additional problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Embolic MCAO, surgery cited from earlier work; MCAO anaesthetic and temperature not reported. Saline controls n=18."
+}

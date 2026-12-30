@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01692",
+ "groups": [
+  {
+   "group_id": "R01692_g01",
+   "figure_id": "Fig 6i",
+   "panel": "Infarct volume (um3)",
+   "image": "data/raw/pdf_pages/fig_R01692_6i_D2.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 146,
+    "v0": 0,
+    "p1": 41,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 97,
+   "err_px": 81,
+   "mean": 7,
+   "dispersion_value": 2.29,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 4,
+   "unit": "um3 (axis label, x10^? as printed)",
+   "confidence_0_to_1": 0.6,
+   "note": "low-resolution source image; dMCAO bar (grey), individual dots visible; bar from zero"
+  }
+ ]
+}

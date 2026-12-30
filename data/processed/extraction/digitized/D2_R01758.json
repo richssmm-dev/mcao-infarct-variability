@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01758",
+ "groups": [
+  {
+   "group_id": "R01758_g01",
+   "figure_id": "Fig 1D",
+   "panel": "D (Single MCAO, red)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01758_1D_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 324,
+    "v0": 0,
+    "p1": 100,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 243,
+   "err_px": 217,
+   "mean": 18.08,
+   "dispersion_value": 5.8,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "Legend not checked for error type; error bar top affected by scattered points"
+  },
+  {
+   "group_id": "R01758_g02",
+   "figure_id": "Fig 1D",
+   "panel": "D (Reoccurred MCAO, green)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01758_1D_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 324,
+    "v0": 0,
+    "p1": 100,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 157,
+   "err_px": 148,
+   "mean": 37.28,
+   "dispersion_value": 2.01,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "Error bar small, overlapping points; image is a figure file, not a PDF page"
+  }
+ ]
+}

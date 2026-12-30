@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00610",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Animals were randomly divided into the FK506-treated group and the vehicle-treated (control) group.' | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 250-300 g; no significant physiological differences before ischaemia (Table 1)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "'Several experimental animals' scored; random selection not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only neurological scoring described as blind; infarct measurement not."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n = 5 per group analysed; allocated numbers, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Sham control animals described in Methods, but no sham results reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Drug supplied by manufacturer; no conflict of interest statement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment credited for neurological scoring only. Halothane in 70% N2O."
+}

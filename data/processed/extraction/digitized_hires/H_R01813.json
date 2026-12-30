@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01813",
+ "groups": [
+  {
+   "group_id": "R01813_g01",
+   "figure_id": "Fig 1C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01813_g01_H.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 822,
+    "v0": 0,
+    "p1": 68,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 270,
+   "err_px": 244,
+   "mean": 29.28,
+   "dispersion_value": 1.38,
+   "dispersion_type": "SD (assumed)",
+   "px_per_errorbar": 4.333333333333333,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source JPG is native 676x590 (no higher resolution available); 6x Lanczos upscale of x300-480,y175-330, px refer to upscaled image; error bar spans ~4.3 native px. Cap centre used; MCAO control (orange) bar; SD assumed."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00343",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Mice were randomly assigned to one of the three groups' | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 5-week mice; no significant pre-ischemia physiological differences (Table 1)"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Masked for neurological scores and TUNEL only, not infarct"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Deaths reported per group at 24 h and 7 days; dead mice excluded"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have results"
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "None identified"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment refers to neurology and TUNEL. Group n given only as ranges. Vehicle is intralipid."
+}

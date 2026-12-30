@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01963",
+ "groups": [
+  {
+   "group_id": "R01963_g01",
+   "figure_id": "Fig 6b",
+   "panel": "b",
+   "image": "data/raw/pdf_pages/fig_R01963_f6b_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 208,
+    "v0": 0,
+    "p1": 48,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 102,
+   "err_px": null,
+   "mean": 33.12,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-resolution figure; CIR bar top read at 102 px; error bar not distinguishable (individual points overlap it, spread roughly 31-36%); SD not read. Legend says mean +/- SD, n=5."
+  }
+ ]
+}

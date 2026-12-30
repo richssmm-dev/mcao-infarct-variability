@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01539",
+ "groups": [
+  {
+   "group_id": "R01539_g01",
+   "figure_id": "Fig 3A",
+   "panel": "infarct volume bar chart (third bar, AAV-shCon)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01539_3A_D1c.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 648,
+    "v0": 0,
+    "p1": 118,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 212,
+   "err_px": 172,
+   "mean": 41.13,
+   "dispersion_value": 3.78,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "note": "Image was 5x-upscaled crop of f3.jpg (scratch copy); pixel coords refer to that crop. Error bar one-sided (upward). Bar order: sham (no bar), MCAO/R, MCAO/R+AAV-shCon, AAV-shSertad1. Legend does not state error-bar type in figure; SD per batch."
+  }
+ ]
+}

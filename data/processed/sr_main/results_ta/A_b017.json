@@ -1,0 +1,293 @@
+{
+ "label": "A:b017@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00778",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAo, AAV-BDNF vs AAV-RFP control"
+  },
+  {
+   "id": "R00779",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO, infarct volume, probenecid"
+  },
+  {
+   "id": "R00780",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Mouse MCAO used as immunosuppression tool; arthritis outcomes, no brain assessment"
+  },
+  {
+   "id": "R00781",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse distal pMCAO, WT vs knockout comparisons"
+  },
+  {
+   "id": "R00782",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse thrombin embolic MCA model characterisation, infarct volume"
+  },
+  {
+   "id": "R00783",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, knockout vs WT, infarct volume"
+  },
+  {
+   "id": "R00784",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with vehicle and model groups"
+  },
+  {
+   "id": "R00785",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAo, saline vs DHA, infarct volume"
+  },
+  {
+   "id": "R00786",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse focal cerebral ischemia, brain injury compared"
+  },
+  {
+   "id": "R00787",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, treatment vs shams, histology"
+  },
+  {
+   "id": "R00788",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, infarction volume reduced by treatment"
+  },
+  {
+   "id": "R00789",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO, infarct volume, pretreatment"
+  },
+  {
+   "id": "R00790",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Narrative review chapter"
+  },
+  {
+   "id": "R00791",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO ischemia-reperfusion group vs treated, infarct volume"
+  },
+  {
+   "id": "R00792",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO time course characterisation"
+  },
+  {
+   "id": "R00793",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, model and saline groups"
+  },
+  {
+   "id": "R00794",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model group, TTC infarct area"
+  },
+  {
+   "id": "R00795",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse suture MCAO, control group, infarct volume"
+  },
+  {
+   "id": "R00796",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture focal ischemia, TTC volume"
+  },
+  {
+   "id": "R00797",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO IRI group vs bFGF-treated"
+  },
+  {
+   "id": "R00798",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference proceedings"
+  },
+  {
+   "id": "R00799",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference abstracts"
+  },
+  {
+   "id": "R00800",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 60 min MCAO, ischemia group comparison"
+  },
+  {
+   "id": "R00801",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO I/R group vs curcumin"
+  },
+  {
+   "id": "R00802",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia, cell transplantation, infarction reduced"
+  },
+  {
+   "id": "R00803",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO time course characterisation"
+  },
+  {
+   "id": "R00804",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, knockout vs WT, MRI infarcts"
+  },
+  {
+   "id": "R00805",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 hippocampal ischemia in P12 rats"
+  },
+  {
+   "id": "R00806",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal cerebral ischemia in vivo, treatment protective"
+  },
+  {
+   "id": "R00807",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat and mouse stroke, gene transfer and KO, infarction size"
+  },
+  {
+   "id": "R00808",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/embolic, tPA comparison groups, infarct volume"
+  },
+  {
+   "id": "R00809",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient focal ischaemia, saline vs rtPA"
+  },
+  {
+   "id": "R00810",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, vehicle control infarct 32.7%"
+  },
+  {
+   "id": "R00811",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, ischemic group vs octanol, infarct volume"
+  },
+  {
+   "id": "R00812",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, control vs rhEPO, infarct volume"
+  },
+  {
+   "id": "R00813",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mainly human; mouse MCAO group only for miRNA expression"
+  },
+  {
+   "id": "R00814",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, infarct volume across CIH groups"
+  },
+  {
+   "id": "R00815",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, pretreatment, infarct volume reduced"
+  },
+  {
+   "id": "R00816",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, groups, infarct volume"
+  },
+  {
+   "id": "R00817",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, knockout vs WT, infarct volumes"
+  },
+  {
+   "id": "R00818",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, housing groups, brain atrophy"
+  },
+  {
+   "id": "R00819",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, postconditioning vs control, infarct volume"
+  },
+  {
+   "id": "R00820",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, treated vs control, normal and diabetic"
+  },
+  {
+   "id": "R00821",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO/pMCAO, infarct volumes with and without preconditioning"
+  },
+  {
+   "id": "R00822",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Diabetic mice cerebral ischemia, truncated abstract, model unspecified"
+  },
+  {
+   "id": "R00823",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse focal ischemia, infarct size diabetic vs normal"
+  },
+  {
+   "id": "R00824",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO in vivo ischemia characterisation"
+  },
+  {
+   "id": "R00825",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, YQJD vs vehicle groups"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "screen_id": "P00111",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00111_g01",
+   "figure_id": "NA",
+   "panel": "MCAO, untreated",
+   "mean_value": 372.2,
+   "dispersion_value": 26.9,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "mm3",
+   "value_source": "text",
+   "confidence_0_to_1": 0.8,
+   "note": "D3 adjudication, from the text reading. 372 cubic millimetres sits at the top of the plausible range for a rat MCAO infarct, and no n was recorded. Both resolved and the value kept. The methods say the rats (n = 6) were decapitated at 24 hours post-reperfusion for the infarct measurement, so n = 6. The magnitude is high but not out of range: a rat forebrain runs about 1800 cubic millimetres, so 372 is around twenty per cent, and the paper measured at 24 hours when oedema is at its peak and no oedema correction is mentioned."
+  }
+ ]
+}

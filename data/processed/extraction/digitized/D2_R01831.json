@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01831",
+ "groups": [
+  {
+   "group_id": "R01831_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B (Model)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01831_B_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 668,
+    "v0": 0,
+    "p1": 89,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 227,
+   "err_px": 196,
+   "mean": 45.7,
+   "dispersion_value": 3.2,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarction volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline; one-sided upward SD cap."
+  }
+ ]
+}

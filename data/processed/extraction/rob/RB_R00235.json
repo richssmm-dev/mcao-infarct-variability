@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00235",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, aged 8-10 weeks; body weight and baseline comparability of groups not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for TUNEL and immunostaining counts, not for infarct volume measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Group sizes given (n=5, n=6); deaths and exclusions not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes reported; mild 30-min deficits summarised as score ≤1."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No funding conflict statement; no other clear bias in infarct data."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Blinded assessment credited for histological cell counts only, not infarct volume."
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00064",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse 1-h filament MCAO with placebo and WT controls, but outcome is BBB leakage (Evans blue) and MMP activity; no infarct volume or size reported.",
+ "ft_where": "Results, Fig. 4C; whole text",
+ "study": {
+  "doi": "",
+  "first_author": "Gasche",
+  "year": 2001,
+  "country": "USA",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "Swiss National Science Foundation; NIH grants NS 25372, NS 14543, NS 36147, NS 38653, NO1 NS 82386; Geneva University Hospital Fund",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

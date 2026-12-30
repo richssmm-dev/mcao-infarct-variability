@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00642",
+ "groups": [
+  {
+   "group_id": "R00642_g02",
+   "figure_id": "Fig 4A",
+   "panel": "A, saline",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00642_f4a_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 1078,
+    "v0": 0,
+    "p1": 90,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 268,
+   "err_px": 211,
+   "mean": 49.19,
+   "dispersion_value": 3.46,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.95,
+   "note": "Bar from zero baseline; error bar drawn upward."
+  }
+ ]
+}

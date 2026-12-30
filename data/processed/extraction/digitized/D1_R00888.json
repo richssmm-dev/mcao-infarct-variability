@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00888",
+ "groups": [
+  {
+   "group_id": "R00888_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00888_1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 344.5,
+    "v0": 0,
+    "p1": 229,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 301.5,
+   "err_px": 294.5,
+   "mean": 11.17,
+   "dispersion_value": 1.82,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 9,
+   "unit": "% (lesion volume)",
+   "confidence_0_to_1": 0.7,
+   "note": "Pixels in original image nihms-651299-f0001.jpg. Black bar ABCA1fl/fl n=9. Panel B legend gives no error-bar type (panel C says mean±SE, likely SEM). Axis labelled 'Lesion Volume (%)'."
+  }
+ ]
+}

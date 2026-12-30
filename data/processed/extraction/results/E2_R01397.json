@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01397",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Permanent distal MCAO mice with PBS control, but only behaviour reported; hemispheric volume ratio at 10 weeks stated as 'data not shown'; no infarct volume values.",
+ "ft_where": "Results 'Brain Weight and Morphological Brain Injury'; Methods Tissue Preparation",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "Japan",
+  "journal": "",
+  "funding_source": "Japan Agency for Medical Research and Development (AMED)",
+  "conflict_of_interest_stated": "declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "zero_stated"
+ },
+ "groups": []
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01810",
+ "groups": [
+  {
+   "group_id": "R01810_g01",
+   "figure_id": "Fig 4C",
+   "image": "fig_R01810_C_H.png",
+   "page": 9,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1017,
+    "v0": 0,
+    "p1": 243,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 277,
+   "err_px": 231,
+   "mean": 28.68,
+   "dispersion_value": 1.79,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 46,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Model bar (second bar). Cap upper edge; raster of modest quality. Error bars drawn upward only."
+  }
+ ]
+}

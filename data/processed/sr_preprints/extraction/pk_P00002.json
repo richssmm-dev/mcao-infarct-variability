@@ -1,0 +1,192 @@
+{
+ "batch": "pk_P00002",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00002",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Fig 2 is a representative TTC image only ('the pale area represents infarcted tissue'); no quantified infarct volume for any group. Outcome is heart rate variability."
+  },
+  {
+   "screen_id": "P00022",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "C57BL/6 WT",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "groups": [
+    {
+     "group_label": "WT, MCAO, untreated",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "infarct volume measured across brain sections 24 h after MCAO; text declares mean +/- sd in one place and mean +/- SEM elsewhere for electrophysiology. Flag ambiguous dispersion"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00023",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Paper states outright that 'infarct volume measurement was not relevant for evaluation of neflamapimod due to its late application'; no infarct volume measured"
+  },
+  {
+   "screen_id": "P00024",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Gut dysbiosis study; infarct volume appears only in citations to other work"
+  },
+  {
+   "screen_id": "P00045",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 120,
+   "groups": [
+    {
+     "group_label": "MCAO control (PBS)",
+     "control_type": "vehicle",
+     "n_analyzed": 5,
+     "infarct_mean": 56.67,
+     "dispersion_value": 10.05,
+     "dispersion_type": "SD",
+     "unit_reported": "% of ipsilateral hemisphere",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 3a",
+     "table_or_figure_id": "Fig 3a"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00046",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "rubber-coated nylon monofilament",
+   "occlusion_duration_min": 80,
+   "groups": [
+    {
+     "group_label": "WT MCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 9,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "TTC at 3 d after MCAO/reperfusion; caption gives n = 9 WT, n = 11 FGF21 KO"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00047",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 60,
+   "anesthetic_agent": "isoflurane",
+   "edema_correction": "yes",
+   "groups": [
+    {
+     "group_label": "I/R control",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 9,
+     "unit_reported": "% (edema-corrected)",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "infarct volume = 100 x (unstained volume / edema index) / total volume"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00048",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 120,
+   "groups": [
+    {
+     "group_label": "MCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 3,
+     "unit_reported": "mm3",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "n = 3 per group is unusually small; keep the flag"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00049",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Rat pMCAO but the text never mentions infarct volume, size or area; outcomes are Foxp3, Ki-67 and survival"
+  },
+  {
+   "screen_id": "P00050",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "C57BL/6 WT",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "occlusion_duration_min": 40,
+   "groups": [
+    {
+     "group_label": "WT MCAO, male",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 10,
+     "infarct_mean": 26.9,
+     "dispersion_value": 4.0,
+     "dispersion_type": "SEM",
+     "unit_reported": "infarct volume (unit not stated)",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 1B",
+     "table_or_figure_id": "Fig 1B",
+     "ambiguity_flag": "unit not stated in text"
+    },
+    {
+     "group_label": "WT MCAO, female",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 10,
+     "infarct_mean": 26.4,
+     "dispersion_value": 4.1,
+     "dispersion_type": "SEM",
+     "unit_reported": "infarct volume (unit not stated)",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 1B",
+     "table_or_figure_id": "Fig 1B",
+     "ambiguity_flag": "unit not stated in text"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00051",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 120,
+   "groups": [
+    {
+     "group_label": "MCAO/R model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 8,
+     "unit_reported": "% of left hemisphere area",
+     "value_source": "figure",
+     "figure_id": "Fig 3A",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00052",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Rat MCAO/R but the text never mentions infarct volume, size or area; outcomes are TGF-beta mRNA and related markers"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00952",
+ "groups": [
+  {
+   "group_id": "R00952_g01",
+   "figure_id": "Fig 3b (Scramble miRNA bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00952_g01_H5.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1298,
+    "v0": 0,
+    "p1": 358,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 377,
+   "err_px": 316,
+   "mean": 147.0,
+   "dispersion_value": 9.7,
+   "dispersion_type": "not stated (assumed SEM)",
+   "px_per_errorbar": 12,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source is a 680x1017 JPG with no PDF; native resolution cannot be raised, so image is a 5x upscale (pixels in file coordinates are upscaled; px_per_errorbar given in native pixels, ~12). Cap centre used."
+  }
+ ]
+}

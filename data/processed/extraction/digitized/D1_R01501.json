@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01501",
+ "groups": [
+  {
+   "group_id": "R01501_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01501_1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 178,
+    "v0": 0,
+    "p1": 30,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 79,
+   "err_px": 66,
+   "mean": 33.45,
+   "dispersion_value": 4.39,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "volume percentage of cerebral infarction",
+   "confidence_0_to_1": 0.6,
+   "note": "PBS bar (third hatched bar); low-res JPG; error bar upper end only."
+  },
+  {
+   "group_id": "R01501_g02",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01501_1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 178,
+    "v0": 0,
+    "p1": 30,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 71,
+   "err_px": 63,
+   "mean": 36.15,
+   "dispersion_value": 2.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "volume percentage of cerebral infarction",
+   "confidence_0_to_1": 0.6,
+   "note": "Untreated MCAO bar (first hatched bar, unlabelled, between Sham and EETs); low-res JPG."
+  }
+ ]
+}

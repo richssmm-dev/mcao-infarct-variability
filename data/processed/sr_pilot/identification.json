@@ -1,0 +1,25 @@
+{
+ "tool": "sr-screener 1.0.0",
+ "files": [
+  {
+   "file": "01_pilot_sample_2026-11-12.nbib",
+   "format": "medline",
+   "records": 250,
+   "databases": {
+    "PubMed": 250
+   }
+  }
+ ],
+ "by_database": {
+  "PubMed": 250
+ },
+ "raw_total": 250,
+ "unique_total": 250,
+ "duplicates_removed": 0,
+ "no_abstract": 1,
+ "overlap": {
+  "PubMed": 250
+ },
+ "batches": 7,
+ "max_record_lines": 30
+}

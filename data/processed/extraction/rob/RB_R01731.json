@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01731",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "'Male, 6-7-month-old C57BL/6J' mice."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Controlled vivarium; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated for analyses only, not for surgery or care."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'performer was blinded to the experiment behavioral analysis, TTC assay and analysis'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "24% and 9% mortality as percentages; TTC n=5-6 not reconciled with 12 allocated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, some in supplement."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Inconsistent numbers: n=86 stated versus 24 sham plus 46 stroke."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Compares stroke time of day (ZT06 vs ZT18); no untreated-control/treatment design."
+}

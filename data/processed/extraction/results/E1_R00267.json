@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00267",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "MCAO control infarct reported only as 33% contralateral hemispheric infarction in text; no dispersion given and n unclear (group sizes inconsistent: 30 planned, n=6 or 8 in Table 1).",
+ "ft_where": "Results, Histological studies p.191; Fig. 6 (photograph only)",
+ "study": {
+  "doi": "10.1191/0960327106ht613oa",
+  "first_author": "Shukla",
+  "year": 2006,
+  "country": "India",
+  "journal": "Human & Experimental Toxicology",
+  "funding_source": "Council of Scientific and Industrial Research, New Delhi",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

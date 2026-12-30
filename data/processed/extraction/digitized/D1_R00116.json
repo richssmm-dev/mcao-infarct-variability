@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00116",
+ "groups": [
+  {
+   "group_id": "R00116_g01",
+   "figure_id": "Fig 2B (NTg)",
+   "panel": "B % corrected infarct, NTg",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00116_B_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 290,
+    "v0": 0,
+    "p1": 58,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 194,
+   "err_px": 177,
+   "mean": 24.83,
+   "dispersion_value": 4.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of ipsilateral structure volume (corrected infarct)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; upper error bar only; axis ticks every 10, calibrated on 0 and 60."
+  }
+ ]
+}

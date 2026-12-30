@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01808",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly grouped'; method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Four-week male C57BL/6J mice, grouped 'without any distinct weight disparities'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding described for TTC infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=5 per group; deaths and exclusions not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes (mNSS, water content, TTC, assays) have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Anaesthesia descriptions conflict: isoflurane for surgery, pentobarbital 'throughout the procedure'."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Only ambient housing temperature reported. Young (four-week-old) mice."
+}

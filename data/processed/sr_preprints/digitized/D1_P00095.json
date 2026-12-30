@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00095",
+ "groups": [
+  {
+   "group_id": "P00095_g01",
+   "figure_id": "Fig 3B",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00095_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 755,
+    "v0": 0,
+    "p1": 229,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 396,
+   "err_px": 21,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% cerebral infarction volume",
+   "confidence_0_to_1": 0.85,
+   "note": "I/R is the untreated control. The caption contradicts itself on the unit of analysis: it opens with n = 6 per group and closes by calling each value the mean +/- SD of three independent experiments, which is cell-culture wording applied to an in-vivo panel. n = 6 is taken, since the animals are the unit here. Read from a 5x crop."
+  }
+ ]
+}

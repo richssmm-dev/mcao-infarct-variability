@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01882",
+ "groups": [
+  {
+   "group_id": "R01882_g01",
+   "figure_id": "Figure 3D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01882_3D_D2v.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 543,
+    "v0": 0,
+    "p1": 92,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 215,
+   "err_px": 170,
+   "mean": 7.27,
+   "dispersion_value": 1.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralesional (atrophy)",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle bar; panel axis 'Percent of contralesional'"
+  }
+ ]
+}

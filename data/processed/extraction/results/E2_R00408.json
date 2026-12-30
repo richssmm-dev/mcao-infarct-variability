@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00408",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "PDF holds only pages 1-2 of 7 (abstract, methods); results with sham-group lesion volumes, dispersion and n absent. Rat 90-min MCAO, MRI, sham-craniectomy control probably eligible.",
+ "ft_where": "PDF pp1-2 only",
+ "study": {
+  "doi": "10.3171/JNS/2008/109/8/0287",
+  "first_author": "Walberer",
+  "year": 2008,
+  "country": "Germany",
+  "journal": "Journal of Neurosurgery",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

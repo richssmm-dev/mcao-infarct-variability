@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01315",
+ "groups": [
+  {
+   "group_id": "R01315_g01",
+   "figure_id": "Fig 1C",
+   "image": "fig_R01315_g01_V.png",
+   "calibration": {
+    "p0": 183,
+    "v0": 0,
+    "p1": 8,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 110,
+   "err_px": 102,
+   "mean": 25.0,
+   "dispersion_value": 2.8,
+   "unit": "% infarcted area",
+   "confidence_0_to_1": 0.6,
+   "note": "group_label empty; measured the treated Mela+MCAO bar (3rd). Other bars: MCAO mean 44.9, err 2.4; Sham mean ~3.4. Error bar upper half only."
+  }
+ ]
+}

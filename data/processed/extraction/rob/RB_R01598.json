@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01598",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into five groups'; no method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Only overall sex and weight (220 ± 10 g); no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described for surgery or care."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described how assay subsamples were chosen."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for behavioural tests, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "18 rats per group; analyses use n=6, 5 or 3, unexplained; deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described methods have reported results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Figure legends report SEM while statistics section states SD."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "blinded_assessment scored 0: behaviour only. Post-surgery 25°C heated box not counted as temperature control."
+}

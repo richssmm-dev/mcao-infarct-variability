@@ -1,0 +1,40 @@
+{
+ "screen_id": "R01797",
+ "groups": [
+  {
+   "group_id": "R01797_g01",
+   "figure_id": "Fig 7A (y-axis)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01797_7Az_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 271,
+    "v0": 0,
+    "p1": 35,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 165,
+   "err_px": null,
+   "mean": 0.2701,
+   "dispersion_value": 0.1406,
+   "dispersion_type": "individual_points",
+   "points": [
+    0.4703,
+    0.4576,
+    0.3229,
+    0.3127,
+    0.2975,
+    0.2212,
+    0.1525,
+    0.1297,
+    0.0661
+   ],
+   "n": 9,
+   "unit": "infarct volume ratio (ipsilateral hemisphere)",
+   "confidence_0_to_1": 0.8,
+   "note": "Mean and SD computed from 9 digitised y-values of Fig 7A (striatum scatter)."
+  }
+ ]
+}

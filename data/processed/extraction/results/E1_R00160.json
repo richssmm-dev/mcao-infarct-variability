@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00160",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Transient MCAO mice (SOD2-KO vs WT) MMP-9/MPO immunohistochemistry; infarct evaluated but no infarct volume or size values reported.",
+ "ft_where": "Methods, Results, Table",
+ "study": {
+  "doi": "10.1161/01.STR.0000125861.55804.f2",
+  "first_author": "Maier",
+  "year": 2004,
+  "country": "USA",
+  "journal": "Stroke",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

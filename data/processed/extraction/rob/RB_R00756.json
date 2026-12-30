@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00756",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"randomized into the levosimendan or the control group using a closed envelope system\""
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Sex and overall weight given; no between-group weight comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "low",
+   "support": "\"closed envelope system\""
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded examiner stated for neurological testing only, not infarct planimetry."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "24 of 40 lost or excluded, including non-cortical infarcts; control analysed 7 of 22."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All outcomes described in Methods have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct reduction reported as 40% in abstract and 46% in discussion."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Exclusions were predefined and reported, but removing non-cortical infarcts likely narrows control variability. S-ketamine anaesthesia. Blinded assessment is neurological only."
+}

@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01694",
+ "groups": [
+  {
+   "group_id": "R01694_g01",
+   "figure_id": "Fig 5B",
+   "panel": "Hemisphere, PB to IRF4 fl/fl",
+   "image": "data/raw/pdf_pages/fig_R01694_5B_D1.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 438,
+    "v0": 0,
+    "p1": 92,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 248,
+   "err_px": 228,
+   "mean": 54.91,
+   "dispersion_value": 5.78,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.7,
+   "note": "Control = white (flox) Hemisphere bar; bar from zero; upper error bar read; low-resolution embedded image, error end +/-3 px."
+  },
+  {
+   "group_id": "R01694_g02",
+   "figure_id": "Fig 5G",
+   "panel": "Hemisphere, IRF4 fl/fl to PB",
+   "image": "data/raw/pdf_pages/fig_R01694_5G_D1.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 567,
+    "v0": 0,
+    "p1": 215,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 348,
+   "err_px": 314,
+   "mean": 62.22,
+   "dispersion_value": 9.66,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.7,
+   "note": "Control = white (flox) Hemisphere bar; bar from zero; upper error bar read; low-resolution embedded image, error end +/-3 px."
+  },
+  {
+   "group_id": "R01694_g03",
+   "figure_id": "Fig 6B",
+   "panel": "Hemisphere, PB to IRF5 fl/fl",
+   "image": "data/raw/pdf_pages/fig_R01694_6B_D1.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 427,
+    "v0": 0,
+    "p1": 94,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 199,
+   "err_px": 164,
+   "mean": 68.47,
+   "dispersion_value": 10.51,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.7,
+   "note": "Control = white (flox) Hemisphere bar; bar from zero; upper error bar read; low-resolution embedded image, error end +/-3 px."
+  },
+  {
+   "group_id": "R01694_g04",
+   "figure_id": "Fig 6G",
+   "panel": "Hemisphere, IRF5 fl/fl to PB",
+   "image": "data/raw/pdf_pages/fig_R01694_6G_D1.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 533,
+    "v0": 0,
+    "p1": 190,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 347,
+   "err_px": 316,
+   "mean": 54.23,
+   "dispersion_value": 9.04,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.7,
+   "note": "Control = white (flox) Hemisphere bar; bar from zero; upper error bar read; low-resolution embedded image, error end +/-3 px."
+  }
+ ]
+}

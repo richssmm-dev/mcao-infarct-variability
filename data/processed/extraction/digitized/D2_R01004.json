@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01004",
+ "groups": [
+  {
+   "group_id": "R01004_g01",
+   "figure_id": "Fig 6c",
+   "panel": "c hemisphere, WT saline",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01004_6c_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 441,
+    "v0": 0,
+    "p1": 62,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 352,
+   "err_px": 328,
+   "mean": 18.79,
+   "dispersion_value": 5.06,
+   "dispersion_type": "CI",
+   "points": [],
+   "n": 12,
+   "unit": "% ipsilateral volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bars are 95% CI of the mean per legend (not SD/SEM); bar from zero baseline."
+  },
+  {
+   "group_id": "R01004_g02",
+   "figure_id": "Fig 6c/6d",
+   "panel": "c hemisphere, WT dextrose (same bar in d)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01004_6c_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 441,
+    "v0": 0,
+    "p1": 62,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 269,
+   "err_px": 243,
+   "mean": 36.31,
+   "dispersion_value": 5.48,
+   "dispersion_type": "CI",
+   "points": [],
+   "n": 12,
+   "unit": "% ipsilateral volume",
+   "confidence_0_to_1": 0.85,
+   "note": "95% CI per legend; same value read in panel d (WT dextrose hemisphere bar at same pixels); bar from zero baseline."
+  }
+ ]
+}

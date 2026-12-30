@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01439",
+ "groups": [
+  {
+   "group_id": "R01439_g01",
+   "figure_id": "Fig 2B",
+   "image": "fig_R01439_g01_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 965,
+    "v0": 0,
+    "p1": 105,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 598,
+   "err_px": 573,
+   "mean": 21.34,
+   "dispersion_value": 1.45,
+   "dispersion_type": "error bar (SD/SEM as reported)",
+   "px_per_errorbar": 25,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Cap centre line used; source raster is blurry. Upper whisker only."
+  }
+ ]
+}

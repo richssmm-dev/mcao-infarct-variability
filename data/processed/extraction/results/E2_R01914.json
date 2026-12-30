@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01914",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat tMCAO with untreated tMCAO control, but no infarct volume or size measurement reported (outcomes: Western blot, behaviour, immunostaining, TEM).",
+ "ft_where": "Methods and Results, whole article",
+ "study": {
+  "doi": "10.1007/s12035-025-05129-4",
+  "first_author": "Zhao",
+  "year": 2025,
+  "country": "China",
+  "journal": "Molecular Neurobiology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

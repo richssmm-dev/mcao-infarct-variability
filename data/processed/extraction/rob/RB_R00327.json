@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00327",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Single cohort of eMCAO rats; no random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats 270-330 g; single group, baseline comparability not addressed."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding reported for TTC or MRI lesion measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Two deaths reported and included; number excluded for not reperfusing not given."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described MRI, neurological, TTC and physiological outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Only animals with early spontaneous reperfusion studied, selected after embolisation; selects small infarcts."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Prematurely dead rats (days 2 and 6) had TTC within 8 h and were kept in analysis."
+}

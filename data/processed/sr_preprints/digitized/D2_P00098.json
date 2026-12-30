@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00098",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00098_g01",
+   "figure_id": "Fig 2B",
+   "panel": "Model",
+   "image": "data/raw/preprint_figures/P00098_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 1148.5,
+    "v0": 0,
+    "p1": 798.5,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 912,
+   "err_px": 25.5,
+   "dispersion_type": "SEM",
+   "n": 8,
+   "unit": "% infarct volume, normalised so the model arm sits at 100",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Four arms: sham, model, model plus celastrol and model plus edaravone; the model bar is the untreated control, and it reads 101 on an axis that runs to 150, so the panel is normalised to the model rather than an absolute percentage. The caption says error bars represent SEM with n = 8. Ticks at 798.5, 913.5, 1030.5 and 1148.5, 116.7 pixels per fifty units. Hash glyphs at 853 to 869, cap at 886.5, bar top at 912."
+  }
+ ]
+}

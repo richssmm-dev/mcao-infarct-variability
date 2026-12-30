@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01258",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"assigned to one of three groups\"; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Same age, sex, weight range; no significant glucose or perfusion differences between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Cage numbers given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons and caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Distribution across tissue preparations given; random selection not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"performed by experimenters blinded to treatment group\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "52 of 103 excluded, with criteria and per-group counts in Table 1."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods all have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Half of animals excluded post hoc; 11 vehicle deaths may narrow control variability."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Diabetic (streptozotocin) rats; ketamine induction. Core temperature monitored, but control not described."
+}

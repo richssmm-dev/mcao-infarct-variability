@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01036",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animals were randomly grouped into naïve... control... and treated\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "16-week male mice, 25-30 g; no between-group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"All subjects were treated in a blinded fashion\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded treatment stated; blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "\"five animals were excluded\"; group and specific reason not reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "50 µg/µL dose listed in Methods, no results; some physiological data not shown."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Stated total of 50 animals in five groups conflicts with listed dose groups."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Ketamine/xylazine anaesthesia. Also states all animals survived IA injections despite exclusion criteria including death."
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00046",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No randomisation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male SHR, 13 weeks; baseline weight and physiology not different (Table 1)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Assessors blinded; blinding of surgeon or injecting investigator not stated."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct evaluations by investigator \"blinded to the treatment regimen\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=12 per group matches 5+7; 30-day deaths or exclusions never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Statistics mention water maze latencies and aim mentions cognition; no results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Manufacturer Pharmos supplied drug; day 1 and day 30 infarct formulas differ."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "SHR, permanent MCAO. Phenobarbital 30 mg/kg anaesthesia counted as acceptable, though barbiturates can be neuroprotective. Figure 1 legend says n=5."
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00016",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00016_g01",
+   "figure_id": "Fig 1A",
+   "panel": "pMCAO, 24 hours",
+   "image": "data/raw/preprint_figures/P00016_p05.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 879,
+    "v0": 0,
+    "p1": 433,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 726.0,
+   "err_px": 55.0,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "mm3 (lesion volume)",
+   "confidence_0_to_1": 0.9,
+   "note": "Hand re-reading of the whisker. Panel A is a scatter with a mean line and SEM caps, not a bar chart, which is why the automatic pass found nothing to measure. The 24-hour group sits at x 637 to 726: the mean line is the 90-pixel run at rows 724 to 728 centred on 726, the upper cap the 46-pixel run at 669 to 673 centred on 671 and the lower cap the matching run at 779 to 783 centred on 781. The two caps are 55 pixels either side of the mean, exactly symmetric, which is the check that the right runs were taken; the 18-pixel marks between them are the individual animals. The caption gives mean plus or minus SEM with n = 5. Calibration unchanged from the first reading."
+  }
+ ]
+}

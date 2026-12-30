@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00082",
+ "groups": [
+  {
+   "group_id": "P00082_g01",
+   "figure_id": "Fig 2C",
+   "panel": "MCAO (wild type)",
+   "image": "data/raw/preprint_figures/P00082_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 1181,
+    "v0": 0,
+    "p1": 894,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 984,
+   "err_px": 11,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% brain infarction volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Three bars; the wild-type MCAO group is the control and MCAO-KO is the manipulation. Caption gives n = 5 for the TTC panel. Cross-check: the text reports MCAO-KO at 44.20 +/- 1.028% and that bar reads about 44, so the calibration holds."
+  }
+ ]
+}

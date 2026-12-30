@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01156",
+ "groups": [
+  {
+   "group_id": "R01156_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01156_4B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 124,
+    "v0": 1.0,
+    "p1": 347,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 244,
+   "err_px": 228,
+   "mean": 0.785,
+   "dispersion_value": 0.0395,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": null,
+   "unit": "ratio L/R",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot: median 0.785, Q1 0.774 (250px), Q3 0.814 (228px), whiskers 0.760-0.855; dispersion_value = Q3-median; ~10 points, not individually read; n not stated."
+  }
+ ]
+}

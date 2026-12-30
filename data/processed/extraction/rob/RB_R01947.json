@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01947",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned to four treatment groups'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats, 8 weeks, 250–290 g; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only outcome assessors stated as blinded."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'All measurements were performed by observers blinded to the individual treatments.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "'No subjects died after 2 weeks'; earlier deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described behaviour, TTC, MRI, BBB and molecular outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Treatment starts two weeks after MCAO; animal flow per experiment unclear."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Sample size 'chosen empirically', no calculation. Isoflurane with nitrous oxide."
+}

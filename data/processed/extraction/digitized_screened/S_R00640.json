@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00640",
+ "groups": [
+  {
+   "group_id": "R00640_g04",
+   "figure_id": "Fig 6 upper graph, DMSO group (first group)",
+   "panel": "Fig 6",
+   "image": "fig_R00640_g04_S.png",
+   "page": 8,
+   "calibration": {
+    "p0": 691,
+    "v0": 0,
+    "p1": 121,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean": 448.1,
+   "dispersion_value": "",
+   "dispersion_type": "",
+   "unit": "mm3 (axis: \"Infarct volume mm3\")",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Mean bar at ~446 mm3; box median ~450. Permanent MCAO (24 h), text says infarcts rather large (420+-35 mm3). Genuine."
+  }
+ ]
+}

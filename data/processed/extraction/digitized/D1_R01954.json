@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01954",
+ "groups": [
+  {
+   "group_id": "R01954_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01954_3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 963,
+    "v0": 0,
+    "p1": 257,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 328,
+   "err_px": 303,
+   "mean": 0.36,
+   "dispersion_value": 0.014,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "cm3 (axis labelled cm3; extraction unit mm3 = x1000)",
+   "confidence_0_to_1": 0.45,
+   "note": "Vehicle line-marker (mean +/- SEM) day 1; image = 4x upscaled crop (x440-700,y0-300) of life-15-01418-g003.jpg; small error bars and overlapping markers"
+  },
+  {
+   "group_id": "R01954_g02",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01954_3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 963,
+    "v0": 0,
+    "p1": 257,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 400,
+   "err_px": 373,
+   "mean": 0.319,
+   "dispersion_value": 0.015,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "cm3 (axis labelled cm3; extraction unit mm3 = x1000)",
+   "confidence_0_to_1": 0.45,
+   "note": "Vehicle line-marker (mean +/- SEM) day 7; image = 4x upscaled crop (x440-700,y0-300) of life-15-01418-g003.jpg; small error bars and overlapping markers"
+  },
+  {
+   "group_id": "R01954_g03",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01954_3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 963,
+    "v0": 0,
+    "p1": 257,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 468,
+   "err_px": 453,
+   "mean": 0.281,
+   "dispersion_value": 0.0085,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "cm3 (axis labelled cm3; extraction unit mm3 = x1000)",
+   "confidence_0_to_1": 0.45,
+   "note": "Vehicle line-marker (mean +/- SEM) day 14; image = 4x upscaled crop (x440-700,y0-300) of life-15-01418-g003.jpg; small error bars and overlapping markers"
+  },
+  {
+   "group_id": "R01954_g04",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01954_3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 963,
+    "v0": 0,
+    "p1": 257,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 520,
+   "err_px": 507,
+   "mean": 0.251,
+   "dispersion_value": 0.007,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "cm3 (axis labelled cm3; extraction unit mm3 = x1000)",
+   "confidence_0_to_1": 0.45,
+   "note": "Vehicle line-marker (mean +/- SEM) day 21; image = 4x upscaled crop (x440-700,y0-300) of life-15-01418-g003.jpg; small error bars and overlapping markers"
+  }
+ ]
+}

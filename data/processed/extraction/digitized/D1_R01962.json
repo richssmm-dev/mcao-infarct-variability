@@ -1,0 +1,23 @@
+{
+ "screen_id": "R01962",
+ "groups": [
+  {
+   "group_id": "R01962_g01",
+   "figure_id": "Fig 1E",
+   "panel": "1E",
+   "image": "",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "",
+   "confidence_0_to_1": 0,
+   "note": "Fig 1 (TTC) image absent from figure folder: files g001-g007 are Figs 3,2,5,4.. only; none contains TTC panel."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00197",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00197_g01",
+   "figure_id": "Fig 1d (day 3)",
+   "panel": "Vehicle (the red curve - see note)",
+   "image": "data/raw/preprint_figures/P00197_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 1753,
+    "v0": 0,
+    "p1": 1460,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 1517.0,
+   "err_px": 6.0,
+   "dispersion_type": "SD",
+   "n": 4,
+   "unit": "% area of tissue loss on MRI",
+   "confidence_0_to_1": 0.4,
+   "note": "D3 adjudication, from the R1 reading. Two things were flagged. Panel d's legend marks the upper red curve EDB and the lower black one Veh, which would mean the treatment enlarged the lesion; and the first reading took day 3 rather than day 1, giving as its reason that the day-1 whisker is almost invisible. The legend is wrong and the red curve is the vehicle, which the paper's own text settles twice: EDB significantly extenuated the area of the infarct size loss, and EDB rescued the ischemia-induced infarction growth from day 1 to day 3. The higher curve is therefore the untreated one. But the choice of day 3 is reversed: the protocol takes the time nearest 24 hours, which is day 1, and skipping a time point because its dispersion looks too small is selection on this review's own outcome. It would bias the pooled estimate upward, which is precisely what a pre-specified rule exists to prevent. Day 1 is read: marker centre 1517, caps at 1511 and 1523, a whisker of six pixels and a CV near 0.025. The whisker is shorter than the marker is wide, so its caps sit at the marker's edge and two pixels either way move the answer by a third; the confidence is set to 0.4 to say so. The value is extreme but it is measured, and an extreme measurement is not a reason to look elsewhere."
+  }
+ ]
+}

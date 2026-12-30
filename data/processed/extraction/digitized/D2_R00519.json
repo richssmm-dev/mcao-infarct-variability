@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00519",
+ "groups": [
+  {
+   "group_id": "R00519_g01",
+   "figure_id": "Fig 1B",
+   "panel": "saline bar",
+   "image": "data/raw/pdf_pages/fig_R00519_F1B_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 421,
+    "v0": 0,
+    "p1": 14,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 110,
+   "err_px": 86,
+   "mean": 191,
+   "dispersion_value": 14.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "mm3 (axis label Cu. mm)",
+   "confidence_0_to_1": 0.8,
+   "note": "n not stated in legend (text: n=6 elsewhere); bar from zero"
+  }
+ ]
+}

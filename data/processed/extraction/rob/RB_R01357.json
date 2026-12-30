@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01357",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Groups defined by genotype; no random selection or surgical order stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "high",
+   "support": "Age- and sex-matched, but body weight significantly lower in cKO than WT."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "No concealment described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions described; random placement not stated."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for outcome assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinded infarct measurement described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "\"score of 4 or 5 after MCAO were excluded\"; numbers excluded never reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear additional problem identified; cKO phenotype dies at 7-8 weeks."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Outcome-based exclusion of severe animals likely reduces control variability. Isoflurane given with 70% nitrous oxide."
+}

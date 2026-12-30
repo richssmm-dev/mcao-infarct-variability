@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00032",
+ "groups": [
+  {
+   "group_id": "P00032_g01",
+   "figure_id": "Fig 4B",
+   "panel": "MCAO (saline)",
+   "image": "data/raw/preprint_figures/P00032_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 696,
+    "v0": 0,
+    "p1": 399,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 470,
+   "err_px": 23,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct ratio",
+   "confidence_0_to_1": 0.7,
+   "note": "Four bars: sham, MCAO, MCAO+exo-miR NC, MCAO+Exo-miR-26a-5p mimic. The plain MCAO group received normal saline and is the control. Panel is small on the page, so the reading is less precise than usual."
+  }
+ ]
+}

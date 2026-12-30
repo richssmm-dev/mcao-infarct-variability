@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00060",
+ "groups": [
+  {
+   "group_id": "P00060_g01",
+   "figure_id": "Fig 1B",
+   "panel": "model",
+   "image": "data/raw/preprint_figures/P00060_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 1866,
+    "v0": 0,
+    "p1": 1461,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 1543,
+   "err_px": 12,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "% infarct size of the contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Model is the untreated MCAO/R control. The caption gives mean +/- SD but only bounds the group size: n >= 5. Fifteen rats were allocated per group, yet the caption says brains and serum were collected for different experiments, so the TTC subset is smaller than fifteen; panel A plots six points per group. n is left empty rather than inferred across panels. The whisker is tight - SD 1.8 on a mean of 47.9, a CV near 0.04 - which is worth a second look at D2. Read from a 4x crop."
+  }
+ ]
+}

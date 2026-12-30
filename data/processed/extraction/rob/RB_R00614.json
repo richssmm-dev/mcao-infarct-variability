@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00614",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'mice were randomly selected to receive' graft; method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 12–14 weeks, 25–30 g; CBF reduction and acute deficits similar."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated for analyses only, not surgery or care."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for lesion measurement not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'the observer was unaware of treatment (injection)'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "10/42 excluded for severe deficit; groups not stated; remaining numbers not accounted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have reported results."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Excluding severe-deficit mice likely lowers control lesion volume and variability."
+}

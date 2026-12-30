@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00762",
+ "groups": [
+  {
+   "group_id": "R00762_g01",
+   "figure_id": "Fig. 5B",
+   "panel": "B (heparin-free, Successful)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00762_f5b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 283,
+    "v0": 35,
+    "p1": 48,
+    "v1": 55,
+    "scale": "linear"
+   },
+   "mean_px": 240,
+   "err_px": 210,
+   "mean": 38.66,
+   "dispersion_value": 2.55,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot; mean=median, dispersion=Q3-median (Q3 41.21). Whisker ends ~43.0/37.0. Low-res image."
+  },
+  {
+   "group_id": "R00762_g02",
+   "figure_id": "Fig. 5B",
+   "panel": "B (heparin-free, Failed)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00762_f5b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 283,
+    "v0": 35,
+    "p1": 48,
+    "v1": 55,
+    "scale": "linear"
+   },
+   "mean_px": 71,
+   "err_px": 59,
+   "mean": 53.04,
+   "dispersion_value": 1.02,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot; mean=median, dispersion=Q3-median (Q3 54.06). Low-res image."
+  }
+ ]
+}

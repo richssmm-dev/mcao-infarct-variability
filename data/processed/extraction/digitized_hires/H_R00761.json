@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00761",
+ "groups": [
+  {
+   "group_id": "R00761_g01",
+   "figure_id": "Fig. 2b",
+   "image": "fig_R00761_g01_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 703,
+    "v0": 0,
+    "p1": 50,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 111.5,
+   "err_px": 96,
+   "mean": 45.29,
+   "dispersion_value": 1.19,
+   "dispersion_type": "SEM (per legend)",
+   "px_per_errorbar": 15.5,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Embedded raster is low resolution (about 15 px per bar at 600 dpi is upsampled, ~2 native px); cap centre used. Dispersion = 46.48-45.29 = 1.19 vs previous 0.92; mean px interpolated from 1200 dpi crop offsets."
+  }
+ ]
+}

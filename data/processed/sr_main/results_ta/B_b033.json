@@ -1,0 +1,251 @@
+{
+ "label": "B:b033@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01516",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, I/R versus BHD groups, TTC infarct volume"
+  },
+  {
+   "id": "R01517",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, EA pretreatment, TTC infarct volume"
+  },
+  {
+   "id": "R01518",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, TFCJ doses versus model"
+  },
+  {
+   "id": "R01519",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, ADAM8, infarction measured"
+  },
+  {
+   "id": "R01520",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, ovatodiolide doses, TTC infarct area"
+  },
+  {
+   "id": "R01521",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, YZFDF treatment, cerebral infarct measurement"
+  },
+  {
+   "id": "R01522",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat MCAO pharmacokinetic element study; brain outcome and comparison unclear"
+  },
+  {
+   "id": "R01523",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 60-min MCAO at different times, infarct volume"
+  },
+  {
+   "id": "R01524",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Retraction notice"
+  },
+  {
+   "id": "R01525",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, MR-409 treatment, ischemic insult reduced"
+  },
+  {
+   "id": "R01526",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 20-min MCAO, hyperglycemia versus normoglycemia, infarcts"
+  },
+  {
+   "id": "R01527",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO time course characterisation"
+  },
+  {
+   "id": "R01528",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO model versus rTMS group"
+  },
+  {
+   "id": "R01529",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO control versus leonurine, TTC infarct volume"
+  },
+  {
+   "id": "R01530",
+   "d": "include",
+   "code": "INC",
+   "why": "SHRSP rats MCAO model versus mecobalamin, infarct volume"
+  },
+  {
+   "id": "R01531",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO stroke group and PSD groups compared"
+  },
+  {
+   "id": "R01532",
+   "d": "include",
+   "code": "INC",
+   "why": "SHR tMCAO, exercise versus control, TTC infarct volume"
+  },
+  {
+   "id": "R01533",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model versus RvD1, infarct volume"
+  },
+  {
+   "id": "R01534",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model versus BYHWT, MRI infarct volume"
+  },
+  {
+   "id": "R01535",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Narrative review of MCAO model"
+  },
+  {
+   "id": "R01536",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R model versus TPGE group"
+  },
+  {
+   "id": "R01537",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R model group versus treatments, TTC infarct area"
+  },
+  {
+   "id": "R01538",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mainly human tissue and cultured astrocytes; mouse MCAO only expression"
+  },
+  {
+   "id": "R01539",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, Sertad1 knockdown, infarct volume"
+  },
+  {
+   "id": "R01540",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, ADSC-EVs versus PBS, atrophy volume"
+  },
+  {
+   "id": "R01541",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, ADAMTS9-AS2 overexpression, infarct size"
+  },
+  {
+   "id": "R01542",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, argon versus air, infarct volume"
+  },
+  {
+   "id": "R01543",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, sevoflurane and plasmids versus MCAO"
+  },
+  {
+   "id": "R01544",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO, PGRN versus control injection"
+  },
+  {
+   "id": "R01545",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, APS treatment, in vivo model"
+  },
+  {
+   "id": "R01546",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, Kir6.1 and Kir6.2 knockouts versus wild type"
+  },
+  {
+   "id": "R01547",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, HEY1 manipulation, TTC staining"
+  },
+  {
+   "id": "R01548",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse focal ischemia model characterisation of ferroptosis"
+  },
+  {
+   "id": "R01549",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, NSC groups, infarct volume"
+  },
+  {
+   "id": "R01550",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO versus formononetin, TTC infarct volume"
+  },
+  {
+   "id": "R01551",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, exendin-4, infarct volume"
+  },
+  {
+   "id": "R01552",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with HLJDD intervention versus model"
+  },
+  {
+   "id": "R01553",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO treated with SAM or AOAA versus MCAO"
+  },
+  {
+   "id": "R01554",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, DOCK2 depletion reduced infarcts"
+  },
+  {
+   "id": "R01555",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, ATF4 manipulation, infarct size"
+  },
+  {
+   "id": "R01556",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Plasma PK-PD only in MCAO rats, no brain tissue outcome"
+  }
+ ]
+}

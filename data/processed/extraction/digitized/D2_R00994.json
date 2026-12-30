@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00994",
+ "groups": [
+  {
+   "group_id": "R00994_g01",
+   "figure_id": "Fig 3B (Vehicle)",
+   "panel": "B 3rd bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00994_3z_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 170,
+    "v0": 0,
+    "p1": 34,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 65,
+   "err_px": 58,
+   "mean": 23.16,
+   "dispersion_value": 1.55,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero; zoomed crop low resolution."
+  },
+  {
+   "group_id": "R00994_g02",
+   "figure_id": "Fig 3B (MCAo)",
+   "panel": "B 2nd bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00994_3z_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 170,
+    "v0": 0,
+    "p1": 34,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 64,
+   "err_px": 52,
+   "mean": 23.38,
+   "dispersion_value": 2.65,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero; zoomed crop low resolution."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "screen_id": "R00750",
+ "groups": [
+  {
+   "group_id": "R00750_g01",
+   "figure_id": "Fig 4A (WKY vehicle)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00750_A_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 249,
+    "v0": 100,
+    "p1": 49,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 186,
+   "err_px": null,
+   "mean": 131.5,
+   "dispersion_value": 12.8,
+   "dispersion_type": "SD",
+   "points": [
+    148.5,
+    142,
+    141.5,
+    144,
+    131,
+    132,
+    120,
+    119,
+    124,
+    109.5
+   ],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Individual points with mean bar (no error bar drawn). SD computed from 10 digitised points (sample SD); points partly overlapping so approximate. Axis broken (0 then 100-200)."
+  },
+  {
+   "group_id": "R00750_g02",
+   "figure_id": "Fig 4B (ffSHRSP vehicle)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00750_B_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 247,
+    "v0": 100,
+    "p1": 48,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 117,
+   "err_px": null,
+   "mean": 165.3,
+   "dispersion_value": 9.6,
+   "dispersion_type": "SD",
+   "points": [
+    177.4,
+    175.4,
+    174.9,
+    174.9,
+    172.4,
+    161.3,
+    160.8,
+    157.3,
+    153.3,
+    154.8
+   ],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Individual points with mean bar (no error bar). SD computed from 10 digitised points; some markers overlap. Axis broken."
+  }
+ ]
+}

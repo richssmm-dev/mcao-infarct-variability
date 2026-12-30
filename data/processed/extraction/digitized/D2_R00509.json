@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00509",
+ "groups": [
+  {
+   "group_id": "R00509_g04",
+   "figure_id": "Fig 8B",
+   "panel": "B cortex +/+ CTL",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00509_8B_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 365,
+    "v0": 0,
+    "p1": 20,
+    "v1": 18,
+    "scale": "linear"
+   },
+   "mean_px": 210,
+   "err_px": 177,
+   "mean": 8.087,
+   "dispersion_value": 1.72,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% of corrected tissue volume (cortex)",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero baseline; tick 18 position estimated."
+  }
+ ]
+}

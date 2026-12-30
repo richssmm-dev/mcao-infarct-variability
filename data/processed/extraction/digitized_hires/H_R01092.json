@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01092",
+ "groups": [
+  {
+   "group_id": "R01092_g01",
+   "figure_id": "Fig. 2c (dMCAO bar, day 28, H&E)",
+   "image": "data/raw/pdf_pages/fig_R01092_g01_H.png",
+   "page": 5,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 1498,
+    "v0": 0,
+    "p1": 123,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 630,
+   "err_px": 570,
+   "mean": 9.47,
+   "dispersion_value": 0.65,
+   "dispersion_type": "SEM/SD not stated (upper cap only)",
+   "px_per_errorbar": 60,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "dMCAO bar; cap centre line."
+  }
+ ]
+}

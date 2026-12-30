@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00201",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Wavelet cluster analysis methods paper on perfusion/pharmacological MRI in rats incl. MCAO; no control infarct volume with dispersion and n reported.",
+ "ft_where": "Methods, Results, Fig. 8",
+ "study": {
+  "doi": "",
+  "first_author": "Whitcher",
+  "year": 2005,
+  "country": "United Kingdom",
+  "journal": "NeuroImage",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

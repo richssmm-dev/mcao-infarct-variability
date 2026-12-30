@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00602",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Genotype groups (IRAP KO vs WT); no random selection or ordering described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8-12 weeks, 20-25 g overall; no comparison between genotypes."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding of infarct measurement described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=9 WT, 8 KO; operated numbers, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described outcomes."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear additional problem identified; information insufficient."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 3,
+ "notes": "WT mice are the control group. Ketamine/xylazine anaesthesia."
+}

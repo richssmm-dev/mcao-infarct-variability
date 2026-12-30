@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01526",
+ "groups": [
+  {
+   "group_id": "R01526_g01",
+   "figure_id": "Fig 1E",
+   "panel": "MCAO+NG bar",
+   "image": "data/raw/pdfs/R01526.pdf",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 874.5,
+    "v0": 0,
+    "p1": 322,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 750,
+   "err_px": 709.5,
+   "mean": 2.25,
+   "dispersion_value": 0.74,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D2",
+   "why_they_differed": "D1 low-res crop; error cap read slightly high; mean agreed",
+   "note": "600 dpi clip page 5; ticks 0/5/10 at 874.5/598.5/322. Bar top 750, SEM cap 709.5; legend states mean +- SEM."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01260",
+ "groups": [
+  {
+   "group_id": "R01260_g01",
+   "figure_id": "Fig 3B (right)",
+   "panel": "B right, MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01260_3B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 290,
+    "v0": 0,
+    "p1": 29,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 116,
+   "err_px": 99,
+   "mean": 40.0,
+   "dispersion_value": 3.91,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.8,
+   "note": "bar from zero baseline; legend gives n=6 per group, error type per protocol batch"
+  }
+ ]
+}

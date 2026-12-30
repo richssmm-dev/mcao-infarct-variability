@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01148",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat filament MCAO MRI imaging-method study (spin-lock pH imaging, n=5, no treatment); no infarct volume or size reported, only ROI MRI parameters.",
+ "ft_where": "Methods; Results; Figs 3-5",
+ "study": {
+  "doi": "",
+  "first_author": "Zu",
+  "year": null,
+  "country": "USA",
+  "journal": "",
+  "funding_source": "NIBIB EB017873",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes (Vanderbilt IACUC)",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

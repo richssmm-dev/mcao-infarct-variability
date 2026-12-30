@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01670",
+ "groups": [
+  {
+   "group_id": "R01670_g01",
+   "figure_id": "Figure 1D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01670_1Dz_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 305,
+    "v0": 0,
+    "p1": 193,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 250,
+   "err_px": 248,
+   "mean": 19.64,
+   "dispersion_value": 0.72,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "MCAO bar (teal); bar from zero; error bar only ~2 px so dispersion imprecise. Figure is file NRR-18-1983-g002.jpg (g001 is graphical abstract)."
+  },
+  {
+   "group_id": "R01670_g02",
+   "figure_id": "Figure 1D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01670_1Dz_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 305,
+    "v0": 0,
+    "p1": 193,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 243,
+   "err_px": 241,
+   "mean": 22.14,
+   "dispersion_value": 0.72,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "agomir-ctrl bar (tan); bar from zero; error bar only ~2 px so dispersion imprecise. Figure is file NRR-18-1983-g002.jpg (g001 is graphical abstract)."
+  },
+  {
+   "group_id": "R01670_g03",
+   "figure_id": "Figure 1D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01670_1Dz_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 305,
+    "v0": 0,
+    "p1": 193,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 246,
+   "err_px": 245,
+   "mean": 21.07,
+   "dispersion_value": 0.36,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "antagomir-ctrl bar (yellow); bar from zero; error bar only ~2 px so dispersion imprecise. Figure is file NRR-18-1983-g002.jpg (g001 is graphical abstract)."
+  }
+ ]
+}

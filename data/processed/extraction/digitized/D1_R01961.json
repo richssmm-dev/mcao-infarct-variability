@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01961",
+ "groups": [
+  {
+   "group_id": "R01961_g01",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "data/raw/pdf_pages/fig_R01961_2A_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 870,
+    "v0": 0,
+    "p1": 74,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 367,
+   "err_px": 220,
+   "mean": 18.96,
+   "dispersion_value": 5.54,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "ischemic volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "n not stated in figure; bar from zero baseline; one-sided error bar"
+  }
+ ]
+}

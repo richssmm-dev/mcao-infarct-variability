@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01024",
+ "groups": [
+  {
+   "group_id": "R01024_g03",
+   "figure_id": "Fig 3c",
+   "image": "fig_R01024_g03_V.png",
+   "calibration": {
+    "p0": 384,
+    "v0": 0,
+    "p1": 76,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 303.8,
+   "err_px": 291.3,
+   "mean": 20.83,
+   "dispersion_value": 3.25,
+   "unit": "% (relative infarct volume)",
+   "confidence_0_to_1": 0.7,
+   "note": "M 28d point; dispersion = error-bar half-length (SD per axis label)"
+  }
+ ]
+}

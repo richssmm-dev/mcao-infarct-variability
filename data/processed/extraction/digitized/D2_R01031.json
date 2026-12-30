@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01031",
+ "groups": [
+  {
+   "group_id": "R01031_g01",
+   "figure_id": "Fig. 4b",
+   "panel": "b I/R",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01031_f4b_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 573,
+    "v0": 0,
+    "p1": 51,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 311,
+   "err_px": 289,
+   "mean": 30.1,
+   "dispersion_value": 2.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 30,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar 6 (diagonal hatch) = I/R; upper error bar only."
+  },
+  {
+   "group_id": "R01031_g02",
+   "figure_id": "Fig. 4b",
+   "panel": "b I/R+LV-control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01031_f4b_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 573,
+    "v0": 0,
+    "p1": 51,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 314,
+   "err_px": 289,
+   "mean": 29.8,
+   "dispersion_value": 2.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 30,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar 7 (grid hatch) = I/R+LV-control; upper error bar only."
+  }
+ ]
+}

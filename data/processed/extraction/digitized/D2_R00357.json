@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00357",
+ "groups": [
+  {
+   "group_id": "R00357_g01",
+   "figure_id": "Fig 1C",
+   "panel": "Pre 10 min vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00357_f1c_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 303,
+    "v0": 0,
+    "p1": 75,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 84,
+   "err_px": 68,
+   "mean": 96.05,
+   "dispersion_value": 7.05,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00357_g02",
+   "figure_id": "Fig 1C",
+   "panel": "Post 1 h vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00357_f1c_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 303,
+    "v0": 0,
+    "p1": 75,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 110,
+   "err_px": 99,
+   "mean": 84.65,
+   "dispersion_value": 4.82,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00357_g03",
+   "figure_id": "Fig 1C",
+   "panel": "Post 3 h vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00357_f1c_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 303,
+    "v0": 0,
+    "p1": 75,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": 100,
+   "mean": 82.46,
+   "dispersion_value": 6.58,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00357_g04",
+   "figure_id": "Fig 2B",
+   "panel": "vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00357_f2b_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 319,
+    "v0": 0,
+    "p1": 47,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 112,
+   "err_px": 95,
+   "mean": 91.32,
+   "dispersion_value": 7.5,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 13,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Axis calibrated 0 and 120."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01913",
+ "groups": [
+  {
+   "group_id": "R01913_g01",
+   "figure_id": "Fig 2a",
+   "image": "fig_R01913_g01_H3.png",
+   "page": 8,
+   "dpi": 1500,
+   "calibration": {
+    "p0": 797,
+    "v0": 40,
+    "p1": 47,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 428,
+   "err_px": 340,
+   "mean": 59.68,
+   "dispersion_value": 4.69,
+   "dispersion_type": "SD (legend: mean±SD)",
+   "px_per_errorbar": 88,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "tMCAO bar. Vector-quality rendering at 1500 dpi. Mean = bar-top line centre; error = centre of cap line; upper cap 64.37, lower cap 54.99 symmetric (88 px each side)."
+  }
+ ]
+}

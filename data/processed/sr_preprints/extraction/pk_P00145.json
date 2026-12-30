@@ -1,0 +1,192 @@
+{
+ "batch": "pk_P00145",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00145",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "MCAO rats with 24 per group, but the text never mentions infarct volume, size, area or TTC; outcomes are survival rate, neurological deficit, apoptosis and inflammation"
+  },
+  {
+   "screen_id": "P00146",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Exercise and corticostriatal circuit study; the text never mentions infarct volume, size, area or TTC"
+  },
+  {
+   "screen_id": "P00147",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "occlusion_duration_min": 120,
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "MCAO control",
+     "control_type": "untreated MCAO",
+     "unit_reported": "cerebral infarction volume",
+     "value_source": "figure",
+     "dispersion_type": "SEM"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00148",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "control siRNA, MCAO/R",
+     "control_type": "vehicle",
+     "unit_reported": "% of contralateral volume",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00149",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Wistar",
+   "sex": "male",
+   "weight_g": "250-350",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "ketamine + xylazine",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "control (MCAO, untreated)",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "SEM"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00150",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "permanence": "transient",
+   "occlusion_method": "silicon-coated suture",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "MCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 4,
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "caption gives n >= 4; the environmental circadian disruption arm (MCAO-ECD) is the exposure, plain MCAO is the control"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00151",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Permanent MCAO mice with a sham-stimulation control, but no infarct volume, size or area quantified; outcomes are microvessel density, oedema, BBB and growth factors"
+  },
+  {
+   "screen_id": "P00152",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "suture occlusion",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "MCAO/R",
+     "control_type": "untreated MCAO",
+     "n_analyzed": "3-5",
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "figure_id": "Fig 1D,E",
+     "dispersion_type": "SD",
+     "note": "captions give n = 3-5 and n = 3-6 for different panels; confirm at digitisation"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00153",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Gene expression profiling after constraint-induced movement therapy; infarct volume appears only in a reference title"
+  },
+  {
+   "screen_id": "P00154",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "occlusion_duration_min": 120,
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 22,
+   "groups": [
+    {
+     "group_label": "MCAO/R model",
+     "control_type": "untreated MCAO",
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00155",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "occlusion_duration_min": 120,
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "I/R",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "dispersion not declared in the text"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00156",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "permanence": "transient",
+   "occlusion_method": "silicone nylon suture",
+   "anesthetic_agent": "pentobarbital sodium",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO/R 24 h",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 4,
+     "unit_reported": "% cerebral infarct area",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "infarct measured at 12, 24, 48 and 72 h; take the 24 h timepoint"
+    }
+   ]
+  }
+ ]
+}

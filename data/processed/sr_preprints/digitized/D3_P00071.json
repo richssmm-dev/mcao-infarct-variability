@@ -1,0 +1,32 @@
+{
+ "screen_id": "P00071",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00071_g01",
+   "figure_id": "Fig 2B left",
+   "panel": "Control",
+   "image": "data/raw/preprint_figures/P00071_p48.png",
+   "page": 48,
+   "calibration": {
+    "axis": "y",
+    "p0": 924.5,
+    "v0": 0,
+    "p1": 539.5,
+    "v1": 5,
+    "scale": "linear"
+   },
+   "q1_px": 668,
+   "q3_px": 609,
+   "lo_px": 699.5,
+   "hi_px": 596,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "mm2 of DARPP32-negative area in the striatum, bregma to 0.96 mm rostral",
+   "confidence_0_to_1": 0.8,
+   "note": "D3 adjudication, from the D1 reading. A box plot, so the record held the five-number summary and left mean and SD empty, which leaves the group with no dispersion to contribute. Converted with the Wan 2014 estimator for the full five-number summary at n = 8. From 2.922, 3.331, 3.656, 4.097 and 4.266 the mean comes to 3.670 and the SD to 0.577, a CV of 0.157. The panel also draws a cross for the mean and it sits beside the estimator's answer, which is the check.",
+   "mean_value": 3.6696,
+   "dispersion_value": 0.5766
+  }
+ ]
+}

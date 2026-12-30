@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01051",
+ "groups": [
+  {
+   "group_id": "R01051_g02",
+   "figure_id": "Fig 6I",
+   "image": "data/raw/pdf_pages/fig_R01051_g02_V.png",
+   "calibration": {
+    "p0": 510,
+    "v0": 0,
+    "p1": 102,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 270,
+   "err_px": 221,
+   "mean": 0.47,
+   "dispersion_value": 0.096,
+   "unit": "fraction of hemisphere (axis 0-0.8; x100 for %)",
+   "confidence_0_to_1": 0.9,
+   "note": "PRINTED VALUE SEEN: the Results text on an adjacent page was visible when locating the figure. Measured from figure; axis is fraction, not %."
+  },
+  {
+   "group_id": "R01051_g04",
+   "figure_id": "Supplemental Fig 2C-D (not provided)",
+   "image": "",
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "unit": "%",
+   "confidence_0_to_1": 0,
+   "note": "Supplemental figure not provided; unreadable."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01780",
+ "groups": [
+  {
+   "group_id": "R01780_g01",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01780_F2D_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 775.5,
+    "v0": 0,
+    "p1": 654.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 689.5,
+   "err_px": 667,
+   "mean": 28.43,
+   "dispersion_value": 7.44,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "Infarction area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO bar (PBS group); pixels on native gr2.jpg."
+  },
+  {
+   "group_id": "R01780_g02",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01780_F2D_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 775.5,
+    "v0": 0,
+    "p1": 654.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 697.5,
+   "err_px": 685,
+   "mean": 25.79,
+   "dispersion_value": 4.13,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "Infarction area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO+AAV-empty bar."
+  }
+ ]
+}

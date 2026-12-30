@@ -1,0 +1,97 @@
+{
+ "screen_id": "R01065",
+ "groups": [
+  {
+   "group_id": "R01065_g02",
+   "figure_id": "Fig 3E",
+   "image": "data/raw/pdf_pages/fig_R01065_g02_H.png",
+   "page": 5,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 1155,
+    "v0": 0,
+    "p1": 131,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 212,
+   "err_px": 184,
+   "mean": 0.3684,
+   "dispersion_value": 0.0109,
+   "dispersion_type": "SEM/SD not stated",
+   "px_per_errorbar": 28,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "MCAO bar at 72h; embedded figure is low-res raster (blurry), so 1200 dpi used; cap centre line."
+  },
+  {
+   "group_id": "R01065_g03",
+   "figure_id": "Fig 3H",
+   "image": "data/raw/pdf_pages/fig_R01065_g03_H.png",
+   "page": 5,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 951,
+    "v0": 0,
+    "p1": 66,
+    "v1": 1.0,
+    "scale": "linear"
+   },
+   "mean_px": 556,
+   "err_px": 540,
+   "mean": 0.4463,
+   "dispersion_value": 0.0181,
+   "dispersion_type": "SEM/SD not stated",
+   "px_per_errorbar": 16,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": true,
+   "note": "Vehicle+MCAO bar (3rd bar); low-res raster, cap faint; cap centre line."
+  },
+  {
+   "group_id": "R01065_g04",
+   "figure_id": "Fig 3K",
+   "image": "data/raw/pdf_pages/fig_R01065_g04_H.png",
+   "page": 5,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 1249,
+    "v0": 0,
+    "p1": 340,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 865,
+   "err_px": 845,
+   "mean": 0.338,
+   "dispersion_value": 0.0176,
+   "dispersion_type": "SEM/SD not stated",
+   "px_per_errorbar": 20,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": true,
+   "note": "Vehicle+MCAO bar (3rd bar, 72h) matches previous mean 0.3337 (MCAO bar is 0.325 with much longer bar); low-res raster; cap centre line."
+  },
+  {
+   "group_id": "R01065_g05",
+   "figure_id": "Fig 3H",
+   "image": "data/raw/pdf_pages/fig_R01065_g03_H.png",
+   "page": 5,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 951,
+    "v0": 0,
+    "p1": 66,
+    "v1": 1.0,
+    "scale": "linear"
+   },
+   "mean_px": 522,
+   "err_px": 507,
+   "mean": 0.4847,
+   "dispersion_value": 0.017,
+   "dispersion_type": "SEM/SD not stated",
+   "px_per_errorbar": 15,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": true,
+   "note": "siRNA-c+MCAO bar (4th bar); same crop as g03; low-res raster; cap centre line."
+  }
+ ]
+}

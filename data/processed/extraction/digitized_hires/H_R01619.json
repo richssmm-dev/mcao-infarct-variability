@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01619",
+ "groups": [
+  {
+   "group_id": "R01619_g01",
+   "figure_id": "Fig 1b (infarct panel)",
+   "image": "data/raw/pdf_pages/fig_R01619_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 741,
+    "v0": 0,
+    "p1": 70,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 250,
+   "err_px": 218,
+   "mean": 29.27,
+   "dispersion_value": 1.91,
+   "dispersion_type": "SEM (per legend)",
+   "px_per_errorbar": 32,
+   "confidence_0_to_1": 0.75,
+   "agrees_with_previous": false,
+   "note": "I/R group. Upper cap centre used (one-sided bar). Dispersion 1.91 vs previous 1.605 (19% higher); mean 29.27 vs 29.56. Embedded figure is a raster, blurry edges at 600 dpi."
+  }
+ ]
+}

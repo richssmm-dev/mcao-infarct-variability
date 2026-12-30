@@ -1,0 +1,12 @@
+{
+ "label": "FTA:R00201@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00201",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R non-stimulated control; MRI infarct size in Fig 3c, mean ± SEM, n=4 per group.",
+   "where": "Results, Effects of Hybrid Stimulation on Ischemic Brain Damage; Fig 3 legend"
+  }
+ ]
+}

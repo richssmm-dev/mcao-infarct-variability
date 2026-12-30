@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00759",
+ "groups": [
+  {
+   "group_id": "R00759_g01",
+   "figure_id": "Fig 5 (group 2, model)",
+   "panel": "5",
+   "image": "data/raw/pdf_pages/fig_R00759_f5_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 353,
+    "v0": 0,
+    "p1": 34,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 82,
+   "err_px": 70,
+   "mean": 135.9,
+   "dispersion_value": 6.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline; group 2 (model)."
+  }
+ ]
+}

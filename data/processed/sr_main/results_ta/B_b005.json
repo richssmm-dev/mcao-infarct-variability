@@ -1,0 +1,305 @@
+{
+ "label": "B:b005@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00201",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat MCAO perfusion MRI method; comparison group unclear"
+  },
+  {
+   "id": "R00202",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, PAR-2 KO vs wild-type, infarct volume"
+  },
+  {
+   "id": "R00203",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat lesion model not stated; no abstract text"
+  },
+  {
+   "id": "R00204",
+   "d": "include",
+   "code": "INC",
+   "why": "Focal ischaemia rats with sham, time course"
+  },
+  {
+   "id": "R00205",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAo in rats, drug and anesthesia comparisons"
+  },
+  {
+   "id": "R00206",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAo rats, vehicle control, infarct assessed"
+  },
+  {
+   "id": "R00207",
+   "d": "include",
+   "code": "INC",
+   "why": "Transient focal stroke in knockout/chimeric mice, infarct volume"
+  },
+  {
+   "id": "R00208",
+   "d": "include",
+   "code": "INC",
+   "why": "Focal cerebral ischemia in rats, hyperoxia intervention"
+  },
+  {
+   "id": "R00209",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Cats only"
+  },
+  {
+   "id": "R00210",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Gerbils only"
+  },
+  {
+   "id": "R00211",
+   "d": "include",
+   "code": "INC",
+   "why": "Permanent MCAO rats, time course characterisation"
+  },
+  {
+   "id": "R00212",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, B2-/- vs wild-type, infarct volume"
+  },
+  {
+   "id": "R00213",
+   "d": "include",
+   "code": "INC",
+   "why": "Intraluminal MCAO rat strain model characterisation"
+  },
+  {
+   "id": "R00214",
+   "d": "include",
+   "code": "INC",
+   "why": "Transient focal ischemia in mice, transgenic vs wild-type"
+  },
+  {
+   "id": "R00215",
+   "d": "include",
+   "code": "INC",
+   "why": "MCA occlusion mice, vehicle-controlled VEGF, infarct volume"
+  },
+  {
+   "id": "R00216",
+   "d": "include",
+   "code": "INC",
+   "why": "Adult rat MCAO with saline control, TTC infarct"
+  },
+  {
+   "id": "R00217",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, estrogen and knockout, infarct size"
+  },
+  {
+   "id": "R00218",
+   "d": "include",
+   "code": "INC",
+   "why": "Permanent MCAO mice, minocycline, infarction"
+  },
+  {
+   "id": "R00219",
+   "d": "include",
+   "code": "INC",
+   "why": "Transient MCA occlusion rat pups, vehicle control"
+  },
+  {
+   "id": "R00220",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAo rats, expression time course"
+  },
+  {
+   "id": "R00221",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human SAH patients"
+  },
+  {
+   "id": "R00222",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, PrP knockout vs wild-type, infarct size"
+  },
+  {
+   "id": "R00223",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats and mice, talampanel, infarct size"
+  },
+  {
+   "id": "R00224",
+   "d": "include",
+   "code": "INC",
+   "why": "Transient MCAO rats, long-term characterisation"
+  },
+  {
+   "id": "R00225",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Pharmacokinetics in pMCAO rats; brain tissue outcome unclear"
+  },
+  {
+   "id": "R00226",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO young vs aged rats"
+  },
+  {
+   "id": "R00227",
+   "d": "include",
+   "code": "INC",
+   "why": "pMCAO rats, vehicle vs atorvastatin, infarct volume"
+  },
+  {
+   "id": "R00228",
+   "d": "include",
+   "code": "INC",
+   "why": "Suture MCAO rat strains, lesion and infarct volume"
+  },
+  {
+   "id": "R00229",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAo rats, vehicle vs puerarin, infarct volume"
+  },
+  {
+   "id": "R00230",
+   "d": "include",
+   "code": "INC",
+   "why": "Focal ischemia rats and mice, tPA, infarct size"
+  },
+  {
+   "id": "R00231",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO MRI characterisation, infarct growth"
+  },
+  {
+   "id": "R00232",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In vitro endothelial cell hypoxia"
+  },
+  {
+   "id": "R00233",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, estradiol vs oil, infarct volume"
+  },
+  {
+   "id": "R00234",
+   "d": "include",
+   "code": "INC",
+   "why": "Suture MCAO rats, saline vs tPA groups"
+  },
+  {
+   "id": "R00235",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO transgenic mice, infarct protection"
+  },
+  {
+   "id": "R00236",
+   "d": "include",
+   "code": "INC",
+   "why": "MCA ligation rats, control vs CAPE, infarct volume"
+  },
+  {
+   "id": "R00237",
+   "d": "include",
+   "code": "INC",
+   "why": "Permanent MCAO mice, BBB time course"
+  },
+  {
+   "id": "R00238",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO transgenic mice, infarct area"
+  },
+  {
+   "id": "R00239",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, TTC damage, ganglioside expression"
+  },
+  {
+   "id": "R00240",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, t-PA and MK-801, infarct volume"
+  },
+  {
+   "id": "R00241",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, infarct area with channel openers"
+  },
+  {
+   "id": "R00242",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Primates"
+  },
+  {
+   "id": "R00243",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human stroke patients"
+  },
+  {
+   "id": "R00244",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rodent focal ischemia; possibly review, original data unclear"
+  },
+  {
+   "id": "R00245",
+   "d": "include",
+   "code": "INC",
+   "why": "Focal ischemia-reperfusion rats with control group"
+  },
+  {
+   "id": "R00246",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, astragalus extract treatment"
+  },
+  {
+   "id": "R00247",
+   "d": "include",
+   "code": "INC",
+   "why": "Thread MCAO rats, control vs ultrashortwave"
+  },
+  {
+   "id": "R00248",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, ischemia group vs Ginkgo treatment"
+  },
+  {
+   "id": "R00249",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model group, infarct area, herb treatment"
+  },
+  {
+   "id": "R00250",
+   "d": "exclude",
+   "code": "E6",
+   "why": "MCAO rats but only cardiac outcomes, no brain assessment"
+  }
+ ]
+}

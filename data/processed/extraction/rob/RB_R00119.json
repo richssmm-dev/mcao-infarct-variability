@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00119",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Wistar, 275 g ±10% overall; no per-group comparison of weight or age."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding of MRI volume measurement described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Deaths (5 vs 3), no perfusion deficit (5), scanner failures (9) reported; animals replaced."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Methods describe ADC-map volume fractions; no result reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Exclusions for perfusion deficit and scanner failure not broken down by group."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Anaesthetic not named (method cited elsewhere), scored 0. Failed or dead animals replaced to keep six per group."
+}

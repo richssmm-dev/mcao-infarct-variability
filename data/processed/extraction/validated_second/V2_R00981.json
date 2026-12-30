@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00981",
+ "groups": [
+  {
+   "group_id": "R00981_g02",
+   "figure_id": "Fig 2",
+   "image": "fig_R00981_g02_V.png",
+   "calibration": {
+    "p0": 243,
+    "v0": 40,
+    "p1": 76,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 222,
+   "err_px": 171,
+   "mean": 42.5,
+   "dispersion_value": 6.1,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar = I/R+sham aVNS (horizontal-line fill, 2nd legend-ordered treated bar); upper error bar only; error type not visible (masked)."
+  }
+ ]
+}

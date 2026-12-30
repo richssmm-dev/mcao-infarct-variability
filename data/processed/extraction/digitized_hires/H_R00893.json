@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00893",
+ "groups": [
+  {
+   "group_id": "R00893_g01",
+   "figure_id": "Fig 4B",
+   "image": "fig_R00893_g01_H2.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 60,
+    "v0": 10,
+    "p1": 1497,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 476,
+   "err_px": 432,
+   "mean": 7.105,
+   "dispersion_value": 0.306,
+   "dispersion_type": "error bar (SEM presumed), cap line centre",
+   "px_per_errorbar": 44,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "WT black bar. Source jpg native 771x956, upscaled 5x; pixels in upscaled image (~8.8 native px). Mean at filled-bar top edge, error at cap line centre (cap outer edge gives 0.341)."
+  }
+ ]
+}

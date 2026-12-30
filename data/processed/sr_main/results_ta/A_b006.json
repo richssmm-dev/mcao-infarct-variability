@@ -1,0 +1,299 @@
+{
+ "label": "A:b006@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00251",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with drug treatment groups"
+  },
+  {
+   "id": "R00252",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO, saline control group"
+  },
+  {
+   "id": "R00253",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with saline group"
+  },
+  {
+   "id": "R00254",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, saline controls, infarct volume"
+  },
+  {
+   "id": "R00255",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO, normothermia vs hypothermia"
+  },
+  {
+   "id": "R00256",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, vehicle-treated comparison"
+  },
+  {
+   "id": "R00257",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO model characterisation, groups"
+  },
+  {
+   "id": "R00258",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, infarct volume with interventions"
+  },
+  {
+   "id": "R00259",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO after preconditioning, comparison groups"
+  },
+  {
+   "id": "R00260",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAo cell transplantation study"
+  },
+  {
+   "id": "R00261",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, TTC infarct, control group"
+  },
+  {
+   "id": "R00262",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO model characterisation"
+  },
+  {
+   "id": "R00263",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, knockout vs wild-type"
+  },
+  {
+   "id": "R00264",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia with MMP inhibitor comparison"
+  },
+  {
+   "id": "R00265",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Neonatal P7 rats focal ischemia; MCAO not explicit"
+  },
+  {
+   "id": "R00266",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, estradiol vs control, infarct volume"
+  },
+  {
+   "id": "R00267",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, treated vs MCAO group"
+  },
+  {
+   "id": "R00268",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In vitro endothelial/progenitor coculture"
+  },
+  {
+   "id": "R00269",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient focal ischemia, creatine vs control"
+  },
+  {
+   "id": "R00270",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, infarct volume"
+  },
+  {
+   "id": "R00271",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, treated vs nontreated"
+  },
+  {
+   "id": "R00272",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO time-course characterisation"
+  },
+  {
+   "id": "R00273",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO with inhibitor and knockouts"
+  },
+  {
+   "id": "R00274",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, estradiol vs vehicle pellet"
+  },
+  {
+   "id": "R00275",
+   "d": "include",
+   "code": "INC",
+   "why": "Mice MCAO among models, treated vs untreated"
+  },
+  {
+   "id": "R00276",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, saline control vs drug"
+  },
+  {
+   "id": "R00277",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, GDNF infusion"
+  },
+  {
+   "id": "R00278",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischemia model"
+  },
+  {
+   "id": "R00279",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO reperfusion, drug doses"
+  },
+  {
+   "id": "R00280",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO with sham comparison"
+  },
+  {
+   "id": "R00281",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, anesthesia comparison"
+  },
+  {
+   "id": "R00282",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, cell therapy vs control"
+  },
+  {
+   "id": "R00283",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, TTC infarct, treated groups"
+  },
+  {
+   "id": "R00284",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse dMCAO, inhibitors, wild-type vs eNOS-/-"
+  },
+  {
+   "id": "R00285",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO FeCl3 model, infarct rate"
+  },
+  {
+   "id": "R00286",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent and transient MCAO, infarct size"
+  },
+  {
+   "id": "R00287",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Narrative review"
+  },
+  {
+   "id": "R00288",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse permanent focal ischemia, saline vs rhEPO"
+  },
+  {
+   "id": "R00289",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, G-CSF, infarct volume"
+  },
+  {
+   "id": "R00290",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse permanent MCAO, vehicle vs olanzapine"
+  },
+  {
+   "id": "R00291",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with standard MCAO group, TTC"
+  },
+  {
+   "id": "R00292",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient focal ischaemia, vehicle-treated comparison"
+  },
+  {
+   "id": "R00293",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat MCAo but truncated abstract, comparison unclear"
+  },
+  {
+   "id": "R00294",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO time-course characterisation"
+  },
+  {
+   "id": "R00295",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient/permanent MCAO, saline controls"
+  },
+  {
+   "id": "R00296",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, irbesartan, infarct size"
+  },
+  {
+   "id": "R00297",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference abstract only"
+  },
+  {
+   "id": "R00298",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO reperfusion, edaravone vs ischemia group"
+  },
+  {
+   "id": "R00299",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia model group vs acupuncture"
+  }
+ ]
+}

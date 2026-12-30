@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00736",
+ "groups": [
+  {
+   "group_id": "R00736_g01",
+   "figure_id": "Fig. 7b (vehicle bar, total)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00736_7b_D1.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 330,
+    "v0": 0,
+    "p1": 47,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 76,
+   "err_px": 69,
+   "mean": 269.3,
+   "dispersion_value": 7.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-res crop; Fig 7 is on PDF p11 (not p7). Vehicle white bar, Total group; bar from zero."
+  }
+ ]
+}

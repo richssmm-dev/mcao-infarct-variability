@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00455",
+ "groups": [
+  {
+   "group_id": "R00455_g06",
+   "figure_id": "Fig 2A (28-day survival, first bar, saline)",
+   "image": "fig_R00455_g06_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 143.5,
+    "v0": 120,
+    "p1": 331.5,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 274,
+   "err_px": 242,
+   "mean": 106.1,
+   "dispersion_value": 3.4,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 32,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "28-day saline bar. Cap outer edge vs bar top edge; ticks 120/100. SEM."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01712",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Retrospective pooled study; no random allocation described in main text."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Characteristics referred to supplement; no group comparability statement."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only behavioural testers stated blind; surgeons and caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of MRI lesion delineation not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "215 of 450 mice included; selection and mortality details only in supplement."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated predictors and outcomes all reported, some in supplement."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Retrospective pooling of 15 studies, 15 genotypes, two surgeons."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Blinded assessment refers to behaviour, not infarct. Anaesthetic and temperature not in main text (supplement not available)."
+}

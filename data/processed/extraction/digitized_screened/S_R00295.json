@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00295",
+ "groups": [
+  {
+   "group_id": "R00295_g05",
+   "figure_id": "Fig 5B",
+   "panel": "B (1 day, NaCl)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00295_g56_S.png",
+   "page": 6,
+   "calibration": {
+    "p0": 678,
+    "v0": 0,
+    "p1": 95,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean": 368.8,
+   "dispersion_value": 21.4,
+   "dispersion_type": "SEM (not stated)",
+   "unit": "Infarct volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Axis is mm3 (direct method); percent is Fig 5C (~37%). Flag came from unit tag, value is mm3"
+  },
+  {
+   "group_id": "R00295_g06",
+   "figure_id": "Fig 5B",
+   "panel": "B (14 days, NaCl)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00295_g56_S.png",
+   "page": 6,
+   "calibration": {
+    "p0": 678,
+    "v0": 0,
+    "p1": 95,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean": 160.4,
+   "dispersion_value": 7.7,
+   "dispersion_type": "SEM (not stated)",
+   "unit": "Infarct volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Axis mm3; % version in Fig 5C ~38%"
+  }
+ ]
+}

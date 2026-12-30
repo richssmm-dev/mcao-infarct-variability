@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00110",
+ "groups": [
+  {
+   "group_id": "R00110_g02",
+   "figure_id": "Fig 2 HR 4 h reperfusion",
+   "panel": "Fig 2 HR 4 h reperfusion",
+   "image": "data/raw/pdf_pages/fig_R00110_f2_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 348,
+    "v0": 0,
+    "p1": 24,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean_px": 126,
+   "err_px": 68,
+   "mean": 411.1,
+   "dispersion_value": 107.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "mm3 (DWI lesion volume)",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-res figure, points at x of 4 h; text reports 406.89+/-112.17; legend n=9 (batch n=2 refers to 24 h point)"
+  },
+  {
+   "group_id": "R00110_g04",
+   "figure_id": "Fig 2 NR 4 h reperfusion",
+   "panel": "Fig 2 NR 4 h reperfusion",
+   "image": "data/raw/pdf_pages/fig_R00110_f2_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 348,
+    "v0": 0,
+    "p1": 24,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean_px": 273,
+   "err_px": 308,
+   "mean": 138.9,
+   "dispersion_value": 64.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "mm3 (DWI lesion volume)",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-res; upper error end hidden behind HR-2DG marker, lower end used; text reports 140.95+/-65.49"
+  }
+ ]
+}

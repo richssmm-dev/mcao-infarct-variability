@@ -1,0 +1,181 @@
+{
+ "screen_id": "P00009",
+ "groups": [
+  {
+   "group_id": "P00009_g01",
+   "figure_id": "Fig 1D",
+   "panel": "A/J",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1891,
+    "v0": 0,
+    "p1": 1516,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1576,
+   "err_px": 17,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Eight founder strains after pMCAO, no treatment arm, so each strain bar is an untreated MCAO control group. Per-strain n not given in the caption. Error bars drawn upward only; type not stated."
+  },
+  {
+   "group_id": "P00009_g02",
+   "figure_id": "Fig 1D",
+   "panel": "C57BL/6J",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1891,
+    "v0": 0,
+    "p1": 1516,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1809,
+   "err_px": 9,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "as g01"
+  },
+  {
+   "group_id": "P00009_g03",
+   "figure_id": "Fig 1D",
+   "panel": "PWK/PhJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1891,
+    "v0": 0,
+    "p1": 1516,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1807,
+   "err_px": 11,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "as g01"
+  },
+  {
+   "group_id": "P00009_g04",
+   "figure_id": "Fig 1D",
+   "panel": "NOD/ShiLtJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1891,
+    "v0": 0,
+    "p1": 1516,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1774,
+   "err_px": 20,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "as g01"
+  },
+  {
+   "group_id": "P00009_g05",
+   "figure_id": "Fig 1D",
+   "panel": "NZO/HILtJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1891,
+    "v0": 0,
+    "p1": 1516,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1826,
+   "err_px": 15,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "as g01"
+  },
+  {
+   "group_id": "P00009_g06",
+   "figure_id": "Fig 1D",
+   "panel": "129S1/SvImJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1891,
+    "v0": 0,
+    "p1": 1516,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1806,
+   "err_px": 15,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "as g01"
+  },
+  {
+   "group_id": "P00009_g07",
+   "figure_id": "Fig 1D",
+   "panel": "WSB/EiJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1891,
+    "v0": 0,
+    "p1": 1516,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1678,
+   "err_px": 17,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "as g01. Text reports WSB at 22.x mm3, which the reading reproduces."
+  },
+  {
+   "group_id": "P00009_g08",
+   "figure_id": "Fig 1D",
+   "panel": "CAST/EiJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1891,
+    "v0": 0,
+    "p1": 1516,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1866,
+   "err_px": 9,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "as g01"
+  }
+ ]
+}

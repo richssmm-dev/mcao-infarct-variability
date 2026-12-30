@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00667",
+ "groups": [
+  {
+   "group_id": "R00667_g02",
+   "figure_id": "Fig. 2a",
+   "panel": "72 h I/R bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00667_2a_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 363,
+    "v0": 0,
+    "p1": 60,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 101,
+   "err_px": 85,
+   "mean": 259.4,
+   "dispersion_value": 15.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "White I/R bar at 72 h; upper error bar only."
+  }
+ ]
+}

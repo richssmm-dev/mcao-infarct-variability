@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00700",
+ "groups": [
+  {
+   "group_id": "R00700_g01",
+   "figure_id": "Fig 2E",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00700_f2E_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 682,
+    "v0": 0,
+    "p1": 157,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 244,
+   "err_px": 197,
+   "mean": 20.86,
+   "dispersion_value": 2.24,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Image upscaled 4x; vehicle bar."
+  }
+ ]
+}

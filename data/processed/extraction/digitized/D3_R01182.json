@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01182",
+ "groups": [
+  {
+   "group_id": "R01182_g03",
+   "figure_id": "Fig 1F",
+   "panel": "F MCAO bar (red), axis 0-500",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01182/ad-9-3-467-g1.jpg",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 384.7,
+    "v0": 0,
+    "p1": 276.3,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 312.5,
+   "err_px": 300.3,
+   "mean": 333.0,
+   "dispersion_value": 56.3,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D2",
+   "why_they_differed": "D1 used 0-400 scale; panel F axis runs 0-500",
+   "note": "Original jpg pixels; axis ticks 0,100..500."
+  },
+  {
+   "group_id": "R01182_g04",
+   "figure_id": "Fig 1H",
+   "panel": "H MCAO bar (red)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01182/ad-9-3-467-g1.jpg",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 385,
+    "v0": 0,
+    "p1": 277.2,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 304.8,
+   "err_px": 301.7,
+   "mean": 297.6,
+   "dispersion_value": 11.5,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D2",
+   "why_they_differed": "Tiny whisker read at low resolution; means agree, dispersion differs",
+   "note": "Original jpg pixels; whisker upper 309.1."
+  }
+ ]
+}

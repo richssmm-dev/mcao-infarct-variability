@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01984",
+ "groups": [
+  {
+   "group_id": "R01984_g01",
+   "figure_id": "Fig 2G (NS)",
+   "panel": "G (NS)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01984_g01_D3.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 1172,
+    "v0": 0,
+    "p1": 214,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 479,
+   "err_px": 99,
+   "mean": 72.34,
+   "dispersion_value": 10.33,
+   "dispersion_type": "unclear (SD-like)",
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D2 misread bar top and cap pixels at lower resolution.",
+   "note": "Bar top 479px, cap 380px; 7 points, point mean 72.5 and SD about 10.4, consistent with SD error bar."
+  }
+ ]
+}

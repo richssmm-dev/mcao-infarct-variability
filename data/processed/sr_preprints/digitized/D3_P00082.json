@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00082",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00082_g01",
+   "figure_id": "Fig 2C",
+   "panel": "MCAO (wild type)",
+   "image": "data/raw/preprint_figures/P00082_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 1181,
+    "v0": 0,
+    "p1": 894,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 994.5,
+   "err_px": 5.0,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% brain infarction volume",
+   "confidence_0_to_1": 0.7,
+   "note": "D3 adjudication, from the R1 reading. At this panel's resolution the cap and the bar's top line are four pixels apart, so one pixel is a fifth of the whisker and the group was flagged as not trustworthy as it stood. The measurement stands and the confidence is raised from 0.45 to 0.7, because the paper corroborates it. Its text gives the sibling MCAO-KO group as 44.20 plus or minus 1.028 per cent, an SD with a CV of 0.023, and its statistics section says data are expressed as mean plus or minus standard deviation. The reading for the wild-type MCAO arm, 0.87 on a mean of 32.5, is a CV of 0.027 and sits right beside it. The error bars in this figure really are that small; they are not a reading artefact. The wild-type number itself is nowhere in the text, so the digitisation has to stand, but it no longer stands alone."
+  }
+ ]
+}

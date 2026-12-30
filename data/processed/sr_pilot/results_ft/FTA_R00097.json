@@ -1,0 +1,12 @@
+{
+ "label": "FTA:R00097@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00097",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R untreated group; TTC infarct quantified (Fig 2d); mean ± SD stated; n = 25/group.",
+   "where": "Methods 2.1, 2.5, 2.10; Results 3.1, Figure 2(c,d)"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00116",
+ "groups": [
+  {
+   "group_id": "R00116_g01",
+   "figure_id": "Fig 2B",
+   "panel": "NTg",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00116_2B_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 288,
+    "v0": 0,
+    "p1": 19,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 194,
+   "err_px": 178,
+   "mean": 24.5,
+   "dispersion_value": 4.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of ipsilateral structure volume",
+   "confidence_0_to_1": 0.75,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00248",
+ "groups": [
+  {
+   "group_id": "P00248_g01",
+   "figure_id": "Fig 6H",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00248_p33.png",
+   "page": 33,
+   "calibration": {
+    "axis": "y",
+    "p0": 1741,
+    "v0": 0,
+    "p1": 1455,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1493,
+   "err_px": 8,
+   "dispersion_type": "unclear",
+   "n": 3,
+   "unit": "% infarct volume (axis is labelled Infract volume(100%), a typo for infarct, and the scale runs 0 to 40)",
+   "confidence_0_to_1": 0.75,
+   "note": "MCAO alone is the control; the other arms are an empty AAV and an SDC4 knockdown. The caption gives n = 3 for the TTC panel. The preprint has no statistical analysis section at all, so the error bars are undeclared and the dual scenarios carry it. The CV comes out near 0.03 on three animals, tight enough to be worth a second reading. Read from a 14x crop."
+  }
+ ]
+}

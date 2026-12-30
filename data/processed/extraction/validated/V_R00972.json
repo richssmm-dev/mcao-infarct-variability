@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00972",
+ "groups": [
+  {
+   "group_id": "R00972_g01",
+   "figure_id": "Fig 1B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00972_g01_V.png",
+   "calibration": {
+    "p0": 739,
+    "v0": 0,
+    "p1": 208,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 471,
+   "err_px": 437,
+   "mean": 15.14,
+   "dispersion_value": 1.92,
+   "unit": "% of brain",
+   "confidence_0_to_1": 0.8,
+   "note": "Mean line and SEM cap read on 4x upsampled crop."
+  },
+  {
+   "group_id": "R00972_g02",
+   "figure_id": "Fig 1E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00972_g02_V.png",
+   "calibration": {
+    "p0": 775,
+    "v0": 0,
+    "p1": 217,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 481,
+   "err_px": 459,
+   "mean": 15.81,
+   "dispersion_value": 1.18,
+   "unit": "% of brain",
+   "confidence_0_to_1": 0.8,
+   "note": "Mean line and SEM cap read on 4x upsampled crop."
+  }
+ ]
+}

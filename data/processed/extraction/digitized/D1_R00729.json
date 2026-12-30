@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00729",
+ "groups": [
+  {
+   "group_id": "R00729_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00729_2C_D1b.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 61,
+    "v1": 90,
+    "scale": "linear"
+   },
+   "mean_px": 92,
+   "err_px": 76,
+   "mean": 78.38,
+   "dispersion_value": 6.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "MCAo bar (control, vehicle). Low-res crop; bar from zero baseline. Table 1 gives vehicle cortical+striatal damage separately."
+  }
+ ]
+}

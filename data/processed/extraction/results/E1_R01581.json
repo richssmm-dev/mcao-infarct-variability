@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01581",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Rat 60-min filament MCAO, saline model group, but only lesion measure is day-28 surface brain atrophy % (Fig. 1B, SD, n = 3, figure only); not infarct volume by TTC/MRI/histology.",
+ "ft_where": "Fig. 1B, PDF p. 4",
+ "study": {
+  "doi": "10.1016/j.biopha.2022.113325",
+  "first_author": "Liu",
+  "year": 2022,
+  "country": "China",
+  "journal": "Biomedicine & Pharmacotherapy",
+  "funding_source": "National Key Research and Development Plan; NSFC; Postdoctoral Science Foundation of China",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

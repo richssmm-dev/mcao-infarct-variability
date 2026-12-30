@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00603",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly assigned to the various groups\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 17–22 g; weight and age not compared between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Ventilated cages mentioned; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only brain slices randomly selected for immunostaining, not animals."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "10 per group allocated; infarct analysed n=6–9, exclusions not accounted for."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Mice terminated at 24 h for infarct, yet survival followed to 48 h; cohorts unexplained."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": ""
+}

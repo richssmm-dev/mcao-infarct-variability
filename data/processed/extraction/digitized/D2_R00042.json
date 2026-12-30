@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00042",
+ "groups": [
+  {
+   "group_id": "R00042_g01",
+   "figure_id": "Fig 3A (0.5 d)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00042_fig3A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 655,
+    "v0": 0,
+    "p1": 105,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 613,
+   "err_px": 573,
+   "mean": 6.11,
+   "dispersion_value": 5.82,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of ipsilateral cortical volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Line plot marker; upper error end read; baseline 0. Small marker, overlapping error bar."
+  },
+  {
+   "group_id": "R00042_g02",
+   "figure_id": "Fig 3A (1 d)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00042_fig3A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 655,
+    "v0": 0,
+    "p1": 105,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 540,
+   "err_px": 484,
+   "mean": 16.73,
+   "dispersion_value": 8.14,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of ipsilateral cortical volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Line plot marker; upper error end read; baseline 0."
+  },
+  {
+   "group_id": "R00042_g03",
+   "figure_id": "Fig 3A (2 d)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00042_fig3A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 655,
+    "v0": 0,
+    "p1": 105,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 330,
+   "err_px": 248,
+   "mean": 47.27,
+   "dispersion_value": 11.93,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% of ipsilateral cortical volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Line plot marker; upper error end read; baseline 0."
+  },
+  {
+   "group_id": "R00042_g04",
+   "figure_id": "Fig 3A (14 d)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00042_fig3A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 655,
+    "v0": 0,
+    "p1": 105,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 357,
+   "err_px": 316,
+   "mean": 43.35,
+   "dispersion_value": 5.96,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% of ipsilateral cortical volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Line plot marker; upper error end read; baseline 0."
+  }
+ ]
+}

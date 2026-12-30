@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01108",
+ "groups": [
+  {
+   "group_id": "R01108_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B (infarct panel in image g01)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01108_g01_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 271,
+    "v0": 0,
+    "p1": 97,
+    "v1": 48,
+    "scale": "linear"
+   },
+   "mean_px": 145,
+   "err_px": 139,
+   "mean": 34.8,
+   "dispersion_value": 1.65,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 12,
+   "unit": "% infarct volume / contralateral volume",
+   "confidence_0_to_1": 0.7,
+   "note": "chloral hydrate bar (checkered); low-resolution image; legend figure id Fig 2B but infarct panel is in file g01"
+  }
+ ]
+}

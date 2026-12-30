@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01083",
+ "groups": [
+  {
+   "group_id": "R01083_g01",
+   "figure_id": "Fig 4C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01083_4C_D2b.png",
+   "page": 38,
+   "calibration": {
+    "axis": "y",
+    "p0": 227,
+    "v0": 0,
+    "p1": 30,
+    "v1": 48,
+    "scale": "linear"
+   },
+   "mean_px": 55,
+   "err_px": 43,
+   "mean": 41.91,
+   "dispersion_value": 2.92,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% (infarct volume, edema-corrected)",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle MCAO/R bar (red). Bar from zero; symmetric error bars, upper end read."
+  }
+ ]
+}

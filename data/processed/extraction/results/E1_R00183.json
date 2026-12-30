@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00183",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 3 h filament MCAO with saline control, but outcome is u-PA/t-PA zymography; MAP-2 only delineated lesion; infarct volume cited from another paper, not reported.",
+ "ft_where": "Results; Discussion; Fig. 3, Tables 1-2",
+ "study": {
+  "doi": "10.1111/j.1460-9568.2004.03757.x",
+  "first_author": "Burggraf",
+  "year": 2004,
+  "country": "Germany",
+  "journal": "Eur J Neurosci",
+  "funding_source": "BMBF Kompetenznetzwerk Schlaganfall; Boehringer Ingelheim research grant",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

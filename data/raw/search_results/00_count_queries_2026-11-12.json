@@ -1,0 +1,28 @@
+{
+ "run_date": "2026-11-12",
+ "sources": [
+  "NCBI E-utilities esearch (db=pubmed, rettype=count)",
+  "Europe PMC REST search (hitCount)"
+ ],
+ "year_restriction": "PubMed: <year>[dp]; Europe PMC: PUB_YEAR:<year>",
+ "queries": {
+  "pubmed": {
+   "pm_A_draft_allfields": "(\"middle cerebral artery occlusion\" OR MCAO OR tMCAO OR pMCAO OR \"focal cerebral ischemia\" OR \"focal cerebral ischaemia\" OR \"intraluminal filament\" OR \"intraluminal suture\") AND (rat OR rats OR mouse OR mice OR rodent*) AND (\"infarct volume\" OR \"infarct size\" OR \"lesion volume\" OR \"infarct area\" OR TTC OR \"triphenyltetrazolium\")",
+   "pm_B_tiab_plus_mesh_sp": "(\"middle cerebral artery occlusion\"[tiab] OR MCAO[tiab] OR tMCAO[tiab] OR pMCAO[tiab] OR \"focal cerebral ischemia\"[tiab] OR \"focal cerebral ischaemia\"[tiab] OR \"intraluminal filament\"[tiab] OR \"intraluminal suture\"[tiab]) AND (rat[tiab] OR rats[tiab] OR mouse[tiab] OR mice[tiab] OR rodent*[tiab] OR Rats[mh] OR Mice[mh] OR Rodentia[mh]) AND (\"infarct volume\"[tiab] OR \"infarct size\"[tiab] OR \"lesion volume\"[tiab] OR \"infarct area\"[tiab] OR TTC[tiab] OR \"triphenyltetrazolium\"[tiab])",
+   "pm_C_B_minus_reviews": "(\"middle cerebral artery occlusion\"[tiab] OR MCAO[tiab] OR tMCAO[tiab] OR pMCAO[tiab] OR \"focal cerebral ischemia\"[tiab] OR \"focal cerebral ischaemia\"[tiab] OR \"intraluminal filament\"[tiab] OR \"intraluminal suture\"[tiab]) AND (rat[tiab] OR rats[tiab] OR mouse[tiab] OR mice[tiab] OR rodent*[tiab] OR Rats[mh] OR Mice[mh] OR Rodentia[mh]) AND (\"infarct volume\"[tiab] OR \"infarct size\"[tiab] OR \"lesion volume\"[tiab] OR \"infarct area\"[tiab] OR TTC[tiab] OR \"triphenyltetrazolium\"[tiab]) NOT (review[pt] OR systematic review[pt] OR meta-analysis[pt] OR comment[pt] OR editorial[pt])",
+   "pm_F_model_species_only": "(\"middle cerebral artery occlusion\"[tiab] OR MCAO[tiab] OR tMCAO[tiab] OR pMCAO[tiab] OR \"focal cerebral ischemia\"[tiab] OR \"focal cerebral ischaemia\"[tiab] OR \"intraluminal filament\"[tiab] OR \"intraluminal suture\"[tiab]) AND (rat[tiab] OR rats[tiab] OR mouse[tiab] OR mice[tiab] OR rodent*[tiab] OR Rats[mh] OR Mice[mh] OR Rodentia[mh]) NOT (review[pt] OR systematic review[pt] OR meta-analysis[pt] OR comment[pt] OR editorial[pt])"
+  },
+  "europepmc": {
+   "epmc_D_titleabs_allsrc": "TITLE_ABS:(\"middle cerebral artery occlusion\" OR MCAO OR tMCAO OR pMCAO OR \"focal cerebral ischemia\" OR \"focal cerebral ischaemia\" OR \"intraluminal filament\" OR \"intraluminal suture\") AND TITLE_ABS:(rat OR rats OR mouse OR mice OR rodent*) AND TITLE_ABS:(\"infarct volume\" OR \"infarct size\" OR \"lesion volume\" OR \"infarct area\" OR TTC OR \"triphenyltetrazolium\")",
+   "epmc_E_titleabs_noMED": "TITLE_ABS:(\"middle cerebral artery occlusion\" OR MCAO OR tMCAO OR pMCAO OR \"focal cerebral ischemia\" OR \"focal cerebral ischaemia\" OR \"intraluminal filament\" OR \"intraluminal suture\") AND TITLE_ABS:(rat OR rats OR mouse OR mice OR rodent*) AND TITLE_ABS:(\"infarct volume\" OR \"infarct size\" OR \"lesion volume\" OR \"infarct area\" OR TTC OR \"triphenyltetrazolium\") NOT SRC:MED"
+  }
+ },
+ "totals_all_years": {
+  "pm_A_draft_allfields": 8093,
+  "pm_B_tiab_plus_mesh_sp": 8069,
+  "pm_C_B_minus_reviews": 7989,
+  "pm_F_model_species_only": 18689,
+  "epmc_D_titleabs_allsrc": 8074,
+  "epmc_E_titleabs_noMED": 309
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01177",
+ "groups": [
+  {
+   "group_id": "R01177_g01",
+   "figure_id": "Fig 5B",
+   "panel": "B (Vehicle bar; MCAO bar nearly identical, ~67)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01177_5Bz_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 344,
+    "v0": 0,
+    "p1": 45,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 94,
+   "err_px": 85,
+   "mean": 66.89,
+   "dispersion_value": 2.41,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "% area",
+   "confidence_0_to_1": 0.7,
+   "note": "Control taken as saline/Vehicle bar; MCAO bar mean also ~66.9 (err px 91)."
+  }
+ ]
+}

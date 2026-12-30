@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00176",
+ "groups": [
+  {
+   "group_id": "R00176_g01",
+   "figure_id": "Fig. 2A",
+   "image": "fig_R00176_g01_V.png",
+   "calibration": {
+    "p0": 580,
+    "v0": 0,
+    "p1": 159,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 238,
+   "err_px": 199,
+   "mean": 32.5,
+   "dispersion_value": 3.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "group_label empty; assumed first bar IFNg-KO, day 1. Others: BALB/c 28.3 (+2.1), IFNgR-KO 11.7 (+2.6), C57BL/6 8.5 (+1.5)."
+  }
+ ]
+}

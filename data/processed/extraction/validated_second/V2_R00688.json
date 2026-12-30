@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00688",
+ "groups": [
+  {
+   "group_id": "R00688_g01",
+   "figure_id": "Fig 2A",
+   "image": "fig_R00688_g01_V.png",
+   "calibration": {
+    "p0": 213,
+    "v0": 0,
+    "p1": 22,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 84,
+   "mean": 129,
+   "dispersion_value": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "low-res native image; error bar type unknown"
+  }
+ ]
+}

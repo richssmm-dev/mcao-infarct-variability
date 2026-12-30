@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00758",
+ "groups": [
+  {
+   "group_id": "R00758_g02",
+   "figure_id": "Fig 3B (scramble IR bar)",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R00758_f3b_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 279,
+    "v0": 0,
+    "p1": 35,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 72,
+   "err_px": 60,
+   "mean": 33.93,
+   "dispersion_value": 1.97,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% hemisphere volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline; scramble shRNA IR bar."
+  }
+ ]
+}

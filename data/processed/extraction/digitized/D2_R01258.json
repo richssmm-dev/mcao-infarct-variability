@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01258",
+ "groups": [
+  {
+   "group_id": "R01258_g01",
+   "figure_id": "Fig 1B (total)",
+   "panel": "B total, vehicle (black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01258_1B_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 362,
+    "v0": 0,
+    "p1": 10,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 136,
+   "err_px": 112,
+   "mean": 25.68,
+   "dispersion_value": 2.73,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "% of corresponding contralateral region",
+   "confidence_0_to_1": 0.8,
+   "note": "bar from zero baseline; image at native PDF resolution"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01036",
+ "groups": [
+  {
+   "group_id": "R01036_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B (control bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01036_f1b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 158.5,
+    "v0": 0,
+    "p1": 16,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 72,
+   "err_px": 63.5,
+   "mean": 18.21,
+   "dispersion_value": 1.79,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Image low resolution (800px wide); bar from zero baseline; px read on original jpg coordinates (crop is full-res, offset x only). Caption says n=10 per group."
+  }
+ ]
+}

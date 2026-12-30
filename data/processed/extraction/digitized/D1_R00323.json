@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00323",
+ "groups": [
+  {
+   "group_id": "R00323_g01",
+   "figure_id": "Fig 2A",
+   "panel": "infarct volume, MCAO - AG (saline)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00323_f2A_D1d.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 712,
+    "v0": 0,
+    "p1": 312,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 245,
+   "err_px": 213,
+   "mean": 116.8,
+   "dispersion_value": 8.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Low-resolution figure; calibration from axis baseline and 100 tick (spacing consistent with 20 mm3 ticks). Bar from zero."
+  }
+ ]
+}

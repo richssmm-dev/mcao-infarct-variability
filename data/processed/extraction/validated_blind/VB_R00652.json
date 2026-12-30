@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00652",
+ "groups": [
+  {
+   "group_id": "R00652_g01",
+   "figure_id": "Fig. 1b",
+   "image": "data/raw/pdf_pages/fig_R00652_g01_V.png",
+   "calibration": {
+    "p0": 612,
+    "v0": 0,
+    "p1": 74,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 177,
+   "err_px": 167,
+   "mean": 56.6,
+   "dispersion_value": 1.3,
+   "unit": "% of non-ischemic side",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

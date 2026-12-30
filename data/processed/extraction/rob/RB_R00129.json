@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00129",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"randomly allocated using a computer-generated randomization scheme\""
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male rats, 300 g; no comparison of groups at baseline reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of the allocation sequence not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only outcome testers stated as blind; surgeon and caregiver blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"Investigators performing the outcome testing procedures were kept blind as to the group assignments.\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Haemorrhagic infarcts excluded, number not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, some only qualitatively."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Three non-compliant exercise rats moved post hoc into the non-exercise control group."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Control (SNE) group n=13 includes 10 originally allocated plus 3 reassigned animals."
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00620",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation not mentioned in main text."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 6–10 weeks, 25–30 g; not compared between groups in main text."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mortality reported as percentages; allocated numbers and infarct exclusions not given."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have results in text or figures."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Sheep group sizes not stated in main text; multiple models and laboratories."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Online supplement not in file. Temperature-controlled cages during inhalation only. Atherosclerotic mice used only for vessel imaging."
+}

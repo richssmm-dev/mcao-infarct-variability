@@ -1,0 +1,74 @@
+{
+ "screen_id": "R01754",
+ "groups": [
+  {
+   "group_id": "R01754_g01",
+   "figure_id": "Fig 1F",
+   "image": "fig_R01754_H_up.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 676,
+    "v0": 0,
+    "p1": 72,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 241,
+   "err_px": 226,
+   "mean": 72.02,
+   "dispersion_value": null,
+   "dispersion_type": "error bar (unspecified)",
+   "px_per_errorbar": 1.9,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": true,
+   "note": "Grey bar (tMCAo NS). Only a 700x403 px JPEG is available (panel F ~75 px tall, no PDF), so upscaling adds no information; calibration pixels are 8x-upscaled display px. Cap ~15 display px = ~1.9 source px above bar top: unresolved. Unresolved estimate would be ~2.5 (cap 74.5); previous 2.655 is of that order. Mean 72.02 vs previous 71.9."
+  },
+  {
+   "group_id": "R01754_g02",
+   "figure_id": "Fig 1F",
+   "image": "fig_R01754_H_up.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 676,
+    "v0": 0,
+    "p1": 72,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 258,
+   "err_px": 226,
+   "mean": 69.21,
+   "dispersion_value": 5.29,
+   "dispersion_type": "error bar (unspecified)",
+   "px_per_errorbar": 4.0,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": true,
+   "note": "Black bar (tMCAo PNS60). Low-res JPEG only (error bar ~4 source px), so no gain from re-reading; cap centre read; pixel units are 8x-upscaled display px (32 display px = 4 source px)."
+  },
+  {
+   "group_id": "R01754_g03",
+   "figure_id": "Fig 1F",
+   "image": "fig_R01754_H_up.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 676,
+    "v0": 0,
+    "p1": 72,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 316,
+   "err_px": 297,
+   "mean": 59.6,
+   "dispersion_value": null,
+   "dispersion_type": "error bar (unspecified)",
+   "px_per_errorbar": 2.4,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": true,
+   "note": "Gold bar (tMCAo w/o treatment). Low-res JPEG: cap ~19 display px = ~2.4 source px, unresolved. Unresolved estimate ~3.15 (cap 62.75); previous 2.78. Mean 59.6 matches previous 59.61."
+  }
+ ]
+}

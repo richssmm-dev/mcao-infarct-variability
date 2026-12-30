@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01240",
+ "groups": [
+  {
+   "group_id": "R01240_g02",
+   "figure_id": "Fig 5A (I/R24h bar)",
+   "panel": "A",
+   "image": "fig_R01240_g02_S.png",
+   "page": 10,
+   "calibration": {
+    "p0": 498,
+    "v0": 0,
+    "p1": 30,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean": 26.32,
+   "dispersion_value": 5.69,
+   "dispersion_type": "SEM (not stated; cap minus bar top)",
+   "unit": "%",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Axis Infarct size (%), TTC; text gives ~26% for vehicle I/R24h in Fig 6a, consistent. Spread is time course 0-24 h."
+  },
+  {
+   "group_id": "R01240_g05",
+   "figure_id": "Fig 5A (I/R0h bar)",
+   "panel": "A",
+   "image": "fig_R01240_g02_S.png",
+   "page": 10,
+   "calibration": {
+    "p0": 498,
+    "v0": 0,
+    "p1": 30,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean": 4.49,
+   "dispersion_value": 1.8,
+   "dispersion_type": "SEM (not stated; cap minus bar top)",
+   "unit": "%",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Axis Infarct size (%), I/R0h bar; time-course, genuine low value."
+  }
+ ]
+}

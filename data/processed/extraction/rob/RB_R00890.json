@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00890",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Rats 'divided into two cohorts'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 12 months, 300-350 g; between-group baseline comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment at the time of assignment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Individual cages; placement order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'investigators were blinded to the allocation of cohorts while doing surgeries or evaluating outcomes'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Investigators blinded; 'sections were coded to hide group identity'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "30 tMCAO: 6 died in surgery, 8 excluded by LDF, 16 analysed (8+8)."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Spontaneous locomotor activity and physiological monitoring described, results not reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis problem; partial BHR Pharma funding, no drug tested."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Comorbidity credited for 12-month 'aged' rats. Induction anaesthetic not named; isoflurane stated only for perfusion. 47% of tMCAO rats died or were excluded."
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00152",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"animals were randomized for transplantation\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male Wistar 250-300 g; pre-treatment limb placement and day-2 lesion volume did not differ."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of MRI lesion measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Group sizes 7, 6, 7, 7; no deaths or exclusions mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes have results."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other evident problem; published erratum only corrects figure details."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Halothane for MCAO; ketamine-xylazine used at 24 h for transplantation and MRI. Controls received DMEM injection and cyclosporin A."
+}

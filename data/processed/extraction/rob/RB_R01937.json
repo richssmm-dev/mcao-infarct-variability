@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01937",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"The mice were randomly divided into four groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All male, 8 weeks old, 26–28 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Standard housing described; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"measurements of infarct area were conducted blindly\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "n=8/group allocated, TTC n=5; unreperfused animals excluded, numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "unclear",
+   "support": "mNSS planned on days 1 and 3; reporting of both not confirmed from text."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Small subgroups (n=3–5); no sample size justification."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Separate brain-edema group mentioned; allocation of the 8 animals across assays not explained."
+}

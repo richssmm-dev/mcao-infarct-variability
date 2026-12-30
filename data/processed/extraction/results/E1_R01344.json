@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01344",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Post-stroke depression study (MCAO 60 min plus restraint stress); no infarct volume or size measured or reported for any group.",
+ "ft_where": "Whole article; Methods 2.2, Results",
+ "study": {
+  "doi": "",
+  "first_author": "Wu",
+  "year": 2020,
+  "country": "China",
+  "journal": "Brain, Behavior, and Immunity",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

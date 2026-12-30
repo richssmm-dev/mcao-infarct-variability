@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00034",
+ "groups": [
+  {
+   "group_id": "P00034_g01",
+   "figure_id": "Fig 2B",
+   "panel": "MCAO-R",
+   "image": "data/raw/preprint_figures/P00034_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 2076,
+    "v0": 0,
+    "p1": 1502,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1658,
+   "err_px": 45,
+   "dispersion_type": "SD",
+   "n": 10,
+   "unit": "TTC % of total (infarction)",
+   "confidence_0_to_1": 0.9,
+   "note": "Caption states means +/- SD (n = 10). Extraction had recorded n = 5 from a western-blot panel; the figure caption supersedes it."
+  }
+ ]
+}

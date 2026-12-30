@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00485",
+ "groups": [
+  {
+   "group_id": "R00485_g01",
+   "figure_id": "Fig 3A; Table 1",
+   "image": "fig_R00485_g01_V2.png",
+   "calibration": {
+    "p0": 423,
+    "v0": 0,
+    "p1": 25,
+    "v1": 45,
+    "scale": "linear"
+   },
+   "mean_px": 174,
+   "err_px": 146,
+   "mean": 28.15,
+   "dispersion_value": 3.2,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Vehicle bar; panel is page 6 panel A."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00009",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Animals \"divided into four groups\"; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "No significant differences in systemic parameters between all groups studied."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"Photographic slides were analyzed in a blinded fashion\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=6 per group stated; deaths or exclusions not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume and all listed physiological parameters are reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other problem apparent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Dispersion reported as standard error."
+}

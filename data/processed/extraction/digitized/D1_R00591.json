@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00591",
+ "groups": [
+  {
+   "group_id": "R00591_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00591_Fig2B_D1b.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 389,
+    "v0": 0,
+    "p1": 36,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 79,
+   "err_px": 50,
+   "mean": 21.95,
+   "dispersion_value": 2.06,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R00591_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00591_Fig2B_D1b.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 389,
+    "v0": 0,
+    "p1": 36,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 128,
+   "err_px": 65,
+   "mean": 18.48,
+   "dispersion_value": 4.47,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  }
+ ]
+}

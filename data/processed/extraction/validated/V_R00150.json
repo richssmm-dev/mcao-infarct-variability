@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00150",
+ "groups": [
+  {
+   "group_id": "R00150_g03",
+   "figure_id": "Fig 1C",
+   "image": "data/raw/pdf_pages/fig_R00150_g03_V.png",
+   "calibration": {
+    "p0": 823,
+    "v0": 0,
+    "p1": 127,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 268,
+   "err_px": 179,
+   "mean": 79.74,
+   "dispersion_value": 12.79,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Control (non-treated) bar; error bar is SD per caption. Page render also showed Results text with printed values while locating the figure; measurement taken from figure pixels."
+  }
+ ]
+}

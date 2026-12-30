@@ -1,0 +1,130 @@
+{
+ "screen_id": "R01542",
+ "groups": [
+  {
+   "group_id": "R01542_g01",
+   "figure_id": "Fig 2b",
+   "panel": "tMCAO control dot plot with mean+/-SEM",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_f2b_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 87,
+    "v0": 50,
+    "p1": 643,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 261,
+   "err_px": 246,
+   "mean": 34.35,
+   "dispersion_value": 1.35,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Control read as tMCAO (3 h occlusion, no argon); about 17-20 individual points plotted, not n=6 as in batch (legend n=6 to 23/group)."
+  },
+  {
+   "group_id": "R01542_g02",
+   "figure_id": "Fig 3b",
+   "panel": "tMCAO control dot plot with mean+/-SEM",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_f3b_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 76,
+    "v0": 50,
+    "p1": 622,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 248,
+   "err_px": 237,
+   "mean": 34.25,
+   "dispersion_value": 1.01,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "About 24 points plotted for tMCAO vs n=9 in batch; legend n=9 to 26/group."
+  },
+  {
+   "group_id": "R01542_g03",
+   "figure_id": "Fig 4b",
+   "panel": "tMCAO control dot plot with mean+/-SEM",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_f4b_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 145,
+    "v0": 50,
+    "p1": 685,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 315,
+   "err_px": 300,
+   "mean": 34.26,
+   "dispersion_value": 1.39,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "About 17 points plotted for tMCAO vs n=9 in batch; legend n=9 to 23/group."
+  },
+  {
+   "group_id": "R01542_g04",
+   "figure_id": "Fig 5b",
+   "panel": "tMCAO I/R 1.5h/24h, bar+points",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_f5b_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 122,
+    "v0": 50,
+    "p1": 575,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 407,
+   "err_px": 394,
+   "mean": 18.54,
+   "dispersion_value": 1.44,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline; about 10 red points plotted vs n=5 in batch."
+  },
+  {
+   "group_id": "R01542_g05",
+   "figure_id": "Fig 5b",
+   "panel": "tMCAO I/R 3h/24h, bar+points",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_f5b_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 122,
+    "v0": 50,
+    "p1": 575,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 268,
+   "err_px": 253,
+   "mean": 33.89,
+   "dispersion_value": 1.65,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline; about 20 red points plotted vs n=5 in batch."
+  }
+ ]
+}

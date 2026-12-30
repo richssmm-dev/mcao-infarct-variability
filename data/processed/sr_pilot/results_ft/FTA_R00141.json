@@ -1,0 +1,12 @@
+{
+ "label": "FTA:R00141@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00141",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO/R group (solvent) with TTC infarct volume quantified, n=6, results mean ± SD.",
+   "where": "Methods 2.7, 2.8, 2.17; Results 3.6, Figure 8E legend"
+  }
+ ]
+}

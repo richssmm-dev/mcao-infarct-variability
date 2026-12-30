@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01220",
+ "groups": [
+  {
+   "group_id": "R01220_g01",
+   "figure_id": "Fig 4A",
+   "panel": "A Vehicle dot plot",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01220/gr4.jpg",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 280.8,
+    "v0": 0,
+    "p1": 89.2,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 151.7,
+   "err_px": 135,
+   "mean": 26.95,
+   "dispersion_value": 3.47,
+   "dispersion_type": "SD (whisker; legend type not verified)",
+   "n": 15,
+   "unit": "% area of cerebral infarction",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D1",
+   "why_they_differed": "D2 whisker read too short; dots spread (~21-33) matches whisker 3.5",
+   "note": "Original jpg pixels; whiskers symmetric 30.44/23.49. Whisker size fits SD for n=15 (SEM would be ~0.9); check legend."
+  }
+ ]
+}

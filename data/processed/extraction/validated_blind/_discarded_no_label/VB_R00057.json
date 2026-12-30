@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00057",
+ "groups": [
+  {
+   "group_id": "R00057_g01",
+   "figure_id": "Abstract; Fig 1A",
+   "image": "fig_R00057_V.png",
+   "calibration": {
+    "p0": 1061,
+    "v0": 0,
+    "p1": 591,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 747,
+   "err_px": 706,
+   "mean": 167.0,
+   "dispersion_value": 21.8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Hemisphere panel; group_label empty, assumed Vehicle at 0 min infusion (first bar). Mask leaked n=9 text and bar n labels (10),(9) etc. in the crop."
+  }
+ ]
+}

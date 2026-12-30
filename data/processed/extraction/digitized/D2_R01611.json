@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01611",
+ "groups": [
+  {
+   "group_id": "R01611_g01",
+   "figure_id": "Fig 3C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01611_3C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 172,
+    "v0": 0,
+    "p1": 26,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 88,
+   "err_px": 68,
+   "mean": 23.01,
+   "dispersion_value": 5.48,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 4,
+   "unit": "infarction area (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Control = model bar; error bar type not stated in legend (mean +/- 'marked difference')."
+  }
+ ]
+}

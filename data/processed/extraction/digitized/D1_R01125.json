@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01125",
+ "groups": [
+  {
+   "group_id": "R01125_g01",
+   "figure_id": "Fig 2A",
+   "panel": "A MCAO control bar",
+   "image": "data/raw/pdf_pages/fig_R01125_gr2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 371,
+    "v0": 0,
+    "p1": 58,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 165,
+   "err_px": 154,
+   "mean": 65.81,
+   "dispersion_value": 3.52,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; image file gr2.jpg"
+  }
+ ]
+}

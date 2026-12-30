@@ -1,0 +1,1248 @@
+study_id,group_id,set,group_label,figure_id,unit_reported,n_analyzed,dispersion_type,page_or_section
+R00005,R00005_g03,main,"saline i.p., 7 d histology (exp 2)",Fig. 2,% of contralateral hemisphere volume,8,unclear,Results p.428; Fig. 1-2; Abstract
+R00005,R00005_g04,main,"DMSO vehicle i.p., 7 d histology (exp 2)",Fig. 2,% of contralateral hemisphere volume,8,unclear,Results p.428; Fig. 1-2; Abstract
+R00018,R00018_g01,main,"saline control mice, cortical infarct area 48 h TTC",Fig. 4,cortical infarct area (units not stated in text),24,SEM,p. 4945-4947 Methods/Results
+R00018,R00018_g02,main,"saline control rats, infarct volume 48 h histology",Fig. 5,infarct volume (units not stated in text),17,SEM,p. 4946-4947 Methods/Results
+R00033,R00033_g04,main,"nonimmune IgG 50 ug, 6 h post-MCAO delayed experiment",Fig 2C (6 h post-MCAO IgG bar),% of ipsilateral hemisphere,8,unclear,PDF p.3-4
+R00036,R00036_g01,main,"young OVX oil-vehicle, 4/0 suture, permanent MCAO, 24 h TTC",Fig 3A (oil bar),mm3,8,SEM,"PDF p3 (Fig 3), p2 methods"
+R00036,R00036_g02,main,"middle-aged OVX oil-vehicle, 3/0 suture, permanent MCAO, 24 h TTC",Fig 3B (oil bar),mm3,8,SEM,"PDF p3 (Fig 3), p2 methods"
+R00039,R00039_g01,main,"vehicle (BSA saline) i.v. 0.5-3.5 h, permanent MCAO, 24 h histology",Fig 3 (vehicle bar),% of intact contralateral hemispheric volume,8,SD,PDF p5 Fig 3; p4 stats
+R00042,R00042_g01,main,"untreated 30-min 3-vessel (distal clip + bilateral CCA) transient ischaemia, TTC at 0.5 d after reperfusion",Fig 3A (0.5 d),% of ipsilateral cortical volume infarcted,6,SEM,PDF p4 Fig 3A; p2-3 methods
+R00042,R00042_g02,main,"untreated 30-min 3-vessel (distal clip + bilateral CCA) transient ischaemia, TTC at 1 d after reperfusion",Fig 3A (1 d),% of ipsilateral cortical volume infarcted,6,SEM,PDF p4 Fig 3A; p2-3 methods
+R00042,R00042_g03,main,"untreated 30-min 3-vessel (distal clip + bilateral CCA) transient ischaemia, TTC at 2 d after reperfusion",Fig 3A (2 d),% of ipsilateral cortical volume infarcted,4,SEM,PDF p4 Fig 3A; p2-3 methods
+R00042,R00042_g04,main,"untreated 30-min 3-vessel (distal clip + bilateral CCA) transient ischaemia, TTC at 14 d after reperfusion",Fig 3A (14 d),% of ipsilateral cortical volume infarcted,5,SEM,PDF p4 Fig 3A; p2-3 methods
+R00049,R00049_g01,main,"Vehicle (8% PEG400), 120 min occlusion, drug start 1 h after onset, 24 h TTC",Fig 2b,% (infarct volume as % of left hemisphere),10,SEM,p3-4 (PDF)
+R00049,R00049_g02,main,"Vehicle, 120 min occlusion, drug start at reperfusion (2 h), 24 h TTC",Fig 3b,% (infarct volume as % of left hemisphere),10,SEM,p3-4 (PDF)
+R00049,R00049_g03,main,"Vehicle daily x7, 90 min occlusion, 7 d TTC",Fig 5b,% (infarct volume as % of left hemisphere),13,SEM,p3-4 (PDF)
+R00057,R00057_g03,main,"vehicle infused 60 min after MCAO, hemisphere",Fig 1A (60 min vehicle bar),mm3,10,SD,PDF p4 (Fig 1A)
+R00061,R00061_g01,main,"vehicle (water 1 mL/kg), subtemporal electrocoagulation MCAO, hemisphere, TTC 24 h","Fig 2 (hemisphere, vehicle bar)",mm3,6,SD,PDF p3 (Fig 2)
+R00061,R00061_g02,main,"vehicle (water 1 mL/kg IV x5), intraluminal suture permanent MCAO, hemisphere, H&E 24 h","Fig 3A (hemisphere, vehicle bar)",mm3,10,SD,PDF p4 (Fig 3A)
+R00061,R00061_g03,main,"vehicle (0 h start), intraluminal suture permanent MCAO, hemisphere, H&E 24 h, time-window experiment","Fig 4A (hemisphere, Vehicle (0 hour) bar)",mm3,10,SD,PDF p4 (Fig 4A)
+R00077,R00077_g04,main,"saline infusion started 1 h after onset, t-MCAO 2 h + 22 h reperfusion",Fig 6 (section -0.3 mm),% infarct area per coronal section,10,SEM,PDF p5 (Fig 6)
+R00078,R00078_g01,main,"vehicle (0.9% NaCl) control, Fig 7A",Fig 7A control bar,"mm2 (unstained cortical surface area, neutral red)",15,SD,PDF p9 (Fig 7)
+R00078,R00078_g02,main,"vehicle (0.9% NaCl) control, Fig 7B",Fig 7B control bar,"mm2 (unstained cortical surface area, neutral red)",15,SD,PDF p9 (Fig 7)
+R00078,R00078_g03,main,"vehicle (0.9% NaCl) control, Fig 7C",Fig 7C control bar,"mm2 (unstained cortical surface area, neutral red)",15,SD,PDF p9 (Fig 7)
+R00078,R00078_g04,main,"vehicle (0.9% NaCl) control, Fig 7D",Fig 7D control bar,"mm2 (unstained cortical surface area, neutral red)",16,SD,PDF p9 (Fig 7)
+R00081,R00081_g01,main,"Thermocoagulation permanent MCAO, untreated, day 1 histology","Fig 4A (infarct, day 1)",ratio of necrotic area to whole cerebrum area (edema/atrophy corrected),8,SD,PDF p3-6
+R00092,R00092_g01,main,"saline icv, 30 min MCAO, 3 d",Fig 3D,mm3,9,SEM,p5
+R00092,R00092_g02,main,"saline icv, 60 min MCAO, 3 d",Fig 3E,mm3,6,SEM,p5
+R00092,R00092_g03,main,"saline icv, 30 min MCAO, 14 d",Fig 4A,mm3,8,SEM,p6
+R00092,R00092_g04,main,"saline icv + saline osmotic pump, 30 min MCAO, 14 d",Fig 4B,mm3,17,SEM,p6
+R00092,R00092_g05,main,"untreated 30 min MCAO, 1 d",Fig 1,mm3,8,SEM,p3
+R00092,R00092_g06,main,"untreated 30 min MCAO, 3 d",Fig 1,mm3,12,SEM,p3
+R00092,R00092_g07,main,"untreated 30 min MCAO, 14 d",Fig 1,mm3,8,SEM,p3
+R00104,R00104_g01,main,"iNOS+/+ (wild-type littermate) vehicle saline, 96 h","Fig 1 (Total; also Cx, Cx E.C., Striatum)",mm3,6,SEM,PDF p2
+R00105,R00105_g01,main,placebo pellet implanted 1 week before MCAO (pretreatment experiment),Fig 2,% hemisphere infarcted,5,SEM,PDF p4 and p5
+R00105,R00105_g02,main,placebo pellet implanted at time of MCAO,Fig 5,% hemisphere infarcted,4,SEM,PDF p4 and p5
+R00110,R00110_g02,main,"HR saline hyperglycemic, DWI 4 h reperfusion","Fig 2 (HR, 24 h)",mm3 (DWI lesion volume),2,SD,p4
+R00110,R00110_g04,main,"NR saline normoglycemic, DWI 4 h reperfusion","Fig 2 (NR, 24 h)",mm3 (DWI lesion volume),5,SD,p4
+R00114,R00114_g01,main,vehicle (1% DMSO/PBS) for DHE 100 mg/kg pretreatment,"Fig 2A infarct volume, 100 mg/kg vehicle",mm3,8,SD,p4
+R00114,R00114_g02,main,vehicle for DHE 50 mg/kg pretreatment,"Fig 2A infarct volume, 50 mg/kg vehicle",mm3,8,SD,p4
+R00114,R00114_g03,main,vehicle for DHE 25 mg/kg pretreatment,"Fig 2A infarct volume, 25 mg/kg vehicle",mm3,8,SD,p4
+R00114,R00114_g04,main,vehicle for DHE 25 mg/kg delayed 1 h after reperfusion,"Fig 2C infarct volume, 1 h vehicle",mm3,8,SD,p4
+R00114,R00114_g05,main,vehicle for DHE 25 mg/kg delayed 2 h after reperfusion,"Fig 2C infarct volume, 2 h vehicle",mm3,8,SD,p4
+R00115,R00115_g02,main,Group I vehicle (saline) 15 min before reperfusion,Fig 4 (Group I),mm3 (corrected infarct volume),8,SD,p3-4
+R00116,R00116_g01,main,"untreated nontransgenic littermates, 4-day TTC",Fig 2B (NTg),% of ipsilateral structure volume (corrected infarct),6,SEM,PDF p.5 (Fig 2B)
+R00117,R00117_g01,main,"pMCAO untreated (nontreated/vehicle), 72 h TTC",Fig 4 (pMCAO),mm3,8,SD,PDF p.5 (Fig 4)
+R00121,R00121_g01,main,"DMSO vehicle, Series I (2 and 4 h), 72 h histology","Fig 4 right, Series I, TOTAL corr.","mm3 (total infarct volume, corrected for swelling)",9,SD,"PDF p7 (Fig 4 right, Series panels); n on PDF p3"
+R00121,R00121_g02,main,"DMSO vehicle, Series II (2 and 4 h), 72 h histology","Fig 4 right, Series II, TOTAL corr.","mm3 (total infarct volume, corrected for swelling)",6,SD,"PDF p7 (Fig 4 right, Series panels); n on PDF p3"
+R00121,R00121_g03,main,"DMSO vehicle, Series III (2,4,24,48 h), 72 h histology","Fig 4 right, Series III, TOTAL corr.","mm3 (total infarct volume, corrected for swelling)",8,SD,"PDF p7 (Fig 4 right, Series panels); n on PDF p3"
+R00121,R00121_g04,main,"Saline vehicle, Series III (2,4,24,48 h), 72 h histology","Fig 4 right, Series III, TOTAL corr.","mm3 (total infarct volume, corrected for swelling)",7,SD,"PDF p7 (Fig 4 right, Series panels); n on PDF p3"
+R00123,R00123_g03,main,"Vehicle (i.c.v. at 1 h after MCAO), 24 h",Fig 4a total lesion volume,mm3 (corrected lesion volume),10,SEM,PDF p4 Fig 4
+R00123,R00123_g04,main,"Vehicle (i.c.v. at 2 h after MCAO), 24 h",Fig 4a total lesion volume,mm3 (corrected lesion volume),7,SEM,PDF p4 Fig 4
+R00123,R00123_g05,main,"Vehicle (i.c.v. at 3 h after MCAO), 24 h",Fig 4a total lesion volume,mm3 (corrected lesion volume),7,SEM,PDF p4 Fig 4
+R00123,R00123_g06,main,"Untreated MCAO time-course, killed 2 h after MCAO",Fig 1 total,mm3 (corrected lesion volume),4,SEM,PDF p3 Fig 1
+R00123,R00123_g07,main,"Untreated MCAO time-course, killed 4 h after MCAO",Fig 1 total,mm3 (corrected lesion volume),4,SEM,PDF p3 Fig 1
+R00123,R00123_g08,main,"Untreated MCAO time-course, killed 6 h after MCAO",Fig 1 total,mm3 (corrected lesion volume),4,SEM,PDF p3 Fig 1
+R00123,R00123_g09,main,"Untreated MCAO time-course, killed 8 h after MCAO",Fig 1 total,mm3 (corrected lesion volume),4,SEM,PDF p3 Fig 1
+R00123,R00123_g10,main,"Untreated MCAO time-course, killed 12 h after MCAO",Fig 1 total,mm3 (corrected lesion volume),5,SEM,PDF p3 Fig 1
+R00123,R00123_g11,main,"Untreated MCAO time-course, killed 18 h after MCAO",Fig 1 total,mm3 (corrected lesion volume),5,SEM,PDF p3 Fig 1
+R00138,R00138_g01,main,"Permanent MCA clip + bilateral CCA ligation, 24 h",Fig 2A whole brain (uncorrected),mm3,7,SEM,PDF p2-3 Results; Fig 2
+R00138,R00138_g03,main,"Transient (2 h) MCA clip + bilateral CCA ligation, 24 h",Fig 2A whole brain (uncorrected),mm3,6,SEM,PDF p2-3 Results; Fig 2
+R00158,R00158_g01,main,"vehicle (Sorensen buffer) 6 h infusion, vs 0.5 mg/kg/h",Fig 1b,mm3,15,SEM,PDF p.3
+R00158,R00158_g02,main,"vehicle 6 h infusion, vs 0.25 mg/kg/h",Fig 1c,mm3,15,SEM,PDF p.3
+R00158,R00158_g03,main,vehicle infusion started 1 h after MCAO,"Fig 2 (vehicle bar, 1 h delay)",mm3,15,SEM,PDF p.4
+R00158,R00158_g04,main,vehicle infusion started 2 h after MCAO,"Fig 2 (vehicle bar, 2 h delay)",mm3,15,SEM,PDF p.4
+R00158,R00158_g05,main,vehicle infusion started 3 h after MCAO,"Fig 2 (vehicle bar, 3 h delay)",mm3,15,SEM,PDF p.4
+R00158,R00158_g06,main,vehicle infusion started 4 h after MCAO,"Fig 2 (vehicle bar, 4 h delay)",mm3,15,SEM,PDF p.4
+R00158,R00158_g07,main,"vehicle 24 h infusion, vs 0.25 mg/kg/h",Fig 3a,mm3,17,SEM,PDF p.4
+R00158,R00158_g08,main,"vehicle 24 h infusion, vs 0.1 mg/kg/h",Fig 3b,mm3,17,SEM,PDF p.4
+R00158,R00158_g09,main,"vehicle, loading-dose study",Fig 4,mm3,17,SEM,PDF p.5
+R00161,R00161_g02,main,medium alone i.v. at 3 h after MCAO,"Fig 2 (non-transplanted bar, 3 h)",mm3,6,SD,"PDF p3-4, Results 3.1; Fig 2"
+R00161,R00161_g03,main,medium alone i.v. at 6 h after MCAO,"Fig 2 (non-transplanted bar, 6 h)",mm3,6,SD,"PDF p3-4, Results 3.1; Fig 2"
+R00161,R00161_g04,main,medium alone i.v. at 12 h after MCAO,"Fig 2 (non-transplanted bar, 12 h)",mm3,6,SD,"PDF p3-4, Results 3.1; Fig 2"
+R00161,R00161_g05,main,medium alone i.v. at 24 h after MCAO,"Fig 2 (non-transplanted bar, 24 h)",mm3,6,SD,"PDF p3-4, Results 3.1; Fig 2"
+R00161,R00161_g06,main,medium alone i.v. at 72 h after MCAO,"Fig 2 (non-transplanted bar, 72 h)",mm3,6,SD,"PDF p3-4, Results 3.1; Fig 2"
+R00162,R00162_g01,main,"vehicle (saline) 24 h, total infarct area",Fig 5 (total infarct area),mm2,6,SD,PDF p5
+R00163,R00163_g01,main,"saline placebo, IV at 4 h post-TMCAO","Fig 2 (saline bar, 4 h)",proportion infarct size (per figure 2),,unclear,"Results, Infarct size"
+R00163,R00163_g02,main,"saline placebo, IV at 5 h post-TMCAO","Fig 2 (saline bar, 5 h)",proportion infarct size (per figure 2),,unclear,"Results, Infarct size"
+R00163,R00163_g03,main,"saline placebo, IV at 6 h post-TMCAO","Fig 2 (saline bar, 6 h)",proportion infarct size (per figure 2),,unclear,"Results, Infarct size"
+R00165,R00165_g01,main,"model group, vehicle (0.9% NaCl) i.p. 72 h before MCAO",Fig 1B,percentage of infarcted tissue vs ipsilateral hemisphere (Swanson indirect),,SD,PDF p2 (Fig 1B)
+R00172,R00172_g01,main,"Isch: 90-min MCAo only, TTC 24 h",Fig 1B,% of hemisphere volume (edema corrected),3,SD,PDF p4 (Fig 1); methods p2
+R00175,R00175_g01,main,"hyperglycemic ischemia, untreated, 3 h TTC",Fig 4 (HG 3h bar),area at risk (%),8,SD,PDF p7 (Fig 4); methods p2
+R00175,R00175_g02,main,"normoglycemic ischemia, untreated, 3 h TTC",Fig 4 (NG 3h bar),area at risk (%),7,SD,PDF p7 (Fig 4); methods p2
+R00194,R00194_g01,main,"Vehicle (5% dextrose), transient MCAO 2 h, TTC 24 h",Fig 2A,mm3 (hemispheric infarct volume),8,SEM,PDF p5
+R00194,R00194_g02,main,"Vehicle (5% dextrose), permanent MCAO, TTC 24 h",Fig 2A,mm3 (hemispheric infarct volume),6,SEM,PDF p5
+R00222,R00222_g01,main,"WT control, 30 min MCAO, 24 h reperfusion, cresyl violet",Fig 4A,mm3,6,SD,PDF p.4
+R00222,R00222_g02,main,"WT control, 30 min MCAO, 72 h reperfusion, cresyl violet",Fig 4A,mm3,6,SD,PDF p.4
+R00223,R00223_g01,main,"Vehicle i.v. 30 min after 60 min MCAO, TTC 24 h",Fig 1,mm2 (cumulative infarct area of three slices),10,SEM,PDF p.3-4
+R00223,R00223_g02,main,"Vehicle i.v. 2 h after 60 min MCAO, TTC 24 h",Fig 1,mm2 (cumulative infarct area of three slices),10,SEM,PDF p.3
+R00223,R00223_g03,main,"Vehicle i.v. 3 h after 60 min MCAO, TTC 24 h",Fig 1,mm2 (cumulative infarct area of three slices),10,SEM,PDF p.3-4
+R00223,R00223_g04,main,"Vehicle i.p. mouse 90 min MCAO, TTC 24 h",Fig 3A,mm2 per cutting level,10,SEM,PDF p.3-4
+R00223,R00223_g05,main,"Vehicle i.p. mouse 120 min MCAO, TTC 24 h",Fig 3B,mm2 per cutting level,10,SEM,PDF p.3-4
+R00223,R00223_g06,main,"Vehicle i.p. mouse permanent MCAO (24 h), TTC 24 h",Fig 3C,mm2 per cutting level,10,SEM,PDF p.3-4
+R00231,R00231_g05,main,"permanent MCAO, MR lesion area ~90 min",Fig 2C,"lesion area, % of contralateral (Fig 2C, single slice)",3,SD,p5 Fig 2 legend
+R00235,R00235_g01,main,"wild-type, 90 min MCAO, 24 h cresyl violet",Fig 4B,mm3,5,SD,p16 Fig 4
+R00238,R00238_g04,main,"vehicle (saline osmotic pump) wild-type, 20 min MCAO, infarct area day 7",Fig 9A,mm2/field,6,SEM,p10 (PDF) Fig 9
+R00240,R00240_g01,main,"saline control 90 min MCAO, 24 h cresyl violet","Fig. 2 (infarct volume, Control bar)",mm3,5,SEM,PDF p3 (Fig 2); p2 methods
+R00256,R00256_g01,main,"vehicle (1% BSA/PBS) given before MCAO, 24 h TTC (Fig 1, 0 ng/kg)",Fig. 1 (0 ng/kg point),mm3,6,SD,PDF p3
+R00256,R00256_g02,main,"vehicle (BSA) given after reperfusion, 24 h TTC (Fig 2D)",Fig. 2D (Vehicle bar),percent of control,10,SD,PDF p4
+R00269,R00269_g02,main,"Control diet 3 weeks, 45 min MCAO, H&E infarct day 4",Fig 1 (control bar),mm3,8,SD,"PDF p.3 (journal p.454), Figure 1"
+R00270,R00270_g01,main,model (pMCAO + vehicle 40% ethanol i.c.v.) 24 h TTC,Fig 1B (model group bar),% (total wet weight - red weight)/total wet weight x 100,8,SEM,p3 Fig 1; p7 Methods
+R00273,R00273_g01,main,"vehicle (H2O pH 12) 72 h, NS398 experiment",Fig 2B (vehicle bar),mm3,6,SEM,PDF p4
+R00273,R00273_g02,main,nox2+/+ wild-type littermates 72 h,Fig 3B (nox2+/+ bar),mm3,5,SEM,PDF p4
+R00273,R00273_g03,main,untreated ischemic control 24 h (time course),Fig 1B (24h bar),mm3,5,SEM,PDF p3
+R00273,R00273_g04,main,untreated ischemic control 72 h (time course),Fig 1B (72h bar),mm3,5,SEM,PDF p3
+R00283,R00283_g01,main,model control (MCAO + saline i.v. at 30 min) 24 h TTC,Fig 3 (model bar),infarction area of brain (%),6,SD,PDF p4
+R00284,R00284_g01,main,"vehicle (saline) i.p. 1 h pre-dMCAO, 1 h transient clip, TTC 48 h",Fig 7B,mm3,5,SD,"PDF p4 (methods), p6, p10 (Fig 7)"
+R00286,R00286_g03,main,"vehicle, permanent dMCAO, treatment time 180 min, TTC 48 h",Fig 3 (180 min vehicle bar),mm3,6,SEM,PDF p4 (Fig 3)
+R00286,R00286_g04,main,"vehicle, permanent dMCAO, treatment time 240 min, TTC 48 h",Fig 3 (240 min vehicle bar),mm3,6,SEM,PDF p4 (Fig 3)
+R00286,R00286_g07,main,"vehicle, 60 min filament MCAO, treatment time 240 min, TTC 24 h (whole brain)","Fig 4 (240 min vehicle bars, core and total)",mm3,7,SEM,PDF p5 (Fig 4)
+R00288,R00288_g01,main,"saline i.p., permanent MCAO, TTC/Nissl 3 days",Fig 2G,indirect infarct ratio (infarct volume/brain volume),5,SD,"PDF p2-3, Fig 2 legend"
+R00290,R00290_g01,main,"vehicle 0.2 ml 0.9% NaCl i.p., permanent filament MCAO, TTC 24 h",Fig 2B,mm3,8,SD,PDF p2-3
+R00295,R00295_g01,main,"saline ip, transient 1 h MCAO, 24 h TTC","Fig 1A (mm3), 1B (%)",mm3 (absolute); % of hemispheric volume (relative),3,SEM,PDF p3
+R00295,R00295_g02,main,"saline iv, 1 h tMCAO, 24 h TTC (Fig 1C)",Fig 1C (and 1D %),mm3 (also % of hemispheric volume),4,SEM,"p3 (Fig 1 legend), p5 results"
+R00295,R00295_g03,main,"saline ip, permanent MCAO, 24 h TTC (Fig 2A)",Fig 2A (and 2B %),mm3 (also % of hemispheric volume),4,SEM,p4 (Fig 2 legend)
+R00295,R00295_g04,main,"saline iv, permanent MCAO, 24 h TTC (Fig 2C)",Fig 2C (and 2D %),mm3 (also % of hemispheric volume),3,SEM,p4 (Fig 2 legend)
+R00295,R00295_g05,main,"saline ip, permanent MCAO, 24 h TTC (Fig 5 sustainability expt)",Fig 5B (24 h bar),mm3 (also %),5,SEM,p5-6 (Fig 5 legend)
+R00295,R00295_g06,main,"saline ip, permanent MCAO, 14 d TTC (Fig 5 sustainability expt)",Fig 5B (14 d bar),mm3 (also %),5,SEM,p5-6 (Fig 5 legend)
+R00319,R00319_g01,main,"icv DMSO vehicle, 90 min tMCAO, 4 d TTC",Fig 2C,"% of contralateral hemisphere, corrected for swelling",9,SD,Results 3.2; Fig 2 legend
+R00323,R00323_g01,main,"saline ip, 1 h tMCAO, 2 d TTC",Fig 2A,mm3,4,SEM,PDF p3-4
+R00327,R00327_g01,main,"untreated eMCAO with early spontaneous reperfusion, T2WI 24 h","Fig 2B (T2WI lesion volume, 24 h)",,9,SD,PDF p.3-6
+R00327,R00327_g02,main,"untreated eMCAO with early spontaneous reperfusion, TTC 168 h","Fig 2B (TTC lesion volume, 168 h)",,9,SD,PDF p.3 and p.6
+R00331,R00331_g01,main,"PFI alone (2 h MCAO, no IPC), infarct at 7 d",Fig 5B (7d),mm3,,SD,PDF p7 (Fig 5B); p2 methods
+R00331,R00331_g02,main,"PFI alone (2 h MCAO, no IPC), infarct at 14 d",Fig 5B (14d),mm3,,SD,PDF p7 (Fig 5B)
+R00331,R00331_g03,main,"PFI alone (2 h MCAO, no IPC), infarct at 28 d",Fig 5B (28d),mm3,,SD,PDF p7 (Fig 5B)
+R00335,R00335_g01,main,"wild-type littermate, 2 h tMCAO, 24 h reperfusion",Fig 2B,%,6,SEM,PDF p5 (Fig 2B); p4 statistics
+R00336,R00336_g01,main,pMCAO 24 h,Figure 2A,% of whole ipsilateral hemisphere,10,SEM,"PDF p2-4, Fig 2A (p3)"
+R00336,R00336_g02,main,pMCAO 4 h,Figure 2A,% of whole ipsilateral hemisphere,10,SEM,"PDF p2-4, Fig 2A (p3)"
+R00336,R00336_g03,main,pMCAO 2 days,Figure 2A,% of whole ipsilateral hemisphere,10,SEM,"PDF p2-4, Fig 2A (p3)"
+R00336,R00336_g04,main,pMCAO 3 days,Figure 2A,% of whole ipsilateral hemisphere,10,SEM,"PDF p2-4, Fig 2A (p3)"
+R00336,R00336_g05,main,pMCAO 7 days,Figure 2A,% of whole ipsilateral hemisphere,10,SEM,"PDF p2-4, Fig 2A (p3)"
+R00338,R00338_g01,main,MCAO + DMSO (vehicle),Figure 1b,"infarct ratio (edema-corrected, Fig 1b)",6,SEM,"PDF p3-4, Fig 1b (p5)"
+R00338,R00338_g02,main,MCAO untreated,Figure 1b,"infarct ratio (edema-corrected, Fig 1b)",6,SEM,"PDF p3-4, Fig 1b (p5)"
+R00342,R00342_g03,main,"Saline, permanent MCAO, TTC 24 h, Fig 1 experiments 1-5 (forest plot; experiment 1 from earlier publication)","Fig 1 (five experiments, each its own saline group)",mm3,,SD,"Results, Fig 1"
+R00342,R00342_g04,main,"Vehicle, permanent MCAO, MRI Tr(D) 24 h",Fig 2B,,8,unclear,"Results, Fig 2B"
+R00342,R00342_g05,main,"Vehicle, permanent MCAO, MRI Tr(D) 2 h",Fig 2B,,8,unclear,"Results, Fig 2B"
+R00342,R00342_g06,main,"Vehicle, permanent MCAO, MRI Tr(D) 48 h",Fig 2B,,8,unclear,"Results, Fig 2B"
+R00343,R00343_g01,main,"vehicle (intralipid) 10 min before pMCAO, 24 h TTC (dose-response experiment)",Fig 1B,mm3,10,SD,"PDF p.2, 4, 6"
+R00343,R00343_g02,main,"vehicle (intralipid) just after pMCAO, 24 h TTC (time-dependency experiment)","Fig 2A (V, Just after)",mm3,9,SD,PDF p.7
+R00343,R00343_g03,main,"vehicle (intralipid) 1 h after pMCAO, 24 h TTC (time-dependency experiment)","Fig 2A (V, Post 1 h)",mm3,9,SD,PDF p.7
+R00343,R00343_g04,main,"vehicle (intralipid) 10 min before pMCAO, 7 d TTC",Fig 3A,mm3,7,SD,"PDF p.5, 7"
+R00343,R00343_g05,main,"vehicle (intralipid) 10 min before pMCAO, 24 h TTC (EDTA Na experiment)",Fig 6A,mm3,10,SD,PDF p.9
+R00356,R00356_g01,main,"Vehicle (saline i.p. 3 h after occlusion), theanine/bicuculline experiment, 4 h MCAO, TTC 24 h",Fig 2,mm3,6,SEM,PDF p3 (Fig 2)
+R00356,R00356_g02,main,"Vehicle (saline i.p. 3 h after occlusion), theanine/3-MPA experiment, 4 h MCAO, TTC 24 h",Fig 3,mm3,6,SEM,PDF p3 (Fig 3)
+R00357,R00357_g01,main,"saline vehicle, pre-10 min comparator, 24 h TTC",Fig 1C (Pre 10 min vehicle),mm3,11,SEM,p4
+R00357,R00357_g02,main,"saline vehicle, post-1 h comparator, 24 h TTC",Fig 1C (Post 1 h vehicle),mm3,11,SEM,p4
+R00357,R00357_g03,main,"saline vehicle, post-3 h comparator, 24 h TTC",Fig 1C (Post 3 h vehicle),mm3,11,SEM,p4
+R00357,R00357_g04,main,"saline vehicle, 72 h TTC (pre-10 min experiment)",Fig 2B,mm3,13,SEM,p5
+R00359,R00359_g02,main,"untreated I/R (2 h MCAo + 2 h reflow), DWI-MRI lesion %",Fig 1g,% hemisphere lesion area,13,SEM,p5-6
+R00365,R00365_g01,main,"nonalcohol-fed (diet control), ketamine/xylazine, 24 h TTC infarct lesion","Fig 2 (infarct lesion and total lesion; nonalcohol, K/X)",% of contralateral hemisphere,10,SEM,Results; Fig 2
+R00365,R00365_g02,main,"nonalcohol-fed (diet control), isoflurane, 24 h TTC infarct lesion","Fig 2 (infarct lesion and total lesion; nonalcohol, isoflurane)",% of contralateral hemisphere,7,SEM,Results; Fig 2
+R00366,R00366_g02,main,"isoflurane control 90 min before ischemia (rapid PC experiment), 48 h TTC",Fig 2B,% of non-ischemic cortex,6,SEM,p3
+R00366,R00366_g03,main,"isoflurane control 12 h before ischemia, 48 h TTC",Fig 4,% of non-ischemic cortex,6,SEM,p3
+R00366,R00366_g04,main,"isoflurane control 48 h before ischemia, 48 h TTC",Fig 3B,% of non-ischemic cortex,6,SEM,p3
+R00383,R00383_g01,main,"saline vehicle, 2 h MCAO, 24 h TTC",Fig 5B,"mm3 (volume computed as 2 mm x (contralateral stained area - ipsilateral stained area), summed)",13,SEM,"Results, Nortriptyline Improves Neurological Recovery"
+R00385,R00385_g04,main,"Egr1+/+ wild-type littermate mice, 2 h MCAO, total infarct",Fig 2b,mm3 (Fig 2b y-axis: Infarct volume (mm3)),11,SD,PDF p5-6 (Fig 2)
+R00387,R00387_g01,main,"Vehicle (saline) 24 h TTC, pMCAO",Fig 1B,% of contralateral hemisphere,,SEM,"Results; Methods (Drug treatment, Data analysis)"
+R00396,R00396_g01,main,"CD-1 control, 1 d after pMCAO","Fig 1 (1 d, CD-1)",,6,SD,Results (Enhanced Brain Damage...); Methods (Determination of Brain Damage)
+R00396,R00396_g02,main,"CD-1 control, 3 d after pMCAO","Fig 1 (3 d, CD-1)",,6,SD,Results (Enhanced Brain Damage...); Methods (Determination of Brain Damage)
+R00396,R00396_g03,main,"CD-1 control, 5 d after pMCAO","Fig 1 (5 d, CD-1)",,6,SD,Results (Enhanced Brain Damage...); Methods (Determination of Brain Damage)
+R00396,R00396_g04,main,"CD-1 control, 7 d after pMCAO","Fig 1 (7 d, CD-1)",,6,SD,Results (Enhanced Brain Damage...); Methods (Determination of Brain Damage)
+R00398,R00398_g01,main,SD proximal vehicle 75 min,"Fig 3 total infarct, vehicle",mm3,12,SEM,PDF p5
+R00398,R00398_g02,main,SHR distal vehicle,"Fig 6 cortical infarct, vehicle",mm3,10,SEM,PDF p6
+R00406,R00406_g01,main,"vehicle (DMEM/F-12) infarct-only, 14 d cortical tissue loss",Fig 3C,cortical area of the infarct site as a fraction of the area of the contralateral hemisphere (%),8,SEM,PDF p6 (Fig 3); Methods
+R00407,R00407_g01,main,"vehicle (ddH2O) dose-response, 25 min tMCAO, 3 d",Fig 1A,mm3,12,SEM,PDF p4-5
+R00407,R00407_g02,main,"vehicle therapeutic window, 25 min tMCAO, 3 d",Fig 1B,mm3,12,SEM,PDF p4-5
+R00407,R00407_g03,main,"vehicle permanent MCAO, 1 d",Fig 1C,mm3,12,SEM,PDF p4-5
+R00407,R00407_g04,main,"vehicle female mice, 25 min tMCAO, 3 d",Fig 1D,mm3,12,SEM,PDF p4-5
+R00407,R00407_g05,main,"vehicle 25 min tMCAO, 14 d",Fig 3A,mm3 (no swelling correction at 14 d),12,SEM,PDF p4-5
+R00411,R00411_g01,main,"rat vehicle (45% cyclodextran) 2 h MCAo, histology day 7",Fig 4F,not visible in text (total corrected infarct volume),8,SEM,"Results, Histopathology"
+R00411,R00411_g02,main,"mouse vehicle (45% cyclodextran) 1 h MCAo, TTC 48 h",Fig 6,% of corrected infarct volume relative to hemisphere (Methods: contralateral; Results: ipsilateral),8,SEM,"Results, Histopathology"
+R00412,R00412_g01,main,"rat MCAO + saline ip 10 min after occlusion, 48 h",Fig 3A (bar MCAO),mm3,8,SEM,p.1451 Methods; p.1453 Results
+R00412,R00412_g02,main,"rat MCAO + DMSO vehicle ip 10 min after occlusion, 48 h",Fig 3A (bar MCAO+Vehicle),mm3,10,SEM,p.1451 Methods; p.1453 Results
+R00412,R00412_g04,main,"mouse wild-type MCAO + vehicle, 48 h",Fig 7 (MCAO wild type),mm3,8,SEM,p.1451 Methods; p.1453 Results
+R00413,R00413_g01,main,"rat saline 45 min MCAO, TTC 24 h","Fig 1 (total infarct, saline)",mm3,8,SEM,p.2 (PDF page 2)
+R00414,R00414_g01,main,pMCAO model (vehicle/saline) 24 h TTC,Fig 1B (model group),% (infarct volume = (total wet weight - red weight)/total wet weight x 100%),6,SD,"PDF p4 (Fig 1), p2-3 methods"
+R00416,R00416_g01,main,"vehicle (0.5% CMC i.p. 1 h) 24 h, dose-response experiment",Fig 1F,mm3,8,SEM,p4-6 (Fig 1-3)
+R00416,R00416_g02,main,"vehicle (1 h after MCAO) 24 h, therapeutic time-window experiment",Fig 2G,mm3,8,SEM,p4-6 (Fig 1-3)
+R00416,R00416_g03,main,vehicle 72 h,Fig 3D,mm3,9,SEM,p4-6 (Fig 1-3)
+R00420,R00420_g01,main,"wild-type C57BL/6J without valsartan, 24 h TTC","Figure 1B (WT, valsartan -)",percentage of total sectional area,6,SEM,p3 Figure 1; p2 Results
+R00440,R00440_g01,main,"vehicle (0.5% CMC) 90 min MCAO, 24 h","Fig 4 bar graph (labelled B on image, C in legend)",mm3,8,SEM,PDF p4
+R00442,R00442_g01,main,"DMSO vehicle, pre-treatment protocol, 24 h TTC",Fig 1c,mm3,8,SEM,p3 Fig 1
+R00442,R00442_g02,main,"DMSO vehicle, pre-treatment protocol, 72 h TTC",Fig 2b,mm3,12,SEM,p4 Fig 2
+R00444,R00444_g01,main,"PBS control (i.v., 24 h after reperfusion), 4 weeks",Fig 7D,% of whole brain,6,SD,p4 Methods; p10 Results; p9 Fig 7D
+R00451,R00451_g02,main,"Vehicle (0.5% CMC), 7 day cresyl violet lesion volume, Exp 2",Fig 7F,"lesion volume, mm3 (axis of Fig 7F)",12,SEM,"PDF p7, p9"
+R00451,R00451_g03,main,"Normoxia (vehicle CMC), 22 h TTC, Exp 1 NBO duration",Fig 2B,mm3,10,SEM,PDF p5
+R00451,R00451_g04,main,"Vehicle (0.5% CMC), 22 h TTC, Exp 1 cilostazol dose",Fig 2D,mm3,12,SEM,PDF p5
+R00454,R00454_g01,main,"Medical air 25C control, 3 h post-reperfusion, 50 h histology",Fig 2A,mm3,18,SEM,PDF p2-4
+R00455,R00455_g06,main,"saline, day 28 survival, single-injection arm (closed bar)","Fig 2A (28-day survival, first bar, saline)",mm3,7,SEM,PDF p5 (Fig 2A)
+R00461,R00461_g01,main,"vehicle (saline) i.p., 24 h TTC",Fig 1B (MCAO bar),mm3,8,SD,p.2 Methods; p.4 (PDF) Fig 1
+R00465,R00465_g01,main,"vehicle (saline x4 IV), 24 h TTC","Fig 2 (right pair, infarct volume, vehicle bar)",mm3,7,SEM,p.4 (PDF) Fig 2; p.3 Results
+R00472,R00472_g01,main,"MCAO only, 24 h TTC (isoflurane set)",Fig 1,% of ipsilateral hemisphere volume (Swanson-corrected),,SD,Methods; Results (PMC text)
+R00472,R00472_g02,main,"MCAO only, 4-week H&E",Fig 3,% of ipsilateral hemisphere volume (Swanson-corrected),22,SD,Results
+R00477,R00477_g01,main,Socially isolated MCAO (standard cage),Fig 2A,"percent infarct volume (of contralateral hemisphere, edema corrected)",5,SEM,p3 Experiment 1; Fig 2
+R00477,R00477_g02,main,Isolated -> Partition MCAO,Fig 2B,"percent infarct volume (of contralateral hemisphere, edema corrected)",5,SEM,p3 Experiment 2; Fig 2
+R00480,R00480_g02,main,vehicle given 0.5 h after reperfusion,Fig 6,% (infarct weight / brain weight x 100),8,SD,p.12 Fig 6
+R00480,R00480_g03,main,vehicle given 1 h after reperfusion,Fig 6,% (infarct weight / brain weight x 100),8,SD,p.12 Fig 6
+R00480,R00480_g04,main,vehicle given 2 h after reperfusion,Fig 6,% (infarct weight / brain weight x 100),8,SD,p.12 Fig 6
+R00480,R00480_g05,main,vehicle given 4 h after reperfusion,Fig 6,% (infarct weight / brain weight x 100),8,SD,p.12 Fig 6
+R00487,R00487_g02,main,"control (OVX, vehicle) embolic MCAO 24 h",Fig 7B,mm3,,SEM,Results; Methods
+R00512,R00512_g01,main,"MCAO + vehicle (normal saline), 24 h TTC",Fig 1c (24 h),"percent volume of contralateral hemisphere (y axis 'Percentage of infarct volume', 0-0.5)",6,SEM,"PDF p.4 (Fig 1), p.2 Methods, p.5 Statistics"
+R00512,R00512_g02,main,"MCAO + vehicle (normal saline), 6 h TTC",Fig 1c (6 h),"percent volume of contralateral hemisphere (y axis 'Percentage of infarct volume', 0-0.5)",6,SEM,PDF p.4 (Fig 1)
+R00517,R00517_g01,main,"male wild-type untreated, 90 min MCAO, 72 h TTC (entire hemisphere)",Fig 2B (hemisphere); Fig 2A per section mm3,percentage of ipsilateral structure volume (also mm3 per coronal section),8,SD,"Results, MCAO in male mice; Fig 2"
+R00517,R00517_g02,main,"female wild-type untreated, 90 min MCAO, 72 h TTC (entire hemisphere)",Fig 3B (hemisphere); Fig 3A per section mm3,percentage of ipsilateral structure volume (also mm3 per coronal section),6,SD,"Results, MCAO in female mice; Fig 3"
+R00517,R00517_g03,main,"male wild-type saline infusion, 90 min MCAO, 72 h TTC (entire hemisphere)",Fig 8B (hemisphere); Fig 8A per section mm3,percentage of ipsilateral structure volume (also mm3 per coronal section),8,SD,"Results, Effect of PARP inhibitor; Fig 8"
+R00519,R00519_g01,main,"saline control, 2 h MCAO + 3 days reperfusion, TTC",Fig 1B (saline bar),mm3 (axis label Cu. mm),,SEM,PDF p3
+R00523,R00523_g01,main,"CMC vehicle x7 days pre-MCAO, 2 h MCAO, TTC 24 h",Fig 8B (CMC bar),ipsilateral/contralateral (%),4,SEM,"PDF p9 (Fig 8), p8 text"
+R00527,R00527_g01,main,"ICV vehicle (0.5% DMSO) before 90-min MCAO, 4 d TTC",Fig 3b,percent corrected infarction (percentage of contralateral structure),8,SEM,"PDF p4 (methods), p7 (Fig 3)"
+R00531,R00531_g01,main,"saline control, 5 d i.p., 72 h after reperfusion TTC",Fig 2 (Control bar),% of contralateral hemisphere,10,SD,PDF p4
+R00531,R00531_g02,main,"DMSO vehicle, 5 d i.p., 72 h after reperfusion TTC",Fig 2 (Vehicle bar),% of contralateral hemisphere,10,SD,PDF p4
+R00531,R00531_g03,main,"saline control, 5 d i.p., 72 h after reperfusion TTC",Fig 3 (Control bar),% of contralateral hemisphere,10,SD,PDF p4
+R00534,R00534_g01,main,"non-exercise with operation (untreated MCAO), TTC infarct",Fig 4 top panel,infarct percentage (% of contralateral hemisphere volume),6,SEM,Results and Discussion; Experimental Methods
+R00546,R00546_g01,main,"Saline iv, 2 h MCAO, 24 h TTC",Fig 4B (saline bar),mm3,8,SD,PDF p.6
+R00548,R00548_g01,main,"vehicle (saline) 2-h MCAO, 24 h reperfusion TTC",Fig 2B,% of total volume of ipsilateral hemisphere,10,SD,p3 (Fig 2B)
+R00551,R00551_g01,main,"mGlu4+/+ (Sv129/CD1) vehicle, permanent MCAO 24 h",Fig 1C,mm3,7,SEM,p6 (Fig 1C)
+R00551,R00551_g02,main,"C57BL/6 vehicle, permanent MCAO 24 h",Fig 2B,mm3,10,SEM,p6 (Fig 2B)
+R00578,R00578_g02,main,"control (MCAO, no preconditioning), 72 h TTC, exp 1",Fig 2B (control),Infarct volume percentage (%),10,individual_points,PDF p4
+R00578,R00578_g03,main,"control (MCAO, no preconditioning), 72 h TTC, exp 2",Fig 3B (control),Infarct volume percentage (%),10,individual_points,PDF p4
+R00578,R00578_g04,main,"vehicle (100% O2 + saline), 72 h TTC, exp 2",Fig 3B (vehicle),Infarct volume percentage (%),10,individual_points,PDF p4
+R00583,R00583_g01,main,"PBS control, MRI infarct (edema+atrophy) 1 d after transplantation","Fig 3D (1d, Control)",mm3 (infarct volume in MRI image),5,SEM,PDF p4
+R00583,R00583_g02,main,"control rats, TTC infarct volume 1 d after MCAO",Fig 1D (day 1),mm3,4,SEM,PDF p2
+R00587,R00587_g01,main,"vehicle (saline gavage 1 h before pMCAO), 24 h TTC, exp 1",Fig 1A (vehicle bar),Infarct volume (mm3),10,SEM,PDF p2 (Fig 1A)
+R00587,R00587_g02,main,"vehicle (saline gavage 3 h after pMCAO, 3 doses), 24 h TTC, exp 2",Fig 1B (vehicle bar),Infarct volume (mm3),11,SEM,PDF p2 (Fig 1B)
+R00590,R00590_g01,main,"saline control, 12 wk H&E relative infarct volume",Fig 1C,relative infarct volume (%),6,SD,PDF p4 (Fig 1C); p3 Methods
+R00591,R00591_g01,main,"Sham-Adx + vehicle, PMCAO",Fig 2B,% of contralateral hemisphere,8,SEM,"PDF p.3 (Fig 2), p.2 Results"
+R00591,R00591_g02,main,"Adx + vehicle, PMCAO",Fig 2B,% of contralateral hemisphere,8,SEM,"PDF p.3 (Fig 2), p.2 Results"
+R00592,R00592_g01,main,"ephrin-B3+/+ wild-type, 30 min MCAO, day 4 TTC","Fig 4 (panels a-g, day 4 wild-type)",,7,SD,Results: Post-ischemic brain injury; Methods
+R00592,R00592_g02,main,"ephrin-B3+/+ wild-type, 30 min MCAO, day 14 TTC","Fig 4 (panels a-g, day 14 wild-type)",,7,SD,Results: Post-ischemic brain injury; Methods
+R00592,R00592_g03,main,"ephrin-B3+/+ wild-type, 30 min MCAO, day 28 TTC","Fig 4 (panels a-g, day 28 wild-type)",,8,SD,Results: Post-ischemic brain injury; Methods
+R00592,R00592_g04,main,"ephrin-B3+/+ wild-type, 30 min MCAO, DMSO i.v. control, day 4 TTC",Fig 6b (wild-type DMSO),,7,SD,Results: caspase-3 dependent STAT1; Fig 6 legend
+R00597,R00597_g02,main,"WT air control, pMCAO, 7 d TTC (Fig 5, KO experiment)",Fig 5A (WT air),"% of contralateral cortex, corrected for swelling",8,SD,Results: CO is not protective in Nrf2-/- mice; Fig 5 legend
+R00597,R00597_g03,main,"Nrf2-/- air control, pMCAO, 7 d TTC",Fig 5A (Nrf2-/- air),"% of contralateral cortex, corrected for swelling",8,SD,Results: CO is not protective in Nrf2-/- mice; Fig 5 legend
+R00604,R00604_g01,main,"MCAO + DMSO vehicle, permanent, TTC day 7",Fig 2C,%,,SD,PDF p3
+R00605,R00605_g01,main,"MCAO + PBS vehicle, permanent, MRI lesion size day 7",Fig 2A (D7),% of day-1 lesion size,5,SD,PDF p7
+R00605,R00605_g02,main,"MCAO + PBS vehicle, permanent, MRI lesion size day 29",Fig 2A (D29),% of day-1 lesion size,5,SD,PDF p7
+R00607,R00607_g02,main,"Permanent MCAO 6 h, TTC at 6 h",Fig 1 (6 h),% total infarction volume,5,SEM,PDF p3
+R00607,R00607_g03,main,"Permanent MCAO 12 h, TTC at 12 h",Fig 1 (12 h),% total infarction volume,5,SEM,PDF p3
+R00607,R00607_g04,main,"Permanent MCAO 24 h, TTC at 24 h",Fig 1 (24 h),% total infarction volume,5,SEM,PDF p3
+R00607,R00607_g06,main,"MCAO 2 h then reperfusion, TTC 24 h after reperfusion",Fig 2 (2 h),% total infarction volume,5,SEM,PDF p3
+R00607,R00607_g07,main,"MCAO 3 h then reperfusion, TTC 24 h after reperfusion",Fig 2 (3 h),% total infarction volume,5,SEM,PDF p3
+R00608,R00608_g01,main,"WT untreated 45 min MCAO, 72 h TTC (hemisphere)",Fig 4B (hemisphere),percent infarct volume,8,SEM,"Results, CpKO mice sustain greater brain damage after MCAO"
+R00610,R00610_g01,main,"Vehicle 120 min MCAO, 24 h TTC, total infarct",Fig 2B,mm3,5,SD,PDF p4-5
+R00613,R00613_g01,main,"ischemia + saline, 2 h MCAO, 24 h TTC",Fig 3B,Infarct volume (%),6,SD,"PDF p6 (Fig 3B), p3 methods"
+R00615,R00615_g01,main,"Control (no LPS, no Ova) normothermic 60 min MCAo, 24 h, Nissl",Fig 2A,percentage of total hemispheric volume,4,SEM,Results; Methods
+R00619,R00619_g01,main,ischaemia + saline vehicle (i.c.v.) 24 h TTC,"Fig. 2 (bar graph, vehicle)",infarct volume (%) = infarct area to total area,10,SEM,PDF p2
+R00622,R00622_g01,main,"saline at 3 h, MRI 1 d after treatment","Fig 2 (1 d, saline, 3 h bar)","% HLVe (hemispheric lesion volume corrected for edema, relative to contralateral hemisphere)",11,SD,PDF p4
+R00622,R00622_g02,main,"saline at 3 h, MRI 7 d after treatment","Fig 2 (7 d, saline, 3 h bar)",% HLVe,11,SD,PDF p4
+R00622,R00622_g03,main,"saline at 3 h, MRI 14 d after treatment","Fig 2 (14 d, saline, 3 h bar)",% HLVe,9,SD,PDF p4
+R00622,R00622_g04,main,"saline at 6 h, MRI 1 d after treatment","Fig 2 (1 d, saline, 6 h bar)",% HLVe,11,SD,PDF p4
+R00622,R00622_g05,main,"saline at 6 h, MRI 7 d after treatment","Fig 2 (7 d, saline, 6 h bar)",% HLVe,10,SD,PDF p4
+R00622,R00622_g06,main,"saline at 6 h, MRI 14 d after treatment","Fig 2 (14 d, saline, 6 h bar)",% HLVe,6,SD,PDF p4
+R00640,R00640_g01,main,"DMSO vehicle, tMCAO 2 h, 48 h, SD male (group 1, Fig 2; same controls shown in Fig 3)","Fig 2 upper graph, DMSO group (first group)",mm3,11,individual_points,PDF p6 (Fig 2 legend)
+R00640,R00640_g02,main,"Saline vehicle, tMCAO 2 h, 48 h, SD male (group 1, Fig 2; same controls shown in Fig 3)","Fig 2 upper graph, saline group (last group)",mm3,9,individual_points,PDF p6 (Fig 2 legend)
+R00640,R00640_g03,main,"DMSO vehicle, tMCAO 2 h, 7 days, SD male (group 2, Fig 5)","Fig 5 upper left (mean +/- SD, DMSO)",mm3,6,SD,PDF p7-8 (Fig 5 legend)
+R00640,R00640_g04,main,"DMSO vehicle, pMCAO, 24 h, SD male (group 3, Fig 6)","Fig 6 upper graph, DMSO group (first group)",mm3,8,individual_points,PDF p7-8 (text p7; Fig 6 legend p8)
+R00640,R00640_g05,main,"Saline vehicle, pMCAO, 24 h, SD male (group 3, Fig 6)","Fig 6 upper graph, saline group (last group)",mm3,10,individual_points,PDF p8 (Fig 6 legend)
+R00642,R00642_g02,main,"saline i.c.v. after 90-min tMCAO, 24 h TTC (Fig 4, 3-MA experiment)",Fig 4A,mm3,6,SEM,PDF p.4
+R00643,R00643_g01,main,MCAO,Fig. 2,% of infarct volume,7,SEM,p5
+R00645,R00645_g02,main,Normal saline (NS),Fig. 2B,% of contralateral hemisphere volume,7,SEM,p3
+R00646,R00646_g01,main,Control (DMSO:saline 5:95),Fig. 5d,relative infarction volume (%HLV = lesion volume / ipsilateral hemisphere volume x 100),10,SD,p11 (PDF)
+R00658,R00658_g01,main,"model (saline) dose-response experiment, 24 h TTC",Fig 2a,% infarct volume of entire brain,10,SEM,"Results 3.1.1; Methods 2.4, 2.6"
+R00658,R00658_g02,main,"model (saline) time-window experiment, 24 h TTC",Fig 3B,% infarct volume of entire brain,10,SEM,Results 3.2.1; Fig 3 legend
+R00665,R00665_g01,main,"90-min transient MCAO, day-14 TTC",Fig. 8 (90-min MCAO bar),% (difference in volume of undamaged tissue between damaged and undamaged hemispheres),8,SEM,"PDF p6-7 (Results 3.7, Fig. 8)"
+R00665,R00665_g02,main,"120-min transient MCAO, day-14 TTC",Fig. 8 (120-min MCAO bar),% (difference in volume of undamaged tissue between damaged and undamaged hemispheres),12,SEM,"PDF p6-7 (Results 3.7, Fig. 8)"
+R00667,R00667_g02,main,"I/R + saline i.c.v., 72 h TTC (Fig 2a)",Fig. 2a (72 h I/R bar),mm3,6,SEM,"PDF p6, Fig. 2a"
+R00668,R00668_g01,main,"WT C57BL/6 littermates, 90 min MCAO, 24 h TTC","Fig. 2C (WT, whole hemisphere)","% contralateral hemisphere structure, corrected for edema",7,SEM,Methods; Results; Figure 2 legend
+R00668,R00668_g02,main,"WT C57BL/6 littermates, 90 min MCAO, 72 h TTC","Fig. 2D (WT, whole hemisphere)","% contralateral hemisphere structure, corrected for edema",7,SEM,Methods; Results; Figure 2 legend
+R00670,R00670_g01,main,"non-transplanted control, cortical infarct 28 d H&E",Fig 6A,,12,SD,"Results, Mice Transplanted with TgNSCs; Fig 6 legend"
+R00671,R00671_g01,main,saline control 7 d H&E lesion volume,Fig 5B,% of contralateral,8,SEM,PDF p2 Methods; p16 Fig 5B
+R00677,R00677_g01,main,control (distilled water gavage 30 d) TTC total infarct volume,"Fig 2A (total, T)",mm3,6,SEM,PDF p2 Methods; p5 Fig 2A
+R00680,R00680_g01,main,vehicle (MCAO) 2 h tMCAO 24 h TTC,Fig. 2B,% ipsilateral hemisphere,8,SD,PDF p. 4 (journal p. 655)
+R00685,R00685_g01,main,control (MCAO only) 72 h TTC,Fig. 1B,% contralateral hemisphere (Swanson-corrected),10,SD,PDF p. 4
+R00685,R00685_g02,main,oxygen vehicle preconditioning 72 h TTC,Fig. 1B,% contralateral hemisphere (Swanson-corrected),10,SD,PDF p. 4
+R00685,R00685_g03,main,DMSO vehicle + oxygen preconditioning 72 h TTC,Fig. 3C,% contralateral hemisphere (Swanson-corrected),10,SD,PDF p. 6
+R00686,R00686_g01,main,no exercise (NE) permanent MCAO,Fig. 4B day 3,mm3,5,SEM,PDF p. 5 (journal p. 617)
+R00686,R00686_g02,main,no exercise (NE) permanent MCAO,Fig. 4B day 7,mm3,5,SEM,PDF p. 5 (journal p. 617)
+R00686,R00686_g03,main,no exercise (NE) permanent MCAO,Fig. 4B day 14,mm3,5,SEM,PDF p. 5 (journal p. 617)
+R00691,R00691_g01,main,Con (normal saline 10 ml/kg i.p.),Fig. 3,% (100 x (contralateral - nonlesioned ipsilateral)/contralateral hemisphere volume),8,SD,"p4-5 (Section 2.3, Fig. 3)"
+R00693,R00693_g01,main,"Isoflurane anesthesia, MCAO",Fig. 5a,mm3,18,SD,"6-7 (Results, Fig. 5a)"
+R00693,R00693_g02,main,"Ketamine/xylazine anesthesia, MCAO",Fig. 5a,mm3,11,SD,"6-7 (Results, Fig. 5a)"
+R00702,R00702_g01,main,NS control 24 h cresyl violet,Fig 1B,mm3,6,SEM,PDF p.2-3 (Methods; Fig 1)
+R00702,R00702_g02,main,NS control 48 h cresyl violet,Fig 1B,mm3,6,SEM,PDF p.2-3 (Methods; Fig 1)
+R00702,R00702_g03,main,NS control 72 h cresyl violet,Fig 1B,mm3,6,SEM,PDF p.2-3 (Methods; Fig 1)
+R00705,R00705_g01,main,R-A- mice + PBS,"Figure 6 (infarct volume panel, vehicle bar R-A-)",,6,SEM,Results; Methods
+R00705,R00705_g02,main,R+A+ mice + PBS,"Figure 6 (infarct volume panel, vehicle bar R+A+)",,6,SEM,Results; Methods
+R00727,R00727_g01,main,"vehicle (saline) pMCAO, MRI 72 h",Fig 2B (vehicle bar),relative infarct volume (%) of contralateral hemisphere volume,6,SD,PDF p3 (Fig 2B); p7-8 methods
+R00729,R00729_g01,main,"MCAo + saline vehicle, 24 h TTC infarct volume",Fig 2C,mm3,,SEM,"PDF p4 (Fig 2C), p8-9 (Methods 4.2, 4.5)"
+R00733,R00733_g01,main,"vehicle given 24 h before pMCAO, TTC day 4",Fig 6A (vehicle),mm3,19,individual_points,PDF p8-9 (Fig 6 on p9); Methods p2-3
+R00733,R00733_g02,main,"vehicle given 30 min before pMCAO, TTC day 4",Fig 6C (vehicle),mm3,12,individual_points,PDF p8-9 (Fig 6 on p9)
+R00734,R00734_g01,main,"MNA: MCAO without analgesia (lidocaine local only), histology day 8",Fig 2 (MNA bar),,8,SEM,Results - Infarct volume; Figure 2
+R00736,R00736_g01,main,Vehicle (DMSO 1 ml/kg),"Fig. 7b (vehicle bar, total infarct volume)",mm3,8,SEM,"p7 (Fig 7), p3 methods"
+R00741,R00741_g01,main,WT vehicle (activator A3 experiment),Fig. 2A (vehicle bar),infarct volume (%IH),8,SD,"PDF p5 (Fig 2), p3"
+R00741,R00741_g02,main,WT vehicle (sirtinol experiment),Fig. 2B (vehicle bar),infarct volume (%IH),8,SD,"PDF p5 (Fig 2), p3"
+R00741,R00741_g03,main,WT littermates (Sirt1-/- comparison),Fig. 2C (WT bar),infarct volume (%IH),7,SD,"PDF p5 (Fig 2), p3"
+R00742,R00742_g01,main,"Vehicle, 24 h","Fig. 5A (vehicle, total)",% damage (total slice),14,SEM,"PDF p6 (Fig 5), p3, p9"
+R00742,R00742_g02,main,"Vehicle, 3 days","Fig. 5B (vehicle, total)",% damage (total slice),16,SEM,"PDF p6 (Fig 5), p3, p9"
+R00743,R00743_g01,main,Ischemia (MCAO only),Figure 1 (ischemia bar),mm3,6,SD,"p3 Results, Fig 1"
+R00747,R00747_g01,main,CI/R + PBS,Fig 2D (CI/R bar),mm3,5,SEM,p5 Fig 2D; p3-4
+R00750,R00750_g01,main,WKY + vehicle,Fig 4A (WKY vehicle),mm3,10,SD,p5 Fig 4; p2 Methods
+R00750,R00750_g02,main,ffSHRSP + vehicle,Fig 4B (ffSHRSP vehicle),mm3,10,SD,p5 Fig 4; p2 Methods
+R00758,R00758_g02,main,"scramble shRNA, 2 h MCAO, 24 h TTC (complexin II knockdown experiment)",Fig 3B (scramble IR bar),% hemisphere volume,8,SEM,PDF p6
+R00759,R00759_g01,main,"model group, solvent, 2 h MCAO, 24 h TTC","Fig 5 (group 2, model)",mm3,10,SD,PDF p4
+R00761,R00761_g01,main,Vehicle (normal saline) + MCAO,Fig. 2b,percentage of infarction volume to total brain volume,6,SEM,p.2-5
+R00762,R00762_g01,main,"Saline (heparin-free), successful reperfusion",Fig. 5B,,4,SD,"Results, Thrombosis affected infarct volume"
+R00762,R00762_g02,main,"Saline (heparin-free), failed reperfusion",Fig. 5B,,4,SD,"Results, Thrombosis affected infarct volume"
+R00765,R00765_g02,main,Pilot: no tPA,Fig. 1A,% of ipsilateral hemisphere,9,IQR,p.3 Fig. 1A
+R00769,R00769_g01,main,"wildtype, normal diet, MCAO 20 min, 72 h",Fig 1A,mm3,6,SD,PDF p4 (Fig 1A); methods p2
+R00769,R00769_g02,main,"wildtype, Western diet, MCAO 20 min, 72 h",Fig 1A,mm3,6,SD,PDF p4 (Fig 1A)
+R00769,R00769_g03,main,"ApoE-/-, normal diet, MCAO 20 min, 72 h",Fig 1A,mm3,6,SD,PDF p4 (Fig 1A)
+R00769,R00769_g04,main,"ApoE-/-, Western diet, MCAO 20 min, 72 h",Fig 1A,mm3,6,SD,PDF p4 (Fig 1A)
+R00772,R00772_g01,main,"WT-MCAo (wild-type untreated), 7 d lesion volume",Fig 1A,not stated,12,SEM,"Methods (Experiment Groups, Lesion volume); Results (Lesion Volume)"
+R00776,R00776_g01,main,MCAO + vehicle (soybean oil) cresyl violet volume loss,Fig 3b,% volume loss vs control hemisphere,5,SEM,"2.5, 3.3, Fig 3 legend"
+R00779,R00779_g01,main,"vehicle, pre+post protocol, 48 h TTC","Fig 1c (left pair, Vehicle)",% of hemispheric volume,9,SEM,PDF p3 (Fig 1c); p4 (statistics: mean±SEM)
+R00779,R00779_g02,main,"vehicle, post-twice protocol, 48 h TTC","Fig 1c (right pair, Vehicle)",% of hemispheric volume,9,SEM,PDF p3 (Fig 1c)
+R00785,R00785_g01,main,"saline vehicle 3 h post-MCAo, 3-week Nissl histology total infarct volume",Fig 4C,,,SEM,Results 5 Histopathology
+R00785,R00785_g02,main,"saline vehicle 3 h post-MCAo, 3-week ex vivo MRI T2 total lesion volume",Fig 3B,,8,SEM,Results 4 Ex vivo MRI
+R00786,R00786_g01,main,"vehicle (DMDO/saline i.p.) 60 min distal tMCAo, 24 h reperfusion infarct",Fig 6D,,5,SEM,"Results, CXCR2 blockade prevents granulocyte mobilization"
+R00788,R00788_g01,main,"ischemic control (intragastric saline x7 d) pMCAO, 24 h TTC infarct %",Fig 1B,percentage of infarct volume (relative to contralateral hemisphere),10,SD,"Results, Braintone reduced infarct volume"
+R00789,R00789_g01,main,"model group (saline x7 d) 2 h MCAO + 24 h reperfusion, TTC infarct %",Fig 2G,infarct percentage (white tissue mass / total mass x 100%),6,SD,"Results, SSTF reduced infarct volumes"
+R00802,R00802_g01,main,"PBS control, 14 d cresyl violet",Fig 3B,mm3,10,SD,PDF p6
+R00807,R00807_g01,main,"rat lenti-GFP control vector, distal MCAO, cresyl violet 48 h",Fig 2C,% of contralateral cortex area,,SEM,Results: PRAS40 gene transfer inhibited neuronal death; Methods
+R00807,R00807_g02,main,"WT untreated mouse, 60 min filament MCAO, TTC 48 h",Fig 4B,% of contralateral hemisphere,9,SEM,Results: PRAS40 KO larger infarction; Methods
+R00807,R00807_g03,main,"WT mouse + lenti-GFP control vector, filament MCAO, cresyl violet 48 h",Fig 6,% of contralateral hemisphere,9,SEM,Results: Re-introduction of the PRAS40 gene
+R00808,R00808_g01,main,"TE model, vehicle (saline) 24 h TTC",Fig 3F,"infarct volume, axis 0.10-0.35, no unit printed",6,SEM,p5 (rendered p5 image)
+R00808,R00808_g02,main,"MCAO 6 h, vehicle (saline) 7 d TTC",Fig 4G,"infarct volume, axis 0.20-0.40, no unit printed",6,SEM,p6 (rendered p6 image)
+R00814,R00814_g01,main,"room-air sham CIH 14 d (vs 10% CIH), 72 h",Fig 1A,,6,SEM,Results; Fig 1 legend
+R00814,R00814_g02,main,"room-air sham CIH 14 d (vs 6% CIH), 72 h",Fig 1B,,7,SEM,Results; Fig 1 legend
+R00814,R00814_g03,main,"room-air sham CIH 21 d (vs 10% CIH), 72 h",Fig 2A,,8,SEM,Results; Fig 2 legend
+R00814,R00814_g04,main,"room-air sham CIH 21 d (vs 6% CIH), 72 h",Fig 2B,,7,SEM,Results; Fig 2 legend
+R00814,R00814_g05,main,"room-air sham CIH 35 d (vs 10% CIH), 72 h",Fig 3A,,8,SEM,Results; Fig 3 legend
+R00814,R00814_g06,main,"room-air sham CIH 35 d (vs 6% CIH), 72 h",Fig 3B,,8,SEM,Results; Fig 3 legend
+R00815,R00815_g01,main,"saline I/R 2 h MCAO, 48 h TTC",Fig 2B (bar graph panel labelled B in image; legend calls it C),corrected infarct volume (mm3),10,SD,PDF p6 (Results; Fig 2)
+R00817,R00817_g01,main,LCN2+/+ wild-type littermate tMCAO 24 h TTC,Fig 3A,% of whole ipsilateral hemisphere (indirect formula),10,SD,Results: Role of LCN2 in Ischemic Brain Damage; Fig 3 legend
+R00822,R00822_g01,main,"diabetic MCAO (untreated), 60 min + 24 h, experiment 1",Fig 1C,% of contralateral hemisphere,8,SEM,p2 (rendered image)
+R00822,R00822_g02,main,"diabetic Vehicle(A, apocynin vehicle)+MCAO, 60 min + 24 h, experiment 2","Fig 5 (infarct panel; labelled B in image, legend says A)",% of contralateral hemisphere,10,SEM,p4 (rendered image)
+R00823,R00823_g01,main,normal diet (ND) C57BL/6 MCAO 72 h histology,Fig 5B,,20,CI,Results: Exacerbation of ischemic brain injury
+R00829,R00829_g01,main,"Young control (Y-Con) 2 h MCAO + 24 h reperfusion, TTC",Fig 3A,% of contralateral hemisphere,6,SEM,"PDF p5 (Fig 3A), p3 (Table 1)"
+R00829,R00829_g02,main,"Aged control (A-Con) 2 h MCAO + 24 h reperfusion, TTC",Fig 3A,% of contralateral hemisphere,6,SEM,"PDF p5 (Fig 3A), p3 (Table 1)"
+R00833,R00833_g01,main,MCAO (O2 inhalation only),Fig 4b,"% infarct volume (Swanson-corrected, relative to contralateral hemisphere)",8,SEM,"Results, Fig 4"
+R00833,R00833_g02,main,MCAO (O2 inhalation only),Fig 4b,"% infarct volume (Swanson-corrected, relative to contralateral hemisphere)",8,SEM,"Results, Fig 4"
+R00833,R00833_g03,main,MCAO (O2 inhalation only),Fig 4b,"% infarct volume (Swanson-corrected, relative to contralateral hemisphere)",8,SEM,"Results, Fig 4"
+R00833,R00833_g04,main,MCAO (siRNA experiment),Fig 6c,"% infarct volume (Swanson-corrected, relative to contralateral hemisphere)",,SEM,"Results, Fig 6"
+R00836,R00836_g01,main,Vehicle (saline) under warfarin,Fig 3A,mm3,6,SD,"PDF p.46 (Fig 3); text p.9-10, 24, 26, 30"
+R00839,R00839_g01,main,"MCAO + saline, 90 min, 14 d cresyl violet",Fig 2d (MCAO+saline bar),% of contralateral side,6,SEM,"PDF p2-5 (Methods), p4 Fig 2d"
+R00840,R00840_g01,main,"MCAO (intact female) + distilled water, 7 d TTC",Fig 2A (MCAO bar),% of ipsilateral hemispheric volume,6,SD,PDF p2-3
+R00840,R00840_g02,main,"OVX+MCAO + distilled water, 7 d TTC",Fig 2A (OVX+MCAO bar),% of ipsilateral hemispheric volume,6,SD,PDF p2-3
+R00849,R00849_g01,main,MCAO + saline (intranasal) 24 h MRI,Fig 7B,ischemic damage volume normalised to mean of MCAO + Saline group,8,SEM,"PDF p3 (methods), p6-7 (results, Fig 7)"
+R00856,R00856_g01,main,"saline control, 24 h infarct (cresyl violet)",Fig 2B,,6,SD,Results: Metformin reduced infarct volume
+R00856,R00856_g02,main,"saline control, 72 h infarct (cresyl violet)",Fig 2B,,6,SD,Results: Metformin reduced infarct volume
+R00859,R00859_g01,main,"Vehicle (DMSO) pMCAO, TTC 48h; shared vehicle of TMF, CH223191 and BaP panels","Fig 2B (same vehicle in 2C, 2D)",% of contralateral hemisphere volume (%IH = InfVol/ContrVol*100; legends: HIV%),7,SEM,"PDF p31 (Fig 2), p25 legend"
+R00859,R00859_g02,main,"AhR+/+ vehicle pMCAO, MRI 24h","Fig 2E (bar graph, AhR+/+ Veh)",% of (total) infarcted hemisphere volume (HIV%); MRI denominator not defined,7,SEM,"PDF p31 (Fig 2), p25 legend"
+R00859,R00859_g03,main,"Vehicle pMCAO, MRI 24h (TMF experiment)",Suppl Fig 3A,% of (total) infarcted hemisphere volume (HIV%); MRI denominator not defined,5,SEM,PDF p54 (Suppl Fig 3)
+R00859,R00859_g04,main,"Vehicle tMCAO (60 min), TTC (labelled 24h in figure; text says 48h)",Suppl Fig 3B,% of contralateral hemisphere volume (%IH = InfVol/ContrVol*100; legends: HIV%),5,SEM,PDF p54 (Suppl Fig 3)
+R00859,R00859_g05,main,"AhR+/+ wild-type littermates pMCAO, TTC 48h (vs AhR+/-)",Suppl Fig 4D,% of contralateral hemisphere volume (%IH = InfVol/ContrVol*100; legends: HIV%),9,SEM,PDF p48-49 legend (Suppl Fig 4)
+R00859,R00859_g06,main,"Vehicle pMCAO, TTC 48h (L-Kyn experiment)",Fig 5E (Veh bar),% of contralateral hemisphere volume (%IH = InfVol/ContrVol*100; legends: HIV%),10,SEM,"PDF p34 (Fig 5), p27-28 legend"
+R00859,R00859_g07,main,"AhR+/+ vehicle pMCAO, MRI 48h (L-Kyn experiment)",Fig 5F (AhR+/+ Veh bar),% of (total) infarcted hemisphere volume (HIV%); MRI denominator not defined,11,SEM,"PDF p34 (Fig 5), p28 legend"
+R00859,R00859_g08,main,"Vehicle pMCAO, TTC 48h (TDO inhibitor 680C91 experiment)",Fig 6A,% of contralateral hemisphere volume (%IH = InfVol/ContrVol*100; legends: HIV%),10,SEM,"PDF p35 (Fig 6), p28 legend"
+R00859,R00859_g09,main,"Vehicle pMCAO, TTC 48h (IDO inhibitor experiment)",Fig 6B,% of contralateral hemisphere volume (%IH = InfVol/ContrVol*100; legends: HIV%),6,SEM,"PDF p35 (Fig 6), p28 legend"
+R00859,R00859_g10,main,"Vehicle pMCAO, TTC 48h (TDO inhibitor +/- L-Kyn experiment)",Fig 6C,% of contralateral hemisphere volume (%IH = InfVol/ContrVol*100; legends: HIV%),6,SEM,"PDF p35 (Fig 6), p28 legend"
+R00860,R00860_g01,main,"WT C57bl/6 vehicle (2% HOP-b-cyclodextrin i.p.), 60 min MCAo, TTC 48 h",Fig 1 (Veh bar),mm3,7,SEM,PDF p. 3
+R00860,R00860_g02,main,"PRlacz +/+ (WT littermate) untreated, 45 min MCAo, TTC 48 h",Fig 2a (+/+ bar),mm3,4,SEM,PDF p. 3
+R00860,R00860_g03,main,"PRlacz +/- vehicle, 45 min MCAo, TTC 48 h",Fig 2b (Vehicle bar),mm3,13,SEM,PDF p. 3
+R00869,R00869_g01,main,"saline, two-bolus regimen, 72 h TTC, obese mice",Fig 1A,corrected infarct volume in percentage,7,SEM,PDF p4; Fig 1
+R00869,R00869_g02,main,"saline, bolus-infusion-bolus regimen, 72 h TTC, obese mice",Fig 2A,corrected infarct volume in percentage,15,SEM,PDF p4; Fig 2
+R00871,R00871_g01,main,"DX+MCAO (hyperglycemic, untreated) 24 h TTC",Fig 1B,% of whole contralateral hemisphere,6,SEM,Results; Fig 1 legend (text file)
+R00873,R00873_g01,main,"1 h MCAO + 1 d reperfusion (PSD1), untreated",Fig 1b,% of contralateral hemisphere,4,SEM,"3 (Table 1), 5 (Fig 1)"
+R00873,R00873_g02,main,"2 h MCAO + 1 d reperfusion (PSD1), untreated",Fig 1b,% of contralateral hemisphere,3,SEM,"3 (Table 1), 5 (Fig 1)"
+R00873,R00873_g03,main,"2 h MCAO + 7 d reperfusion (PSD7), untreated",Fig 1b,% of contralateral hemisphere,5,SEM,"3 (Table 1), 5 (Fig 1)"
+R00888,R00888_g01,main,"ABCA1fl/fl floxed control, dMCAo, 7 d HE lesion volume",Fig 1B,,9,unclear,Methods; Results first section
+R00890,R00890_g01,main,"tMCAO LT cohort, behaviour tested once at 8 wk, infarct at 8 wk",Fig 7,% of contralateral hemisphere,8,SEM,PDF p8
+R00890,R00890_g02,main,"tMCAO RLT cohort, behaviour tested at 3, 6, 8 wk, infarct at 8 wk",Fig 7,% of contralateral hemisphere,8,SEM,PDF p8
+R00893,R00893_g01,main,"WT littermate, distal MCA ligation + 10 min bilateral CCA ligation, 24 h TTC",Fig 4B,,13,SEM,Results: Neuroprotective effects of GluN3A expression against ischemic damage
+R00899,R00899_g01,main,"M/R + vehicle (10% Tween80, p.o.), 90 min MCAO, 22 h TTC",Fig 4B,infarct portion / total volume of slices,6,SEM,Results: in vivo; legend Fig 4
+R00899,R00899_g02,main,"M/R + vehicle, 6-paradol vs 6-shogaol comparison, 22 h TTC",S3 Fig B,infarct portion / total volume of slices,6,SEM,Supporting Information S3 Fig
+R00900,R00900_g01,main,"control, LMT497 3 h/8 h experiment, 24 h TTC",Fig 6B,,7,IQR,Results (in vivo MCAO); Fig 6 legend
+R00900,R00900_g02,main,"control, LMT497 10 h/18 h experiment, 24 h TTC",Fig 6F,,7,IQR,Results (in vivo MCAO); Fig 6 legend
+R00902,R00902_g01,main,"model group (no treatment), infarct measured immediately after recovery from anaesthesia",Fig 4b,% of ipsilateral hemispheric volume (edema-corrected),12,SD,"Methods 2.1, 2.5; Results 3.3"
+R00902,R00902_g02,main,"control group (no treatment), infarct measured at 60 h",Fig 4b,% of ipsilateral hemispheric volume (edema-corrected),12,SD,"Methods 2.1, 2.5; Results 3.3"
+R00905,R00905_g01,main,"WT I/R (untreated wild-type), 2 h MCAO + 24 h reperfusion",Fig 3C,% of contralateral hemispheric area,8,SEM,Results 'Stimulation of NOD2...'; Fig 3 legend
+R00906,R00906_g01,main,"water control, 6 weeks, permanent MCAO, TTC",Fig 1A (lower panel),,10,SEM,"PDF p2 (Methods, Fig 1)"
+R00908,R00908_g01,main,vehicle (0.9% NaCl 1 mL/kg iv qd x3 d) 72 h TTC,Fig 1A,,6,SD,Methods; Results; Fig 1 legend
+R00909,R00909_g01,main,"control (MCAO, no injection) 24 h TTC",Fig 1C,Infarction volume (100%),8,SD,"PDF p4-5, Results infarct volume"
+R00911,R00911_g01,main,vehicle (saline) 24 h TTC,"Fig 6a,b",percentage of total hemisphere,6,SEM,"PDF p4, p6, p8"
+R00912,R00912_g01,main,"model group (MCAO + normal saline), 24 h TTC",Fig 1 (model bar),Infarct volume (%) = (Vipsilateral - Vcontralateral)/Vcontralateral x 100%,5,SD,PDF p3
+R00914,R00914_g01,main,vehicle 2D2 female 24 h MRI,Fig 2A,% of ipsilateral hemisphere (edema-corrected),56,SD,"Results, Fig 2 legend"
+R00914,R00914_g02,main,vehicle 2D2 female 48 h MRI,Fig 2A,% of ipsilateral hemisphere (edema-corrected),19,SD,"Results, Fig 2 legend"
+R00914,R00914_g03,main,vehicle 2D2 female 7 d MRI,Fig 2A,% of ipsilateral hemisphere (edema-corrected),8,SD,"Results, Fig 2 legend"
+R00914,R00914_g04,main,vehicle C57BL/6J female 24 h MRI,Fig 2B,% of ipsilateral hemisphere (edema-corrected),25,SD,"Results, Fig 2 legend"
+R00914,R00914_g05,main,vehicle C57BL/6J female 48 h MRI,Fig 2B,% of ipsilateral hemisphere (edema-corrected),4,SD,"Results, Fig 2 legend"
+R00914,R00914_g06,main,vehicle C57BL/6J female 7 d MRI,Fig 2B,% of ipsilateral hemisphere (edema-corrected),4,SD,"Results, Fig 2 legend"
+R00915,R00915_g01,main,"saline vehicle ischemic mice, 24 h TTC",Fig 1b (Sal bar),mm3,8,SEM,"PDF p2 (Results, Fig 1); p4 (Methods)"
+R00920,R00920_g01,main,"MCAO model group (untreated), 4 d TTC",Fig 1B (Model bar),%,6,SD,PDF p3 (Fig 1B); p2 (Methods)
+R00920,R00920_g02,main,"MCAO + normal saline (Ns) group, 4 d TTC",Fig 1B (Ns bar),%,6,SD,PDF p3 (Fig 1B); p2 (Methods)
+R00926,R00926_g01,main,MCAO + vehicle (0.5% DMSO in saline) 21 d MAP2 tissue loss,Fig 1B,mm3,5,SEM,Results: Rosiglitazone Reduces Brain Tissue Loss after MCAO
+R00928,R00928_g01,main,"MCAO/R + ethanol vehicle, 48 h TTC",Fig 1d,,10,SEM,"Methods 2.8, Results 3.4"
+R00936,R00936_g01,main,"MCAO + control siRNA, TTC infarct volume",Fig 2C,mm3,10,SEM,PDF p.6 Fig 2C
+R00942,R00942_g01,main,healthy control IgG 24 h TTC,Fig 1 top,mm3,11,unclear,"PDF p2-4 (Results, Fig 1, Table)"
+R00942,R00942_g03,main,Ldlr-/- atherosclerotic control IgG 24 h TTC,Fig 1 top,mm3,9,unclear,"PDF p2-4 (Results, Fig 1, Table)"
+R00942,R00942_g04,main,Ldlr-/- atherosclerotic control Fab 24 h TTC,Fig 1 top,mm3,8,unclear,"PDF p2-4 (Results, Fig 1, Table)"
+R00942,R00942_g05,main,STZ diabetic control IgG 24 h TTC,Fig 1 top,mm3,8,unclear,"PDF p2-4 (Results, Fig 1, Table)"
+R00942,R00942_g06,main,STZ diabetic control Fab 24 h TTC,Fig 1 top,mm3,8,unclear,"PDF p2-4 (Results, Fig 1, Table)"
+R00942,R00942_g07,main,RenTgMK hypertensive control IgG 24 h TTC,Fig 1 top,mm3,8,unclear,"PDF p2-4 (Results, Fig 1, Table)"
+R00942,R00942_g08,main,RenTgMK hypertensive control Fab 24 h TTC,Fig 1 top,mm3,9,unclear,"PDF p2-4 (Results, Fig 1, Table)"
+R00945,R00945_g01,main,"saline i.c.v. 5 uL, 48 h TTC, exp 1",Fig 2b,% hemispheric infarction area,6,SEM,"PDF p17 (Results 3.2), p35 (Fig 2 legend)"
+R00945,R00945_g02,main,"saline+saline i.c.v., 48 h TTC, exp 2",Fig 3b,% hemispheric infarction area,6,SEM,"PDF p18 (Results 3.3), p36 (Fig 3 legend)"
+R00945,R00945_g03,main,"saline+saline i.c.v., 48 h TTC, exp 3",Fig 6b,% hemispheric infarction area,8,SEM,"PDF p19 (Results 3.5), p40 (Fig 6 legend)"
+R00946,R00946_g01,main,MCAO untreated 24 h TTC,Fig 3B,infarction size (%) as percentage of infarct to contralateral hemisphere,12,SD,PDF p4 (Fig 3); p2 Methods
+R00952,R00952_g01,main,"scrambled miRNA mimic 2.4 mg/kg i.v., MCAO 90 min, 24 h Cresyl Violet",Fig 3b,infarction volume (unit not stated in text),6,unclear,"Results, brain infarction volumes"
+R00953,R00953_g01,main,"control (nontargeting) siRNA, SHR, 1 h MCAO, day 7 cresyl violet",Fig 4C,not stated in text (volume),6,SEM,Results: FosDT silencing improved postischemic motor function and reduced infarction
+R00955,R00955_g01,main,"MCAO + vehicle i.p., 7 days pretreatment, 24 h TTC",Fig 2c,% of contralateral hemisphere volume,6,SD,
+R00955,R00955_g02,main,"MCAO + vehicle i.n., 7 days pretreatment, 24 h TTC",Fig 2c,% of contralateral hemisphere volume,6,SD,
+R00962,R00962_g01,main,control (distilled water gavage) 14 d TTC,Fig 1B,not stated (figure axis not read),7,SD,"PDF p2-3, Methods A/D; Results A"
+R00967,R00967_g01,main,"C57Bl/6j 30 min MCAo, no treatment, 24 h",Fig 1B,mm3,4,SEM,PDF p3 (image checked)
+R00967,R00967_g02,main,"C57Bl/6j 45 min MCAo, no treatment, 24 h",Fig 1B,mm3,4,SEM,PDF p3 (image checked)
+R00967,R00967_g03,main,"C57Bl/6j 60 min MCAo, no treatment, 24 h",Fig 1B,mm3,3,SEM,PDF p3 (image checked)
+R00967,R00967_g04,main,"MacGreen (CSF-1R-EGFP) 30 min MCAo, no treatment, 24 h",Fig 1B,mm3,4,SEM,PDF p3 (image checked)
+R00967,R00967_g05,main,"MacGreen (CSF-1R-EGFP) 45 min MCAo, no treatment, 24 h",Fig 1B,mm3,4,SEM,PDF p3 (image checked)
+R00967,R00967_g06,main,"MacGreen (CSF-1R-EGFP) 60 min MCAo, no treatment, 24 h",Fig 1B,mm3,3,SEM,PDF p3 (image checked)
+R00972,R00972_g04,main,"WT vehicle 3 h after reperfusion, 96 h TTC",Fig 5B,,8,SEM,"Results, Fig 5 legend"
+R00977,R00977_g01,main,vehicle (DMSO/CMC) pMCAO 24 h histology,"Fig 4D (Lesion Volume, Veh bar)",mm3,9,SEM,PDF p6 (Fig 4); p8 Methods 4.6
+R00978,R00978_g01,main,"untreated control, 30 min MCAO, 48 h TTC",Fig 2A (control),fraction of non-ischemic part of ipsilateral hemisphere (indirect),8,SD,Results 3.2; Fig 2A legend
+R00978,R00978_g02,main,"vehicle (10% solutol) 30 min MCAO, 48 h TTC",Fig 2A (vehicle),fraction of non-ischemic part of ipsilateral hemisphere (indirect),8,SD,Results 3.2; Fig 2A legend
+R00982,R00982_g03,main,"GPIHBP1 WT littermate, 60 min MCAO, 24 h TTC",Fig 6A,% of ipsilateral hemispheric volume (per Methods),8,SD,PDF p8 (Fig 6)
+R00983,R00983_g01,main,"diabetic (HFD+STZ) I/R saline, 90 min MCAO, 24 h reperfusion TTC",Fig 3B (I/R bar),% infarction (percentage of infarct volume),6,SD,PDF p6 (Fig 3); p4 Methods
+R00985,R00985_g01,main,"saline-treated MCAo, 7 d H&E infarct volume",Fig 3C,mm3,6,SEM,PDF p6
+R00989,R00989_g01,main,"MCAO/Rep untreated, 24 h TTC infarct volume",Fig 1C,Infarcted volume (%),8,SD,PDF p2 (Fig 1C); p7 Methods 5.1
+R00990,R00990_g01,main,"saline control, lithium start 0 h, 4 d TTC","Fig 1 (control bar, 0 h)",mm3,6,SD,PDF p5 (Fig 1)
+R00990,R00990_g02,main,"saline control, lithium start 3 h, 4 d TTC","Fig 1 (control bar, 3 h)",mm3,6,SD,PDF p5 (Fig 1)
+R00990,R00990_g03,main,"saline control, lithium start 6 h, 4 d TTC","Fig 1 (control bar, 6 h)",mm3,6,SD,PDF p5 (Fig 1)
+R00990,R00990_g04,main,"saline control, lithium start 9 h, 4 d TTC","Fig 1 (control bar, 9 h)",mm3,6,SD,PDF p5 (Fig 1)
+R00992,R00992_g01,main,"IR group, saline intracerebroventricular 30 min before MCAO, 2 h MCAO + 12 h reperfusion, TTC",Fig 1B,percent of cerebral infarct volume,3,SD,Results 2.1; Methods 4.2-4.5
+R00993,R00993_g01,main,"Vehicle (DMEM iv 6 h after MCAO), MRI T2WI day 1","Fig 1E (D1, Vehicle)",mm3,10,unclear,"PDF p9, p12-13, p24 (Fig 1 legend)"
+R00993,R00993_g02,main,"Vehicle (DMEM iv 6 h after MCAO), MRI T2WI day 14","Fig 1E (D14, Vehicle)",mm3,10,unclear,"PDF p13, p24"
+R00993,R00993_g03,main,"Vehicle (DMEM iv 6 h after MCAO), MRI T2WI day 35","Fig 1E (D35, Vehicle)",mm3,10,unclear,"PDF p13, p24"
+R00994,R00994_g01,main,"Vehicle (3 ul 2% DMSO intracerebral at 24 h x3 days), 90 min tMCAo, TTC day 7",Fig 3B (Vehicle),,6,SEM,Results; Methods TTC staining
+R00994,R00994_g02,main,"MCAo untreated (no injection), 90 min tMCAo, TTC day 7",Fig 3B (MCAo),,6,SEM,Results; Methods TTC staining
+R00995,R00995_g01,main,"PBS ip daily from 1 h after MCAO, 30 min MCAO, cresyl violet infarct volume day 3",Fig 1c (PBS),,5,SEM,Results and discussion; Methods Histopathology
+R01000,R01000_g01,main,"MCAO 30 min, Cohort 1, MRI 24 h",Fig 2a,hyperintense volume on T2 MRI (units not given in text),11,SD,"Results, Neuropathology"
+R01000,R01000_g02,main,"MCAO 30 min, Cohort 2, MRI 24 h",Fig 2a,hyperintense volume on T2 MRI (units not given in text),9,SD,"Results, Neuropathology"
+R01000,R01000_g03,main,"MCAO 30 min, Cohort 1, hemispheric atrophy 2 months",Fig 2b,% hemispheric atrophy,10,SD,"Results, Neuropathology"
+R01000,R01000_g04,main,"MCAO 30 min, Cohort 2, hemispheric atrophy 2 months",Fig 2b,% hemispheric atrophy,9,SD,"Results, Neuropathology"
+R01004,R01004_g01,main,"WT saline-infused, 45 min MCAO, TTC 3 days (hemisphere)",Fig 6c (hemisphere bars; cortex and striatum also shown),% ipsilateral volume (infarct volume normalised to ipsilateral structure),12,CI,PDF p9 (Fig 6); p4 methods
+R01004,R01004_g02,main,"WT dextrose-infused (hyperglycaemic), 45 min MCAO, TTC 3 days (hemisphere), comparator for PARP1-/-",Fig 6d (also WT dextrose bars in Fig 6c),% ipsilateral volume (infarct volume normalised to ipsilateral structure),12,CI,PDF p9 (Fig 6)
+R01006,R01006_g01,main,"vehicle fMCAo 60 min, 3 d, wild-type",Fig 6a,mm3,,SD,"Results, Fig 6a; Methods (Transient fMCAo, Infarct volumetry)"
+R01006,R01006_g02,main,"vehicle fMCAo 60 min, 3 d, Rag1-/-",Fig 6c,mm3,,SD,"Results, Fig 6c"
+R01010,R01010_g01,main,"WT, 60 min tMCAO, cresyl violet 48 h (vs MASP-2-/-)",Fig 1b,,10,individual_points,Results; Fig 1
+R01010,R01010_g02,main,"Isotype control antibody (ET904), 60 min tMCAO, cresyl violet 48 h (vs anti-MASP-2 HG4)",Fig 2c,,9,individual_points,Results; Fig 2
+R01010,R01010_g03,main,"WT, 3VO (permanent MCA coagulation + 30 min CCA clip), TTC 24 h (vs MASP-2-/-)",Fig 1c,,11,individual_points,Results; Fig 1
+R01010,R01010_g04,main,"WT, 60 min tMCAO, cresyl violet 48 h (vs MASP-1/3-/-)",Fig 3a,,9,individual_points,Results; Fig 3
+R01010,R01010_g05,main,"WT, 60 min tMCAO, cresyl violet 48 h (vs C4-/-)",Fig 3b,,7,individual_points,Results; Fig 3
+R01010,R01010_g06,main,"WT, 60 min tMCAO, cresyl violet 48 h (vs fB-/-)",Fig 3c,,10,individual_points,Results; Fig 3
+R01015,R01015_g01,main,"MCAO untreated, 2 h occlusion, TTC 24 h after reperfusion",Fig 2C,%,5,SEM,Results: EA reduced infarct volume; Methods
+R01016,R01016_g01,main,"saline-treated I/R, day 7 TTC",Fig 4B,% infarct area / whole brain area,6,SD,"Results, Changes in infarct area; Methods"
+R01016,R01016_g02,main,"untreated I/R, day 7 TTC",Fig 4B,% infarct area / whole brain area,6,SD,"Results, Changes in infarct area; Fig 4"
+R01022,R01022_g01,main,"Vehicle (0.9% NaCl i.p. daily x14 d, regular diet), 28 d NeuN tissue loss",Fig 1e,"mm3 (tissue loss, cortex and striatum shown separately)",7,SEM,PDF p5 Fig 1e legend; p3-4 methods
+R01024,R01024_g01,main,"model control (M), 1 d TTC","Fig 3c (M, 1 day)","relative infarct volume (%), [RV - (LV - MV)]/RV x 100",3,SD,PDF p4
+R01027,R01027_g01,main,"MCAO model (M) + 0.5% CMC-Na, 24 h TTC",Fig 1A-b,,6,SD,"Results: Therapeutic efficacy of combinations of A, B, and C"
+R01028,R01028_g01,main,"control 12:12 light/dark, 48 h MRI",Fig 5b,,12,individual_points,Methods; Results: Infarct volume
+R01031,R01031_g01,main,I/R (untreated),Fig. 4b,%,30,SD,"p.7 (PDF), p.2 methods"
+R01031,R01031_g02,main,I/R + LV-control (negative control lentivirus),Fig. 4b,%,30,SD,"p.7 (PDF), p.2 methods"
+R01034,R01034_g01,main,"Control (no HBO), MRI infarct volume 3 d",Fig 1D (3 d),mm3,9,unclear,PDF p3 Fig 1
+R01034,R01034_g02,main,"Control (no HBO), MRI infarct volume 7 d",Fig 1D (7 d),mm3,9,unclear,PDF p3 Fig 1
+R01034,R01034_g03,main,"Control (no HBO), MRI infarct volume 28 d",Fig 1D (28 d),mm3,9,unclear,PDF p3 Fig 1
+R01034,R01034_g04,main,"Control (no HBO), infarct volume ratio 3 d, proteomic cohort",Fig 2A (right),infarct volume ratio,8,unclear,PDF p4 Fig 2A
+R01034,R01034_g05,main,"Wild-type (no HBO), infarct volume ratio 3 d, vs CysC knockout",Fig 4D (WT),infarct volume ratio,6,unclear,PDF p7 Fig 4D
+R01036,R01036_g01,main,vehicle IA (MCAo + vehicle) infarct volume PSD 7,Fig 1B,mm3,10,SEM,"Results, Infarct volume"
+R01050,R01050_g01,main,IRI+saline 24 h TTC,Fig 1B,not stated (total infarct volume),10,SD,Results: Effects of fucoidan on infarct volume
+R01051,R01051_g01,main,"WT I/R (oxygen exposure), 72 h reperfusion TTC",Fig 3B (WT I/R bar),"hemisphere infarct volume, % (Swanson: (contra - non-lesioned ipsi)/contra)",8,SD,"PDF p5, p8"
+R01051,R01051_g03,main,"I/R (no treatment, Keap1 lentivirus cohort), 72 h reperfusion TTC",Fig 6F (I/R bar),hemisphere infarct volume (fraction),8,SD,PDF p11
+R01056,R01056_g01,main,"treatment-naive MCAO control, 2 d TTC","Fig 1C (MCAO bar, n=4); same control bar in Fig 2B and 2D",mm3,4,SEM,PDF p3-4
+R01063,R01063_g01,main,"MCAO/R control (no LED-T), wild-type",Fig 1C,mm3,8,SEM,"PDF p9-10, p27, p31"
+R01063,R01063_g02,main,"MCAO/R control (no LED-T), eNOS-/-",Fig 4C,mm3,5,SEM,"PDF p28-29, p34"
+R01064,R01064_g01,main,"Saline-treated (S) pMCAo, 24 h",Fig 2C,mm3,8,SD,PDF p4
+R01065,R01065_g01,main,MCAO (BTB09089 experiment),Fig 3B,infarct volume (%),6,SEM,"PDF p2, p4, p5"
+R01065,R01065_g02,main,MCAO (BTB09089 experiment),Fig 3E,infarct volume (%),6,SEM,PDF p5
+R01065,R01065_g03,main,vehicle + MCAO,Fig 3H,infarct volume (%),6,SEM,"PDF p2, p5"
+R01065,R01065_g04,main,vehicle + MCAO,Fig 3K,infarct volume (%),6,SEM,PDF p5
+R01065,R01065_g05,main,siRNA-C + MCAO,Fig 3H,infarct volume (%),6,SEM,"PDF p2, p5"
+R01065,R01065_g06,main,siRNA-C + MCAO,Fig 3K,infarct volume (%),6,SEM,PDF p5
+R01074,R01074_g04,main,wild-type day 1 (Rag1 experiment),"Fig. 3 (right panel, WT bar)",,6,SEM,"Results, third paragraph"
+R01076,R01076_g01,main,vehicle (1% DMSO in saline) MRI 48 h,Fig. 1C,,11,SEM,Results; Fig. 1 legend
+R01076,R01076_g02,main,vehicle (1% DMSO in saline) MRI 21 d,Fig. 1C,,8,SEM,Results; Fig. 1 legend
+R01079,R01079_g01,main,vehicle (3% ethanol in saline) day 1 TTC,Fig. 4e,% of total brain volume,7,SEM,Methods (Measurement of infarct volume); Results; Fig. 4 legend
+R01079,R01079_g02,main,vehicle (3% ethanol in saline) day 4 TTC,Fig. 4e,% of total brain volume,7,SEM,Methods (Measurement of infarct volume); Results; Fig. 4 legend
+R01080,R01080_g01,main,saline control MRI 3 weeks,Fig. 2A,,7,SEM,"Results and discussion; Fig. 2 legend; Methods (Experiment 1, MRI)"
+R01082,R01082_g01,main,"saline oral gavage, 14 d, TTC",Fig 2B,"not stated (infarct size, cortex)",7,SEM,Results: effects of HSA on infarct size
+R01083,R01083_g01,main,"vehicle (saline + 0.5% DMSO) MCAO/R, 96 h TTC",Fig 4C,"not stated in text (infarct volume, Fig 4C)",8,SEM,"PDF p9, p14, p30"
+R01086,R01086_g01,main,"diabetic PBS tMCAO, 24 h",Fig 2B,infarct volume (unit not stated),6,SD,Results; Fig 2
+R01086,R01086_g02,main,"diabetic PBS tMCAO, 12 h",Fig 2B,infarct volume (unit not stated),6,SD,Results; Fig 2
+R01086,R01086_g03,main,"diabetic PBS tMCAO, 24 h (HIF-1a part 2)",Fig 6B,infarct volume (unit not stated),6,SD,Results; Fig 6
+R01087,R01087_g01,main,"cPKCg+/+ wild-type MCAO 1 h / 24 h R, TTC",Fig 1D,"infarct rate % (edema- and background-corrected, of total brain volume)",6,SEM,Results; Methods Animals
+R01092,R01092_g01,main,dMCAO + 0.9% NaCl,"Fig. 2c (dMCAO bar, day 28, H&E)",% hemisphere,5,SEM,p5 Fig. 2c
+R01097,R01097_g01,main,I/R-24 h model,Figure 2D,infarct area (unit not stated in text),6,SD,Results; Figure 2 legend
+R01101,R01101_g02,main,"MCAO without injection, 72 h TTC",Fig 3B (MCAO bar),% of corrected infarct volume in whole brain volume,6,SEM,PDF p31
+R01102,R01102_g01,main,Vehicle (1% methylcellulose) tMCAO,Figure 10,% total left hemisphere infarction (hemispheric loss),10,SEM,Results: G360A effects on brain infarctions
+R01104,R01104_g01,main,Vehicle (1% CMC),Figure 1D,infarct volume (unit not stated in text),10,SEM,Results; Methods
+R01107,R01107_g01,main,vehicle (saline/DMSO) 24 h TTC,Fig 3B,mm3,6,SEM,Results section 2; Methods MCAO and TTC Staining
+R01108,R01108_g01,main,"chloral hydrate anesthesia pretreatment (no sevoflurane), 2 h MCAO + 24 h reperfusion",Fig 2B,percentage area of cerebral infarction,12,SD,Materials and methods; Results (Fig 2B)
+R01109,R01109_g01,main,"young rats, vehicle, 3 d TTC (plasma experiment)",Fig 1C,% of whole brain volume,7,SEM,Results; Fig 1
+R01109,R01109_g02,main,"aged rats, vehicle, 3 d TTC (plasma experiment)",Fig 2C,% of whole brain volume,7,SEM,Results; Fig 2
+R01109,R01109_g03,main,"young rats, vehicle, 15 d lesion (plasma experiment)",Fig 3B,infarct/lesion volume (unit not stated in legend; Methods: % of whole brain volume),7,SEM,Results; Fig 3
+R01109,R01109_g04,main,"aged rats, vehicle, 15 d lesion (plasma experiment)",Fig 3D,infarct/lesion volume (unit not stated in legend),7,SEM,Results; Fig 3
+R01109,R01109_g05,main,"young rats, vehicle, 3 d TTC (haptoglobin experiment)",Fig 6C,infarct volume (unit not stated in legend; Methods: % of whole brain volume),7,SEM,Results; Fig 6
+R01109,R01109_g06,main,"aged rats, vehicle, 3 d TTC (haptoglobin experiment)",Fig 7C,infarct volume (unit not stated in legend),8,SEM,Results; Fig 7
+R01113,R01113_g01,main,vehicle (DMSO) MRI day 2,"Fig 2B (vehicle, day 2)",mm3,5,SEM,"PDF p4 (Fig 2); p2-3, p7-9"
+R01113,R01113_g02,main,vehicle (DMSO) MRI day 8,"Fig 2B (vehicle, day 8)",mm3,5,SEM,PDF p4 (Fig 2)
+R01113,R01113_g03,main,vehicle (DMSO) MRI day 14,"Fig 2B (vehicle, day 14)",mm3,5,SEM,PDF p4 (Fig 2)
+R01115,R01115_g01,main,vehicle 24 h TTC,Fig 3B (vehicle bar),infarct rate (%) = weight of infarcted area / weight of brain x 100,9,SD,"PDF p3 (Fig 3), p2"
+R01117,R01117_g01,main,"PBS-treated MCAO control, dose-response experiment (TTC 2 d)",Fig 3b (MCAO + PBS bar),mm3,5,SEM,"PDF p6 (Fig 3), p13-15 text, p4 methods"
+R01117,R01117_g02,main,"PBS-treated MCAO control, time-window experiment (TTC 2 d)",Fig 3d (MCAO PBS bar),mm3,5,SEM,"PDF p6 (Fig 3), p15"
+R01125,R01125_g01,main,MCAO model (saline) 24 h TTC,Fig 2A,percentage infarction / ipsilateral hemisphere,6,SD,Results: Plumbagin significantly reduced infarct area
+R01133,R01133_g01,main,diabetic I/R + PBS vehicle 24 h TTC,Fig 4 (right graph),percent cerebral infarct volume,6,SEM,PDF page 6
+R01136,R01136_g01,main,MCAO untreated 24 h TTC,Fig 2D,Infarct Volume (%),6,individual_points,PDF p5
+R01136,R01136_g02,main,MCAO + antagomir control 24 h TTC,Fig 2D,Infarct Volume (%),6,individual_points,PDF p5
+R01137,R01137_g01,main,MCAO + normal saline i.p. 24 h TTC,Fig 4D,Percentage of Cerebral Ischemic,3,SD,PDF p4
+R01150,R01150_g01,main,MCAO/R + vehicle,Fig. 1e,% of ipsilateral hemispheric volume,6,SEM,Results; Methods
+R01150,R01150_g02,main,MCAO/R + vehicle,Fig. 4b,% of ipsilateral hemispheric volume,6,SEM,Results; Methods
+R01150,R01150_g03,main,MCAO/R + vehicle,Fig. 6b,% of ipsilateral hemispheric volume,6,SEM,Results; Methods
+R01152,R01152_g01,main,Vehicle (0.9% saline),Fig. 1A,mm3,9,SD,Results; Methods
+R01155,R01155_g01,main,WT untreated 48 h FJB lesion volume (% ipsilateral hemisphere),Fig 2D (and 2C),% of ipsilateral hemisphere volume (Fig 2D); also total lesion volume in um3 (Fig 2C),8,SEM,"PDF p36-38 (Fig 2), p12 (Infarct assessment)"
+R01155,R01155_g02,main,WT untreated 7 d FJB lesion volume (% ipsilateral hemisphere),Fig 2D (and 2C),% of ipsilateral hemisphere volume (Fig 2D); also total lesion volume in um3 (Fig 2C),8,SEM,"PDF p36-38 (Fig 2), p12 (Infarct assessment)"
+R01156,R01156_g01,main,"Vehicle (cryoprotectant) i.v. at 48 h after pMCAO, P28 hemispheric volume ratio",Fig 4B,viable ipsilateral / contralateral hemispheric volume ratio,,unclear,"Results, Morphology; Table 1-2"
+R01160,R01160_g01,main,"Ctrl (Cdk1 lox/lox) vehicle, 1 h MCAO, TTC 24 h, rostral section",Fig 5c (rostral),% brain area,7,SEM,"Results; Materials and methods (Transient MCAO, Table 1, TTC)"
+R01160,R01160_g02,main,"Ctrl (Cdk1 lox/lox) vehicle, 1 h MCAO, TTC 24 h, caudal section",Fig 5c (caudal),% brain area,7,SEM,Results; Materials and methods
+R01161,R01161_g01,main,MCAO (no LIPUS) 7 d infarct volume,Fig 3B,% of contralateral hemisphere volume,6,SEM,Results; Methods (Measurement of infarct volume)
+R01168,R01168_g01,main,"MCAO + saline vehicle, MRI T2 infarct volume day 15",Fig 1C (total volume); Fig 1B (area ratio),total infarct volume (unit in figure; also ratio of infarct area to contralateral hemisphere area),8,SEM,p5 Fig 1; p3 Methods 2.5; p4 Results 3.1
+R01169,R01169_g01,main,"Model group (pMCAO + saline), 24 h TTC",Fig 3B,infarct rate % (infarct area / whole brain area x 100),5,SEM,p5 Fig 3; p3 Results 3.3; p2 Methods
+R01169,R01169_g02,main,"Vehicle group (pMCAO + 5% Tween 80), 24 h TTC",Fig 3B,infarct rate % (infarct area / whole brain area x 100),5,SEM,p5 Fig 3; p3 Results 3.3; p2 Methods
+R01171,R01171_g01,main,"WT littermate MCAo 90 min, day 3 TTC",Fig 1d,"percentage area (percentage of contralateral structures, edema corrected)",6,SEM,Methods; Results; Fig 1 legend
+R01171,R01171_g02,main,"WT littermate MCAo 60 min, day 7 infarct",Fig 5d,"percentage area (percentage of contralateral structures, edema corrected)",8,SEM,Methods; Results; Fig 5 legend
+R01174,R01174_g01,main,"IRI group (no ILA), 60 min, 24 h TTC",Fig 1B,percentage of infarction volume (infarcted area / overall area),4,SD,Methods; Results (Effect of ILA on neuroprotection)
+R01175,R01175_g01,main,Vehicle (0.5% CMC) 1 d,Fig 2B,mm3,6,SD,PDF p2-5
+R01175,R01175_g02,main,Vehicle (0.5% CMC) 3 d,Fig 2B,mm3,6,SD,PDF p2-5
+R01175,R01175_g03,main,Vehicle (0.5% CMC) 7 d,Fig 2B,mm3,6,SD,PDF p2-5
+R01176,R01176_g01,main,"MCAO only (no RIPC, sham splenectomy) 90 min, day 3 TTC",Fig 4b,percentage of non-ischemic brain (edema-corrected infarct size),8,SEM,Methods; Results (Splenectomy reversed...)
+R01177,R01177_g01,main,"MCAO + saline, 2 h, 24 h TTC",Fig 5B,percentage area of the coronal section in the infarcted hemisphere,7,SD,PDF p6-8
+R01182,R01182_g01,main,"MCAO (mock surgery, no splenectomy), immediate-splenectomy experiment, 3 d TTC",Fig 3D,infarct volume (unit not stated),5,SEM,Methods; Results; Fig 3 legend
+R01182,R01182_g02,main,"MCAO (mock surgery, no splenectomy), immediate-splenectomy experiment, 28 d MAP-2 tissue loss",Fig 3F,infarct volume (unit not stated),5,SEM,Results; Fig 3 legend
+R01182,R01182_g03,main,"MCAO (mock surgery, no splenectomy), delayed-splenectomy experiment, 5 d TTC",Fig 1F,infarct volume (unit not stated),5,SEM,Results; Fig 1 legend
+R01182,R01182_g04,main,"MCAO (mock surgery, no splenectomy), delayed-splenectomy experiment, 28 d MAP-2 tissue loss",Fig 1H,brain tissue loss (unit not stated),5,SEM,Results; Fig 1 legend
+R01184,R01184_g01,main,MCAO (saline vehicle) 22 h after reperfusion TTC,Fig 1D,infarct area percentage (%),4,SEM,PDF p4 (Fig 1)
+R01186,R01186_g01,main,"MCAO-vehicle (DMSO/saline i.c.v.) 60 min, 24 h TTC",Fig 3a',infarction volume/contralateral (%),4,SEM,PDF p5 (Fig 3)
+R01187,R01187_g01,main,MCAO 2 h + saline (control) 24 h reperfusion TTC,Fig 3B,Infarction volume percentage (%),4,SD,"PDF p5 (Fig 3), p3 Methods 1.4"
+R01189,R01189_g01,main,"rat pMCAO + vehicle i.v. 3 h, 24 h TTC",Fig 3C,Rat Infarction Volume (% of the Right Brain),10,SD,"PDF p43 (Fig 3), p32 legend"
+R01189,R01189_g02,main,"mouse pMCAO + vehicle i.v. 3 h, 24 h TTC",Fig 2C,,10,SD,"PDF p42 (Fig 2), p32 legend"
+R01190,R01190_g01,main,MCAO 90 min + 0.9% saline (NS) 24 h TTC,Fig 2B,infarct volume (%),8,SD,PDF p5
+R01191,R01191_g01,main,"AKAP1+/+ wild-type, 30 min MCAO, 24 h TTC",Fig 1B,% corrected infarct volume,13,CI,Results; Materials and Methods (MCAO); Fig 1 legend
+R01193,R01193_g01,main,"20 min MCAO, 21 d H&E damage volume",Fig 1c,damage volume (unit not stated in text),6,SEM,Results: Brain damage size after MCAO
+R01193,R01193_g02,main,"40 min MCAO, 21 d H&E damage volume",Fig 1c,damage volume (unit not stated in text),8,SEM,Results: Brain damage size after MCAO; Survival rates and mortality
+R01193,R01193_g03,main,"60 min MCAO, 21 d H&E damage volume",Fig 1c,damage volume (unit not stated in text),5,SEM,Results: Brain damage size after MCAO; Survival rates and mortality
+R01196,R01196_g01,main,"I/R + saline, 2 h MCAO, 24 h TTC",Fig 1C,"% (contralateral hemisphere volume minus non-infarcted ipsilateral volume, over contralateral)",6,SEM,PDF p2 Results 2.1 and Fig 1; p7 Methods 4.3-4.7
+R01199,R01199_g01,main,"Trpa1 fl/fl littermate control, pMCAO 24 h TTC",Fig 8A,Hemisphere Infarcted (%),5,SEM,PDF p19
+R01199,R01199_g02,main,"wild-type C57BL/6 pMCAO + DMSO vehicle i.p. 15 min, 24 h TTC",Fig 8B,Hemisphere Infarcted (%),5,SEM,PDF p19
+R01200,R01200_g01,main,"IsoAb control, TTC 3 d (pretreatment experiment)",Fig 3A,,8,SEM,Results; Fig 3
+R01200,R01200_g02,main,"IsoAb control, MAP2 7 d (pretreatment experiment)",Fig 3I,,9,SEM,Results; Fig 3I
+R01200,R01200_g03,main,"IsoAb control, MAP2 7 d (post-treatment experiment)",Fig 4A,,9,SEM,Results; Fig 4
+R01200,R01200_g04,main,"DTR mice without DT, IsoAb, MAP2 3 d",Fig 5D,,6,SEM,Results; Fig 5
+R01200,R01200_g05,main,"PBS control for Treg transfer, MAP2 3 d",Fig 6C,,9,SEM,Results; Fig 6
+R01200,R01200_g06,main,"CD73 KO, IsoAb, MAP2 3 d",Fig 8A-B,,7,SEM,Results; Fig 8
+R01211,R01211_g01,main,"tMCAo + vehicle (saline + 1.1% DMSO), 7 d histology, cortical and striatal infarct volume",Fig 2B (striatal volume) and Fig 2D (cortical volume),infarct volume (unit not stated),,SEM,Results: H4R antagonist reduces brain ischemic damage; Figure 2
+R01212,R01212_g01,main,MCAO + vehicle (DMSO/saline) day 7 TTC,Fig 1B (M+V bar),% of contralateral hemisphere volume,5,SD,"PDF p2 (Fig 1B), p4 (Methods 2.3)"
+R01215,R01215_g01,main,"dMCAo + vehicle (buffered/unbuffered saline) day-8 intracerebral, infarct at 9 weeks",Fig 3B (vehicle bar),% of whole brain parenchyma analysed,21,SEM,Results 2.3; Figure 3 legend
+R01216,R01216_g01,main,"MCAO + saline, 48 h reperfusion TTC","Fig 1C (Saline, 48 h)","% (infarct volume, Shimakura method)",10,SD,PDF p4 (Fig 1C); p2 (grouping)
+R01216,R01216_g02,main,"MCAO + saline, 96 h reperfusion TTC","Fig 1C (Saline, 96 h)","% (infarct volume, Shimakura method)",10,SD,PDF p4 (Fig 1C); p2 (grouping)
+R01220,R01220_g01,main,"Vehicle (0.9% saline i.v.), tMCAO 2 h, TTC 72 h",Fig 4A,% of infarcted tissue weight to total brain weight,15,SEM,Results and discussion: HKP ameliorated ischemia-reperfusion injury
+R01222,R01222_g01,main,"MCAO/R control (normal saline), 24 h reperfusion TTC",Fig 1B,cerebral infarct volume ratio,8,SD,PDF p4 (Results 3.1)
+R01226,R01226_g01,main,"Ischemia only (98% O2 pretreatment), tMCAO 90 min, TTC day 1",Fig 1B,% ((contralateral - non-lesion ipsilateral)/contralateral x 100),8,SEM,Results: Sevoflurane preconditioning reduces cerebral infarct volume
+R01226,R01226_g02,main,"Ischemia only (98% O2 pretreatment), tMCAO 90 min, TTC day 3",Fig 1B,% ((contralateral - non-lesion ipsilateral)/contralateral x 100),8,SEM,Results: Sevoflurane preconditioning reduces cerebral infarct volume
+R01227,R01227_g01,main,vehicle tMCAO 24 h TTC,Fig 6B (infarct volume bar chart),Ischemic Area (%),8,SEM,"PDF p6 (Methods), p18 (Fig 6)"
+R01231,R01231_g01,main,"MCAO untreated, 24 h TTC",Fig 1b,% total ipsilateral hemispheric (infarct volume),12,SEM,"PDF p5 (Fig 1b), p3 methods"
+R01231,R01231_g02,main,"Vehicle (DMSO), 24 h TTC",Fig 1b,% total ipsilateral hemispheric (infarct volume),12,SEM,"PDF p5 (Fig 1b), p3 methods"
+R01236,R01236_g01,main,"Untreated MCAO mice, 60 min, 24 h TTC (ImageJ analysis; SAT analysis of same slices)",Fig 4B,% of whole coronal section area,11,SEM,"Methods, Results, Fig 4"
+R01237,R01237_g01,main,"WT male tMCAO 60 min, MAP2 infarct volume day 3",Fig 3f,mm3,9,SD,"PDF p8 (Fig 3f), p2 methods"
+R01237,R01237_g02,main,"WT male tMCAO 60 min, MBP tissue loss day 35",Fig 4j,,16,SD,PDF p9 (Fig 4j legend)
+R01238,R01238_g01,main,"MCAO + PBS, 24 h TTC",Fig 3b (MCAO bar),% of contralateral brain tissue volume,6,SD,PDF p4 (Fig 3b); p2 methods; p3 statistics
+R01240,R01240_g02,main,"I/R 24 h reperfusion, untreated, TTC",Fig 5A (I/R24h bar),infarct size (%),6,unclear,"PDF p8 (text), p10 (Fig 5A)"
+R01240,R01240_g03,main,"I/R 12 h reperfusion, untreated, TTC",Fig 5A (I/R12h bar),infarct size (%),6,unclear,PDF p10 (Fig 5A)
+R01240,R01240_g04,main,"I/R 6 h reperfusion, untreated, TTC",Fig 5A (I/R6h bar),infarct size (%),6,unclear,PDF p10 (Fig 5A)
+R01240,R01240_g05,main,"I/R 0 h reperfusion, untreated, TTC",Fig 5A (I/R0h bar),infarct size (%),6,unclear,PDF p10 (Fig 5A)
+R01243,R01243_g01,main,"untreated MCAO mice 60 min, 24 h TTC (Image J analysis)",Fig 4B (Image J bar; SAT bar is the same animals),% of whole coronal section area,11,SEM,Results; Materials and Methods
+R01245,R01245_g01,main,"MCAO 60 min/24 h, no treatment (24 h TTC)","Fig 5h,i",,15,SEM,Methods; Results; Fig 5 legend
+R01245,R01245_g02,main,MCAO 60 min/24 h + Lv-control (negative control lentivirus) 24 h TTC,"Fig 5h,i",,15,SEM,Methods; Results; Fig 5 legend
+R01246,R01246_g04,main,"Vehicle (saline) MCAO, single high-dose vitamin C experiment",Fig 4b,"% of contralateral hemisphere, edema-corrected",5,SEM,PDF p8
+R01252,R01252_g01,main,"ORM1+/+ wild-type MCAO, 24 h TTC",Fig 2b,Relative infarction volume (%),8,SEM,PDF p25 (Fig 2); Methods p6-7
+R01252,R01252_g02,main,"Saline control MCAO, 24 h TTC (ORM time-window experiment)",Fig 3b,Relative infarction volume (%),8,SEM,PDF p26 (Fig 3)
+R01252,R01252_g03,main,"Saline control MCAO, 7 d TTC (ORM 1 h post-MCAO experiment)",Fig 3d,Relative infarction volume (%),7,SEM,PDF p26 (Fig 3)
+R01254,R01254_g01,main,"MCAo (untreated) group, MRI day 7","Fig 2B,C",,3,SD,"Results, SSS Extraction Ameliorates Neurological Function and Decreases Infarcted Volume"
+R01258,R01258_g01,main,"diabetic vehicle (DMSO) 24 h TTC, total infarct",Fig 1B (total),% of corresponding contralateral region,9,SEM,PDF p.3 and p.5
+R01259,R01259_g01,main,"MCAO untreated, TTC 3 dpi",Fig 8b,% (corrected infarct volume),6,SEM,PDF p.14 (Fig 8b); p.3 methods
+R01259,R01259_g02,main,"MCAO + 1% DMSO vehicle, TTC 3 dpi",Fig 8b,% (corrected infarct volume),6,SEM,PDF p.14 (Fig 8b); p.3 methods
+R01260,R01260_g01,main,"MCAO untreated, TTC 24 h",Fig 3B (right),% (100 x (contralateral volume - non-infarct ipsilateral volume)/contralateral volume),6,SD,PDF p.6 (Fig 3B); Results p.5
+R01261,R01261_g01,main,"tMCAO N2/O2 control, H&E infarct day 7",Fig 3b,% (infarct volume normalized to contralateral hemisphere volume),7,SD,"Results, Argon preserved neurons at the ischemic boundary zone after tMCAO"
+R01262,R01262_g01,main,"siRNA-negative control, 24 h TTC",Fig 2C,infarct volume (percentage),6,SD,"Results, Silencing of Nespas aggravates I/R-induced damage"
+R01262,R01262_g02,main,"siRNA-negative control, 72 h TTC",Fig 2C,infarct volume (percentage),6,SD,"Results, Silencing of Nespas aggravates I/R-induced damage"
+R01271,R01271_g01,main,"MCAO without HPC, 24 h TTC",Fig 1D,Infarct volume (%),6,unclear,"PDF p2 (Fig 1D), p3 Results 2.1"
+R01272,R01272_g03,main,non-target shRNA lentivirus (shNC) 1 d TTC,Fig 2b,%,7,SEM,Results
+R01273,R01273_g01,main,"topical saline 1 d, histology",Fig 1B,,11,SEM,Results
+R01273,R01273_g02,main,"topical saline 3 d, histology",Fig 1E,,12,SEM,Results
+R01274,R01274_g01,main,"M: MCAO 90 min + IP saline (no preconditioning), TTC 24 h",Fig 1B,% (infarct volume as percentage of ipsilateral hemisphere volume),7,IQR,PDF p2 (Fig 1); p6 (Methods)
+R01275,R01275_g01,main,"I/R model group (untreated), 24 h TTC",Fig 3b,% (weight of white area / weight of whole brain),5,SD,"p4 (Fig 3), p6, p3 methods"
+R01278,R01278_g01,main,"Vehicle (BSA + proline, iv 3 h pre-tMCAO), day 3 TTC",Fig 1a,mm2 (axis label 'infarct volume (mm2)'),8,SD,p.4-5 (Results; Fig 1 legend p.5)
+R01279,R01279_g01,main,"MCAO control (no pretreatment, no tPA), 24 h TTC",Fig 2B,,10,unclear,Results
+R01280,R01280_g01,main,"model group, empty lentivirus, MCAO, TTC day 3",Fig 2B,% of LV (cerebral infarction area % = (contralateral area - ischemic non-infarcted area)/contralateral area x 100),15,SD,PDF p5 (Fig 2B); p2-3 methods
+R01281,R01281_g01,main,"MCAO, no NSC transplant, TTC 7 d after transplant",Fig 3B,,6,SD,"PDF p3, p6 (Fig 3B)"
+R01286,R01286_g01,main,"MCAO 1 h, no treatment, TTC 24 h reperfusion",Fig 3B,% total ipsilateral hemisphere,5,SD,PDF p5 (Fig 3B); p2-3 methods
+R01287,R01287_g01,main,"1 h t-MCAO vehicle (0.5% CMC), 24 h TTC",Fig 3C (1 h),mm3,6,unclear,p5-6 (Fig 3)
+R01287,R01287_g02,main,"2 h t-MCAO vehicle (0.5% CMC), 24 h TTC",Fig 3C (2 h),mm3,6,unclear,p5-6 (Fig 3)
+R01287,R01287_g03,main,"p-MCAO vehicle (0.5% CMC), 24 h TTC",Fig 4B,mm3,6,SD,p6 (Fig 4)
+R01288,R01288_g02,main,"WT IR + saline, preinjury experiment, 24 h TTC",Fig 1B,infarct volume (units not read from text layer),8,SD,PDF p5 (Fig 1)
+R01288,R01288_g03,main,"WT IR + 50% DMSO/saline, N6022 experiment, 24 h TTC",Fig 3B,mm3,8,SD,PDF p7 (Fig 3)
+R01290,R01290_g01,main,"Saline, 1 h tMCAO, ICA/IV route study, 7 d",Fig 2A,,,unclear,Results Study 1; Fig 2
+R01290,R01290_g02,main,"Saline, 1 h tMCAO, dose study, 28 d",Fig 3A,,6,unclear,Results Study 1; Fig 3
+R01290,R01290_g03,main,"Saline, transient MCAO 60 min, saline at 24 h, 28 d",Fig 4A,,6,unclear,Results Study 2; Fig 4
+R01290,R01290_g04,main,"Saline, permanent MCAO, saline at 24 h, 28 d",Fig 4A,,6,unclear,Results Study 2; Fig 4
+R01290,R01290_g05,main,"Saline at 24 h, 1 h tMCAO, therapeutic window study, 28 d",Fig 5C/5E,,3,unclear,Results Study 2; Fig 5
+R01290,R01290_g06,main,"Saline, 1 h tMCAO, NCS-01 vs Li cells study, 7 d",Fig 6E,,6,unclear,Results Study 3; Fig 6
+R01292,R01292_g01,main,"Stroke + saline (normothermia), 24 h TTC",Fig 1C,indirect infarct volume ratio,7,SEM,"PDF p3 (Fig 1), p4 (statistics)"
+R01293,R01293_g01,main,"MCAO + saline, 24 h TTC",Fig 5d,percentage hemisphere lesion area,5,SD,"Results, Fig 5; Methods"
+R01295,R01295_g01,main,HCHF+MCAO+vehicle 24 h TTC,Fig 3,,6,SEM,Results 3.1
+R01298,R01298_g01,main,"I/R: transient MCAO 90 min, no treatment, MRI day 14",Fig 3A,Hemisphere area (%),5,SD,PDF p4; p2
+R01298,R01298_g02,main,"I/R: transient MCAO 90 min, no treatment, TTC day 15",Fig 3B,Infarction volume (%),5,SD,PDF p4; p2
+R01298,R01298_g03,main,"I: permanent MCAO, no treatment, MRI day 14",Fig 3A,Hemisphere area (%),5,SD,PDF p4; p2
+R01298,R01298_g04,main,"I: permanent MCAO, no treatment, TTC day 15",Fig 3B,Infarction volume (%),5,SD,PDF p4; p2
+R01300,R01300_g01,main,tMCAO + saline 48 h TTC,Fig 2B,percentage of the total volume,12,SEM,Results; Methods Measurement of Infarct Volume
+R01304,R01304_g01,main,Neg-I/R (LV-Neg) 24 h TTC,Fig 1(f),% infarct area relative to ipsilateral hemispheric volume,6,SD,"PDF p5 (Fig 1, Results 3.1)"
+R01304,R01304_g02,main,Neg-I/R (LV-Neg) 48 h TTC,Fig 1(f),% infarct area relative to ipsilateral hemispheric volume,6,SD,"PDF p5 (Fig 1, Results 3.1)"
+R01304,R01304_g03,main,Neg-I/R (LV-Neg) 72 h TTC,Fig 1(f),% infarct area relative to ipsilateral hemispheric volume,6,SD,"PDF p5 (Fig 1, Results 3.1)"
+R01318,R01318_g01,main,"Sham-operated (no oophorohysterectomy) + MCAO, necrosis zone","Fig 2 (Zona nekroza panel, LO+OSMA bar)","% of intact hemisphere volume (necrosis zone size, %)",10,SEM,"PDF p4 (methods), p6 (Fig 2)"
+R01319,R01319_g01,main,"I/R + normal saline 2 mL/kg i.p. 7 days, 24 h TTC",Fig 3B (I/R bar),Infarction Volume (%) (infarct volume / brain slice volume),3,SD,PDF p5 (Fig 3); p3 Methods
+R01322,R01322_g01,main,"vehicle (PBS+0.05% ethanol intra-carotid) tMCAO 60 min, 24 h histology",Fig 8a (vehicle bar),percentage of the total brain volume,4,unclear,Results: Effects of LTB4... on infarct volume; Fig 8a
+R01322,R01322_g02,main,"vehicle (1% DMSO in saline i.p.) tMCAO 100 min, 24 h histology",Fig 8b (vehicle bar),percentage of the total brain volume,4,unclear,Results: Effects of LTB4... on infarct volume; Fig 8b
+R01325,R01325_g01,main,"Stroke + PBS (intrastriatal 5 uL at 24 h), 3 d cresyl violet",Fig 2a (Stroke + PBS bar),"not stated (infarct volume, ImageJ)",8,SD,Results: OPCs transplantation attenuated infarct volume; Methods
+R01327,R01327_g01,main,"MCAO 90 min + 12 h reperfusion, untreated, TTC",Fig 1b (MCAO 12h bar),Infarct Volume (%),5,SD,PDF p5 (Fig 1b); p2-3 Methods
+R01327,R01327_g02,main,"MCAO 90 min + 24 h reperfusion, untreated, TTC",Fig 1b (MCAO 24h bar),Infarct Volume (%),5,SD,PDF p5 (Fig 1b); p2-3 Methods
+R01327,R01327_g03,main,"Agomir-NC i.c.v. 12 h pre-MCAO, 24 h TTC",Fig 3d (Agomir-NC bar),Infarct Volume (%),5,SD,PDF p7 (Fig 3d)
+R01327,R01327_g04,main,"Antagomir-NC i.c.v. 12 h pre-MCAO, 24 h TTC",Fig 3d (Antagomir-NC bar),Infarct Volume (%),5,SD,PDF p7 (Fig 3d)
+R01332,R01332_g01,main,"wild-type mice, 30 min tMCAO, 48 h, hematoxylin infarct volume","Fig 5a (box plot, infarct size)",infarct volume (%),21,SD,PDF p11 (Fig 5)
+R01336,R01336_g01,main,"WT/MCAO (NLRP10 wild type, untreated), TTC 1 week",Fig 1C,Infarct volume (%),9,SEM,PDF p3 (Fig 1); p2 (Methods)
+R01337,R01337_g01,main,"MCAO 24 h, untreated, TTC at 24 h",Fig 1C lower panel,infarct volume (%) of contralateral hemisphere,6,SEM,Fig 1C; Methods
+R01337,R01337_g02,main,"MCAO 3 h, untreated, TTC at 3 h",Fig 1C lower panel,infarct volume (%) of contralateral hemisphere,6,SEM,Fig 1C; Methods
+R01337,R01337_g03,main,"MCAO 5 min, untreated, TTC",Fig 1C lower panel,infarct volume (%) of contralateral hemisphere,6,SEM,Fig 1C; Results
+R01339,R01339_g01,main,"tMCAO untreated, 90 min, 72 h MRI",Fig 3I,% of whole brain volume (edema-corrected),10,SEM,Results: Overexpression of L-OPA1 improves motor function...; Methods MRI
+R01340,R01340_g02,main,"vehicle-treated MCAO, Nissl day 3",Fig 2a,,6,SEM,Results; Fig 2a
+R01345,R01345_g01,main,"water-gavage control, 90 min MCAO, 24 h Nissl",Fig 1B,percentage of total hemispheric volume,6,SEM,Results: Effect of chronic alcohol consumption on cerebral I/R injury; Methods
+R01347,R01347_g01,main,MCAO untreated 72 h TTC,Fig 1a right panel,% (total infarct volume / total brain volume x 100),6,SD,Results: first section; Fig 1a
+R01348,R01348_g01,main,MCAO control 24 h TTC,Fig 7B,% of total brain,5,unclear,PDF p8
+R01349,R01349_g01,main,"model group (MCAO + saline vehicle), TTC after 7 d treatment",Fig 1b,% (infarct area = infarcted region/(non-ischemic area + infarcted region) x 100%),6,SD,PDF p6
+R01352,R01352_g01,main,"20-min t-MCAO, 24 h TTC",Figure 1E,not stated (stroke volume),4,SD,3.1 Results
+R01352,R01352_g02,main,"60-min t-MCAO, 24 h TTC",Figure 1E,not stated (stroke volume),4,SD,3.1 Results
+R01352,R01352_g03,main,"90-min t-MCAO, 24 h TTC",Figure 1E,not stated (stroke volume),4,SD,3.1 Results
+R01352,R01352_g04,main,"p-MCAO, 24 h TTC",Figure 1E,not stated (stroke volume),4,SD,3.1 Results
+R01352,R01352_g05,main,"90-min t-MCAO, 24 h H&E ischemic area",Figure 2O,percent ischemic area,3,SD,3.1 Results
+R01352,R01352_g06,main,"p-MCAO, 24 h H&E ischemic area",Figure 2O,percent ischemic area,3,SD,3.1 Results
+R01354,R01354_g01,main,"inhibitor scramble i.v. at 90 min, 2 h MCAO, 72 h TTC",Figure 7f,infarction volume (unit not stated in text),5,SD,"Results, p. 12 (Figure 7)"
+R01355,R01355_g01,main,"A: control 12:12 LD, 72 h cresyl violet",Fig 1 (group A),% contralateral hemisphere (direct infarct volume),9,individual_points,PDF p4
+R01357,R01357_g01,main,"WT mice, 90-min MCAO, 24 h TTC",Figure 5B,"infarct volume (percent, per formula)",9,SEM,Results
+R01358,R01358_g01,main,"vehicle, 3 pre-injections (48, 24, 2 h), 60 min tFCI, 24 h",Fig 3a,mm3,7,SD,Results: Both GC7 pre- and post-treatment reduce brain lesion
+R01358,R01358_g02,main,"vehicle, single pre-injection 2 h, 60 min tFCI, 24 h",Fig 3b,mm3,7,SD,Results: Both GC7 pre- and post-treatment reduce brain lesion
+R01358,R01358_g03,main,"vehicle, single post-injection 2 h after tFCI, 24 h",Fig 3c,mm3,7,SD,Results: Both GC7 pre- and post-treatment reduce brain lesion
+R01358,R01358_g04,main,"vehicle, repeated post-injections, 30 min tFCI, 4 d",Fig 4b,mm3,11,SD,Results: GC7 post-treatment improves long-term functional recovery
+R01359,R01359_g01,main,"MCAO (untreated), TTC 7 d",Fig 8c,Infarct volume (%),10,SD,"PDF p4 (methods), p11 (Fig 8c)"
+R01359,R01359_g02,main,"MCAO + NC lentivirus, TTC 7 d",Fig 8c,Infarct volume (%),10,SD,"PDF p4 (methods), p11 (Fig 8c)"
+R01360,R01360_g01,main,"MCAO + intranasal saline 12 h, TTC 7 d, total infarct",Fig 3B,percentage of corrected infarct volume (relative to normal hemisphere),4,SEM,PDF p7
+R01361,R01361_g01,main,I/R + 0.5% CMC vehicle,Figure 1B,infarction rate (%),14,SD,"Results, Effects of eriocitrin on cerebral injury"
+R01362,R01362_g01,main,tMCAO + sham nVNS (total infarct),Fig 4C,,11,IQR,"Results, nVNS reduces cortical infarct volume"
+R01367,R01367_g01,main,tMCAO (no treatment),Fig 2B,% (contralateral minus non-ischemic ipsilateral)/contralateral,6,SD,"Results, FKBP5 Is Upregulated in tMCAO"
+R01368,R01368_g01,main,MCAO + vehicle (2-hydroxyethyl cellulose i.p.),Fig 2B,% infarct volume,3,SEM,"Results, Morin treatment improved the neurological outcome; Methods"
+R01369,R01369_g01,main,"MCAO + saline control, 2 h MCAO + 22 h reperfusion, TTC",Fig. 4B,infarct size percentage (%) of right hemisphere,4,SEM,PDF p.6
+R01371,R01371_g01,main,"WT control (vs microglial cGAS cKO), 60 min tMCAO, TTC 24 h",Fig. 3C,Infarct volume (%),19,SEM,PDF p.10
+R01371,R01371_g02,main,"WT control (vs microglial HDAC3 cKO), 60 min tMCAO, TTC 24 h",Fig. 6E,Infarct volume (%),14,SEM,PDF p.15
+R01371,R01371_g03,main,"vehicle (vs RGFP966), 60 min tMCAO, TTC 24 h",Fig. 6M,Infarct volume (%),5,SEM,PDF p.15
+R01375,R01375_g01,main,"T2DM-MCAo PBS vehicle control, 2 h MCAo, lesion at 28 d (H&E)",Fig. 1d,% contralateral hemisphere (indirect lesion area),10,SEM,PDF p.4
+R01376,R01376_g01,main,vehicle (5% tween-80 + 0.2% CMC-Na) pMCAO 24 h TTC,Fig 5b,infarction size (%),5,SD,"p3 (methods), p6 (Fig 5)"
+R01376,R01376_g02,main,model (saline) pMCAO 24 h TTC,Fig 5b,infarction size (%),5,SD,"p3 (methods), p6 (Fig 5)"
+R01377,R01377_g01,main,"I/R + saline 12 mL/kg, 2 h MCAO, TTC",Fig 1c,% infarct volume (infarcted area/whole brain area x 100),15,SD,Results 3.1
+R01381,R01381_g02,main,"tMCAO + vehicle, therapeutic window experiment",Fig 2A,% (ipsilateral hemisphere),8,SD,PDF p32 (Fig 2)
+R01381,R01381_g03,main,"tMCAO (no peptide) 24 h TTC, Mdivi-1 experiment",Fig 6C,% (ipsilateral hemisphere),9,SD,PDF p36 (Fig 6)
+R01382,R01382_g01,main,MS (MCAO + sham BCCAo) cresyl violet infarct volume,Fig 1c,,6,SEM,"Results 2.1-2.2; Methods 4.2, 4.6, 4.10"
+R01386,R01386_g01,main,"vehicle (distilled water) + Rt.MCAO, TTC infarct volume",Fig 1a,"% (contralateral hemisphere volume minus non-infarct ipsilateral hemisphere volume, over contralateral)",5,SEM,"PDF p4 (Results, Fig 1a); methods p2-3"
+R01388,R01388_g01,main,"model (MCAO, no treatment) TTC infarct volume after 3-week treatment period",Fig 1C,%,10,SD,"PDF p3 (methods), p5-6 (Results, Fig 1C)"
+R01389,R01389_g01,main,"Pre-IR (tMCAO, untreated) 24 h TTC infarct volume",Fig 1A-B,,5,SD,"Methods (TTC staining), Results first section"
+R01392,R01392_g01,main,"Control chow diet (CD) MCAo, aged, 24 h",Fig 1a,,,individual_points,Results; Fig 1a
+R01392,R01392_g02,main,"Control chow diet (CD) MCAo, aged, 72 h",Fig 1b,,,individual_points,Results; Fig 1b
+R01392,R01392_g03,main,"Control IgG MCAo, aged, 24 h",Fig 1c,,,individual_points,Results; Fig 1c
+R01393,R01393_g01,main,Vehicle pMCAO 48 h,Fig 1a,,9,SEM,Results (first section); Methods: Infarct volume
+R01395,R01395_g01,main,Vehicle + MCAO 7 d TTC,Fig 1f,Total infarct volume %,6,SD,"PDF p3 (Fig 1), p5 Results, p12 Methods"
+R01399,R01399_g01,main,"MCAO/R saline vehicle, 24 h TTC",Fig 1B,%,6,SD,Results; Methods Assessment of Infarct Size
+R01400,R01400_g01,main,"MCAO + room air (no isoflurane), 24 h TTC",Fig 10B,,8,SD,Results (Fig 10 legend)
+R01402,R01402_g01,main,"Vehicle (PBS + 1% DMSO) 24 h TTC, experiment 2",Fig 3B,half-brain lesion volume percentage (% HLV),6,SEM,"PDF p3 (Fig 3), p2"
+R01404,R01404_g01,main,"MCAO/R model group (no treatment), TTC after 7 d",Fig 1D,infarction volume rates,6,SD,Results; Fig 1 legend
+R01406,R01406_g01,main,MCAO + Vehicle (DMSO),Fig. 3B,ratio of ischemic area to slice area (infarct percentage),3,SEM,Results Fig 3 legend
+R01406,R01406_g02,main,MCAO + Naive,Fig. 3B,ratio of ischemic area to slice area (infarct percentage),3,SEM,Results Fig 3 legend
+R01408,R01408_g01,main,Saline vehicle,Fig. 4B vehicle column,mm3,7,SD,PDF p17 Fig 4
+R01409,R01409_g01,main,"MCAO (90 min, no reperfusion)",Fig. 1B,ratio of infarct volume to total volume,6,SEM,Methods; Results Fig 1
+R01409,R01409_g02,main,MCAO/reperfusion (90 min + 30 min reperfusion),Fig. 1B,ratio of infarct volume to total volume,6,SEM,Methods; Results Fig 1
+R01428,R01428_g01,main,"MCAO untreated, 24 h TTC (time course)",Fig 2C,percentage of infarct area,8,SEM,Results; Fig 2 legend
+R01428,R01428_g02,main,"MCAO untreated, 12 h TTC (time course)",Fig 2C,percentage of infarct area,8,SEM,Results; Fig 2 legend
+R01428,R01428_g03,main,"MCAO untreated, 6 h TTC (time course)",Fig 2C,percentage of infarct area,8,SEM,Results; Fig 2 legend
+R01428,R01428_g04,main,"MCAO untreated, 24 h TTC (silencing experiment)","Fig 3 (infarct volume panel, legend D; text cites 3C)",percentage of infarct area,8,SEM,Results
+R01428,R01428_g05,main,"MCAO + sh-control (scrambled shRNA), 24 h TTC","Fig 3 (infarct volume panel, legend D; text cites 3C)",percentage of infarct area,8,SEM,Results
+R01428,R01428_g06,main,"MCAO + control vector (PSEN2 overexpression experiment), 24 h TTC",Fig 4E,percentage of infarct area,8,SEM,Results
+R01429,R01429_g01,main,"2 h MCAO + 24 h reperfusion, room air",Fig 1A,percentage of total ipsilateral brain volume,8,SEM,Results; Methods
+R01429,R01429_g02,main,"Permanent MCAO (28 h), room air",Fig 1A,percentage of total ipsilateral brain volume,8,SEM,Results; Methods
+R01430,R01430_g01,main,"MCAO + vehicle (0.9% NaCl icv), 24 h",Fig 2C,percentage (infarct volume),6,SEM,Results; Table 1
+R01431,R01431_g01,main,"MCAO + normal saline + sh-NC, 24 h",Fig 7g,Infarction volume (%) = infarct volume / total contralateral hemispheral volume,10,SD,"PDF p.11 (Fig 7), p.3-4 methods"
+R01431,R01431_g02,main,"MCAO untreated, 24 h",Fig 7g (also Fig 1f),Infarction volume (%) = infarct volume / total contralateral hemispheral volume,10,SD,"PDF p.6 (Fig 1), p.11 (Fig 7)"
+R01433,R01433_g01,main,MCAO untreated 14 d toluidine blue,Fig 2B,percentage of the unilateral hemisphere,6,SD,PDF p4
+R01436,R01436_g01,main,"Stroke + saline, 2 h ischaemia, 24 h TTC (Experiment A)",Fig 1c,volume percentage of infarction compared with the ipsilateral hemisphere,6,SD,"PDF p3-4, p6"
+R01437,R01437_g01,main,"MCAO model (M7), 7 d H&E",Fig 1F,Infarct Volume (% +/- SD),5,SD,"PDF p2, p3, p6"
+R01437,R01437_g02,main,"MCAO model (M14), 14 d H&E",Fig 1F,Infarct Volume (% +/- SD),5,SD,"PDF p2, p3, p6"
+R01438,R01438_g01,main,"I/R vehicle (normoglycemic, saline) 24 h TTC",Fig 3C,Brain infarct percentage (%),6,SEM,PDF p5
+R01438,R01438_g02,main,"I/R + acute hyperglycemia, untreated, 24 h TTC",Fig 3C,Brain infarct percentage (%),6,SEM,PDF p5
+R01439,R01439_g01,main,"MCAO TMEM59 WT, 72 h TTC",Fig 2B,Infarct ratio (%),8,SEM,"PDF p2, p4"
+R01440,R01440_g01,main,"MCAO + vehicle (saline intranasal) 24 h, experiment 2",Fig 3c,infarct ratio to whole brain volume,6,SD,Methods; Results (TGR5 agonist treatment reduces brain infarction)
+R01440,R01440_g02,main,"MCAO + vehicle (saline intranasal) 72 h, experiment 2",Fig 3e,infarct ratio to whole brain volume,6,SD,Results (TGR5 agonist treatment reduces brain infarction)
+R01440,R01440_g03,main,"MCAO + scrambled siRNA 24 h, experiment 4",Fig 7c,infarct ratio to whole brain volume,6,SD,Results (TGR5 or Pellino3 knockdown)
+R01440,R01440_g04,main,"MCAO + vehicle 24 h, experiment 4",Fig 8c,infarct ratio to whole brain volume,6,SD,Results (TGR5 or Pellino3 knockdown prevents...)
+R01444,R01444_g02,main,"MCAO + vehicle (5 uL saline intracerebroventricular), 2 h occlusion, 24 h TTC",Fig 2C (MCAO+Vehicle),infarct volume ratio (%),6,SD,"PDF p4, Fig 2C"
+R01445,R01445_g01,main,"I/R + saline (1% DMSO) gavage, 45 min tMCAO, 24 h TTC (TSNI dose-response experiment)",Fig 5B (I/R bar),% ((infarct volume / whole brain volume) x 100); Methods describe edema-corrected ratio relative to contralateral hemisphere,7,unclear,"PDF p6 (Fig 5), p7-8 Results 3.5.1"
+R01445,R01445_g02,main,"I/R group (saline) in U0126 experiment, 45 min tMCAO, 24 h TTC",Fig 9B (I/R bar),% ((infarct volume / whole brain volume) x 100),7,unclear,"PDF p9-10, Fig 9"
+R01446,R01446_g01,main,"Group 1: pMCAO + vehicle (1 mL DMEM i.v. at day 7), T2 MRI at day 7 before infusion","Fig 4B (Group 1, day 7)","mm3 (high intensity volume of MRI, T2WI)",18,SEM,"PDF p5 (Fig 4B), p2-3 Methods"
+R01446,R01446_g02,main,"Group 2: tMCAO 110 min + vehicle (1 mL DMEM i.v. at day 7), T2 MRI at day 7 before infusion","Fig 4B (Group 2, day 7)","mm3 (high intensity volume of MRI, T2WI)",19,SEM,"PDF p5 (Fig 4B), p2-3 Methods"
+R01451,R01451_g01,main,"MCAO (untreated, no RIPC) 24 h TTC",Fig 1b,"infarct size, average percentage of 5 slices (equation not present in text)",6,SD,Results 3.1
+R01451,R01451_g02,main,"MCAO (untreated, no RIPC) 72 h TTC",Fig 1b,"infarct size, average percentage of 5 slices (equation not present in text)",6,SD,Results 3.1
+R01455,R01455_g01,main,"MCAO untreated, 24 h TTC (Fig 1F)",Fig 1F,percentage of infarct volume / contralateral hemisphere volume,12,SD,Results first section; Methods TTC staining
+R01455,R01455_g02,main,"MCAO + oe-NC (empty adenovirus), 24 h TTC (Fig 7H)",Fig 7H,percentage of infarct volume / contralateral hemisphere volume,12,SD,Results last in vivo section; Methods
+R01460,R01460_g01,main,I/R untreated 24 h TTC (Fig 3),Fig 3B (I/R bar),Cerebral infarction volume (%),6,SD,PDF p6
+R01460,R01460_g02,main,I/R + siNC i.c.v. 24 h TTC (Fig 7),Fig 7A (siNC bar),Cerebral infarction volume (%),6,SD,PDF p10
+R01462,R01462_g01,main,"Control (Zoledronic acid/Simvastatin comparison) 24 h TTC, Fig 7J",Fig 7J (Control),whole brain infarct size (unit not stated in legend),7,SEM,Results 'FPP and TRPM2 signaling axis is involved in brain ischemia'; Fig 7 legend
+R01462,R01462_g02,main,"beta-cyclodextrin vehicle intrastriatal before MCAO 24 h TTC, Fig 7L",Fig 7L (beta-cyclodextrin),whole brain infarct sizes (proportion of infarct area per section; unit not stated in legend),9,SEM,Results; Fig 7K-M legend; Methods 'Intrastriatal TPPO microinjection'
+R01463,R01463_g01,main,MCAO + anti-IgG 24 h TTC (Fig 1B),Fig 1B (MCAO bar),Infarct Volume Percentage (%),6,SD,"PDF p4 (Fig 1B), p2-3 methods"
+R01463,R01463_g02,main,"MCAO untreated, IL-17 comparison 24 h TTC (Fig 4E)",Fig 4E (MCAO bar),Infarct Volume Percentage (%),6,SD,PDF p8
+R01464,R01464_g01,main,MCAO + water vehicle 24 h TTC (Fig 1B),Fig 1B (MCAO),infarct size percentage,8,SEM,Results / Fig 1 legend
+R01467,R01467_g01,main,"control mouse IgG 100 ug iv, 24 h TTC",Fig 6b,infarct area (unit not stated in text),8,SEM,"Results, Effect of M4M in stroke"
+R01467,R01467_g02,main,"vehicle iv, 24 h TTC",Fig 6b,infarct area (unit not stated in text),8,SEM,"Results, Effect of M4M in stroke"
+R01469,R01469_g01,main,"MCAO + pc-NC (empty adenovirus vector), TTC",Fig 7D/E,not stated in text,18,SD,"Results, Overexpression of ARPP21 reduced infarct size"
+R01469,R01469_g02,main,"MCAO + DMSO (vehicle), TTC",Fig 7D/E,not stated in text,18,SD,"Results, Overexpression of ARPP21 reduced infarct size"
+R01471,R01471_g01,main,"CI/R model + saline iv daily x7 d, TTC day 7",Fig 1D,% of total slice volume,5,SD,"PDF p2 (Fig 1D legend), p3 methods"
+R01472,R01472_g01,main,"MCAO model + saline intragastric, TTC after 20 d",Fig 1B/C,ratio of infarct volume to whole-brain volume,5,SD,"Results, beta-asarone Ameliorates Ischemic Brain Injury"
+R01473,R01473_g01,main,"MCAO + vehicle iv at 1 h, TTC 24 h",Fig 2B,"relative infarct size, % of contralateral hemisphere",5,SD,PDF p5 (Fig 2)
+R01473,R01473_g02,main,"MCAO + vehicle iv at 1 h, TTC 72 h",Fig 2D,"relative infarct size (% of contralateral hemisphere, as per 24 h method)",,SD,PDF p5 (Fig 2)
+R01476,R01476_g01,main,"MCAO + 0.5% CMC-Na (i.g.) vehicle, 24 h reperfusion MRI",Fig 4C,% (cerebral infarct volume),3,SEM,p7 (Fig 4); p3 methods
+R01477,R01477_g01,main,"Permanent MCAo + saline (10 ml/kg/day) model group, MRI day 15",Fig 2D,infarct volume (units not stated in text; T2 mapping),8,SEM,p5 Fig 2; p2-3 methods
+R01478,R01478_g01,main,MCAO model (no injection) 24 h reperfusion,Fig 1B,% (infarct volume/total volume of slice x 100),6,SD,Results; Fig 1 legend
+R01478,R01478_g02,main,MCAO model (no injection) 12 h reperfusion,Fig 1B,% (infarct volume/total volume of slice x 100),6,SD,Results; Fig 1 legend
+R01478,R01478_g03,main,MCAO model (no injection) 6 h reperfusion,Fig 1B,% (infarct volume/total volume of slice x 100),6,SD,Results; Fig 1 legend
+R01478,R01478_g04,main,"MCAO + miR-NC cortical injection, 24 h reperfusion",Fig 1E,% (infarct volume/total volume of slice x 100),6,SD,Results; Fig 1 legend
+R01478,R01478_g05,main,"MCAO + inhibitor NC cortical injection, 24 h reperfusion",Fig 1E,% (infarct volume/total volume of slice x 100),6,SD,Results; Fig 1 legend
+R01484,R01484_g01,main,MCAO + sh-con (control lentivirus) 7 d TTC,Fig 7A,infarct volume (%),6,SD,"PDF p4 (methods), p10 (Fig 7)"
+R01484,R01484_g02,main,MCAO (untreated) 7 d TTC,Fig 7A,infarct volume (%),6,SD,"PDF p4 (methods), p10 (Fig 7)"
+R01491,R01491_g01,main,MCAO vehicle (saline) 24 h TTC,Fig 1D,% of whole cerebral tissue (cerebral infarction rate),7,SEM,p4 Fig 1D; Methods p3
+R01492,R01492_g01,main,"I/R (2 h MCAO, no drug) 48 h TTC","Fig 1A (bar graph, mean ± SE with points)",Infarction percentage (%),7,SEM,PDF p4 Fig 1A; Methods p2-3
+R01493,R01493_g01,main,pMCAO + vehicle (0.1% DMSO in 1% HEC i.p.) 12 h TTC,Fig 1c,infarct volume (%),15,SD,PDF p4 (Fig 1)
+R01494,R01494_g01,main,vehicle (saline) 72 h TTC,Fig 1B,% infarcted area/total brain tissue area in coronal sections,4,SD,"Results, STS decreases infarct size"
+R01495,R01495_g01,main,"MCAO untreated, 24 h TTC (Fig 3B)",Fig 3B,area of cerebral infarction (unit not given),10,SD,Results: Downregulation of miR-23b inhibits nerve injury in MCAO mice
+R01495,R01495_g02,main,"MCAO + LV-Anti-NC, 24 h TTC (Fig 3B)",Fig 3B,area of cerebral infarction (unit not given),10,SD,Results: Downregulation of miR-23b inhibits nerve injury in MCAO mice
+R01495,R01495_g03,main,"MCAO + LV-oe-NC + LV-NC, 24 h TTC (Fig 5E)",Fig 5E,area of cerebral infarction (unit not given),10,SD,Results: c-Myc mitigates IBI in mice
+R01496,R01496_g01,main,"MCAO untreated, TTC after 7 d gavage period",Fig 2B,Infarct volume (%) = infarct volume / whole brain volume x 100,6,SD,p5 Fig 2; p2 Methods 2.4-2.6
+R01499,R01499_g01,main,"MCAO control (no EA), 7 d NeuN loss",Fig 1I,percentage of cerebral infarction volume (sum infarct size / sum slice area x 100%),3,SEM,Results; Measurement of Infarct Area
+R01501,R01501_g01,main,"MCAO/R + PBS (tail vein), TTC 22 h",Fig 1B,volume percentage of cerebral infarction,3,SD,2.1 Results; 4.5 TTC staining
+R01501,R01501_g02,main,"MCAO/R untreated, TTC 22 h",Fig 1B,volume percentage of cerebral infarction,3,SD,2.1 Results
+R01502,R01502_g01,main,"MCAO + normal saline intraventricular, TTC day 14 after injection",Fig 6C,Infarction Volume (%),5,unclear,p9 Fig 6; p3-4 Methods
+R01506,R01506_g01,main,"Negative siRNA, male, 3 d T2-MRI",Fig 3b (male Neg siRNA bar),mm3,12,SD,PDF p5 (Fig 3)
+R01506,R01506_g02,main,"Negative siRNA, female, 3 d T2-MRI",Fig 3b (female Neg siRNA bar),mm3,8,SD,PDF p5 (Fig 3)
+R01508,R01508_g01,main,MCAO untreated 24 h TTC,"Fig 1B (MCAO bar, 24 h)",% of total brain volume,6,SD,PDF p3 (Fig 1)
+R01508,R01508_g02,main,MCAO untreated 48 h TTC,"Fig 1B (MCAO bar, 48 h)",% of total brain volume,6,SD,PDF p3 (Fig 1)
+R01509,R01509_g01,main,I/R + vehicle (0.1% DMSO) 24 h TTC,Fig 1C (I/R bar),% infarct area ((contralateral normal - ipsilateral normal)/contralateral normal x 100),6,SEM,PDF p4 (Fig 1)
+R01510,R01510_g01,main,MCAO vehicle-treated 24 h TTC (EPZ5676 experiment),Fig 1C,,6,SD,Results: Inhibition of Dot1L Reduces Infarct Volume
+R01510,R01510_g02,main,Wild-type MCAO 24 h TTC (Dot1L+/- experiment),Fig 2A,,6,SD,Results: Dot1L Knockdown Mice Are More Resistant
+R01511,R01511_g01,main,PBS + tMCAO 24 h T2-MRI,Fig 5E (PBS bar),% of whole brain (T2-MR high signal area),6,SD,PDF p7 (Fig 5)
+R01513,R01513_g01,main,"young male vehicle (saline) immediately after reperfusion, 72 h",Fig 1C,"infarct volume (edema-corrected, units not in text)",9,IQR,Results
+R01513,R01513_g02,main,"aged male vehicle (saline) immediately after reperfusion, 72 h",Fig 1C,"infarct volume (edema-corrected, units not in text)",9,IQR,Results
+R01514,R01514_g01,main,"MCAO/R + sh-NC (scrambled lentiviral control), 7 d TTC",Fig 2B,Infarct volume (%),5,SEM,5
+R01514,R01514_g02,main,"MCAO/R + transfection solution only (untreated control), 7 d TTC",Fig 2B,Infarct volume (%),5,SEM,5
+R01515,R01515_g01,main,"WT (p53+/+) MCAO mice, 48 h",Fig 2b,"infarction size, % of bilateral cortex",6,SEM,Results 3.1; Methods 2.2-2.3
+R01515,R01515_g02,main,"rat dMCAO + GFP lentiviral control, 48 h",Fig 1b,"infarction size, % of contralateral cortex",,SEM,Results 3.1; Fig 1 legend
+R01515,R01515_g03,main,"rat dMCAO + scramble shRNA control, 48 h",Fig 1b,"infarction size, % of contralateral cortex",,SEM,Results 3.1; Fig 1 legend
+R01516,R01516_g01,main,I/R (untreated) 1 d TTC,Fig 5d,% (total lesion volume/total brain volume),3,SD,Results 3.3
+R01516,R01516_g02,main,I/R (untreated) 3 d TTC,Fig 5d,% (total lesion volume/total brain volume),3,SD,Results 3.3
+R01516,R01516_g03,main,I/R (untreated) 7 d TTC,Fig 5d,% (total lesion volume/total brain volume),3,SD,Results 3.3
+R01517,R01517_g01,main,"MCAO untreated, 2 h occlusion + 6 h reperfusion, TTC",Fig 2B,Infarct volumes (%),8,range,3
+R01517,R01517_g02,main,"N-EA + MCAO (sham EA, needles without current), 2 h occlusion + 6 h reperfusion, TTC",Fig 2B,Infarct volumes (%),8,range,3
+R01518,R01518_g01,main,MCAO vehicle (0.5% CMC) 2 h MCAO/24 h reperfusion TTC,Fig 1B,% (cerebral infarct area/total brain area x 100),10,SD,Results: Total Flavonoids of Chuju Alleviates Nerve Injury
+R01519,R01519_g01,main,"MCAO + scramble shRNA AAV, 1 h MCAO/24 h reperfusion TTC",Fig 3b,% (infarct volume / whole brain volume x 100),5,SD,Results 3.3
+R01520,R01520_g01,main,"MCAO/R solvent (1% DMSO in PBS), 24 h TTC",Fig 4J,% (white area/total area x 100 of all slices),5,SD,p8 Fig 4J; p7 Results 3.4
+R01521,R01521_g01,main,"I/R + distilled water, 72 h TTC (stage 1)",Fig 3B,% cerebral infarct area (corrected by contralateral hemisphere area formula),5,unclear,Results: Reduced Cerebral Infarct After Cerebral I/R
+R01539,R01539_g01,main,"AAV-shCon + MCAO/R, TTC 48 h",Fig 3A,,6,SD,Results: Sertad1 inhibition ameliorated brain injury after MCAO/R
+R01540,R01540_g01,main,"PBS + tMCAO, atrophy volume day 14",Fig 2B,,7,SEM,Results: ADSC-EVs administration reduced brain atrophy
+R01542,R01542_g01,main,"tMCAO air control 3h occlusion, protocol 1",Fig 2b,Infarct volume (%),6,SEM,PDF p.5
+R01542,R01542_g02,main,"tMCAO air control 3h occlusion, protocol 2",Fig 3b,Infarct volume (%),9,SEM,PDF p.6
+R01542,R01542_g03,main,"tMCAO air control 3h occlusion, protocol 3",Fig 4b,Infarct volume (%),9,SEM,PDF p.6
+R01542,R01542_g04,main,"tMCAO air control 1.5h occlusion, protocol 4",Fig 5b,Infarct volume (%),5,SEM,PDF p.7
+R01542,R01542_g05,main,"tMCAO air control 3h occlusion, protocol 4",Fig 5b,Infarct volume (%),5,SEM,PDF p.7
+R01547,R01547_g01,main,MCAO (untreated),Figure 1B,cerebral infarction area (%),5,SD,p6-7
+R01547,R01547_g02,main,MCAO + si-NC,Figure 2D,cerebral infarction area (%),5,SD,p7
+R01547,R01547_g03,main,MCAO + pAAV-MC,Figure 2D,cerebral infarction area (%),5,SD,p7
+R01549,R01549_g01,main,MCAO/R (PBS),Figure 2b,percentage of infarct volume relative to whole brain,,SD,Section 3.2
+R01551,R01551_g01,main,MCAO vehicle (1% DMSO i.p. + saline i.v.),Figure 1f,infarct area of ipsilateral hemisphere / total ipsilateral hemisphere area x 100%,5,SD,Results section 1
+R01553,R01553_g01,main,"MCAO model group (untreated) 72 h TTC, Fig 1G",Fig 1G,% (infarct area / total area x 100),8,SD,PDF p6 (Fig 1); p2-3 methods
+R01555,R01555_g01,main,"MCAO untreated (vs sham), TTC",Fig 2D,Infarct area (%),5,SD,PDF p7
+R01555,R01555_g02,main,"MCAO + sh-NC (shRNA negative control), TTC",Fig 3E,Infarct area (%),5,SD,PDF p8
+R01555,R01555_g03,main,"MCAO + oe-NC (overexpression negative control), TTC",Fig 3E,Infarct area (%),5,SD,PDF p8
+R01560,R01560_g01,main,I/R group (MCAO + DMSO) 24 h TTC,Fig 1d,,3,SD,Results 3.1; Fig 1
+R01566,R01566_g01,main,"MCAO (vehicle solvent) 2 h occlusion, TTC",Fig 6B,Infarct volume (%) = infarct area/total brain area x 100,3,SD,"p3 (methods), p10 (Fig 6)"
+R01567,R01567_g01,main,"scramble siRNA nanoparticles i.v. 3 h post-MCAO, TTC day 3",Fig 1B,% area relative to non-ischemic hemisphere,6,SD,Results; Methods (Infarction Size Measurement)
+R01568,R01568_g01,main,"MCAO model/vehicle (distilled water) 7 d treatment, TTC",Fig 4B,"% (x-(y-z))/x, non-ischemic side as reference",6,SEM,Methods 2.4-2.5; Results 3.2
+R01569,R01569_g01,main,"MCAO model group (no EA) 90 min, TTC after 7 d",Fig 2,% = (contralateral hemisphere volume x2 - non-infarct volume of whole slice)/(contralateral hemisphere volume x2) x100,5,SD,"PDF p3-4 (methods 1.3-1.6, results 2.2, Fig 2)"
+R01573,R01573_g01,main,"tMCAO sedentary (SED), MRI 1 week post-MCAO before intervention",Fig 8B (0W bars),"infarct volume ratio (%), ipsilateral/contralateral",6,SD,PDF p11
+R01573,R01573_g02,main,"tMCAO sedentary (SED), MRI 4 weeks after intervention",Fig 8B (4W bars),"infarct volume ratio (%), ipsilateral/contralateral",6,SD,PDF p11
+R01574,R01574_g01,main,"I/R + saline gavage, TTC",Fig 2B,% of the affected hemisphere,5,SD,PDF p6
+R01575,R01575_g01,main,Prdx1+/+ wild-type 24 h TTC,Fig 3A,infarction area (%) = infarct / (contralateral + ipsilateral hemisphere area) x100,18,SEM,Results (Prdx1 deficiency exacerbates damage)
+R01576,R01576_g01,main,"MCAO untreated, 72 h TTC",Fig 4B (MCAO bar),infarct volume (%) = infarct area ipsilateral / total area ipsilateral hemisphere,6,SD,PDF p5
+R01576,R01576_g02,main,"MCAO + PBS intracranial vehicle, 72 h TTC",Fig 4B (MCAO+PBS bar),infarct volume (%) = infarct area ipsilateral / total area ipsilateral hemisphere,6,SD,PDF p5
+R01578,R01578_g01,main,"tMCAO untreated, TTC 24 h",Fig. 2C,% (contralateral volume - ipsilateral undamaged volume) x 100/contralateral volume,6,SEM,Results: Effect of P5 on the Infarct Volume
+R01580,R01580_g01,main,"nonDM + pMCAO + PBS vehicle, cresyl violet 24 h",Fig. 4B,mm3,6,SEM,PDF p. 8 (Fig. 4B); Methods p. 2-3
+R01580,R01580_g02,main,"DM (HFD + STZ) + pMCAO + PBS vehicle, cresyl violet 24 h",Fig. 4B,mm3,6,SEM,PDF p. 8 (Fig. 4B); Methods p. 2-3
+R01582,R01582_g01,main,"MCAO/R + saline vehicle, TTC",Fig. 1C,infarct area % = infarct area/total area x 100,12,SD,Results: Luteolin binds to PPARg and reduces the infarct area
+R01585,R01585_g01,main,vehicle MCAO 3 d TTC,Fig 1B (3 d TTC),% of nonischemic (contralateral) hemisphere,9,SD,Results; Infarct volume measurement (Methods)
+R01585,R01585_g02,main,vehicle MCAO 7 d cresyl violet,Fig 1B (7 d cresyl violet),% of nonischemic (contralateral) hemisphere,9,SD,Results; Infarct volume measurement (Methods)
+R01585,R01585_g03,main,vehicle MCAO 14 d cresyl violet,Fig 1B (14 d cresyl violet),% of nonischemic (contralateral) hemisphere,9,SD,Results; Infarct volume measurement (Methods)
+R01586,R01586_g01,main,MCAO untreated (group 2) 24 h TTC,Fig 1c,,12,SD,Methods; Results (Effect on cerebral I/R injury)
+R01591,R01591_g01,main,"Diabetic (HFD+STZ) MCAO untreated group M, 48 h TTC",Fig 2B,ratio of hemisphere infarction,6,SEM,Methods; Results
+R01591,R01591_g02,main,"Non-diabetic MCAO untreated group N, 48 h TTC",Fig 2B,ratio of hemisphere infarction,6,SEM,Methods; Results
+R01594,R01594_g01,main,"SED-MCAO sedentary, MRI before intervention (~day 1)",Fig 3A,% infarct volume ratio ((contralateral - uninfarcted ipsilateral)/contralateral),3,SD,Results; MRI Scan (Methods)
+R01595,R01595_g01,main,"MCAO + LV-shNC (control lentivirus), TTC",Fig 2C,,5,SD,Results: PUM2 restraint alleviated MCAO-induced brain injury
+R01595,R01595_g02,main,"MCAO (untreated), TTC",Fig 1A,,5,SD,Results: PUM2 expression was boosted in MCAO model
+R01598,R01598_g01,main,"MCAO + saline/DMSO vehicle, TTC 24 h",Fig 2b,percentage of cerebral ischemic volume (infarct area / total hemispheric area),6,unclear,Results 3.1; Fig 2 legend
+R01605,R01605_g01,main,"MCAO/R untreated, TTC infarct %","Fig 8A (bar chart, MCAO)",percentage of infarct size (%),9,SD,p3 Methods; p14 Fig 8
+R01608,R01608_g01,main,"pMCAO model + saline, 6 h TTC",Fig 1B (Model bar),cerebral infarct volume (%) = infarct area / whole cerebral area,5,SD,PDF p6 (Fig 1); p3 Methods
+R01611,R01611_g01,main,MCAO/R model (PBS tail vein) 14 d crystal violet,Fig 3C,,4,unclear,Results 2.4; Fig 3C legend
+R01613,R01613_g01,main,MCAO untreated 3 d TTC,Fig 1,% (relative infarction volume vs contralateral hemisphere),5,SEM,Results 1st subsection; Methods infarct assessment
+R01616,R01616_g01,main,MCAO/R model (distilled water gavage) 24 h TTC,Fig 1C,infarct size (unit not stated),6,SEM,Results first subsection; Fig 1 legend
+R01619,R01619_g01,main,I/R + saline 72 h TTC,Fig 1 (infarct panel),,5,SEM,PDF p3-5; Fig 1
+R01620,R01620_g01,main,"agomir-NC + MCAO, 24 h reperfusion TTC",Fig 1C,infarction ratio,5,SEM,Results; Fig 1
+R01620,R01620_g02,main,"MCAO untreated, 24 h reperfusion TTC",Fig 1C,infarction ratio,5,SEM,Results; Fig 1
+R01621,R01621_g01,main,DMSO control tMCAO 14 d atrophy volume,Fig 6C (also 6D),mm3 (brain atrophy volume); also ipsi/contra hemisphere volume %,6,SD,PDF p7 and p18
+R01625,R01625_g01,main,"MCAO/R saline, dose-selection experiment",Fig 1E,infarct volume,3,unclear,Results 1; Methods
+R01625,R01625_g02,main,"MCAO/R saline, autophagy modulator experiment",Fig 2B,infarct volume,3,unclear,Results 2
+R01626,R01626_g01,main,"control DMSO + 60 min MCAO, 24 h TTC (core, penumbra, subcortex)",Fig 2 and Fig 3 (control bars),,7,SEM,Results 1; Methods IV assessment
+R01627,R01627_g01,main,"I/R solvent, dose-response experiment",Fig 1C,% of total volume,3,SD,Results 2.1; Methods 4.5
+R01627,R01627_g02,main,"I/R solvent, CCT020312 experiment",Fig 5D,% of total volume,3,SD,Results 2.5; Methods 4.5
+R01629,R01629_g01,main,"PBS model group, treatment at d4, TTC d28 after administration",Fig 8J,cerebral infarction area (%),10,SD,"Results, time windows"
+R01629,R01629_g02,main,"PBS model group, treatment at d7, TTC d28 after administration",Fig 8K,cerebral infarction area (%),10,SD,"Results, time windows"
+R01629,R01629_g03,main,"PBS model group, treatment at d14, TTC d28 after administration",Fig 8L,cerebral infarction area (%),10,SD,"Results, time windows"
+R01629,R01629_g04,main,"Model control group, dose-effect experiment (treatment d4), TTC d28 after administration",Fig 10F,cerebral infarction area (%),12,SD,"Results, dose-effect"
+R01634,R01634_g01,main,"I/R group, 0.5% CMC-Na vehicle, TTC day 7",Fig 3B,percentage of cerebral infarction volume (%),5,SD,"pp. 2, 4-5"
+R01639,R01639_g01,main,"CI group (non-diabetic, saline), TTC day 3",Fig 1B,infarct volume (no unit on axis),15,SD,"PDF p4 (Fig 1), p2-3 (Methods, Table 1)"
+R01639,R01639_g02,main,"DCI group (diabetic + MCAO, saline/DMSO), TTC day 3",Fig 1B,infarct volume (no unit on axis),15,SD,"PDF p4 (Fig 1), p2-3 (Methods, Table 1)"
+R01643,R01643_g01,main,MCAO control (DMSO),"Fig 3 (Total bar, MCAO control; also core, penumbra, subcortex bars)",mm3,5,SD,p6 (Fig 3)
+R01644,R01644_g01,main,Ischemia control (saline+Tween 80) - cortex,Fig 1B (cortex),mm3,6,unclear,p6 Fig 1
+R01644,R01644_g02,main,Ischemia control (saline+Tween 80) - hippocampus CA1,Fig 1C (hippocampus CA1),mm3,6,unclear,p6 Fig 1
+R01644,R01644_g03,main,Ischemia control (saline+Tween 80) - striatum,Fig 1D (striatum),mm3,6,unclear,p6 Fig 1
+R01651,R01651_g01,main,Vehicle (NS) tMCAO - dose-response,Fig 1C,% infarct volume,6,SD,p3/p6 figure
+R01651,R01651_g02,main,Vehicle (NS at 0 h) tMCAO - time window,Fig 2C,% infarct volume,8,SD,p3/p6 figure
+R01651,R01651_g03,main,Model (solvent+NS) tMCAO - U0126 experiment,Fig 5C,% infarct volume,6,SD,p3/p6 figure
+R01654,R01654_g01,main,"MCAO (no EA, fixed 20 min)","Fig 2B (box plot, MCAO)",% (total infarcted area / total area),7,SD,p5 Fig 2B; p5-6 Results
+R01655,R01655_g01,main,I/R (vehicle),Fig 1d,% infarct volume,6,SD,p2 Fig 1; p4 Results 3.1
+R01656,R01656_g01,main,"MCAO model group (no treatment), 90 min, TTC 24 h",Fig 5C,infarct volume (%),8,SD,"PDF p.2-3 (Methods), p.8 (Fig 5C)"
+R01658,R01658_g01,main,"tMCAO + vehicle (icv), TTC 24 h",Fig 5A,percent ratio between volumes of ipsilateral and contralateral hemispheres,8,SEM,"PDF p.2-3 (Methods), p.8 (Fig 5A)"
+R01661,R01661_g01,main,"CD1 mice, negative-control LNA, MRI 48 h",Fig 3B,Infarction (% Hemisphere),6,SEM,"PDF p.4 (Methods), p.16 (Fig 3B)"
+R01661,R01661_g02,main,"C57BL/6 wild type, control siRNA, TTC 48 h",Fig 4,Infarct size (% whole brain),6,SEM,PDF p.17 (Fig 4)
+R01662,R01662_g01,main,vehicle 72 h TTC dose-response,Fig 1B,,8,SD,Results; Figure 1 legend
+R01663,R01663_g01,main,"No-per (cuff not pressurised) 60 min MCAO, 48 h TTC",Fig 1b,,5,SEM,Results; Methods
+R01666,R01666_g01,main,"MCAO model group (no treatment), 2 h, TTC",Fig 2B,,5,SD,Methods; Results (O3 reduces brain infarction)
+R01670,R01670_g01,main,MCAO model (untreated) TTC,Figure 1D,infarct volume ratio,5,SD,"Methods, Results"
+R01670,R01670_g02,main,agomir-Ctrl TTC,Figure 1D,infarct volume ratio,5,SD,"Methods, Results"
+R01670,R01670_g03,main,antagomir-Ctrl TTC,Figure 1D,infarct volume ratio,5,SD,"Methods, Results"
+R01673,R01673_g01,main,wild-type littermates MRI 24 h,Figure 6b,,,IQR,Results; Fig 6
+R01673,R01673_g02,main,wild-type littermates NeuN histology 21 d,Figure 6c,,,SD,Results; Fig 6
+R01680,R01680_g01,main,Ctrl (MCAO/R only) TTC 24 h,Figure 3B,Infarct Volume (%),5,SD,PDF p8 (Fig 3B)
+R01680,R01680_g02,main,rAd-NC (empty adenovirus) TTC 24 h,Figure 3B,Infarct Volume (%),5,SD,PDF p8 (Fig 3B)
+R01682,R01682_g01,main,Lesion (rMCAo + saline) 24 h TTC,Fig 2B,"Infarct volume (in percentage), % of total brain volume",6,individual_points,PDF p6
+R01683,R01683_g01,main,I/R (untreated MCAO),Fig 1C (I/R),Infarction Volume (%) of total volume of the section,6,SD,PDF p6 (Fig 1)
+R01683,R01683_g02,main,I/R + LV-oe-NC (empty vector),Fig 1C (I/R+LV-oe-NC),Infarction Volume (%) of total volume of the section,6,SD,PDF p6 (Fig 1)
+R01683,R01683_g03,main,I/R + LV-sh-NC (non-targeting shRNA),Fig 1C (I/R+LV-sh-NC),Infarction Volume (%) of total volume of the section,6,SD,PDF p6 (Fig 1)
+R01686,R01686_g02,main,NM-Lipo (empty neutrophil-membrane liposome),Fig 5c (NM-Lipo),infarct volume %,6,SD,Results in vivo therapeutic effects
+R01687,R01687_g01,main,"MCAO/R untreated, 24 h TTC",Fig 3A (bar chart),Infarct volume (%),15,individual_points,p4 Methods TTC; p8 Fig 3A
+R01687,R01687_g02,main,"MCAO/R + AAV8-control-GFP, 24 h TTC",Fig 3A (bar chart),Infarct volume (%),15,individual_points,p4 Methods TTC; p8 Fig 3A
+R01688,R01688_g01,main,"MCAO model + saline, TTC",Fig 2F,Infarct volume (%),5,SD,p3 Methods; p6 Fig 2
+R01689,R01689_g01,main,"Model (no treatment), corrected formula",Fig 3g,Cerebral infarction rate (%),5,SEM,p8 Fig 3; p4 Methods
+R01689,R01689_g02,main,"Model (no treatment), weight method",Fig 3f,Cerebral infarction rate (%),5,SEM,p8 Fig 3; p4 Methods
+R01689,R01689_g03,main,"Tween + model, corrected formula",Fig 3g,Cerebral infarction rate (%),5,SEM,p8 Fig 3; p4 Methods
+R01689,R01689_g04,main,"Tween + model, weight method",Fig 3f,Cerebral infarction rate (%),5,SEM,p8 Fig 3; p4 Methods
+R01690,R01690_g01,main,MCAO/R 12 h untreated,Fig 3B,infarct percentage (contralateral area minus non-infarcted ipsilateral area / contralateral area x100),6,unclear,Results; Methods infarct size
+R01690,R01690_g02,main,MCAO/R 24 h untreated,Fig 3B,infarct percentage (contralateral area minus non-infarcted ipsilateral area / contralateral area x100),6,unclear,Results; Methods infarct size
+R01690,R01690_g03,main,DMSO + MCAO/R 24 h,Fig 5D,infarct percentage (contralateral area minus non-infarcted ipsilateral area / contralateral area x100),6,unclear,Results; Methods infarct size
+R01692,R01692_g01,main,dMCAO (no hypoxia pretreatment) 3 d MAP2 infarct,Fig 6i,"Infarct volume (um3, axis label)",4,SD,PDF p12
+R01694,R01694_g01,main,"PB-to-IRF4 flox chimera, hemisphere infarct 3 d (control for central IRF4 CKO)",Fig 5B (Hemisphere),% of contralateral,6,SD,PDF p.21
+R01694,R01694_g02,main,"IRF4 flox-to-PB chimera, hemisphere infarct 3 d (control for peripheral IRF4 CKO)",Fig 5G (Hemisphere),% of contralateral,6,SD,PDF p.21
+R01694,R01694_g03,main,"PB-to-IRF5 flox chimera, hemisphere infarct 3 d (control for central IRF5 CKO)",Fig 6B (Hemisphere),% of contralateral,6,SD,PDF p.22
+R01694,R01694_g04,main,"IRF5 flox-to-PB chimera, hemisphere infarct 3 d (control for peripheral IRF5 CKO)",Fig 6G (Hemisphere),% of contralateral,6,SD,PDF p.22
+R01695,R01695_g01,main,"Vehicle (saline) arm of NAM post-ischaemic experiment, TTC 72 h","Fig 1b (Veh, NAM panel)",mm3,,SD,PDF p.4
+R01695,R01695_g02,main,"Vehicle (saline) arm of NR post-ischaemic experiment, TTC 72 h","Fig 1b (Veh, NR panel)",mm3,,SD,PDF p.4
+R01695,R01695_g03,main,"Vehicle (saline) arm of NAM pre-ischaemic experiment, TTC 72 h","Fig 1c (Veh, NAM panel)",mm3,,SD,PDF p.4
+R01695,R01695_g04,main,"Vehicle (saline) arm of NR pre-ischaemic experiment, TTC 72 h","Fig 1c (Veh, NR panel)",mm3,,SD,PDF p.4
+R01700,R01700_g01,main,"vehicle tMCAO 24 h TTC, dose-response experiment (vehicle at reperfusion)",Fig 2D,mm3,6,SD,p6
+R01700,R01700_g02,main,"vehicle tMCAO 24 h TTC, time-window experiment (vehicle at 5 h after reperfusion)",Fig 3D,mm3,6,SD,p7
+R01700,R01700_g03,main,"vehicle tMCAO 24 h TTC, GW6471 experiment (vehicle at 1 h after reperfusion)",Fig 8B,mm3,5,SD,"p3 (Methods 2.4), p13"
+R01702,R01702_g01,main,MCAO untreated 1 d TTC (part 1),Fig 2B,,,SD,"Results, Experimental design"
+R01702,R01702_g02,main,MCAO untreated 3 d TTC (part 1),Fig 2B,,,SD,"Results, Experimental design"
+R01702,R01702_g03,main,MCAO untreated 7 d TTC (part 1),Fig 2B,,,SD,"Results, Experimental design"
+R01702,R01702_g04,main,"MCAO untreated 3 d TTC (part 2, ML385 experiment)",Fig 4E,,,SD,"Results, Experimental design"
+R01708,R01708_g01,main,"stroke-only (tMCAO 30 min, no preconditioning) 7 DPI Nissl",Fig 1C,,7,SD,"Results, Methods"
+R01709,R01709_g01,main,MCAO/R + Vehicle (no TMAO) 24 h TTC,Fig 1D,,6,SD,Results 1; Methods
+R01711,R01711_g01,main,"MCAO untreated (grasped and suspended sham-EA), TTC 3 d",Fig. 3B,percentage of cerebral infarct volume,4,individual_points,"PDF p. 3 (methods), p. 6 (Fig. 3)"
+R01713,R01713_g01,main,"MCAO/R model group (distilled water), TTC 24 h",Fig 1B,infarct rate (%) = infarct area / total slice area,3,SEM,Methods; Results first section
+R01715,R01715_g01,main,"MCAO/R untreated, infarct volume Fig 5F",Fig. 5F,Infarct volume (%),3,SEM,PDF p. 7
+R01715,R01715_g02,main,"MCAO/R + scramble ATF4 siRNA, infarct volume Fig 5F",Fig. 5F,Infarct volume (%),3,SEM,PDF p. 7
+R01716,R01716_g01,main,"MCAO (no treatment), TTC 24 h",Fig 2C,Infarct area (%),3,SD,PDF p4 (Fig 2); p2 (Methods)
+R01716,R01716_g02,main,"MCAO + vehicle (PBS intraventricular), TTC 24 h",Fig 2C,Infarct area (%),3,SD,PDF p4 (Fig 2); p2 (Methods)
+R01718,R01718_g01,main,"MCAO + DMSO vehicle (pre-treatment), Nissl infarct 2 d",Fig 4d,"infarct size (Nissl), unit not stated in text",3,SD,Results Prophylactic; Fig 4 legend
+R01718,R01718_g02,main,"MCAO + ethyl alcohol vehicle (pre-treatment), Nissl infarct 2 d",Fig 4e,"infarct size (Nissl), unit not stated in text",3,SD,Results Prophylactic; Fig 4 legend
+R01718,R01718_g03,main,"MCAO + methyl acetate vehicle (pre-treatment), Nissl infarct 2 d",Fig 4f,"infarct size (Nissl), unit not stated in text",3,SD,Results Prophylactic; Fig 4 legend
+R01718,R01718_g04,main,"MCAO + vehicle, post-stroke atDR experiment, Nissl infarct",Fig 6k,"infarct size (Nissl), unit not stated in text",3,SD,Results Post-stroke; Fig 6 legend
+R01718,R01718_g05,main,"MCAO + vehicle, post-stroke 9-KODE experiment, Nissl infarct",Fig 6m,"infarct size (Nissl), unit not stated in text",3,SD,Results Post-stroke; Fig 6 legend
+R01721,R01721_g01,main,"control siRNA adult male SHR, 1 h tMCAO, day 7 lesion",Fig 1e,,6,SD,"Results, PDF p.3"
+R01721,R01721_g02,main,"control siRNA adult female SHR, 1 h tMCAO, day 7 lesion",Fig 1e,,7,SD,"Results, PDF p.3"
+R01721,R01721_g03,main,"control siRNA aged (12 months) male SHR, 1 h tMCAO, day 3 infarct",Fig 2c,,6,SD,"Results, PDF p.5"
+R01721,R01721_g04,main,"control siRNA aged (12 months) female SHR, 1 h tMCAO, day 3 infarct",Fig 2c,,6,SD,"Results, PDF p.5"
+R01721,R01721_g05,main,"time-matched control siRNA for 3 h delayed treatment, adult male SHR, day 7 lesion",Fig 3c,,6,SD,"Results, PDF p.6"
+R01721,R01721_g06,main,"time-matched control siRNA for 4.5 h delayed treatment, adult male SHR, day 7 lesion",Fig 3c,,6,SD,"Results, PDF p.6"
+R01721,R01721_g07,main,"control siRNA adult male C57BL/6 mouse, 1 h tMCAO, day 28 atrophy/lesion volume",Fig 4c,,7,SD,"Results, PDF p.7"
+R01721,R01721_g08,main,"control siRNA adult male db/db mouse, 35 min tMCAO, day 7 lesion",Fig 4e,,6,SD,"Results, PDF p.7"
+R01721,R01721_g09,main,"control siRNA FosDT+/+ male SD rat, 90 min tMCAO, day 7 lesion",Fig 5d,,8,SD,"Results, PDF p.9"
+R01724,R01724_g01,main,"MCAO/R model group, vehicle 0.5% CMC-Na for 14 d, TTC infarct volume ratio",Fig 13D,infarct volume ratio (%) of whole brain volume,6,SD,"PDF p.8, Methods 4.3.13"
+R01726,R01726_g01,main,"MCAO/R untreated, pharmacodynamics experiment, 72 h TTC",Fig 1C,Infarct volume (%),8,SD,p6 (Fig 1)
+R01726,R01726_g02,main,"MCAO/R untreated, mechanism experiment (LY294002), 72 h TTC",Fig 7B,Infarct rate (%),8,SD,p12 (Fig 7)
+R01730,R01730_g01,main,"PBS-treated MCAO, 48 h TTC",Fig 7B,Infarct size (%),5,SD,p12 (Fig 7); p2 Methods
+R01731,R01731_g01,main,"MCAO at ZT18 (awake period), 48 h TTC",Fig 3g (ZT18 stroke),% infarct volume,5,individual_points,PDF p8 (journal p428); Methods p2-4
+R01731,R01731_g02,main,"MCAO at ZT06 (sleep period), 48 h TTC",Fig 3g (ZT06 stroke),% infarct volume,5,individual_points,PDF p8 (journal p428); Methods p2-4
+R01734,R01734_g01,main,"fMCAo 60 min, 24 h Nissl infarct (n=3 sacrificed)",Fig 2C,% of ipsilateral hemisphere area,3,SD,"Section 3.1; Methods 2.4, 2.7, 2.10"
+R01745,R01745_g01,main,"MCAO/R (untreated), 72 h TTC",Fig 1E (MCAO/R),% infarct volume,5,SD,PDF p3 Fig 1; p4 Methods; p5 Results
+R01751,R01751_g01,main,"vehicle (saline) IA, Nissl infarct area",Fig 3,infarction area ratio (%),10,SD,Results: ProtheraCytes Reduce Cerebral Infarcts; Methods Nissl Staining
+R01751,R01751_g02,main,"vehicle (saline) IC, Nissl infarct area",Fig 3,infarction area ratio (%),10,SD,Results: ProtheraCytes Reduce Cerebral Infarcts; Methods Nissl Staining
+R01751,R01751_g03,main,"vehicle (saline) IN, Nissl infarct area",Fig 3,infarction area ratio (%),10,SD,Results: ProtheraCytes Reduce Cerebral Infarcts; Methods Nissl Staining
+R01752,R01752_g01,main,"MCAO untreated, 72 h reperfusion TTC","Fig 1A (bar chart, infarct area %)",infarct area (%),6,SD,PDF p5 (Fig 1A); Methods 2.1-2.2
+R01752,R01752_g02,main,"MCAO + sh-NC lentivirus, 72 h reperfusion TTC","Fig 1A (bar chart, infarct area %)",infarct area (%),6,SD,PDF p5 (Fig 1A); Methods 2.1-2.2
+R01753,R01753_g01,main,"MCAO + saline, TTC infarct volume",Fig 1C,infarct volume (%),5,SD,"PDF p5 (Fig 1C); Methods 2.1, 2.4"
+R01754,R01754_g01,main,tMCAo + normal saline,Fig 1F,% protection of ipsilateral hemisphere vs contralateral (hemispheric loss),4,SEM,Results: hemispheric loss; Fig 1
+R01754,R01754_g02,main,tMCAo + PNS60 (control fluid),Fig 1F,% protection of ipsilateral hemisphere vs contralateral (hemispheric loss),4,SEM,Results: hemispheric loss; Fig 1
+R01754,R01754_g03,main,tMCAo untreated,Fig 1F,% protection of ipsilateral hemisphere vs contralateral (hemispheric loss),4,SEM,Results: hemispheric loss; Fig 1
+R01757,R01757_g01,main,"IR + vehicle (DMSO) 1 h MCAO, 24 h reperfusion, TTC",Fig 1C,infarct volume (%) of contralateral hemisphere area,6,SD,PDF p4 (Fig 1C); Methods p2
+R01758,R01758_g01,main,"single mild MCAO (30 min), TTC day 3",Fig 1C-D,ratio to contralateral hemisphere area (%),5,unclear,"Sections 2.2, 2.3, 3.1, Fig 1"
+R01758,R01758_g02,main,"recurrent MCAO (two procedures, day 0 and day 7), TTC day 9",Fig 1C-D,ratio to contralateral hemisphere area (%),5,unclear,"Sections 2.2, 3.1, Fig 1"
+R01763,R01763_g01,main,"CIRI (MCAO + 0.9% NaCl) 7 d, TTC",Fig 11C,cerebral infarct volume ratio (%) = ischemia area / total area,3,SEM,"PDF p11 (Fig 11C); Methods p5, p7"
+R01764,R01764_g01,main,I/R + saline,Fig 2C,infarct ratio (%) = infarcted volume/total brain volume x 100,,SD,"p2-3, p5"
+R01767,R01767_g01,main,model (tMCAO + saline),Fig 2G,infarct volume (%),3,unclear,"p3, p5-6"
+R01775,R01775_g01,main,"Neonatal P13 MCAO, TTC day 1",Fig 2C,TTC-unstained volume (relative ischemic volume),4,SD,Results; Fig 2
+R01775,R01775_g02,main,"Adult MCAO, TTC day 1",Fig 2C,TTC-unstained volume (relative ischemic volume),4,SD,Results; Fig 2
+R01775,R01775_g03,main,"Neonatal P13 MCAO, H&E ischemic area day 1",Fig 2H,% ischemic area,3,SD,Results; Fig 2
+R01775,R01775_g04,main,"Adult MCAO, H&E ischemic area day 1",Fig 2H,% ischemic area,3,SD,Results; Fig 2
+R01775,R01775_g05,main,"Neonatal P13 MCAO, H&E ischemic area day 14",Fig 2I,% ischemic area,3,SD,Results; Fig 2
+R01775,R01775_g06,main,"Adult MCAO, H&E ischemic area day 14",Fig 2I,% ischemic area,3,SD,Results; Fig 2
+R01777,R01777_g01,main,"MCAO untreated 2 h + reperfusion, TTC infarct area %",Fig 2,Percentage of infarct area (%),15,SD,PDF p5 Results; Fig 2
+R01778,R01778_g01,main,"I/R model 1.5 h MCAO / 24 h reperfusion, untreated, TTC infarct area %",Fig 8A,Infarct area %,6,SD,PDF p9 Fig 8; p8 Results in vivo
+R01779,R01779_g01,main,MCAO vehicle (no lentivirus) 1 d TTC,Fig 2B,% infarct size relative to contralateral hemisphere,5,SD,"Results, Knockdown of VAPB-PTPIP51 exacerbated CIRI"
+R01779,R01779_g02,main,MCAO scramble (GFP lentivirus) 1 d TTC,Fig 2B,% infarct size relative to contralateral hemisphere,5,SD,"Results, Knockdown of VAPB-PTPIP51 exacerbated CIRI"
+R01780,R01780_g01,main,"MCAO + PBS intracortical injection, TTC",Fig 2D,% infarct volume / contralateral hemisphere volume,6,SD,Results: PIAS1 reduced cerebral infarction area
+R01780,R01780_g02,main,"MCAO + AAV-empty (scrambled control), TTC",Fig 2D,% infarct volume / contralateral hemisphere volume,6,SD,Results: PIAS1 reduced cerebral infarction area
+R01781,R01781_g01,main,"p-MCAO untreated, TTC infarct area",Fig 2A,% cerebral infarction area,6,SD,Results: EA improved gastrointestinal motility
+R01782,R01782_g01,main,"Wild-type dMCAO + Ago-NC (negative control miRNA analogue), 3 d infarct volume",Fig 5F,Infarct volume (%),9,SEM,PDF p5 Results 3.4; PDF p8 Fig 5
+R01787,R01787_g01,main,"I/R + CMC-Na vehicle, 24 h TTC",Fig. 3B,infarct area ratio (%) of total cross-sectional area,8,SEM,"Results, NDSP Decreases I/R-Induced Cerebral Injury in vivo"
+R01789,R01789_g01,main,I/R (untreated) 24 h TTC,Fig. 2C,infarct volume (%),6,SD,PDF p. 4
+R01789,R01789_g02,main,I/R + shNC adenovirus 24 h TTC,Fig. 2C,infarct volume (%),6,SD,PDF p. 4
+R01790,R01790_g01,main,"MCAO model group (no treatment), TTC after 7 d intervention",Fig. 2 (model group bar),mm3,5,SD,PDF p. 5
+R01792,R01792_g01,main,"tMCAO + empty BDEVs (eEVs) ICV at 6 h, TTC 30 h after tMCAO",Fig. 5B,infarct volume (%) = stroke area / total brain area,6,individual_points,PDF p. 14
+R01795,R01795_g01,main,MCAO/Reperfusion (untreated model) TTC 24 h,Fig 1D,infarct volume ratio (%),8,SD,Results: CIR/I shown in the MCAO/reperfusion rats
+R01796,R01796_g01,main,MCAO+Vehicle TTC 24 h,Fig 5b,infarct volume (%) = infarct/whole brain x100,6,SD,PDF p6
+R01796,R01796_g02,main,MCAO (untreated) TTC 24 h,Fig 5b,infarct volume (%) = infarct/whole brain x100,6,SD,PDF p6
+R01796,R01796_g03,main,MCAO(WT) MRI 24 h (C3aR KO study),Fig 2c,"corrected infarct volume, % of whole brain",6,SD,"PDF p3 (Fig 2 legend), p5 (MRI methods)"
+R01796,R01796_g04,main,MCAO+Vehicle MRI 24 h (dose screening),Fig 4b,infarct area/volume (axis not read),3,SD,PDF p5 (Fig 4)
+R01796,R01796_g05,main,MCAO (untreated) MRI 24 h (dose screening),Fig 4b,infarct area/volume (axis not read),3,SD,PDF p5 (Fig 4)
+R01797,R01797_g01,main,"pMCAo rats, Exp 1, MRI day 8 +/-1 (no therapeutic intervention)","Fig 7A (y-axis, 9 points)",infarct volume ratio per ipsilateral hemisphere volume,9,individual_points,"PDF p3 (Methods), p8 (Fig 7)"
+R01799,R01799_g01,main,MCAO/R saline control 24 h TTC (exp 1),Fig 1D,,8,SD,Methods; Fig 1 legend
+R01799,R01799_g02,main,AAV-Ctrl shRNA control 24 h TTC (exp 2),Fig 6B,,6,SD,Methods; Fig 6 legend
+R01800,R01800_g01,main,MCAO saline control 24 h TTC (Step 1),Fig 1B,mm3,5,SD,"PDF p. 3 (methods), p. 5 (Fig 1)"
+R01802,R01802_g01,main,"MCAO group (untreated) 2 h MCAO, 24 h TTC",Fig 7A,,6,SD,Results: Evaluation of in vivo anti-AIS efficacy
+R01804,R01804_g01,main,"Model group (I/R, saline) 2 h MCAO, 24 h TTC",Fig 1F,corrected infarct volume % [(contralateral - (ipsilateral - infarct))/contralateral x 100],3,SD,PDF p.2-5 (Methods; Results; Fig 1 legend)
+R01805,R01805_g01,main,"MCAO/R untreated, 90 min, 24 h reperfusion, TTC (Fig 1)",Fig 1D,% of contralateral (intact) hemisphere,6,SD,PDF p.2-5
+R01805,R01805_g02,main,"MCAO/R + control lentivirus (LV-NC), 90 min, TTC (Fig 3)",Fig 3D,% of contralateral (intact) hemisphere,6,SD,"PDF p.2, 7"
+R01805,R01805_g03,main,"MCAO/R untreated, 90 min, TTC (Fig 4 SAG experiment)",Fig 4E,% of contralateral (intact) hemisphere,3,SD,"PDF p.2, 7-9"
+R01806,R01806_g01,main,"Model group (MCAO/R, purified water), 1 h MCAO, TTC",Fig 2A,% infarct volume / (infarct + non-infarct volume),3,SD,"PDF p.3-4, 7 (Fig 2 legend)"
+R01809,R01809_g01,main,"MCAO sedentary group, 90 min, TTC",Fig 1C,% infarcted tissue (contralateral-ipsilateral red area)/contralateral red area,3,SEM,Methods: Experimental design; Results first section
+R01809,R01809_g02,main,"MCAO saline-injected group, 90 min, TTC",Fig 3D,% infarcted tissue (contralateral-ipsilateral red area)/contralateral red area,5,SEM,Methods: Experimental design; Results section 2
+R01810,R01810_g01,main,"MCAO model, saline gavage, 7 d dosing, TTC",Fig 4C,infarction rate (%),3,SD,p9 (Fig 4); p5-6 methods
+R01812,R01812_g01,main,"MCAO/R + 10% DMSO (Model), 24 h reperfusion, TTC",Fig 4B,infarct volume %,3,SEM,"p9-10 (methods, Fig 4)"
+R01812,R01812_g02,main,"MCAO/R + empty lentivirus (LV-NC), 24 h reperfusion, TTC",Fig 4B,infarct volume %,3,SEM,"p9-10 (methods, Fig 4)"
+R01813,R01813_g01,main,"MCAO/R model (no minocycline), 72 h TTC",Fig 1C,infarct volume percentage (%) of total brain tissue,3,SD,Methods; Results; Fig 1
+R01815,R01815_g01,main,"WT MCAO + olive oil, 24 h TTC",Fig 1c,infarcted volume (%),5,unclear,"p5 (Fig 1), p3 methods"
+R01815,R01815_g02,main,"GPR30 KO MCAO + olive oil, 24 h TTC",Fig 2a,infarct volume percentage,5,unclear,p6 (Fig 2)
+R01816,R01816_g01,main,"MCAO/R model (no EA), TTC",Fig 2B-C,infarct volume (%),5,SD,Methods; Results; Fig 2
+R01820,R01820_g01,main,Model Control tMCAO 24 h TTC (no ShSPI),Fig 5A,,4,SD,"Methods 4.7, Results 2.5"
+R01822,R01822_g01,main,I/R 24 h untreated MCAO 24 h TTC,"Fig 7B,C",%,5,SD,Methods (Infarct volume analysis); Results (last section)
+R01828,R01828_g01,main,"MCAO (embolic, no tPA, no PCE) 24 h TTC",Fig 2G,Infarct Volume (%),7,SD,"PDF p4 (Fig 2G), p3 (methods)"
+R01828,R01828_g02,main,tPA + Vehicle (0.5% CMC-Na) 24 h TTC,Fig 2G,Infarct Volume (%),7,SD,PDF p4 (Fig 2G)
+R01829,R01829_g01,main,MCAO/R + Vec (scramble shRNA AAV) 3 d TTC,Fig 6G,%,6,SEM,"PDF p3 (methods), p10 (Fig 6)"
+R01831,R01831_g01,main,"Model (MCAO/R + purified water), 24 h TTC",Fig 1B,infarction volume (%) = infarct/(infarct + non-infarct) x 100,5,SD,PDF p5 (Fig 1B)
+R01832,R01832_g01,main,"MCAO + PBS, 24 h TTC",Fig 1b,infarct volume ratio (sum infarct area / sum total slice area),6,SEM,Results; Fig 1 legend
+R01832,R01832_g02,main,"MCAO + PBS, 72 h TTC",Fig 1b,infarct volume ratio (sum infarct area / sum total slice area),6,SEM,Results; Fig 1 legend
+R01833,R01833_g01,main,WT tMCAO 60 min (genotype comparison),Fig 1D,,,SD,Results; Methods (Measurement of infarct volume)
+R01833,R01833_g02,main,"WT + PBS intranasal, normal diet",Fig 3B,,,SD,Results
+R01833,R01833_g03,main,WT/WT bone marrow chimera,Fig 4D,,,SD,Results
+R01833,R01833_g04,main,WT recipients of WT macrophages after clodronate,Fig 5C,,,SD,Results
+R01836,R01836_g01,main,"scr-control (scrambled sgammaPNA NPs, i.p. 4 h post-MCAo), 3 d TTC",Fig 3D,"% infarct volume (percentage of contralateral hemisphere, Swanson-corrected)",11,SD,Results (sgammaPNA-141 post-stroke reduces stroke injury); Fig 3D legend
+R01836,R01836_g02,main,"scr-control, 30 d tissue loss (chronic cohort)",Fig 6B,tissue loss (cresyl violet),7,SD,Results (brain tissue atrophy); Fig 6B legend
+R01839,R01839_g01,main,Model (MCAO + saline) TTC,Fig. 2B,Infarct volume (%) = sum of white ischemic area / sum of brain section area x 100,5,SD,"PDF p.2-5 (Methods 2.2, 2.7; Results 3.1; Fig 2)"
+R01840,R01840_g01,main,"Vehicle, stroke at ZT06, 48 h TTC",Fig. 1C,percent infarction area,5,SEM,Results: Effects of SR9009 on stroke volume
+R01840,R01840_g02,main,"Vehicle, stroke at ZT18, 48 h TTC",Fig. 1C,percent infarction area,5,SEM,Results: Effects of SR9009 on stroke volume
+R01841,R01841_g01,main,"MCAO/R non-diabetic untreated, 24 h TTC",Fig. 2J-K,infarct size (unit not stated in text),5,SEM,Results: Downregulation of miR-148a-3p aggravates cerebral ischemic injury
+R01841,R01841_g02,main,"MCAO/R non-diabetic untreated, T2WI MRI",Fig. 2H-I,infarct volume (unit not stated in text),5,SEM,Results: Downregulation of miR-148a-3p aggravates cerebral ischemic injury
+R01844,R01844_g01,main,"MCAO/R + Vehicle (3% DMSO in dH2O, oral gavage)",Fig. 1C-D,infarct percentage (infarct volume / contralateral hemisphere x 100),8,SD,"Results, first section; Methods TTC staining"
+R01844,R01844_g02,main,MCAO/R (untreated),Fig. 1C-D,infarct percentage (infarct volume / contralateral hemisphere x 100),8,SD,"Results, first section; Methods TTC staining"
+R01847,R01847_g01,main,tMCAO untreated (time course),Fig. 1C,infarct area as percent of total section area (both hemispheres),9,SEM,"Results, CP lymphatics undergo lymphangiogenesis"
+R01847,R01847_g02,main,tMCAO untreated (time course),Fig. 1C,infarct area as percent of total section area (both hemispheres),9,SEM,"Results, CP lymphatics undergo lymphangiogenesis"
+R01847,R01847_g03,main,tMCAO untreated (time course),Fig. 1C,infarct area as percent of total section area (both hemispheres),9,SEM,"Results, CP lymphatics undergo lymphangiogenesis"
+R01847,R01847_g04,main,tMCAO + DMSO (MAZ51 control),Fig. 5E,infarct area as percent of total section area (both hemispheres),6,SEM,"Results, VEGFR-3 inhibition reduces brain infarct"
+R01847,R01847_g05,main,tMCAO + PBS via CCA (VEGF-C156S control),Fig. 6C,infarct area as percent of total section area (both hemispheres),3,SEM,"Results, Immediate VEGF-C delivery"
+R01847,R01847_g06,main,tMCAO + PBS via CCA (VEGF-C156S control),Fig. 6C,infarct area as percent of total section area (both hemispheres),3,SEM,"Results, Immediate VEGF-C delivery"
+R01857,R01857_g02,main,"Longa: temporary CCA ligation + short-tip filament, 60 min fMCAo",Fig 4D (and 4C mm3),"% (corrected infarct volume, Swanson's correction)",10,SD,PDF p13 Fig 4
+R01860,R01860_g01,main,"MCAO model group, no treatment (restrained only), TTC at end of 7-day intervention",Fig 2B,% (infarct volume / whole brain volume),9,SD,PDF p4 Fig 2B; p3 methods
+R01868,R01868_g01,main,MCAO model group (vehicle) 72 h TTC,Fig 2C,%,6,SEM,"Results, EA Attenuated Ischemic Injury"
+R01869,R01869_g01,main,"MCAO/R + empty vector lentivirus, TTC",Fig 7C,%,6,SD,PDF p10 Fig 7C; p6 Results
+R01869,R01869_g02,main,MCAO/R untreated (no vector) TTC,Fig 7C,%,6,SD,PDF p10 Fig 7C; p6 Results
+R01872,R01872_g01,main,"MCAO/R + 0.1% DMSO vehicle, 7 d, TTC",Fig 6C,infarct area/total area (%),6,SD,PDF p9 (Fig 6C); methods p4
+R01873,R01873_g01,main,"vehicle, MCAO at ZT4-7 (daytime), 24 h MRI",Fig 1A / 1D,,6,SEM,Results; Fig 1
+R01873,R01873_g02,main,"vehicle, MCAO at ZT13-16 (night), 24 h MRI",Fig 1D,,6,SEM,Results; Fig 1D
+R01874,R01874_g01,main,"MCAO untreated, 72 h TTC",Fig 1E,Infarct volume (%),5,SD,PDF p4
+R01874,R01874_g02,main,"MCAO + sham electroacupuncture (tail root), 72 h TTC",Fig 1E,Infarct volume (%),5,SD,PDF p4
+R01883,R01883_g01,main,"MCAo 1 h + 24 h reperfusion, untreated, TTC",Fig 3B,corrected infarct volume ratio to contralateral hemisphere,2,SD,Methods (in vivo); Results 2.2
+R01883,R01883_g02,main,"MCAo 90 min + 24 h reperfusion, untreated, TTC",Fig 3B,corrected infarct volume ratio to contralateral hemisphere,2,SD,Methods (in vivo); Results 2.2
+R01883,R01883_g03,main,"MCAo 2 h + 24 h reperfusion, untreated, TTC",Fig 3B,corrected infarct volume ratio to contralateral hemisphere,2,SD,Methods (in vivo); Results 2.2
+R01885,R01885_g01,main,Vehicle (saline + 10% DMSO) 72 h TTC,Fig 1c,Infarction volume (%),8,SEM,"PDF p5 (Fig 1), p3 (Methods)"
+R01890,R01890_g01,main,"M (MCAO, untreated) TTC",Fig 2B,percentage of cerebral infarction area (infarct area / total brain area x 100%),6,SD,"Results 3.2; Methods 2.2, 2.7"
+R01890,R01890_g02,main,MCAO + control mimic (negative control adenovirus) TTC,Fig 2B,percentage of cerebral infarction area (infarct area / total brain area x 100%),6,SD,"Results 3.2; Methods 2.2, 2.3"
+R01894,R01894_g01,main,"pooled vehicle controls (caADAMTS13, TNK, r-tPA vehicles) 24 h MRI lesion volume",Fig 2C,,19,SD,Results
+R01895,R01895_g01,main,"MCAO + saline, 24 h TTC infarction area",Fig 2b,,12,SEM,Results: Evaluation of the Neurological Protection
+R01901,R01901_g01,main,tMCAO (no exercise),"Fig. 1B (T2WI infarct volume, tMCAO group)",,3,SD,Results section 1; Figure 1 legend
+R01902,R01902_g02,main,Iso Ab (isotype IgG),Fig. 1c,% infarct area / total brain,5,SD,Results section 1
+R01902,R01902_g03,main,MCAO/R (DPBS),Fig. 3b,MRI infarction area,3,SD,Results MRI section
+R01908,R01908_g01,main,"I/R group, saline vehicle iv, 24 h TTC",Fig 1D,infarct area (%),8,individual_points,"PDF p2-3 (Methods), p3 Fig 1"
+R01910,R01910_g01,main,"MCAO + saline, experiment 1 (Kir dose-response), TTC day 7",Fig 1B,infarction volume (%),6,SD,PDF p6-7 methods; p25 Fig 1
+R01910,R01910_g02,main,"MCAO + saline, experiment 2 (ITSA-1/SAHA), TTC day 7",Fig 5B,cerebral infarct volume (%),6,SD,PDF p14 text; p29 Fig 5
+R01911,R01911_g01,main,"MCAO model group (24 h), TTC",Fig 2C,infarct volume ratio,5,SD,"Results; Methods (Model establishment, Cerebral infarction volume assessment)"
+R01912,R01912_g01,main,"NS (saline) group, MCAO, 24 h TTC",Fig 6C,infarct volume percentage (total infarct volume / total brain volume x 100),6,SEM,Methods; Results (Elevated plasma PAGln aggravates brain infarction)
+R01913,R01913_g01,main,"tMCAO + 0.5% CMC-Na vehicle, 72 h TTC",Fig 2a,infarct volume (%),5,SD,PDF p8 (Fig 2); p2-3 methods
+R01913,R01913_g02,main,"dMCAO (permanent distal electrocoagulation) vehicle, 72 h TTC",Fig 3a,infarct volume (%),5,SD,PDF p9 (Fig 3); p3 methods
+R01917,R01917_g01,main,"water gavage control, 72 h cresyl violet",Fig 4A,% of hemisphere volume,5,SEM,Results: Cerebral I/R injury; Methods: Cresyl violet
+R01918,R01918_g01,main,"untreated I/R group, 24 h TTC",Fig 1 (infarct volume panel),% (infarct volume / whole brain volume x 100),6,SD,"PDF p3-4: Methods, Results, Fig 1"
+R01921,R01921_g01,main,"model group (MCAO/R, no intervention), TTC after 3-day intervention",Fig 2,% (contralateral hemisphere volume - non-infarcted ipsilateral volume)/contralateral volume,4,SD,PDF p3-6
+R01925,R01925_g01,main,"tMCAO/R + shNC AAV9 (control virus), 24 h TTC",Fig 2E-F,,6,SD,"PDF p2-4, 6"
+R01927,R01927_g01,main,"MCAO untreated, MRI day 7",Fig 2B,cerebral infarct volume (axis unit not stated; ~20-32),6,SD,PDF p6
+R01929,R01929_g01,main,"PMCAO + saline, 24 h TTC",Fig. 1C,infarct volume ratio (%) = infarct area / total brain area x 100,5,SD,"PDF p.3 (Methods), p.5-6 (Results, Fig 1 legend)"
+R01933,R01933_g01,main,"MCAO + empty lentivirus vector (oe-NC), 90 min, 72 h TTC",Fig 1A (bar chart),infarct volume (%),6,SD,PDF p.2-5
+R01933,R01933_g02,main,"MCAO untreated (no vector), 90 min, 72 h TTC",Fig 1A (bar chart),infarct volume (%),6,SD,PDF p.2-5
+R01934,R01934_g01,main,"MCAO untreated, 1 h filament, MRI day 2","Fig 1d (yellow bars, day 2)",infarct volume ratio (%),10,SD,PDF p.2-3
+R01934,R01934_g02,main,"MCAO untreated, 1 h filament, MRI day 4","Fig 1d (yellow bars, day 4)",infarct volume ratio (%),10,SD,PDF p.2-3
+R01934,R01934_g03,main,"MCAO untreated, 1 h filament, MRI day 7","Fig 1d (yellow bars, day 7)",infarct volume ratio (%),10,SD,PDF p.2-3
+R01935,R01935_g01,main,"CKIIa-miR-141/200c double transgenic, oil vehicle, 1 h MCAO, 24 h TTC",Fig 3a,,10,SD,Results; Methods
+R01935,R01935_g02,main,"CKIIa-miR-181a/b-1 double transgenic, oil vehicle, 1 h MCAO, 24 h TTC",Fig 4a,,7,SD,Results; Methods
+R01937,R01937_g01,main,"MCAO/R + LV-NC (lentiviral negative control), 60 min, 72 h TTC",Fig 1D,"infarct volume (%), percentage of ipsilateral hemisphere area",5,SEM,"PDF p.2, 5"
+R01937,R01937_g02,main,"MCAO/R untreated, 60 min, 72 h TTC",Fig 1D,"infarct volume (%), percentage of ipsilateral hemisphere area",5,SEM,"PDF p.2, 5"
+R01940,R01940_g03,main,"MCAO 1 h + vehicle i.v., 24 h TTC",Fig 2C,Infarct Volume (%),6,SD,"PDF p.2, 4 (Results 2.2)"
+R01941,R01941_g01,main,"MCAO untreated (no acupuncture), 90 min filament, 7 d TTC",Fig 2D,% (infarct area / total brain area),3,SD,Methods; Results (Neurological Deficits)
+R01942,R01942_g01,main,IRI saline control day 1 TTC,"Fig 3C (text cites Fig 2C,D)",infarct volume ratio (unit not stated),3,SD,Results: Effect of G-Rb1 on recovery of neurological function
+R01942,R01942_g02,main,IRI saline control day 3 TTC,"Fig 3C (text cites Fig 2C,D)",infarct volume ratio (unit not stated),3,SD,Results: Effect of G-Rb1 on recovery of neurological function
+R01942,R01942_g03,main,IRI saline control day 7 TTC,"Fig 3C (text cites Fig 2C,D)",infarct volume ratio (unit not stated),3,SD,Results: Effect of G-Rb1 on recovery of neurological function
+R01942,R01942_g04,main,IRI saline control day 14 TTC,"Fig 3C (text cites Fig 2C,D)",infarct volume ratio (unit not stated),3,SD,Results: Effect of G-Rb1 on recovery of neurological function
+R01945,R01945_g01,main,"I/R model, saline pre-treatment, 2 h MCAO, 24 h TTC",Fig 5B,% of infarcted tissue relative to sham group,5,SD,Results 3.7
+R01946,R01946_g01,main,Model (MCAO + saline nasal) 72 h TTC,"Fig 1G,H",infarct area (unit not stated),3,SD,Results 2.1; Methods 4.3-4.4
+R01947,R01947_g01,main,"Control (MCAO + saline), T2 MRI 2 weeks (before treatment)",Fig 5F,mm3,6,SEM,PDF p7 (journal p1626)
+R01947,R01947_g02,main,"Control (MCAO + saline), T2 MRI 3 weeks (after treatment)",Fig 5F,mm3,6,SEM,PDF p7 (journal p1626)
+R01947,R01947_g03,main,"Control (MCAO + saline), TTC 3 weeks",Fig 5E,mm3,6,IQR,PDF p7 (journal p1626)
+R01949,R01949_g01,main,MCAO model (vehicle),Fig. 3B,infarct ratio (%),6,SEM,PDF p2 methods; p7 Fig 3
+R01951,R01951_g01,main,model (saline vehicle) 24 h TTC,Fig 1B,Infarct volumes (%),8,SD,PDF p5
+R01951,R01951_g02,main,model (saline) SR-717 experiment,Fig 3F,Infarct volumes (%),6,SD,PDF p7
+R01951,R01951_g03,main,model (saline) sulfasalazine experiment,Fig 3H,Infarct volumes (%),6,SD,PDF p7
+R01951,R01951_g04,main,model (saline) RU.521 experiment,Fig 3J,Infarct volumes (%),6,SD,PDF p7
+R01951,R01951_g05,main,model (saline) Tmem173gt experiment,Fig 3L,Infarct volumes (%),6,SD,PDF p7
+R01954,R01954_g01,main,vehicle (0.9% NaCl i.c.v.) MRI day 1,Fig 3B,mm3,6,SEM,Results 3.1; Figure 3
+R01954,R01954_g02,main,vehicle (0.9% NaCl i.c.v.) MRI day 7,Fig 3B,mm3,6,SEM,Results 3.1; Figure 3
+R01954,R01954_g03,main,vehicle (0.9% NaCl i.c.v.) MRI day 14,Fig 3B,mm3,6,SEM,Results 3.1; Figure 3
+R01954,R01954_g04,main,vehicle (0.9% NaCl i.c.v.) MRI day 21,Fig 3B,mm3,6,SEM,Results 3.1; Figure 3
+R01958,R01958_g01,main,"Model (untreated I/R, saline + Kolliphor HS15 vehicle) 24 h TTC",Fig 2b,Infarct area (%),4,unclear,"p3-4 methods; p5, p7 Results/Fig 2"
+R01961,R01961_g01,main,MCAO (no treatment) T2WI ischemic volume,Fig 2A,ischemic volume (%),,SD,p2 methods; p4 Fig 2A (image checked)
+R01962,R01962_g01,main,"MCAO/R + saline, TTC day 3",Fig 1E,infarct volume (unit not stated in text),6,SD,Materials and Methods; Results section 1
+R01965,R01965_g01,main,"Young (3-6 mo) stroke, water vehicle, 24 h infarct area",Fig 6D (left),unstained area / total brain area (% of whole brain slice),4,SEM,Results: NR improves stroke induced motor deficits and infarct area
+R01965,R01965_g02,main,"Aged (18-20 mo) stroke, water vehicle, 24 h infarct area",Fig 6D (right),unstained area / total brain area (% of whole brain slice),4,SEM,Results: NR improves stroke induced motor deficits and infarct area
+R01966,R01966_g01,main,MCAO/R (no drug) 24 h TTC,Fig 1B,mm3,5,SD,p2 Methods; p5 Fig 1B (image checked)
+R01968,R01968_g01,main,"tMCAO-vehicle, 60 min, TTC day 3",Fig 5B,% (contralateral minus non-infarcted ipsilateral area)/(2 x contralateral area),,SEM,PDF p9
+R01970,R01970_g01,main,pMCAO vehicle 1 d TTC,Fig 1B,,6,SEM,Results 2.1; Fig 1 legend
+R01970,R01970_g02,main,pMCAO vehicle 3 d TTC,Fig 1E,,6,SEM,Results 2.1; Fig 1 legend
+R01975,R01975_g01,main,"Mild ischemia 45 min, 48 h TTC",Fig 2A,% of total brain volume (edema corrected),6,unclear,PDF p4
+R01975,R01975_g02,main,"Moderate ischemia 60 min, 48 h TTC",Fig 2A,% of total brain volume (edema corrected),6,unclear,PDF p4
+R01975,R01975_g03,main,"Mild ischemia 45 min, 15 d TTC",Fig 2A,% of total brain volume (edema corrected),,unclear,PDF p4
+R01975,R01975_g04,main,"Moderate ischemia 60 min, 15 d TTC",Fig 2A,% of total brain volume (edema corrected),,unclear,PDF p4
+R01976,R01976_g01,main,"MCAO + DMSO vehicle, 90 min, 24 h TTC",Fig 2C,% of contralateral hemisphere (edema corrected),8,SD,"Results: Impact of hypericin on neurological function, brain water content, and infarct volume"
+R01982,R01982_g01,main,vehicle-injected MCAO 24 h TTC,Fig 1C (+Vehicle),Infarct volume (%),5,individual_points,"PDF p4 (Fig 1C), p2 methods"
+R01982,R01982_g02,main,untreated MCAO 24 h TTC,Fig 1C (MCAO),Infarct volume (%),5,individual_points,PDF p4 (Fig 1C)
+R01983,R01983_g01,main,model group (drinking water) 24 h TTC,Fig 1B,Infarcted volume (%) (infarct volume/whole brain volume x100),6,SD,PDF p3 (Fig 1B)
+R01984,R01984_g01,main,"NS (saline) SHR permanent MCAO, infarct day 35",Fig 2G (NS),Infarct Volume (mm3),,individual_points,PDF p2 (Fig 2G)
+R01984,R01984_g02,main,"EPC-GFP control cells SHR permanent MCAO, infarct day 35",Fig 2G (EPC-GFP),Infarct Volume (mm3),,individual_points,PDF p2 (Fig 2G)
+R01985,R01985_g01,main,F0 normoxic (21% O2) tMCAO 48 h,Fig 1C,mm3,20,individual_points,PDF p7 (Fig 1)
+R01985,R01985_g02,main,F1 male normoxic-parent offspring tMCAO 48 h,Fig 1E,mm3,11,individual_points,PDF p7 (Fig 1)
+R01985,R01985_g03,main,F1 female normoxic-parent offspring tMCAO 48 h,Fig 1G,mm3,14,individual_points,PDF p7 (Fig 1)
+R01999,R01999_g01,main,"I/R (MCAO, no intervention) 24 h TTC",Fig 1d,infarct volume (%),3,SEM,"PDF p3 (Fig 1d), p4 methods"
+R00012,R00012_g01,sensitivity,"SH rats no treatment, embolic clot, 24 h TTC (Exp 1 Group 1)","Fig 2A (SHR blood embolus, untreated)",mm3,8,SD,PDF p. 2-4
+R00012,R00012_g02,sensitivity,"WK rats no treatment, embolic clot, 24 h TTC (Exp 1 Group 3)","Fig 2A (WKY blood embolus, untreated)",mm3,8,SD,PDF p. 2-4
+R00012,R00012_g03,sensitivity,"SH rats filament MCAO, delayed mechanical reperfusion at 6 h, no drug (Exp 2 Group 1)","Fig 2A (SHR filament MCAO, RP)",mm3,8,SD,PDF p. 2-4
+R00016,R00016_g01,sensitivity,"Dnmt+/+ littermates, 30 min MCAo, 72 h reperfusion",Fig 4A,mm3,14,SEM,Results: Smaller cerebral lesions; Fig 4
+R00016,R00016_g03,sensitivity,"Vehicle wild-type 129/SV, 30 min MCAo, 72 h reperfusion",Fig 5,mm3,5,SEM,Results: Pharmacological inhibition; Fig 5
+R00062,R00062_g01,sensitivity,"normoglycemic permanent MCAO, 24 h TTC","Fig. 3, NG 24 h bar",% of (affected) hemisphere,8,unclear,"PDF p.5, Fig. 3"
+R00119,R00119_g03,sensitivity,"normothermia, 2 h MCAO + 3 h reperfusion, DWI MRI",Fig. 2f (2h/3h normothermia bar),mm3,6,SD,PDF p7 Fig. 2f
+R00119,R00119_g04,sensitivity,"normothermia, 2 h MCAO + 8 h reperfusion, DWI MRI",Fig. 2f (2h/8h normothermia bar),mm3,6,SD,PDF p7 Fig. 2f
+R00208,R00208_g01,sensitivity,"Permanent MCAO, untreated",Fig 1B and 1C (P bar),mm3,6,SD,PDF p2-3 (article pp 572-573)
+R00208,R00208_g02,sensitivity,"Transient 1 h MCAO, control (70:30 N2O/O2)",Fig 1B,mm3,,SD,PDF p2-3 (article pp 572-573)
+R00208,R00208_g03,sensitivity,"Transient 2 h MCAO, control (70:30 N2O/O2)",Fig 1B,mm3,,SD,PDF p2-3 (article pp 572-573)
+R00208,R00208_g04,sensitivity,"Transient 3 h MCAO, control (70:30 N2O/O2)",Fig 1B,mm3,,SD,PDF p2-3 (article pp 572-573)
+R00208,R00208_g05,sensitivity,"Transient 4 h MCAO, control (70:30 N2O/O2)",Fig 1B,mm3,,SD,PDF p2-3 (article pp 572-573)
+R00264,R00264_g01,sensitivity,"saline, injected day 1, acute infarct",Fig 4a (saline bar),percent of hemisphere,8,SEM,"p3 (Fig 4a legend), p4 Methods"
+R00264,R00264_g02,sensitivity,"saline, injected day 3, infarct at 14 d",Fig 4b (3 d saline bar),percent of hemisphere,8,SEM,"p3 (Fig 4b legend), p4 Methods"
+R00264,R00264_g03,sensitivity,"saline, injected day 7, infarct at 14 d (FN-439 comparison)",Fig 4b (7 d FN saline bar),percent of hemisphere,8,SEM,"p3 (Fig 4b legend), p4 Methods"
+R00264,R00264_g04,sensitivity,"PBS-Tween vehicle, daily from day 7, infarct at 14 d (BB-94 comparison)",Fig 4b (7 d BB control bar),percent of hemisphere,8,SEM,"p3 (Fig 4b legend), p4 Methods"
+R00264,R00264_g05,sensitivity,"saline, FN-439/VEGF rescue experiment, infarct at 14 d",Fig 4h (saline bar),mm3,7,SEM,"p3 (Fig 4h legend), p4 Methods"
+R00282,R00282_g01,sensitivity,"control medium i.v. at 3 h, MRI cohort, DWI lesion volume at 24 h","Fig 2D (DWI, 1 day, control bar)",mm3,6,SD,"PDF p5, Fig 2D; p3 Table I"
+R00322,R00322_g01,sensitivity,"saline, LPS dose-response experiment, 60 min MCAO, TTC % volume",Fig 1A (saline bar),% infarct volume (infarct volume/ischemic hemisphere volume x 100),6,SEM,"PDF p3 (Fig 1 legend), p2 methods"
+R00322,R00322_g02,sensitivity,"saline, time-course of LPS preconditioning, 60 min MCAO, TTC % area of fifth section",Fig 1B (saline),% area of fifth coronal section,6,SEM,"PDF p3 (Fig 1 legend, methods)"
+R00322,R00322_g03,sensitivity,"saline-treated wild-type (B6129F2/J), 60 min MCAO, TTC % volume",Fig 1C (WT saline),% infarct volume,6,SEM,PDF p3 (Fig 1 legend)
+R00322,R00322_g04,sensitivity,"saline-pretreated + aCSF icv, 33 min MCAO, TTC % volume",Fig 5 (saline + aCSF bar),% infarct volume,8,SEM,"PDF p9 (Fig 5 legend), p3 methods"
+R00333,R00333_g01,sensitivity,"vehicle (0.9% saline i.p.) for LPS, 30 min MCAo, 24 h",Fig 1A (vehicle bar),volume of ischemic damage (unit not given in text),6,SEM,Methods; Results (Fig 1 legend)
+R00333,R00333_g02,sensitivity,"vehicle (PBS + 0.5% BSA) for IL-1b dose-response, 30 min MCAo, 24 h",Fig 2A (vehicle bar),volume of ischemic damage (unit not given in text),6,SEM,Methods; Results (Fig 2 legend)
+R00333,R00333_g03,sensitivity,"vehicle for IL-1b time course, 30 min MCAo, 24 h","Fig 3A (vehicle, 24 h)",volume of ischemic damage (unit not given in text),6,SEM,Results (Fig 3 legend)
+R00333,R00333_g04,sensitivity,"vehicle for IL-1b time course, 30 min MCAo, 8 h","Fig 3A (vehicle, 8 h)",volume of ischemic damage (unit not given in text),6,SEM,Results (Fig 3 legend)
+R00333,R00333_g05,sensitivity,"vehicle for IL-1b time course, 30 min MCAo, 4 h","Fig 3A (vehicle, 4 h)",volume of ischemic damage (unit not given in text),6,SEM,Results (Fig 3 legend)
+R00333,R00333_g06,sensitivity,"control IgG + vehicle (neutrophil-depletion experiment), 30 min MCAo, 24 h",Fig 7E (IgG + vehicle),volume of ischemic damage (unit not given in text),6,SEM,Results (Fig 7 legend)
+R00339,R00339_g01,sensitivity,"HIF-1aF/F (Cre-negative littermate) untreated, 30 min MCAo, 4 d","Fig 4B (HIF-1aF/F, 4 d)",infarct volume (unit not stated in text),,SD,Methods; Results (Fig 4 legend)
+R00339,R00339_g02,sensitivity,"HIF-1aF/F vehicle (i.p.) pretreatment, 30 min MCAo, 4 d","Fig 8C (V bar, HIF-1aF/F)",infarct volume (unit not stated in text),6,SD,Results (Fig 8 legend)
+R00339,R00339_g03,sensitivity,"HIF-1aF/F normoxia (21% O2) before MCAo, 30 min MCAo, 4 d","Fig 9 (HIF-1aF/F, N)",infarct volume (unit not stated in text),,SD,Results (Fig 9 legend)
+R00339,R00339_g04,sensitivity,"wild-type C57BL/6J normoxia (21% O2) before MCAo, 30 min MCAo, 4 d","Fig 9 (Wt, N)",infarct volume (unit not stated in text),,SD,Results (Fig 9 legend)
+R00384,R00384_g01,sensitivity,"Saline, WT, 60 min MCAO (dose-response)",Fig 2 (saline bar),"% infarct (indirect, relative to contralateral hemisphere)",6,SEM,p5
+R00384,R00384_g02,sensitivity,"Saline, WT, 60 min MCAO (time window, pooled saline)",Fig 3 (saline bar),"% infarct (indirect, relative to contralateral hemisphere)",4,SEM,p5
+R00384,R00384_g03,sensitivity,"Saline, TNF+/+ (C57Bl/6), 40 min MCAO",Fig 5 (TNF+/+ saline bar),"% infarct (indirect, relative to contralateral hemisphere)",4,SEM,p6
+R00448,R00448_g01,sensitivity,"wild-type untreated 30 min MCAO, 48 h NeuN histology",Fig 1b (table of mean ± SD),mm3,17,SD,PDF p3-4
+R00467,R00467_g01,sensitivity,"vehicle (PBS) 15 min pre-MCAo, 2 h MCAo, TTC 22 h reperfusion",Fig 1B (also Fig 2 pooled vehicle),mm3,4,SEM,PDF p. 6-7
+R00486,R00486_g02,sensitivity,"untreated MCAO CD11c/EYFP Tg, 40 min, 24 h reperfusion",Fig 1,mm3,3,SEM,Results (first section)
+R00509,R00509_g04,sensitivity,WT vehicle (saline) cortical infarct 72 h,Fig 8B,% of corrected tissue volume (cortex),7,SEM,PDF p9
+R00526,R00526_g01,sensitivity,"tMCAO alone 100 min, 24 h TTC",Fig 5B (tMCAO bar),% infarct volume vs ipsilateral hemisphere,5,SEM,PDF p7
+R00585,R00585_g01,sensitivity,"Wild-type littermates, MCAO 60 min",Fig. 6h right (total infarct % of ischemic hemisphere); Fig. 6h left (mm3 per coronal level),% of ischemic hemisphere (Fig. 6h right); mm3 by coronal level (Fig. 6h left),10,SEM,PDF p. 7 (Fig. 6h); p. 5-6 text
+R00620,R00620_g01,sensitivity,"control (30% O2) 45 min tMCAO, 24 h reperfusion",Fig 5B (control bar),mm3,7,SEM,PDF p8
+R00620,R00620_g02,sensitivity,"control (30% O2) permanent MCAO, 12 h",Fig 5C (control bar),mm3,7,SEM,PDF p8
+R00648,R00648_g01,sensitivity,"control ischemia (30 min CCA occlusion + permanent distal MCAo), TTC at 2 d",Fig 1B (control ischemia 30 min),infarct size normalized to the non-ischemic cortex,7,SEM,"Results 3.1, Fig 1 legend"
+R00650,R00650_g01,sensitivity,"permanent MCAO, MRI lesion volume at 24 h",Fig 4 (LV from MD/MK; T2W at 24 h),mm3,3,unclear,Results; Fig 4
+R00650,R00650_g02,sensitivity,"45 min transient MCAO, MRI lesion volume at 24 h",Fig 8 (LV from MD/MK; T2W at 24 h),mm3,6,unclear,Results; Fig 8
+R00655,R00655_g01,sensitivity,"vehicle (10% DMSO, 2 ul ICV) 1 h MCAO, TTC 24 h",Fig 10A (vehicle bar),,6,unclear,"Results, Fig 10"
+R00688,R00688_g02,sensitivity,"WT female 6-wk, 60 min tMCAO, 24 h TTC",Fig 2A (bottom),mm3,6,SEM,Results section 1
+R00688,R00688_g03,sensitivity,"WT male 6-month, 60 min tMCAO, 24 h TTC",Fig 2A (bottom),mm3,6,SEM,Results section 1
+R00688,R00688_g04,sensitivity,"WT male 6-wk, 60 min tMCAO, day 3 TTC",Fig 2A (bottom),mm3,6,SEM,Results section 1
+R00688,R00688_g05,sensitivity,"WT male 6-wk, permanent MCAO, 24 h TTC",Fig 2A (bottom),mm3,6,SEM,Results section 1
+R00700,R00700_g01,sensitivity,MCAO + vehicle (HBC),Fig 2E,,6,SEM,Section 3.5
+R00719,R00719_g01,sensitivity,WT 15-min tMCAO,Fig 1C,% of contralateral,5,SEM,PDF p3
+R00719,R00719_g02,sensitivity,WT 60-min tMCAO,Fig 1C,% of contralateral,5,SEM,PDF p3
+R00749,R00749_g01,sensitivity,vehicle 48 h TTC (fasudil experiment),Fig 7B,mm3,9,SEM,PDF p7 (Fig 7); p2 methods
+R00781,R00781_g01,sensitivity,"WT mice saline vehicle 10 min after pMCAO, infarct 24 h",Fig 1G,mm3,6,SEM,PDF p4 (Fig 1G); Methods p2
+R00844,R00844_g03,sensitivity,vehicle control 7 d TTC,Fig 4E,% of contralateral hemisphere volume (swelling-corrected),,unclear,Results: Therapeutic time window; Fig 4D-F
+R00844,R00844_g04,sensitivity,saline control 7 d TTC,Fig 4E,% of contralateral hemisphere volume (swelling-corrected),,unclear,Results: Therapeutic time window; Fig 4D-F
+R00895,R00895_g01,sensitivity,"I/R (untreated MCAO) 2 h + 24 h reperfusion, TTC","Fig 1b (SD error bar, I/R bar; mean 32.0 stated in text)",% infarct as part of total brain area,6,SD,PDF p3-4
+R00921,R00921_g01,sensitivity,"icv vehicle (saline minipump) pMCAO, 3 d",Fig 1A (Ctl bar),% of ipsilateral hemisphere volume,9,unclear,"PDF p2, p7"
+R00921,R00921_g02,sensitivity,"iv vehicle 1 h after pMCAO, 3 d",Fig 5A (control bar),% of ipsilateral hemisphere volume,5,SEM,"PDF p4, p7"
+R00921,R00921_g03,sensitivity,"intranasal vehicle 3 h after pMCAO, 3 d","Fig 7A (Ctl bar, 3 days)",% of ipsilateral hemisphere volume,7,unclear,"PDF p5, p7"
+R00921,R00921_g04,sensitivity,"intranasal vehicle 3 h after pMCAO, 7 d","Fig 7A (Ctl bar, 7 days)",% of ipsilateral hemisphere volume,7,unclear,"PDF p5, p7"
+R00937,R00937_g01,sensitivity,PBS control (t-MCAO),Fig 4B (PBS bar),cm3 (damage volume),6,SD,PDF p6 (Fig 4)
+R00948,R00948_g01,sensitivity,Model (vehicle) MCAO,Fig 6B (Model bar),% of total volume (axis: cerebral ischemia area %),6,SD,PDF p9 (Fig 6B)
+R00956,R00956_g01,sensitivity,Aged (24 mo) vehicle/aged-MCAO,Fig 1B (veh bar); Fig 2A day 1 (Aged-MCAO),% brain infarction volume,8,SEM,PDF p4
+R00956,R00956_g02,sensitivity,Aged (24 mo) vehicle/aged-MCAO,Fig 2A day 3 (Aged-MCAO),% brain infarction volume,,SEM,PDF p4
+R00956,R00956_g03,sensitivity,Aged (24 mo) vehicle/aged-MCAO,Fig 2A day 7 (Aged-MCAO),% brain infarction volume,,SEM,PDF p4
+R00956,R00956_g04,sensitivity,Young (4 mo) MCAO,Fig 2A day 1 (Young-MCAO),% brain infarction volume,,SEM,PDF p4
+R00956,R00956_g05,sensitivity,Young (4 mo) MCAO,Fig 2A day 3 (Young-MCAO),% brain infarction volume,,SEM,PDF p4
+R00956,R00956_g06,sensitivity,Young (4 mo) MCAO,Fig 2A day 7 (Young-MCAO),% brain infarction volume,,SEM,PDF p4
+R00956,R00956_g07,sensitivity,Middle-aged (12 mo) MCAO,Fig 2A day 1 (Middle aged-MCAO),% brain infarction volume,,SEM,PDF p4
+R00956,R00956_g08,sensitivity,Middle-aged (12 mo) MCAO,Fig 2A day 3 (Middle aged-MCAO),% brain infarction volume,,SEM,PDF p4
+R00956,R00956_g09,sensitivity,Middle-aged (12 mo) MCAO,Fig 2A day 7 (Middle aged-MCAO),% brain infarction volume,,SEM,PDF p4
+R01073,R01073_g01,sensitivity,"G2 control: MCAO + 200 uL PBS, lesion volume day 28 (H&E)",Fig 2,m3 (as printed),15,SD,"Results, Histological studies; Methods"
+R01105,R01105_g01,sensitivity,MCAO+vehicle (1-3 d) Nissl infarct day 3,Fig 5B,% (total infarct volume / contralateral hemispheric volume x 100),8,SD,Methods; Results; Fig 5 legend
+R01139,R01139_g01,sensitivity,"Faim2+/+ (wild-type) saline vehicle, 3x5000 U/kg EPO experiment, 30 min MCAO, 72 h histology",Fig 1c (vehicle Faim2+/+ bar),mm3,9,SEM,"PDF p4 (Fig 1), p6 Methods/Results"
+R01139,R01139_g02,sensitivity,"Faim2+/+ (wild-type) saline vehicle, 3x90000 U/kg EPO experiment, 30 min MCAO, 72 h histology",Fig 2b (vehicle Faim2+/+ bar),mm3,7,SEM,"PDF p5 (Fig 2), p6 Results"
+R01147,R01147_g01,sensitivity,"Saline model group, dose-response experiment, p-MCAo, 24 h TTC",Fig 5b (Model bar),% of contralateral hemisphere area (sum of 7 slices),7,SEM,"PDF p9 (Fig 5), p5-6 Methods"
+R01147,R01147_g02,sensitivity,"Saline model group, TBN vs NXY-059 vs TMP comparison, p-MCAo, 24 h TTC",Fig 5e (Model bar),% of contralateral hemisphere area (sum of 7 slices),7,SEM,"PDF p9 (Fig 5), p5-6 Methods"
+R01192,R01192_g01,sensitivity,"Vehicle (saline + 10% DMSO) + I/R, 24 h TTC",Fig 2C,% of ipsilateral hemispheric volume,,SD,PDF p5 (Fig 2C)
+R01217,R01217_g01,sensitivity,"Control (volume-matched water gavage, 8 weeks) + MCAO 90 min, 24 h TTC",Fig 2B,% of total ipsilateral hemisphere,6,SEM,Methods (Transient Focal Cerebral Ischemia); Fig 2
+R01248,R01248_g01,sensitivity,"tMCAO+vehicle (untargeted siRNA), 100 min, 24 h TTC","Fig 5C (first bar, tMCAO+vehicle)",% infarct volume (percent ratio between volumes of hemispheres ipsilateral and contralateral to tMCAO),5,SEM,"PDF p2 (methods), p7 (Fig 5)"
+R01263,R01263_g01,sensitivity,"tamoxifen-treated wild-type control (Cre-negative floxed littermates), 60 min MCAO, 24 h TTC","Fig 6A (CTR, individual points)",% infarcted volume vs ipsilateral hemisphere,7,SD,"PDF p8 (results), p10 (Fig 6)"
+R01343,R01343_g01,sensitivity,"WT neonatal tMCAO 3 h, injury volume 72 h reperfusion",Fig 3J,,,SEM,Results; Fig 3 legend
+R01346,R01346_g01,sensitivity,Lenti (empty lentivirus ICV) 24 h TTC,Fig 4b,relative infarct area (ipsilateral infarct area / contralateral area),6,IQR,PDF p6 (journal p156)
+R01363,R01363_g01,sensitivity,"WT 60 min tMCAO, day 7",Fig 1d,,7,SD,PDF p4 (Fig 1)
+R01378,R01378_g01,sensitivity,MCAO control (no RIC) 24 h TTC,Fig 2b,"% (infarct volume, total of six sections)",6,SD,p6
+R01378,R01378_g02,sensitivity,MCAO + normal saline i.v. 24 h TTC,Fig 6b,"% (infarct volume, total of six sections)",6,SD,p8-9
+R01384,R01384_g01,sensitivity,MCAO + 0.9% saline i.v. 24 h TTC,Fig 5D,,6,SD,"p5, p9-10"
+R01432,R01432_g01,sensitivity,"Stroke (saline vehicle), 2 h MCAO + 48 h reperfusion","Fig 1a (infarct volume bar chart, Stroke bar)",%,8,SD,PDF p2 and p4
+R01456,R01456_g01,sensitivity,"MCAO/R + Ad-shNC, 48 h TTC",Fig 1c,unlabelled 'Infarct volume' (axis 0-0.8),5,SEM,PDF p3 (Fig 1c); p2 Methods
+R01475,R01475_g02,sensitivity,"Untreated MCAO, 60 min, 24 h TTC (Fig 3C, shACE-2 hPMSC experiment)",Fig 3C,% Infarcted area (Edema adjusted),6,SEM,PDF p.5 and p.7 (Fig 3C)
+R01505,R01505_g01,sensitivity,"Vehicle (fibrin glue + 0.1% BSA-PBS), MCAO","Fig. 1A (infarction size, vehicle)",mm3,15,SD,PDF p.4 Fig. 1A; Methods p.2
+R01526,R01526_g01,sensitivity,"MCAO normoglycemia (NG) 20 min, 4 h reperfusion, MAP2 infarct area",Fig 1E (MCAO+NG bar),mm2 (MAP2-negative infarct area),5,SEM,PDF p5 (Fig 1E); p2-3 Methods
+R01564,R01564_g01,sensitivity,"Model (MCAO, saline) Day 3 TTC","Fig 6G (Model, Day 3)",Infarct volume (%),3,SD,PDF p12 (Fig 6G); p4 Methods
+R01564,R01564_g02,sensitivity,"Model (MCAO, saline) Day 5 TTC","Fig 6G (Model, Day 5)",Infarct volume (%),3,SD,PDF p12 (Fig 6G); p4 Methods
+R01589,R01589_g01,sensitivity,"MCAO untreated, day 7 TTC",Fig 9D (MCAO bar),Infarcted area of whole brain %,5,unclear,PDF p14 (Fig 9D); p5-6 Methods
+R01589,R01589_g02,sensitivity,"MCAO + NC (ZFAS1 empty plasmid) + Scramble agomir, day 7 TTC",Fig 9D (MCAO+NC+Scramble bar),Infarcted area of whole brain %,5,unclear,PDF p14 (Fig 9D); p5-6 Methods
+R01592,R01592_g01,sensitivity,"vehicle (65% ethanol/35% saline i.v. 2 h after reperfusion), 72 h TTC",Fig 7B,,6,SD,Results; Figure 7
+R01612,R01612_g01,sensitivity,"MCAO untreated, 24 h TTC (Fig 2)",Fig 2D,Cerebral infarction volume (%),10,SD,p9 (journal p510)
+R01612,R01612_g02,sensitivity,"MCAO untreated, 24 h TTC (Fig 5, GPX4/COX-2 experiment)",Fig 5G,Cerebral infarction volume (%),10,SD,p12 (journal p513)
+R01660,R01660_g01,sensitivity,"MCAO untreated, day 7 TTC",Fig 4B (infarct volume bar chart),Infarct volume (%),8,SD,PDF p10 (Fig 4); methods p5-7
+R01660,R01660_g02,sensitivity,"MCAO + RVG-vector-EVs, day 7 TTC",Fig 4B (infarct volume bar chart),Infarct volume (%),8,SD,PDF p10 (Fig 4); methods p5-7
+R01677,R01677_g01,sensitivity,"Vehicle MCAO, pre-ischemic protocol, 72 h TTC",Fig 4A2,Infarct volume (%),6,SEM,PDF p7-8 (Fig 4)
+R01677,R01677_g02,sensitivity,"Vehicle MCAO, post-ischemic protocol, 72 h TTC",Fig 4B2,Infarct volume (%),6,SEM,PDF p7-8 (Fig 4)
+R01701,R01701_g01,sensitivity,"MCAO + oe-NC, 24 h TTC",Fig 3C (infarct volume mm3 bar with points),Infarct volume (mm3),6,SD,PDF p8 (Fig 3); methods p3-5
+R01710,R01710_g01,sensitivity,untreated tMCAO 3 h after reperfusion,Fig 4d,Infarct Volume (%) (adjusted infarct volume),6,unclear,p7
+R01710,R01710_g02,sensitivity,untreated tMCAO 6 h after reperfusion,Fig 4d,Infarct Volume (%) (adjusted infarct volume),6,unclear,p7
+R01710,R01710_g03,sensitivity,untreated tMCAO 10 h after reperfusion,Fig 4d,Infarct Volume (%) (adjusted infarct volume),6,unclear,p7
+R01710,R01710_g04,sensitivity,untreated tMCAO 24 h after reperfusion,Fig 4d,Infarct Volume (%) (adjusted infarct volume),6,unclear,p7
+R01717,R01717_g01,sensitivity,"MCAO untreated, TTC infarct area",Fig 1a,Cerebral infarction area in rats %,6,SD,"p2 (methods), p6 (Fig 1a)"
+R01762,R01762_g01,sensitivity,"WT + Dtx tMCAo 60 min, MRI infarct 24-48 h",Fig 9F,"percentage of infarct volume (planimetric, T2-weighted MRI)",4,SEM,Results; Fig 9
+R01808,R01808_g01,sensitivity,"MCAO untreated, FtL knockdown experiment, 24 h TTC",Fig 2D,infarct volume (%),5,SD,p6 (Fig 2)
+R01808,R01808_g02,sensitivity,"MCAO + ASO-NC (scrambled), FtL experiment, 24 h TTC",Fig 2D,infarct volume (%),5,SD,p6 (Fig 2)
+R01808,R01808_g03,sensitivity,"MCAO untreated, HIF1a knockdown experiment, 24 h TTC",Fig 7C,infarct volume (%),5,SD,p11 (Fig 7)
+R01808,R01808_g04,sensitivity,"MCAO + ASO-NC (scrambled), HIF1a experiment, 24 h TTC",Fig 7C,infarct volume (%),5,SD,p11 (Fig 7)
+R01814,R01814_g01,sensitivity,MCAO/R + sh-NC 24 h TTC,Fig 1D,Infarct value (%),5,SD,PDF p6
+R01814,R01814_g02,sensitivity,MCAO/R untreated 24 h TTC,Fig 1D,Infarct value (%),5,SD,PDF p6
+R01814,R01814_g03,sensitivity,MCAO/R + oe-NC + oe-NC 24 h TTC,Fig 4E,Infarct value (%),5,SD,PDF p10
+R01835,R01835_g01,sensitivity,tMCAO model (vehicle 0.5% CMC-saline) 24 h TTC,Fig 2b,Ischemic volume (%),5,SD,PDF p4
+R01851,R01851_g01,sensitivity,MCAO untreated 24 h TTC,Fig 6B,Infarct volume (%),5,SD,PDF p10
+R01876,R01876_g01,sensitivity,MCAO/R control,Figure 1B,% of non-ischemic hemisphere,10,SEM,p5 (Fig 1)
+R01877,R01877_g01,sensitivity,WT/tMCAO,Figure 2D,% of total brain volume,6,SD,p7 (Fig 2)
+R01877,R01877_g02,sensitivity,WT/Vehicle,Figure 4D,% of total brain volume,6,SD,p9 (Fig 4)
+R01882,R01882_g01,sensitivity,Vehicle (saline 5% ethanol),Figure 3D,% atrophy (100 - lesioned/contralesional volume x100),8,SEM,p6 (Fig 3D)
+R01887,R01887_g01,sensitivity,MCAO+CaMKIIa-hM4Di+Vehicle,Figure 1e,% infarcted volume relative to contralateral side,10,SD,"p3, Fig 1 (p5)"
+R01887,R01887_g02,sensitivity,MCAO+GAD67-hM4Di+Vehicle,Figure 1e,% infarcted volume relative to contralateral side,10,SD,"p3, Fig 1 (p5)"
+R01887,R01887_g03,sensitivity,MCAO+RVG-NC-EVs,Figure 7b,% infarct volume,10,SD,"p10, Fig 7 (p13)"
+R01889,R01889_g01,sensitivity,MCAO + AAV2/9-shNC,Figure 1a,corrected infarct volume (%),5,SEM,p5 (Fig 1)
+R01889,R01889_g02,sensitivity,MCAO (saline),Figure 7a,corrected infarct volume (%),6,SEM,p12 (Fig 7)
+R01899,R01899_g01,sensitivity,AAV-CON + MCAO,Figure 2E,% of contralateral (infarction volume),6,SD,p8 (Fig 2)
+R01899,R01899_g02,sensitivity,MCAO/R (24 h) untreated,Figure 8C,% of contralateral (infarction volume),6,SD,p15 (Fig 8)
+R01906,R01906_g01,sensitivity,"tMCAO + PBS vehicle, dose-response experiment",Fig 2H (vehicle bar),relative infarct volume index (%): ipsilateral infarct volume/contralateral entire volume x 100,5,SEM,"PDF p.3 (methods), p.7 (Fig 2)"
+R01906,R01906_g02,sensitivity,"tMCAO + PBS vehicle, control-peptide/inactivated protein experiment",Fig 2K (vehicle bar),relative infarct volume index (%): ipsilateral infarct volume/contralateral entire volume x 100,5,SEM,PDF p.7 (Fig 2)
+R01920,R01920_g01,sensitivity,"MCAO control, 1% CMC vehicle, 2 h MCAO + 22 h reperfusion",Fig 2c (Group II),mm3,6,SEM,PDF p.2-5
+R01931,R01931_g01,sensitivity,"NC agomir i.c.v. + t/MCAO, 24 h TTC","Fig 3C (infarction volume, Control MCAO)",infarction volume (%),6,SD,p7-8 Fig 3C
+R01938,R01938_g01,sensitivity,"MCAO Model group (saline gavage x7 d), 24 h TTC",Fig 7B (Model),cerebral infarction area (%),3,SD,p10 Fig 7B
+R01939,R01939_g01,sensitivity,"MCAO 60 min, no intervention, TTC infarct (Fig 5C)",Fig 5C,,3,SEM,"Results, Fig 5"
+R01953,R01953_g01,sensitivity,MCAO/R (saline),"Fig 1C right bar chart, MCAO/R bar",Infarct ratio (%) = infarct volume/total brain volume x 100,6,SD,"p3 Fig 1; Methods 2.1, 2.3"
+R01963,R01963_g01,sensitivity,"CIR (MCAO/R, no treatment) TTC day 7",Fig 6b,% infarct area (infarct area / contralateral hemisphere area),5,SD,"PDF p3 (methods), p10 (Fig 6)"
+R01981,R01981_g01,sensitivity,"MCAO control, normal saline, 60 min, TTC 24 h (total stroke volume)","Fig 8a (Total, Control bar)",unlabelled y-axis (Fig 8a); text says percentage of total stroke volume,5,unclear,PDF p12

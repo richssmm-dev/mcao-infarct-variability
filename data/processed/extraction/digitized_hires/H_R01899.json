@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01899",
+ "groups": [
+  {
+   "group_id": "R01899_g01",
+   "figure_id": "Figure 2E",
+   "image": "data/raw/pdf_pages/fig_R01899_g01_H.png",
+   "page": 7,
+   "dpi": 600,
+   "calibration": {
+    "p0": 714.5,
+    "v0": 0,
+    "p1": 76.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 218.5,
+   "err_px": 180.5,
+   "mean": 62.19,
+   "dispersion_value": 4.77,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 38.0,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "AAV-CON bar. Upper cap centre (rows 180-181) vs bar top edge (218.5). Caption says mean +/- SD."
+  },
+  {
+   "group_id": "R01899_g02",
+   "figure_id": "Figure 8C",
+   "image": "data/raw/pdf_pages/fig_R01899_g02_H.png",
+   "page": 15,
+   "dpi": 600,
+   "calibration": {
+    "p0": 959.5,
+    "v0": 0,
+    "p1": 40.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 309.0,
+   "err_px": 261.5,
+   "mean": 56.63,
+   "dispersion_value": 4.09,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 47.0,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "MCAO/R bar. Mean taken as midpoint of the two caps (309 px, outer edge of bar top); upper cap 261.5, lower 355.5 -> SD 4.09 (upper 4.13, lower 4.05)."
+  }
+ ]
+}

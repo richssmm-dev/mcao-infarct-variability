@@ -1,0 +1,37 @@
+{
+ "screen_id": "R00420",
+ "groups": [
+  {
+   "group_id": "R00420_g01",
+   "figure_id": "Figure 1B (WT, valsartan -)",
+   "panel": "B WT bars",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00420_1B_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 356,
+    "v0": 0,
+    "p1": 50,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "points": [
+    10.1,
+    21.1,
+    25.3,
+    21.2,
+    13.7,
+    3.9
+   ],
+   "n": 6,
+   "unit": "% of total sectional area",
+   "confidence_0_to_1": 0.6,
+   "note": "Figure 1B shows ischemic area per coronal section (1-6) only; no whole-brain total bar. WT bar per section read (points = sections 1-6), not animals. No single control mean readable; mean left null."
+  }
+ ]
+}

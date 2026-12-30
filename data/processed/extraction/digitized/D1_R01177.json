@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01177",
+ "groups": [
+  {
+   "group_id": "R01177_g01",
+   "figure_id": "Fig 5B",
+   "panel": "B Vehicle (saline) bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01177_fig5B_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 344,
+    "v0": 0,
+    "p1": 44,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 94,
+   "err_px": 85,
+   "mean": 66.67,
+   "dispersion_value": 2.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.8,
+   "note": "Label says MCAO + saline; read the Vehicle bar (saline). The adjacent MCAO bar reads the same mean (~66.7, err end ~90 px -> ~1.2 smaller SD)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "screen_id": "P00070",
+ "pass": "D2",
+ "blind": false,
+ "groups": [
+  {
+   "group_id": "P00070_g01",
+   "figure_id": "Fig S1H",
+   "panel": "WT",
+   "image": "data/raw/preprint_figures/P00070_p64.png",
+   "page": 64,
+   "calibration": {
+    "axis": "y",
+    "p0": 2667.5,
+    "v0": 0,
+    "p1": 2399.5,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 2597,
+   "err_px": 15,
+   "dispersion_type": "SEM",
+   "n": 14,
+   "unit": "% lesion volume per total brain volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Second reading, not blind: read for D1 in the same session. Re-measured. Ticks at 2399.5, 2465.5, 2533.5, 2600.5 and 2667.5, 67 pixels per five per cent. The cap is the 26-pixel run at 2582 and the bar fill starts at 2596 and is full width from 2597, so the whisker is fifteen pixels. Legend states means plus or minus SEM with n = 14 for the wild type. The implied CV near 0.8 is the widest in the stratum, and the plotted points, running from about 1 to 16 per cent, support it."
+  }
+ ]
+}

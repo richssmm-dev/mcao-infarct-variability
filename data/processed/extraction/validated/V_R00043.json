@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00043",
+ "groups": [
+  {
+   "group_id": "R00043_g03",
+   "figure_id": "Fig. 2 (24 h before MCAO, DMSO)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00043_g03_V.png",
+   "calibration": {
+    "p0": 746,
+    "v0": 0,
+    "p1": 60,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 272,
+   "err_px": 187,
+   "mean": 207.3,
+   "dispersion_value": 37.2,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Page text with the value was incidentally visible when locating the figure."
+  }
+ ]
+}

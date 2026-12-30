@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01553",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation method or statement; model rats assigned to treatments without description."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male rats, 220 ± 20 g overall; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding reported for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No deaths or exclusions reported; 16 per group split into subsets of eight."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "RT-qPCR of rat brain CBS/NMDAR described; only PC12 cell mRNA results shown."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Fig 2A swaps SAM/AOAA doses versus Methods; TTC animal numbers per analysis unclear."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Only room temperature controlled. Ethics statement cites only the human-subjects committee; animal work follows NIH Guide."
+}

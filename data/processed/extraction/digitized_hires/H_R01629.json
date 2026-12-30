@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01629",
+ "groups": [
+  {
+   "group_id": "R01629_g04",
+   "figure_id": "Fig 10F",
+   "image": "C:/Users/06444876907/AppData/Local/Temp/claude/s/866623745113/scratchpad/r29g.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 915,
+    "v0": 20,
+    "p1": 150,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 538,
+   "err_px": 474,
+   "mean": 24.93,
+   "dispersion_value": 0.83,
+   "dispersion_type": "SEM/SD not stated; error bar (cap top)",
+   "px_per_errorbar": 6.4,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Model group bar; cap centre line used (thin cap). Native px ~6.4 (64 px at 10x upscale). Previous 0.795 vs 0.83."
+  }
+ ]
+}

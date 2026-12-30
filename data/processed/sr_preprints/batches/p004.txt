@@ -1,0 +1,771 @@
+BATCH p004 -- 42 records: P00127 .. P00168
+
+### P00127 | 2022 | Preprint | Lang: NA
+TI: Identification of Molecular Biomarkers Associated With Stroke Progression Using WGCNA and SVM-RFE
+AB: <h4>Background: </h4> Stroke is the second most common cause of death worldwide and the leading cause of long-term severe
+    disability with neurological impairment worsening within hours after stroke onset and being especially involved with motor
+    function. So far, there are no established and reliable biomarkers to prognose stroke. Early detection of biomarkers that can
+    prognose stroke is of great importance for clinical intervention and prevention of clinical deterioration of stroke.
+    <h4>Methods: </h4> TGSE119121 dataset was retrieved from the Gene Expression Integrated Database (Gene Expression Omnibus,
+    GEO) and weighted gene co-expression network analysis (WGCNA) was conducted to identify the key modules that could regulate
+    disease progression. Moreover, functional enrichment analysis was conducted to study the biological functions of the key
+    module genes. The GSE16561 dataset was further analyzed by the Support Vector Machines coupled with Recursive Feature
+    Elimination (SVM-RFE )algorithm to identify the top genes regulating disease progression. The hub genes revealed by WGCNA were
+    associated with disease progression using the receiver operating characteristic curve (ROC) analysis. Subsequently, functional
+    enrichment of the hub genes was performed by deploying gene set variation analysis (GSVA). The changes at gene level were
+    transformed into the changes at pathway level to identify the biological function of each sample. Finally, the expression
+    level of the hub gene in the rat infarction model of MCAO was measured using RT-qPCR for validation. <h4>Results: </h4> WGCNA
+    analysis revealed four hub genes: DEGS1, HSDL2, ST8SIA4 and STK3. The result of GSVA showed that the hub genes were involved
+    in stroke progression by regulating the p53 signal pathway, the PI3K signal pathway, and the inflammatory response pathway.
+    The results of RT-qPCR indicated that the expression of the four HUB genes was increased significantly in the rat model of
+    MCAO. <h4>Conclusion: </h4> Several genes, such as DEGS, HSDL2, ST8SIA4 and STK3, were identified and associated with the
+    progression of the disease. Moreover, it was hypothesized that these genes may be involved in the progression stroke by
+    regulating the P53 signal, the PI3K signal, and the inflammatory response pathway, respectively. These genes have potential
+    prognostic value and may serve as biomarkers for predicting stroke progression. The early identification of the patients at
+    risk of progression is essential to prevent clinical deterioration and provide a reference for future research.
+
+### P00128 | 2022 | Preprint | Lang: NA
+TI: A self-developed MyD88 inhibitor across the blood-brain barrier fully reverses acute cerebral ischemia-reperfusion injury
+AB: <h4>Background: </h4> The acute ischemia-reperfusion injury that occurs after an ischemic stroke is almost inevitable. In treating
+    ischemic stroke, the prevention and treatment of cerebral ischemia-reperfusion injury (CIRI) is an undeniable difficulty
+    clinically. Despite increasing studies being done on the subject, medicines showing effective neurological improvements after
+    reperfusion is still minimal. This study aims to investigate the effects of a self-developed MyD88 inhibitor (TJ-M2010-5) on
+    CIRI and its mechanism. <h4>Methods: </h4>: The middle cerebral artery occlusion (MCAO) model was used to simulate CIRI in
+    mice. BV-2 cells were cultured for the mechanism study by LPS stimulation in vitro. Neurological deficit score and cerebral
+    infarction volume were studied. Immunofluorescence staining was used to measure neuronal damage and apoptosis in the brain.
+    The anti-inflammation effect of TJ-M2010-5 was evaluated by analyzing the expression of inflammatory cytokines, activation of
+    microglia and infiltration of peripheral myeloid cells. The expression of TLR4/Myd88/NF-κB signaling pathway protein was
+    detected by Simple Western. The concentrations of TJ-M2010-5 in blood and brain were analyzed by LC-MS methods. <h4>Results:
+    </h4>: The cerebral infarction volume decreased in mice treated with TJ-M2010-5, with the most prominent decrease in
+    approximately 80% of the original infarction volume. Moreover, the downregulation of apoptosis and NeuN protein expression in
+    the brain of infarction area further indicated that neuronal damage was alleviated. TJ-M2010-5 treatment also reduced the
+    infiltration ratio of peripheral myeloid cells in the cerebral infarction area and increased the proportion of inactive
+    microglia. The inflammatory cytokines decreased after TJ-M2010-5 treatment in infarction area and supernatant. TJ-M2010-5
+    downregulated the expression of iNOS and inhibited TLR4/MyD88/NF-κB signaling pathway in vivo and in vitro. In addition,
+    TJ-M2010-5 could freely pass through the blood-brain barrier. <h4>Conclusions: </h4>: TJ-M2010-5 has shown to have an
+    excellent therapeutic effect on CIRI by inhibiting TLR4/Myd88/NF-κB signaling pathway to decrease excessive inflammatory
+    response, showing the potential to change the history that there is no effective medicine for the treatment of CIRI. and also
+    has the potential to be utilized in brain neuroinflammatory diseases.
+
+### P00129 | 2022 | Preprint | Lang: NA
+TI: Lactobacillus Plantarum -derived extracellular vesicles protect against ischemic brain injury via the microRNA-101a-3p/c-Fos/TGF-β
+    axis cross-species
+AB: <title>Abstract</title> <p>Objective As nanoscale membrane vesicles, extracellular vesicles (EVs) are actively released by cells
+    and have recently been observed to assume an important role in the treatment of ischemic stroke. However, the source of EVs
+    currently reported for the treatment of ischemic stroke is tightly restricted to mammals. Moreover, these EVs are limited in
+    clinical translation due to the high cost of cell culture. In species other than mammals, <italic>Lactobacillus
+    Plantarum</italic> culture is low-cost and high-yield. Notwithstanding, it is poorly identified whether <italic>Lactobacillus
+    Plantarum</italic>-derived EVs (LEVs) can be applied across species for the treatment of ischemic stroke. Methods LEVs were
+    injected into mice via the tail vein immediately after transient middle cerebral artery occlusion (tMCAO) modeling. Infarct
+    volumes, neurological scores, and neuron apoptosis were examined 3 days following the ischemic episode. The expression of
+    microRNA (miRNA) and the target gene in neurons and peri-infarct regions of the post-ischemic brain were measured for
+    mechanistic analyses. Results LEVs crossed the blood-brain barrier and were taken up by neurons both in vitro and in vivo. LEV
+    treatment attenuated neuron apoptosis following oxygen-glucose deprivation (OGD). In vivo findings displayed that LEV
+    treatment substantially reduced neurological deficits and brain infarct size in tMCAO mice. High-throughput sequencing
+    exhibited that miR-101a-3p expression was prominently elevated by LEV treatment in OGD-induced neurons, and corroborating
+    findings were detected in tMCAO mice treated with LEVs. Mechanistically, c-Fos was directly targeted by miR-101a-3p. Moreover,
+    c-Fos manipulated ischemia-induced neuron apoptosis in vitro and in vivo through the TGF-β1 pathway. miR-101a-3p inhibition
+    aggravated ischemia-induced neuron apoptosis in vitro and in vivo, and miR-101a-3p overexpression triggered opposite results.
+    Conclusion Our results elaborated for the first time that LEVs might inhibit neuron apoptosis and injury across species via
+    the miR-101a-3p/c-Fos/TGF-β axis, which may provide novel ideas and targets for the treatment of ischemic stroke and is also
+    of significance for the clinical translation of EVs.</p>
+
+### P00130 | 2022 | Preprint | Lang: NA
+TI: Neuroprotective effects of a cardioplegic combination (adenosine, lidocaine, and magnesium) on an ischemic stroke model
+AB: <title>Abstract</title> <p>Adenosine, lidocaine, and magnesium (ALM) formula is a clinically available cardioplegic solution. We
+    examined the effects of low dose ALM on ischemic stroke with cell and animal models. Cobalt chloride
+    (CoCl<sub>2</sub>)-treated SH-SY5Y cells were used as our surrogate model to mimic oxygen-glucose deprivation condition. The
+    cells were incubated with different dilutions of the ALM authentic solution (1.0 mM adenosine, 2.0 mM lidocaine, 5 mM MgSO4 in
+    EBSS). At the concentration of 2.5%, ALM significantly reduce CoCl<sub>2</sub>-induced cell loss. The protective effect
+    remained if ALM was given 1 hour within the insult. We then used transient middle cerebral artery occlusion to investigate the
+    therapeutic effects of ALM <italic>in vivo</italic>. Rats were randomly assigned to two groups: the experimental (ALM) group
+    vs. control (saline) group, and infusion was given during the ischemia for one hour. The infarction area was significantly
+    reduced in the ALM group (5.0% ± 2.0% vs. 23.5%±5.5%, p=0.013). The neurological deficits was reduced in the ALM group
+    (Modified Longa score: 0 [0-1] vs.2 [1–2], p=0.047). The neuroprotective effect was substantiated by the reduction of various
+    neuron injury markers in the plasma. These results demonstrated the neuroprotective effects of ALM and may provide a new
+    therapeutic strategy for ischemic stroke.</p>
+
+### P00131 | 2022 | Preprint | Lang: NA
+TI: Lipidomics Analysis Reveals Protective Effect of Myriocin on Cerebral Ischemia/Reperfusion Model Rats
+AB: <title>Abstract</title> <p>Ceramide accumulation has been associated with ischemic stroke. Myriocin is an effective SPT inhibitor,
+    which reduces the levels of ceramides by inhibiting <italic>de novo</italic> synthesis pathway. However, the role of myriocin
+    in cerebral ischemia/reperfusion (I/R) injury and its underlying mechanism remains unknown. The present study established an
+    experimental rat model of middle cerebral artery occlusion (MCAO). We employed UPLC-Q-TOF/MS-based lipidomic analysis to
+    identify the disordered lipid metabolites and the effects of myriocin in cerebral cortical tissues of rats. In this study, we
+    found 15 characterized lipid metabolites involved in sphingolipid and glycerophospholipid metabolism in cerebral I/R-injured
+    rats, which were significantly reversed by myriocin. Specifically, the mRNA expression of metabolism-related enzyme genes was
+    detected by real-time quantitative polymerase chain reaction (RT-qPCR).We demonstrated that myriocin could regulate the mRNA
+    expression of ASMase, NSMase, SGMS1, SGMS2, ASAH1, ACER2, ACER3 involved in sphingolipid metabolism and PLA2 involved in
+    glycerophospholipid metabolism. Moreover, TUNEL and western blot assay showed that myriocin played a key role in regulating
+    neuronal cell apoptosis. In summary, the present work provides a new perspective for a systematic study of metabolic changes
+    in ischemia stroke and the therapeutic applications of myriocin.</p>
+
+### P00132 | 2022 | Preprint | Lang: NA
+TI: Electroacupuncture Treatment Ameliorates Post-Stroke Intestinal Inflammation Injury via Regulating the Balance of Treg / γδ T
+    Cells
+AB: <title>Abstract</title> <p>Much evidence suggests that gut immunity homeostasis plays a vital role in regulating neuroinflammatory
+    response under ischemic stroke. Acupuncture is an effective treatment for post-stroke rehabilitation. However, little is known
+    about the effect of acupuncture on intestinal injury after stroke. Herein, we observed the intestinal inflammatory response
+    and barrier's impairment of the post-stroke rats to explore the mechanism of electroacupuncture (EA) against cerebral ischemia
+    injury from the brain-gut axis. Rats were randomized to the sham operation group (SHAM), the middle cerebral artery occlusion
+    group (MCAO), and the MCAO plus EA treatment group (MEA). Triphenyl tetrazolium chloride (TTC) staining and Longa neurologic
+    score were performed to evaluate the outcomes after ischemic stroke. Inflammatory factors expression levels in the serum,
+    ischemic hemisphere brain, and small intestine were detected. Additionally, the morphology change of small intestine was
+    evaluated via analyzing villus height and smooth muscle thickness. Meanwhile, the expression of tight-junction proteins,
+    including Zonula Occludens-1(ZO-1), Occludin and Claudin-1, was detected to evaluate the impact of EA on mucosal permeability
+    in the small intestine. The percentage of Treg cells (CD45<sup>+</sup>CD4<sup>+</sup>Foxp3<sup>+</sup>) and γδ T cells
+    (CD45<sup>+</sup>CD4<sup>−</sup>γδ T <sup>+</sup>) were measured to assess the effect of EA on T cells. Our data showed that
+    EA could significantly decrease the brain infarction volume and intestine barrier injury of the ischemic stroke rats. At the
+    same time, it effectively suppressed the post-stroke inflammation response of the ischemic brain, small intestine, and
+    peripheral serum. More importantly, EA treatment increased the percentage of Treg cells in the small intestine while reducing
+    the rate of γδ T cells, and ultimately increased the ratio of Treg/ γδ T cells. These results suggested that EA could
+    ameliorate intestinal inflammation damage by regulating the Treg/ γδ T cell polarity shift and improving the intestine barrier
+    integrity post-stroke. It may be one of the mechanisms underlying the anti-ischemic injury effects of acupuncture on
+    stroke.</p>
+
+### P00133 | 2022 | Preprint | Lang: NA
+TI: Blocking SUR1-TRPM4 reduces neuronal loss in peri-infarct area via stimulating TGFα released by microglia
+AB: <h4>Background: </h4> As a sequel of ischemic stroke, selective neuronal loss (SNL) mediated by activated microglia and
+    consequential neuroinflammation affects the salvageable peri-infarct area (PIA) and hampers the functional recovery following
+    reperfusion therapy. Recent evidence indicates that inhibition of sulfonylurea receptor 1-transient receptor potential M4
+    (SUR1-TRPM4) exerts a robust protective effect against inflammation. Hence, we hypothesized that blocking SUR1-TRPM4 channels
+    reduced SNL after brain ischemia in the PIA. Methods Mice subjected to temporary middle cerebral artery occlusion (tMCAO) for
+    1 h and reperfusion for 24 h were adopted to mimic the pathophysiological changes of ischemic stroke. Gene expression,
+    neuronal apoptosis, and protein content were tested by RNA-sequencing, TUNEL staining, Western blot, respectively. Results
+    After tMCAO, abundant neuronal apoptosis appeared in the PIA, with remarkable up-regulation and co-localization of SUR1 and
+    TRPM4. Blocking the SUR1-TRPM4 channel by glibenclamide (GLB, a SUR inhibitor) and Trpm4 gene deletion ( Trpm4 −/− )
+    distinctly alleviated apoptotic neurons in the PIA. To explore the potential mechanism of blocking SUR1-TRPM4, we compared
+    gene expression in brain tissues of Trpm4 −/− and wild-type mice after tMCAO modeling using RNA-sequencing and identified 217
+    differentially expressed genes. Among them, the expression of Tgfα was significantly higher in Trpm4 −/− mice compared with
+    that in wild-type mice after tMCAO. GLB treatment significantly increased the expression of TGFα in microglia, as validated by
+    Western Blot and immunofluorescence staining. Moreover, intracerebroventricular injection of recombinant TGFα significantly
+    alleviated the neuronal loss in the PIA and improved neurological outcome after tMCAO. In vitro , we subjected BV-2 microglia
+    cells to oxygen-glucose deprivation or lipopolysaccharide stimulation and found significant up-regulation and co-localization
+    of SUR1 and TRPM4, while blocking SUR1-TRPM4 with GLB and 9-phenanthrol (9-Phe, a TRPM4 inhibitor) increased the expression
+    and release of TGFα by activating the CaMKII/CREB pathway. BV-2 microglia derived conditioned medium after oxygen-glucose
+    deprivation or lipopolysaccharide stimulation induced apoptosis of SH-SY5Y cells, which could be inhibited by applying GLB and
+    9-Phe on BV-2. Furthermore, direct application of recombinant TGFα alleviated neuronal apoptosis mediated by BV-2 microglia
+    conditioned medium. Conclusions Collectively, our findings indicate that blocking SUR1-TRPM4 in microglia alleviates SNL,
+    probably by up-regulating the expression and release of TGFα.
+
+### P00134 | 2022 | Preprint | Lang: NA
+TI: Zhongfeng capsule protects against cerebral ischemia-reperfusion injury via mediating PI3K/Akt and TLR4/NF-κB signal pathway
+    regulated neuronal apoptosis and inflammatory reaction
+AB: Inflammation reactions and neuronal apoptosis are the major pathophysiological mechanism of cerebral ischemia/reperfusion injury
+    (CI/RI). Zhongfeng capsules (ZFCs), composed of panax notoginseng, hirudo, red ginseng, eupolyphaga, pangolin scales, rhubarb,
+    and radix salviae miltiorrhizae. It has been reported that composition of ZFCs has a definite curative effect on CI/RI. Thus
+    far, the specific molecular mechanisms of ZFCs remain unclear. This article would set rats model of middle cerebral artery
+    occlusion(MCAO) to research the probable mechanisms of ZFCs underlying inflammation reactions and neuronal apoptosis signaling
+    pathways. Our analyses revealed that in the ZFCs treatment group, there was an obvious decrease in neurologic impairment, as
+    well as alleviation of the area of cerebral infarction, cerebral edema, histopathologyrats and neuronal apoptosis were also
+    alleviated. The IL-1β, IL-6, and TNF-α were found to be down-regulated expression in the ZFC treatment group as well as the
+    expression of Bcl-2, p-PI3K, p-Akt, and I-κBα was increased and the expression level of TLR4, NF-κB, Bax, caspase-3 was tended
+    to decrease. The results indicated that ZFCs was effective in protecting the brain against CI/RI. One of their neuro-
+    protective mechanisms may be associated with TLR4/NF-κB signalling, and they may negatively regulate the transcriptional
+    activity of NF-κB and the secretion of downstream inﬂammatory factors. Another of their neuro-protective mechanisms may occur
+    by regulating the expression of Bcl-2-Bax proteins of PI3K/Akt pathway. Our findings could facilitate that the suppressing
+    PI3K/Akt signal pathway-mediated neuronal apoptosis, suppressing TLR4/NF-κB signal pathway-mediated inflammatory reaction were
+    the potential mechanisms for the regulations, activation of PI3K/Akt pathway can inhibit the secretion of proinflammatory
+    cytokines, which may be another functional mechanism of ZFCs against CI/RI.
+
+### P00135 | 2022 | Preprint | Lang: NA
+TI: Activation of PPARβ/δ by DHA induces VEGF-A expression to promote angiogenesis in the cerebral ischemia penumbra
+AB: The ischemia penumbra is an area of brain tissue where is damaged but not yet dead after ischemic stroke,it has the potential for
+    functional recovery provided if local blood flow can be reestablished.Docosahexaenoic acid (DHA) is protective after
+    experimental ischemic stroke.To explore DHA promote angiogenesis underlying mechanisms of angiogenesis in the cerebral
+    ischemia penumbra, Male Sprague-Dawley rats underwent 2h of middle cerebral artery occlusion (MCAo) and treated with DHA
+    (5mg/kg, IV) 1h after.Neuro-behavioral assessments and 2, 3, 5-Triphenyltetrazolium chloride (TTC) staining was used to assess
+    the cerebral infarction volume on hours 6, 12, 24,48 and 72, PPARβ/δ、VEGF-A、VEGFR2 and P-VEGFR2 expression were measured by
+    Western blotting、brain tissue expressions of TNF-α, IL-1β and NF-κB were assessed using ELISA, NeuN、CD31、α-sma cells in the
+    ischemia penumbra were analyzed using immunofluorescenceon hour 72 after onset of stroke. Post-treatment with DHA ameliorated
+    neurological defects, diminished cerebral infarction volume, enhanced neuronal survival, downregulated inflammation、promoted
+    the expression of angiogenesis related proteins and protected ischemic penumbra by increasing CD31、α-sma cells and vessels .On
+    the contrary, this promote angiogenesis in the cerebral ischemia penumbraprotective effect was reversed after DHA cotreatment
+    with GSK0660, a selective antagonist of the PPARβ/δ.Finally, our experiment clearly demonstrating DHA protect the rat cerebral
+    ischemic injury (MCAO) model, more importantly, DHA was first demonstrated to promote ischemic penumbra angiogenesis through
+    the PPARβ/δ pathway.
+
+### P00136 | 2022 | Preprint | Lang: NA
+TI: Effect of Chinese herbal formulae (BU-SHEN-YI-QI Granule) pretreatment on the dynamic expression of thrombin in NVU after
+    ischemia/reperfusion
+AB: <h4>Background: </h4> In a previous study, we demonstrated that Bu-Shen-Yi-Qi granule, a traditional Chinese herbal medicine
+    compound, exhibits anti-inflammatory and neuroprotective properties in a rat model of ischemic stroke. In the present study,
+    we examine whether Bu Shen Yi Qi granule (BSYQG) treatment has a protective impact on the dynamic expression of thrombin in
+    the neurovascular unit of the ischemic brain following cerebral ischemia/reperfusion. Methods Adult male SD rats (n = 36) were
+    divided into four groups: sham operation, ischemia/reperfusion (I/R), I/R + BSYQG-treatment (6g/kg/day), I/R + Argatroban
+    (0.56 mg/ml). We established the ischemic/reperfusion model by classic cerebral artery occlusion (MCAO) for 1.5h, followed by
+    24h reperfusion. Immunofluorescence and TUNEL Double Staining were used to determine cell apoptosis in NVU. Immunofluorescence
+    was used to examine the dynamic expression of thrombin in NVU. Results In cerebral ischemic/reperfusion damage, BSYQ treatment
+    protected cells against apoptosis in the neurovascular unit. Furthermore, 6 hours after ischemic/reperfusion damage, BSYQ
+    treatment significantly reduced brain thrombin activity. Conclusion BSYQ exerts protective effects in NVU after cerebral
+    ischemic/reperfusion injury by inhibiting dynamic expression of thrombin.
+
+### P00137 | 2022 | Preprint | Lang: NA
+TI: Mechanism of Cornin in Preventing Astrocyte Autophagy Induced by Cerebral Ischemia/Reperfusion Injury
+AB: <h4>Background: </h4> Cornin is an iridoid glycoside isolated from the fruit of Verbena officinalis L, which has antioxidant
+    activities and anti-ischemic effects. However, the underlying molecular mechanism of astrocytes autophagy induced by cerebral
+    ischemia is still unknown. The purpose of this study was to investigate the effect of cornin against astrocytes autophagy
+    induced by cerebral ischemia/reperfusion (CI/R) injury in vitro and in vivo and its potential mechanism. <h4>Methods: </h4>:
+    Middle cerebral artery occlusion (MCAO) in rats and oxygen glucose deprivation/reperfusion (OGD/R) in U87 cells as a cerebral
+    ischemia injury model in vivo and in vitro . Autophagy related protein, PI3K inhibitor LY294002, mTOR siRNA were used to
+    evaluated the potential mechanism of cornin in autophagy. <h4>Results: </h4>: The results demonstrated that cornin
+    significantly reduced the cerebral infarction volume and blood-brain barrier (BBB) leakage, and improved neurological recovery
+    in middle cerebral artery occlusion (MCAO) rats. Cleaved caspase-3 and Bax levels were significantly decreased, while Bcl-2
+    and the apoptosis regulator ratio (Bcl-2/Bax) were markedly increased when treated with 2.5-10 mg/kg cornin. The obvious
+    decreased expressions of Beclin-1 and LC3-II and increased of p62, phosphorylated protein kinase mTOR (p-mTOR), and
+    phosphorylated Akt (p-Akt) were observed in MCAO rats treated with 2.5-10 mg/kg cornin, which was reversed by the PI3K
+    inhibitor LY294002. In addition, cornin significantly increased NeuN and decreased GFAP, LC3-II, and Beclin-1 expression. The
+    expression of autophagy-related proteins presented the same results as in vivo in oxygen glucose deprivation/reperfusion
+    (OGD/R) in U87 cells. However, PI3K inhibitor LY294002 and mTOR siRNA reversed this result. <h4>Conclusions: </h4>: These
+    results indicate that cornin improved neurological recovery after cerebral ischemia injury by preventing astrocytes autophagy
+    induced by CI/R via the PI3K/Akt/mTOR signaling pathway.
+
+### P00138 | 2022 | Preprint | Lang: NA
+TI: Short-term Exposure to JUUL Electronic Cigarettes Can Worsen Ischemic Stroke Outcome by Disrupting the Blood-Brain Barrier
+AB: <h4>Background: </h4> The short and long-term health effects of JUUL electronic cigarette (e-Cig) are largely unknown and warrant
+    extensive research. We hypothesized that chronic exposure to JUUL vapor could promote cerebrovascular toxicities impacting the
+    progression and outcome of ischemic stroke to an extent comparable to that resulting from tobacco smoke (TS) exposure. Methods
+    We exposed male C57 mice to TS/ JUUL vapor for 14 days. LCMS/MS was used to measure brain and plasma nicotine and cotinine
+    level. Transient middle cerebral artery occlusion (tMCAO) followed by reperfusion was used to mimic ischemic stroke. Plasma
+    levels of IL-6 and thrombomodulin were assessed by enzyme-linked immunosorbent assay. At the same time, western blotting was
+    used to study blood-brain barrier (BBB) tight junction (TJ) proteins expression and that of key inflammatory and oxidative
+    stress markers. Results tMCAO upregulated IL-6 and decreased plasma thrombomodulin levels. Post-ischemic brain injury
+    following tMCAO was significantly worsened by JUUL/TS pre-exposure. TJ proteins expression was also downregulated by JUUL/TS
+    pre-exposure after tMCAO. Similar to TS, exposure to JUUL downregulated the expression of the antioxidant Nrf2. The
+    inflammatory marker ICAM-1 was also significantly upregulated by TS pre-exposure following tMCAO and by JUUL but to a lesser
+    extent. Conclusions Our results suggest that JUUL exposure could negatively impact the cerebrovascular system as much as TS
+    exposure.
+
+### P00139 | 2022 | Preprint | Lang: NA
+TI: Salidroside and Compound C combination for treatment of cerebral ischemia-reperfusion injury by remodeling gut microbiota to
+    regulate the brain–gut barriers
+AB: <h4>Background: </h4> It was reported that Salidroside and AMPK inhibitor Compound C alone have therapeutic effects on ischemic
+    stroke. This paper explores the effect of salidroside combined with Compound C on cerebral ischemia-reperfusion injury in rats
+    and based on the intestinal microecology its mechanism of action. <h4>Methods: </h4> Male Sprague-Dawley rats were randomly
+    divided into 5 groups: ①sham-operated group; ②model group; ③ Salidroside group; ④Inhibitor group; ⑤Salidroside + inhibitor
+    group. The rats in each group were given prophylactic intraperitoneal injection or normal saline for 7 days, and then the MCAO
+    model was established. After the model was successfully established, each group continued to be treated with the corresponding
+    solution for 7 days. After the last administration, the neurological function of the rats was detected, and then the whole
+    brain was taken for sectioning, and the cerebral infarction area was measured after triphenyltetrazolium chloride staining;
+    the brain tissue and colon tissue were taken for section analysis and Hematoxylin-Eosin staining; serum D-LA FABP, LPS, LBP
+    concentration , DAO activity , IFN-γ, TNF-α, IL-6 and IL-10 concentration were detected by Elisa; claudin-5 mRNA, occludin
+    mRNA and zo-1 mRNA expression levels were detected by Real-time PCR; gut microbiota analysis by 16S rRNA amplicon sequencing.
+    <h4>Results: </h4> SAL and CC combination improved neurological function and relieved cerebral infarction; SAL and CC
+    combination affected the α and β diversity of gut microbiota, increased beneficial bacteria, reshaped the gut microbiome and
+    improved gut microbial dysbiosis; SAL and CC combination improved the histopathology of rat brain and colon, prevented the
+    destruction of the brain-gut barrier. SAL and CC combination reversed the translocation of gut microbiota, reduced systemic
+    inflammatory response. <h4>Conclusion: </h4> SAL and CC combination can reduce cerebral ischemia-reperfusion injury by
+    regulating gut microbiota and brain-gut barrier.
+
+### P00140 | 2022 | Preprint | Lang: NA
+TI: IL4-dependent M2 macrophage mediates fibrotic scar formation and functional restoration via Sonic Hedgehog/TGFβ1 axis in the early
+    stage of cerebral ischemia in rats
+AB: <h4>Background: </h4> Fibrotic scar of the central nervous system (CNS) has dual roles for inhibiting axon regeneration and
+    promoting repair. However, it is poorly understood for formed and regulated mechanisms. M2 macrophages regulate fibrotic scar
+    formation after heart, lung, kidney, and CNS injury, but the regulated mechanisms are unclear. Interleukin 4 (IL4) plays a
+    decisive role for M2 macrophage polarization. Sonic Hedgehog (Shh) signaling can regulate fibrosis of central and peripheral
+    tissues. Therefore, we hypothesized that IL4-dependent M2 macrophage regulated fibrotic scar formation and functional
+    restoration via Shh/TGFβ1 axis in the early stage of cerebral ischemia in rats. <h4>Methods: </h4>: Rats after middle cerebral
+    artery occlusion/reperfusion (MCAO/R) were injected with drugs and adenovirus vectors by intracerebroventricular injection.
+    Invasive macrophages, fibrotic scar, Shh signaling, neovascularization, and cell apoptosis were then detected. Cultured
+    macrophages were treated with drugs and adenovirus vectors, and evaluated the underlying mechanism using western blot and
+    immunofluorescence. We also examined the effects of macrophage conditioned medium on the functions of fibroblasts.
+    <h4>Results: </h4>: We found that cerebral ischemia induced persistent fibrosis and massive macrophages infiltration in the
+    ischemic core in rats. Moreover, numbers of infiltrated macrophages were a robust positive correlation with fibronectin (FN)
+    expression. Depletion of circulating monocyte-derived macrophages by clodronate liposomal attenuated fibrotic scar. Further,
+    IL4 was strongly enhanced in the ischemic cerebral tissues and IL4-dependant M2 macrophages polarization was susceptible to
+    fibrotic scar formation in the ischemic core in rats. At the same time, macrophage conditioned medium could directly promote
+    fibroblast proliferation as well as extracellular matrix (ECM) proteins generation in vitro . Using pharmacological and
+    genetic approaches, we showed that Shh protein, secreted by M2 macrophage, promoted fibrogenesis in vitro and in vivo , which
+    was mediated by secreting key fibrosis-associated regulatory proteins TGFβ1 and MMP9. At the same time, IL4-afforded
+    functional restoration on angiogenesis, cell apoptosis and infarct volume in the ischemic core from MCAO/R rats were markedly
+    impaired by the Shh signaling inhibitor, and parallel with the extent of fibrosis. <h4>Conclusions: </h4>: We identified that
+    IL4-dependent M2 macrophage regulated fibrotic scar formation via Shh/TGFβ1 axis, thereby enhancing angiogenesis and reducing
+    ischemic injury.
+
+### P00141 | 2022 | Preprint | Lang: NA
+TI: Electroacupuncture protects against cerebral ischemia-reperfusion injury via regulating P2X7R expression
+AB: Clinically, ischemic stroke is a serious disease hard to cure, therefore it is of great importance to slow down the depletion of
+    ATP to enhance the tolerance of ischemic tissue through aggressive preconditioning. Electroacupuncture (EA) preconditioning
+    has been reported to produce a tolerance for cerebral ischemia, with the underlying mechanism remaining unclear. Given that
+    the P2X7 receptor (P2X7R) mediates the stimulation of microglial cells and is involved in the developmental process of
+    cerebrum ischemia-reperfusion (I/R) damage, we hypothesized that the protective effect of Electroacupuncture preconditioning
+    might be associated with the downregulated P2X7R. In this study, 2 '(3')-O-(4-benzoyl) adenosine triphosphate (BzATP) was
+    utilized as a P2X7R agonist in rats with cerebral ischemia-reperfusion injury (MCAO), from which we found that EA
+    preconditioning ameliorated neurologic scoring, decreased infarction volume, and necrotic neurons, and decreased the release
+    of cytokines, while BzATP exacerbated cerebrum I/R damage and inflammation events compared with the favorable efficacy of EA.
+    In addition, BzATP reversed the positive effects mediated by EA, which was consistent with increased expression of P2X7R.
+    These findings suggest that EA induces cerebral ischemic tolerance to ischemia-reperfusion(I/R) damage by suppressing the
+    expression of P2X7R and the release of inflammatory factors.
+
+### P00142 | 2022 | Preprint | Lang: NA
+TI: Role of M2-type macrophage-specific modulation in a time-dependent manner against post-ischemic brain damage in rat
+AB: <h4>Background: </h4> Cerebral ischemia triggers inflammatory changes, and early complications and unfavorable outcomes of
+    endovascular thrombectomy for brain occlusion promote the recruitment of various cell types to the ischemic area. Although
+    phenotype-specific monocytes/macrophages appear to play a role, the detailed effects remain unclear. To test our hypothesis
+    that post-ischemic phase-dependent modulation of macrophages may represent a potential therapy against ischemic brain damage,
+    we studied the significance of inducing anti-inflammatory M2-type, but not pro-inflammatory M1-type, macrophages after brain
+    ischemia. Methods Seven-week-old male Wistar rats subjected to middle cerebral artery occlusion-reperfusion (MCAO-R) were
+    treated for 7 days with an activator of M2-type macrophages, Gc-protein macrophage-activating factor (GcMAF), in the acute
+    (day 0–6) or subacute (day 7–13) phase after ischemia induction and compared with vehicle-treated control rats. Results In
+    MCAO-R rats, brain damage expansion elicited by increased mRNA levels of interleukin (IL)-6 and IL-1β abated on day 7. Acute-
+    phase GcMAF treatment augmented anti-inflammatory CD163 + M2-type- and pro-inflammatory CD16 + M1-type macrophages, resulting
+    in no beneficial effects. During days 7–14, GcMAF injection increased only CD163 + M2-type macrophages accompanied by elevated
+    mRNA levels of arginase-1 and IL-4 . M2-type macrophages co-localized with CD36 + phagocytic cells led to clearance of the
+    infarct area which was abrogated by clodronate-liposomes. Finally, the expression of survival-related molecules on day 28 was
+    augmented in the infarct border, suggesting that activation of M2-type macrophages in the subacute post-ischemia phase may
+    play a therapeutic role. Conclusion Our findings require further studies to assess the time-dependent therapeutic significance
+    of M2-type-macrophages against cerebral ischemia.
+
+### P00143 | 2022 | Preprint | Lang: NA
+TI: STIM1-mediated SOCE Promotes Autophagy through AKT/mTOR Pathway in Hippocampal Neurons after Ischemic Stroke
+AB: <title>Abstract</title> <p>Disturbance of calcium homeostasis and autophagy are two major pathogenesis in cerebral ischemic-
+    induced neuronal injury. However, the interconnection of these two pathways and downstream target during injury remains
+    unclear. Stromal interaction molecule 1 (STIM1) acts as a calcium sensor and activates Orai1 calcium channels, triggering
+    store-operated Ca<sup>2+</sup> entry (SOCE). Recently, STIM1 has also been shown to promote autophagy in multiple cell lines.
+    Previously we have discovered that, under hypoxia condition, the AKT/mTOR signaling pathway plays a protective role in oxygen
+    and glucose deprivation (OGD)-induced neuronal damage by reducing autophagic activity. In the present study, we provide
+    preclinical studies supporting that inhibition of autophagy through the STIM1/SOCE/mTOR pathway can achieve neuronal
+    protection during ischemic stroke. Using a mouse model of transient middle cerebral artery occlusion (tMCAO) and an in vitro
+    culture of primary neurons, we found that STIM1 depletion reduced autophagic activity by inhibiting STIM1-induced SOCE,
+    thereby attenuating neuron damage under hypoxia conditions. The inhibitory effect could be reversed by AZD5363, an AKT/mTOR
+    pathway inhibitor, demonstrating that AKT/mTOR regulates STIM1/SOCE-induced autophagy. This work supports the potential STIM1
+    inhibition to protect neuronal damage during ischemic stroke.</p>
+
+### P00144 | 2022 | Preprint | Lang: NA
+TI: Leptin Alleviates Endoplasmic Reticulum Stress Induced by Cerebral Ischemia/Reperfusion Injury via PI3K/Akt Signaling Pathway
+AB: Cerebral ischemic/reperfusion injury (CIRI) is a key factor affecting the prognosis of ischemic stroke (IS), the leading disease
+    in global disability and fatality rates. Recent studies have shown that endoplasmic reticulum stress (ERS) may be a potential
+    target against CIRI and leptin, a peptide hormone, has neuroprotective activity to mitigate CIRI. In present study, an in
+    vitro CIRI model was induced in primary cortical neurons by oxygen-glucose deprivation and reoxygenation (OGD/R) after pre-
+    treatment with LY294002 (10 umol/L) or (and) leptin (0.4 mg/L), and then cell viability, neuronal morphology as well as
+    endoplasmic reticulum dysfunction were evaluated. An in vivo CIRI model was established in rats by middle cerebral artery
+    occlusion and reperfusion (MCAO/R) after injecting LY294002 (10 µmol/L) or (and) leptin (1 mg/kg), and studies for
+    neurological function, infarct volume, cerebral pathological changes, the expression of ERS-related proteins along with cell
+    apoptosis. In vitro, leptin treatment improved cell survival rate, ameliorated pathological morphology of neurons and
+    alleviated OGD/R-induced ERS. In vivo, administration of leptin showed a significant reduction in infarct volume, neurological
+    deficits scores and neuronal apoptosis as well as pathological alterations. In addition, leptin suppressed MCAO/R-induced ERS
+    and have anti-apoptotic potential by inhibiting the ERS-related death and caspase 3 activation. It also regulates anti-
+    apoptotic, Bcl-2 and pro- apoptotic, Bax proteins in cortex region. Furthermore, the inhibitory of leptin on ERS was
+    significantly weakened by the specific PI3K inhibitor LY294002. Our findings elucidate the neuroprotective mechanism of
+    leptin, and reinforce its role as a potential agent for treatment of CIRI.
+
+### P00145 | 2022 | Preprint | Lang: NA
+TI: N-oleoylethanolamine Loaded Liposomes for Efficient Stroke Therapy
+AB: With high mortality, stroke has become a serious threat to human health. Nevertheless, the strategy for stroke therapy is quite
+    limited in the clinic till now. In this research, we prepared a novel neuroprotective nanoformulation (OEA Liposomes) via
+    encapsulating endogenous N-oleoylethanolamine (OEA) in liposomes for intravenous administration. The formulation largely
+    increased the solubility and bioavailability of OEA. Then the following systematic experiments stated the excellent
+    neuroprotective effect of OEA Liposomes in vivo. The survival rate of the nanodrug group was largely increased to 75%, while
+    that of the MCAO group was only 41.7%. And the severe neurological functional deficit of the MCAO rats was also significantly
+    improved. What’s more, the OEA Liposomes could inhibit the apoptosis of neurons and the inflammation of reperfusion to a very
+    slight level, indicating their outstanding neuroprotective effect. These results indicated that the OEA Liposomes have a great
+    potential for clinic anti-stroke application.
+
+### P00146 | 2022 | Preprint | Lang: NA
+TI: Corticostriatal projections relying on GABA levels encode exercise-induced functional recovery in cerebral ischemic mice
+AB: <title>Abstract</title> <p>Stroke is a neurological disorder characterized by high disability and death worldwide. The occlusion
+    of the middle cerebral artery (MCAO) supplying the motor cortical regions and its projection pathways regions can either kill
+    the cortical neurons or block their projections to the spinal cord and subcortical structure. The cerebral cortex is the main
+    striatal afferent, and the medium spiny neurons of the striatum have been identified as the major output neurons projecting to
+    substantia nigra and pallidum. Thus, disconnection of the corticostriatal circuit often occurs in the model of MCAO. In this
+    study, we hypothesize that striatal network dysfunction in cerebral ischemic mice ultimately modulates the activity of
+    striatal projections from cortical neurons to improve dysfunction during exercise training. In this study, we observed that
+    corticostriatal circuit originating from glutamatergic neurons can partially medicate improvement of motor and anxiety-like
+    behavior in mice with exercise. Furthermore, exercise or activation of a single optogenetic corticostriatal circuit can
+    increase the striatal gamma-aminobutyric acid (GABA) level. Using the GABA-A receptor antagonist, bicuculline, we further
+    identified that the glutamatergic projection of the cortex in the striatum relies on activity of GABAergic synapse to modulate
+    exercise-induced functional recovery. Overall, those results reveal that the dorsal striatum-projecting subpopulation of
+    cortical glutamatergic neurons can influence GABA levels in the striatum, playing a critical role in modulating exercise-
+    induced improvement of motor and anxiety-like behavior.</p>
+
+### P00147 | 2022 | Preprint | Lang: NA
+TI: microRNA152-3p protects against ischemia/reperfusion-induced BBB destruction possibly targeting MAP3K2/JNK/c-Jun pathway
+AB: In the current study, we reported that overexpression of miR-152-3p effectively ameliorated neurological deficit and protected
+    blood-brain barrier(BBB) integrity in middle cerebral artery occlusion (MCAO) rats. In in vitro model, the level of miR-152-3p
+    was significantly decreased in bEnd.3 after oxygen–glucose deprivation/reperfusion (OGD/R) insult. miR-152-3p overexpressed
+    bEnd.3 cell monolayers were protected from OGD/R-induced microvascular hyperpermeability. miR-152-3p-mediated protective
+    effect was associated with lower apoptosis of endothelia by negatively modulating MAP3K2/JNK/c-Jun pathway.
+
+### P00148 | 2022 | Preprint | Lang: NA
+TI: P-glycoprotein exacerbates brain injury following experimental cerebral ischemia by promoting pro-inflammatory microglia
+    activation
+AB: <h4>Background: </h4> Microglia are activated in the progression of ischemic stroke triggerring inflammatory response following
+    ischemic insult. P-glycoprotein (P-gp) is an efflux transporter on microvascular endothelial cells and is elevated after
+    cerebral ischemia. This study evaluated the effects and possible mechanisms of P-gp on microglial polarization in mice after
+    ischemic stroke. <h4>Methods: </h4>: P-gp-specific siRNA and adeno-associated virus (p-AAV) were used to silence and
+    overexpress P-gp. Middle cerebral artery occlusion/reperfusion and oxygen-glucose deprivation/reoxygenation (OGD/R) were
+    performed in mice and cerebral microvascular endothelial cells (bEnd.3), respectively. Co-culture of OGD/R-injured bEnd.3
+    cells with mouse microglial cells (BV2) was conducted in Transwell. Influences on acute ischemic stroke outcome, the
+    expression of inflammatory cytokines, and chemokines and chemokines receptors, microglial polarization status marker,
+    glucocorticoid receptor (GR) nuclear translocation, and GR-mediated mRNA decay (GMD) activation were evaluated via real time-
+    polymerase chain reaction, Western blot or immunofluorescence. <h4>Results: </h4>: Silencing P-gp significantly alleviated
+    ischemia injury in association with reduced cerebral infarct size, improved neurological deficits, and attenuated expression
+    levels of interleukin-6 and interleukin-12. Silencing P-gp mitigated pro-inflammatory microglial polarization and the
+    expression of C-C chemokine ligand 2 (CCL2) and its receptor C-C chemokine receptor 2 expression, whereas promoted anti-
+    inflammatory microglia polarization. Additionally, P-gp silencing also promoted GR nuclear translocation and the expression of
+    GMD relative proteins in endothelial cells. Conversely, opposite influences were noted following overexpressing P-gp via p-AAV
+    transfection. In contrast, silencing endothelial GR eliminated the influence of P-gp manipulation on the expressions of
+    inflammatory cytokines and, chemokines as well as microglial polarization. <h4>Conclusions: </h4>: Elevated P-gp expression
+    aggravated inflammatory response and brain damage after ischemic stroke by augmenting pro-inflammatory microglial
+    polarization. Mechanistically, P-gp-mediated proinflammatory microglial polarization was associated with increased endothelial
+    CCL2 release via GMD inhibition.
+
+### P00149 | 2022 | Preprint | Lang: NA
+TI: Regulation of iNOS -NF-kappa B- COX-2 inflammatory pathway by alpha-pinene neuroprotective effects in brain ischemia model
+AB: <title>Abstract</title> <p> <bold>Objectives</bold> Cerebral ischemia-reperfusion leads to brain tissue injury. Inflammation and
+    apoptosis play pivotal roles in the pathology. α-Pinene is an organic compound of many aromatic plants and is known as a
+    potent agent to possess antioxidant, and anti-inflammatory properties. Here, we sought to identify the anti-inflammatory and
+    anti-apoptosis mechanism by which α-Pinene improves brain ischemia injury. <bold>Methods</bold> Male Wistar rats underwent
+    MCAO surgery for 1 hour and different doses of alpha-pinene (25, 50, and 100 mg/kg) were intraperitoneally injected
+    immediately after reperfusion to test this hypothesis. IV, NDS, gene and protein expression of inducible nitric oxide synthase
+    (iNOS), cyclooxygenase-2 (COX-2), nuclear factor kappa B (NF-κB) p65, and caspase-3 were assessed 24h after reperfusion.
+    <bold>Key findings</bold> Results demonstrated that iNOS, COX2 and NF-KB gene and protein expression increased in the
+    hippocampus, cortex, and striatum after 24 h of reperfusion, and alpha-pinene significantly inhibited iNOS, COX2 and NF-KB
+    expression. Also, alpha-pinene significantly reduced the ischemia/reperfusion-induced caspase-3 activation in CA1 area of
+    hippocampus. <bold>Conclusions</bold> Results showed that alpha-pinene protects the cerebral against ischemic damage caused by
+    MCAO, and this effect may be through the regulating iNOS, COX2 and NF-KB and caspas-3 inflammatory and apoptotic pathways.
+    </p>
+
+### P00150 | 2022 | Preprint | Lang: NA
+TI: The Circadian Clock is Essential for the Crosstalk of VEGF-Notch-mediated Endothelial Angiogenesis in Ischemic Stroke
+AB: Ischemic stroke is a major public health problem in China. Angiogenesis plays an essential role in the rehabilitation of ischemic
+    brain injury. Recent studies demonstrated that the circadian clock is involved in the process of ischemic stroke, however, the
+    exact mechanism of the circadian clock in regulating angiogenesis after cerebral infarction remains unclear. In the present
+    study, we determined that environmental circadian disruption (ECD) could increase the stroke severity and impair the ability
+    of angiogenesis in a transient middle cerebral artery occlusion (MCAO) rat model, by detecting the rat’s infarct volume,
+    neurological test, and western blot of angiogenesis-related protein, including vascular endothelial growth factor (VEGF),
+    matrix metalloproteinase-2 (MMP-2). We further report that the core circadian clock, aryl hydrocarbon receptor nuclear
+    translocator-like 1 (BMAL1, also known as ARNTL1), plays an irreplaceable role in angiogenesis. Overexpression of BMAL1
+    promotes tube forming, migration, and wound healing capacity, and upregulate the VEGF and Notch pathway protein level. While
+    this kind of promoting effect is reversed by the Notch pathway inhibitor, DAPT, according to the results of angiogenesis
+    capacity and VEGF pathway protein level. In conclusion, our study reveals the intervention of ECD in angiogenesis in ischemic
+    stroke and further identifies the exact mechanism by which BMAL1 regulates angiogenesis through the VEGF-Notch1 pathway.
+
+### P00151 | 2022 | Preprint | Lang: NA
+TI: Effect and mechanism of electrical vagus nerve stimulation on ischemic stroke injury in mice by promoting vascular endothelial
+    regeneration
+AB: <h4>Objective: </h4> In this study vagus nerve stimulation (VNS) was used in mouse ischemic stroke model to observe its effects on
+    the proliferation of vascular endothelial cells and gliogenesis, and to explore the potential protective mechanism of VNS on
+    ischemic stroke angiogenesis. <h4>Methods: </h4> 80 male C57BL/6J mice were randomly divided into four groups: A: Sham+VNS
+    group; B: pMCAO+VNS group; C: pMCAO +VNI group D: Sham group. The behavioral changes of mice were monitored after operation.
+    Laser speckle Doppler imager was used to detect the cerebral blood flow and blood vessel density of mice at 6 hours, 3 days, 7
+    days and 14 days after operation. Evans Blue method was used to measure blood-brain barrier integrity, the ratio of dry and
+    wet weight of brain tissue was measured to measure the degree of edema in the brain tissue of mice in each group, CD31/Ki67,
+    GFAP/Ki67, and Ibal/Ki67 were identified by immunofluorescence method to label new vascular endothelial cells and new glial
+    cells, The expressions of angiogenic factors such as endothelial nitric oxide synthase (eNOS), brain-derived neurotrophic
+    factor (BDNF) and vascular endothelial growth factor (VEGF) were detected by Elisa Kits. <h4>Results: </h4> 1. VNS treatment
+    can effectively improve neurological deficit scores of the stroke mice after VNS treatment at 7 days, 14 days and 21 days
+    (P<0.05); 2.Laser speckle Doppler imager showed that vascular density in pMCAO+VNS group was more obvious increased than in
+    pMCAO+VNI group at every moment (P<0.05). 3.T Evans Blue method suggested that VNS could reduce the degree of damage to the
+    blood-brain barrier after ischemic stroke (P<0.05) and also effectively reduce the degree of brain edema after pMCAO (P<0.05).
+    4. CD31/Ki67, GFAP/Ki67 and Ibal/Ki67 co-localize, suggesting that VNS can induce new blood vessels in the ischemic penumbra
+    5. VNS induce the up-regulation of BDNF, eNOS and VEGF protein expression in the ischemic penumbra of brain tissue after pMCAO
+    (P<0.05). <h4>Conclusion: </h4> VNS can improve the nerve injury of ischemic stroke by regulating vascular endothelial cell
+    regeneration and glial cell remodeling, and provide guidance for further exploration of stroke neuroprotection.
+
+### P00152 | 2022 | Preprint | Lang: NA
+TI: Protection of Gypenoside XVII against cerebral ischemia/reperfusion injury across the SIRT1-FOXO3A and Hif1a-BNIP3-mediated
+    mitochondrial autophagy
+AB: <h4>Background: </h4> Mitochondrial autophagy maintains mitochondrial function and cellular homeostasis, and plays a critical role
+    in the pathological process of cerebral ischemia/reperfusion injury (CIRI). Whether Gypenoside XVII (GP17) has regulatory
+    effects on mitochondrial autophagy against CIRI remains unclear. The purpose of this study was to investigate the
+    pharmacodynamic effect and mechanism of GP17 on mitochondrial autophagy after CIRI. <h4>Methods: </h4> A rat model exposed to
+    middle cerebral artery occlusion/reperfusion (MCAO/R) was used to assess the effects of GP17 against CIRI and to explore the
+    underlying mechanisms. The oxygen-glucose deprivation/reoxygenation (OGD/R) cell model was used to verify the effects of
+    ameliorating mitochondria damages and to probe the autophagy pathways of combating neural injuries. <h4>Results: </h4> The in
+    vivo results shows that GP17 significantly improves mitochondrial metabolic functions and suppresses cerebral ischemia
+    injuries, which might be involved in the autophagy pathway. The further researches reveal that GP17 maintains the moderate
+    activation of autophagy under the ischemia and OGD conditions, producing neuroprotective effects again CIRI, and the
+    regulation of mitochondrial autophagy is associated with a crosstalk between SIRT1-FOXO3A and Hif1a-BNIP3 signaling pathways,
+    which are partially eliminated by special inhibitors AGK-7 and 2-ME. <h4>Conclusions: </h4> Overall, this work offers new
+    insights for exploring mechanisms by which GP17 protects against CIRI, and highlights the potential that therapy with
+    Notoginseng leaf triterpenes as a novel clinical drug in humans.
+
+### P00153 | 2022 | Preprint | Lang: NA
+TI: Gene Expression Profiling Analysis to Investigate the Role of CIMT after Stroke in Neurological Behaviors
+AB: <h4>Objectives: </h4> Constraint induced movement therapy (CIMT) promoting neurogenesis, synaptic plasticity and axon regeneration
+    after stroke in animal models, but the candidate genes and pathways associated with these changes are unknown. The present
+    study was conducted to explore the effects of CIMT on motor function and cognitive function in stroke-induced rats. Methods
+    The study included three groups: sham-operated rats (n = 6, SHAM), rats subjected to cerebral ischemia (n = 8, ISC), rats with
+    cerebral ischemia plus CIMT(n = 8, CIMT). A cerebral infarction rat model was established by transient middle cerebral artery
+    occlusion (tMCAO). CIMT began on the 8th day after the cerebral ischemia surgery by fitting a plaster cast around the
+    unimpaired upper limbs of rats for 3 weeks. The neurological scoring test was performed to evaluate the neurological function
+    of rats. Stable Platform Test and Coat Hanger Test were performed to evaluate the motor function. The Morris water
+    maze(MWM)test was conducted to assess the cognitive function of rats. RNA sequencing and bioinformatics analysis were employed
+    to study the underlying mechanisms. Results We observed that CIMT significantly ameliorate the memory dysfunction as well as
+    neurological deficits in cerebral ischemic rats caused by tMCAO. We identified a total of 105 DEGs, including 71 upregulated
+    genes and 34 downregulated genes. GO analysis revealed that these DEGs were associated with the major categories: at the MF
+    level, the DEGs were mainly enriched in N-acetylgalactosamine 4-O-sulfotransferase activity, lyase activity, glutathione
+    transferase activity and oxidoreductase activity, acting on paired donors. KEGG analysis showed that the DEGs were mainly
+    enriched in 4 categories: environmental information processing, human disease, metabolism, organismal system. Conclusions We
+    identified the following 16 genes with the most significant differential expression: En1, Cpne7, Siglec5, Chchd4, Fcrl2, Trhr,
+    Myom3, Piezo2, Ankrd34b, Slc6a3, Rftn1, Chst9, Gstm6, Cd34 and Tgm2. These findings prompt exploration of the potential
+    mechanisms and key genes involved in the effect of CIMT.
+
+### P00154 | 2022 | Preprint | Lang: NA
+TI: SDSS ameliorates cerebral ischemia/reperfusion injury by inhibiting CLIC4/NLRP3 inflammasome-mediated endothelial cell pyroptosis
+AB: <h4>Background: </h4> Endothelial pyroptosis promotes cerebral ischemic-reperfusion injury (CIRI). Sodium Danshensu (SDSS) has
+    been shown to attenuate CIRI and have anti-inflammatory properties in endothelial cells. Nevertheless, the mechanism of SDSS
+    on endothelial pyroptosis after CIRI remains unclear. <h4>Objective: </h4> We aimed to investigate the efficacy and mechanism
+    of SDSS for reducing endothelial pyroptosis. <h4>Methods: </h4>: In vitro , the effect of SDSS alleviating CIRI was first
+    confirmed by detecting pyroptosis and NLRP3 inflammasome related indicators in oxygen-glucose deprivation/reoxygen (OGD/R)
+    treated bEnd3 cells. Further, CLIC4 was identified as a potential target of SDSS through protein microarray, molecular
+    docking, and cellular thermal shift assay (CETSA). Following this, the translocation and expression of CLIC4, and chloride
+    outflow were detected. Finally, CLIC4 was further tested, either overexpressed or knocked down, to determine whether it is a
+    target of SDSS to inhibit endothelial pyroptosis. In vivo , neurological deficit scores and infarct volume were served to
+    evaluate the effect of SDSS in middle cerebral artery occlusion/reperfusion (MCAO/R) rats. Further investigation of pyroptosis
+    was conducted using the CLIC4/NLRP3/GSDMD pathway. <h4>Results: </h4>: SDSS administration inhibited NLRP3 inflammasome
+    mediated pyroptosis in vitro and vivo . As demonstrated by protein microarray, molecular docking and CETSA, SDSS bound
+    strongly to CLIC4 and decreased its protein level, and inhibited its translocation from cytoplasm to cell membrane. Further,
+    SDSS effectiveness was weakened by CLIC4 overexpression but not knockdown. <h4>Conclusion: </h4> The present study indicated
+    that a beneficial effect of SDSS against CIRI was ascribed to block endothelial pyroptosis via binding to CLIC4, and then
+    inhibiting chloride efflux-dependent NLRP3 inflammasome activation.
+
+### P00155 | 2022 | Preprint | Lang: NA
+TI: The protective effect and mechanism of ISO-1 in cerebral ischemia/reperfusion injury
+AB: Macrophage migration inhibitory factor (MIF) is an immune mediator associated with inflammation, which is upregulated after
+    ischemia in brain tissue. ISO-1 is a potent inhibitor of MIF tautomerase and can protect against neurons by reducing the
+    permeability of blood brain barrier (BBB). In this study, we investigated the role of ISO-1 in ischemia / reperfusion injury
+    in the brain by establishing a model of middle cerebral artery occlusion / reperfusion in rats. Rats were randomized into four
+    groups: the sham operation group, the ISO-1group, the cerebral I/R group, and the ISO-1 + I/R group. We evaluated the degree
+    of neurological deficit in each group and measured the volume of cerebral infarction. We detected the expression of MIF in the
+    core necrotic area and penumbra. We detected the expression of apoptosis-related proteins, apoptosis-inducing factor (AIF),
+    endonuclease G (EndoG) and cytochrome c oxidase-IV (COX-IV) in the ischemic penumbra region. The results showed that the
+    expression of MIF in the ischemic penumbra area, while ISO-1 injection was able to alleviate nerve function defect and reduce
+    infarction area. In cerebral ischemic penumbra region, ISO-1 could reduc the expression of Bax and Caspase3, and inhibit the
+    displacement of AIF and EndoG to the nucleus simultaneously. Besides, ISO-1 also exhibited the ability to reduce apotosis. In
+    summary, ISO-1 may inhibit neuronal apoptosis through the endogenous mitochondrial pathway and reduce the injury of brain I/R
+    after ischemic stroke.
+
+### P00156 | 2022 | Preprint | Lang: NA
+TI: Overexpression of NAF-1 ameliorates Ischemic Stroke in rats by inhibiting PINK1/Parkin-mediated mitophagy
+AB: Ischemic stroke (IS) has a high mortality and disability rate worldwide. NAF-1 is involved in the occurrence and development of
+    nervous system diseases, but its involvement in the pathophysiology of IS is unclear. In this study, we investigated the role
+    of NAF-1 in IS. Middle cerebral artery occlusion and reperfusion in Sprague-Dawley rats was used as an in vivo model of IS.
+    Moreover, oxygen-glucose deprivation and reoxygenation of PC12 cells was used for in vitro study. Intracellular NAF-1 protein
+    expression was influenced by LV-NAF-1 or siRNA. Quantitative real-time PCR and western blot analysis showed that NAF-1 was
+    significantly downregulated following IS. Overexpression of NAF-1 reduced mitophagy in PC12 cells, and it alleviated tissue
+    damage in vivo in rats and cell injury in vitro. In contrast, knockdown of NAF-1 increased mitophagy and worsened cell damage.
+    These findings suggest that NAF-1 may have potential as a therapeutic target for IS.
+
+### P00157 | 2022 | Preprint | Lang: NA
+TI: Astragaloside IV alleviates neuronal ferroptosis in ischemic stroke by regulating FTO-m6A-ACSL4 axis
+AB: <h4>Background: </h4> Ischemic stroke (IS) is a detrimental neurological disease with limited treatments options. Astragaloside IV
+    (As-IV) was a promising bioactive constituent in the treatment of IS. However, the functional mechanism remains unclear.
+    Methods IS cell and mice models were established by oxygen glucose deprivation /re-oxygenation (OGD/R) and middle cerebral
+    artery occlusion (MCAO). RT-qPCR, Western blotting or Immunofluorescence staining were used to measure the gene expression.
+    The N6-methyladenosine (m6A) levels were measured by MeRIP-qPCR and dot blot assays. CCK-8 and TUNEL staining were used to
+    evaluate cell viability and apoptosis. TTC staining analyzed the infract area of brain tissues. The interplays of YTHDF3/ACSL4
+    and ATF3/FTO were analyzed by RNA-pull down, RIP, ChIP and dual-luciferase reporter assay. Results As-IV treatment promoted
+    HT-22 and Neuro-2 cell viability and upregulated FTO levels in vitro and in vivo , as well as inhibited the levels of MDA,
+    LDH, Fe2 + and ACSL4, while promoted the expression of GSH, SCL7A11 and GPX4. Knockdown of FTO, or overexpression of ACSL4
+    increased the infract size of brain tissues, neuron damage and the levels of MDA, LDH and Fe2+, while As-IV treatment reversed
+    these changes. FTO regulated the m6A levels of ACSL4. YTHDF3 bound to ACSL4, and modulated its levels through m6A
+    modification. ATF3 bound to FTO and positively regulated its levels. Knockdown of FTO or ATF3 increased the apoptosis of OGD/R
+    cells, and promoted MDA, LDH and Fe2 + levels, while inhibited GSH expression. Knockdown of ACSL4, overexpression of FTO or
+    treatment with As-IV reversed these effects. Conclusion As-IV promoted the transcription of FTO by upregulating ATF3,
+    resulting in the decreased m6A levels of ACSL4, thus improving neuronal injury in IS by inhibiting ferroptosis.
+
+### P00158 | 2022 | Preprint | Lang: NA
+TI: Icaritin inhibits neuroinflammation by regulating microglial polarization through GPER-ERK-NF-κB signaling pathway in cerebral
+    ischemic rat
+AB: <title>Abstract</title> <p>Background Activated microglia play a key role in initiating the inflammatory cascade following
+    ischemic stroke and exert proinflammatory or anti-inflammatory effects depending on whether they are polarized toward the M1
+    or M2 phenotype. The present study investigated the regulatory effect of Icaritin (ICT) on microglial polarization in rats
+    after cerebral ischemia/reperfusion injury (CI/RI) and explored the possible anti-inflammatory mechanisms of ICT. Methods A
+    rat model of transient middle cerebral artery occlusion (tMCAO) was established. Following treatment with ICT, a G protein
+    coupled estrogen receptor (GPER) inhibitor or an extracellular signal regulated kinase (ERK) inhibitor, the Garcia scale and
+    rotarod test were used to assess neurological and locomotor function. 2,3,5-Triphenyltetrazolium chloride (TTC) and Fluoro-
+    Jade C (FJC) staining were used to evaluate the infarct volume and neuronal death. The levels of inflammatory factors in the
+    ischemic penumbra were evaluated by enzyme-linked immunosorbent assay (ELISA). In addition, Western blotting,
+    immunofluorescence and quantitative PCR (qPCR) were used to measure the expression levels of markers of different microglial
+    phenotypes and proteins related to the GPER-ERK-NF-κB signaling pathway. Results We found that ICT treatment significantly
+    decreased the cerebral infarct volume, brain water content and fluorescence intensity of FJC; improved the Garcia score;
+    increased the latency to fall and rotation speed in the rotarod test; inhibited the expression of IL-1β, TNF-α, Iba1, CD40,
+    CD68 and p-P65-NF-κB; and increased the levels of CD206 and p-ERK. U0126 (an inhibitor of ERK) and G15 (a selective antagonist
+    of GPER) antagonized these effects. Conclusions These findings indicate that ICT plays roles in inhibiting the inflammatory
+    response and achieving neuroprotection by regulating GPER-ERK-NF-κB signaling and then inhibits microglial activation and M1
+    polarization while promoting M2 polarization, which provides new therapeutic strategy against cerebral ischemia stroke.</p>
+
+### P00159 | 2022 | Preprint | Lang: NA
+TI: The increase of serum miR-124 contributes to intestinal barrier injury in acute ischemic stroke
+AB: Intestinal barrier dysfunction is common in acute ischemic stroke (AIS) and plays a vital role in prognosis of AIS. Aberrant
+    expression of miRNAs was a critical element not only in the pathogenesis of AIS, but also in intestinal barrier function. The
+    present study aims to reveal the connection between the altered miR-124 and intestinal barrier dysfunction in AIS, and further
+    elucidate the detailed molecular mechanism. In the present study, the serum miR-124 and the serum markers of intestinal
+    barrier injury, d-Lactate and double amine oxidase (DAO), were detected to conduct correlation analysis in clinically. Then,
+    medial cerebral artery occlusion (MCAO) mice were constructed to verify the correlation. The results showed that the elevated
+    miR-124 in serum had a positive correlation with the exacerbated intestine barrier injury not only in clinical, but also in
+    MCAO mice. Moreover, antagomir-124, miR-124 inhibitor, was used in MCAO mice and could relieve the intestinal barrier injury
+    induced by AIS. Finally, miRanda software analysis, luciferase reporter assay, real-time PCR, immunohistochemistry, TUNEL
+    assay, and western blotting were used to elucidate its mechanism. The findings revealed that miR-124 could reduce the
+    expression of Claudin8 (CLDN8) and Occludin (OCLN) via directly targeting their 3’UTR, and antagomir-124 reversed the
+    reduction of CLDN8 and OCLN in MCAO mice. In conclusion, the increased miR-124 in AIS could contribute to intestinal barrier
+    injury via down-regulating the expression of CLDN8 and OCLN. Moreover, the blockade of miR-124 could alleviate intestinal
+    barrier injury in AIS. MiR-124 may be a promising therapeutic target for prevention of post-stroke infection.
+
+### P00160 | 2022 | Preprint | Lang: NA
+TI: miR-212-5p protects the brain against ischemic damage in rats and its function is regulated by the lncfos/miR-212-5p/CASP7 axis
+AB: <title>Abstract</title> <p>miR-212-5p has been reported to be involved in many biological processes. However, the role of
+    miR-212-5p in ischemic stroke remains unclear. This study aimed to explore the biological role and potential mechanism of
+    miR-212-5p inbrain damage in rats with ischemic stroke by investigating the lncfos/miR-212-5p/CASP7 axis. Rats were subjected
+    to middle cerebral artery occlusion (MCAO) and intracerebroventricular injection of miRNA agomir, miRNA antagomir, shRNA
+    lentiviral vector or negative control. The neurological deficit score, infarct volume and histopathology, neuronal apoptosis,
+    lncfos, miR-212-5p and CASP7 expression in the peri-infarct area were assessed. In this study, we found thatthe expression
+    level of miR-212-5p was significantly downregulated in the peri-infarct area and blood in MCAO rats and in the blood of
+    patients with ischemic stroke. The double luciferase experiment showed that CASP7 was the direct target gene of miR-212-5p and
+    that lncfos was the direct target gene of miR-212-5p. Lateral ventricular injection of miR-212-5p agomir can effectively
+    inhibit apoptosis induced by ischemic brain damage, reduce infarct volume, improve neurological deficit symptoms and
+    downregulate the expression of CASP7 in the peri-infarct area in MCAO rats. Suppressing lncfos with sh-fos can upregulate the
+    expression of miR-212-5p and plays a neuroprotective role in rat MCAO models. We conclude that miR-212-5p plays a
+    neuroprotective role in rat MCAO models and that its function is regulated by the lncfos/miR-212-5p/CASP7 axis.</p>
+
+### P00161 | 2022 | Preprint | Lang: NA
+TI: Network pharmacology to explore the mechanism of scutellarin in the treatment of brain ischemia and experimental verification of
+    JAK2/STAT3 signaling pathway
+AB: <h4>Objective: </h4> This study elucidated the neuroprotective mechanisms of scutellarin in microglia and astrocytes during the
+    progression of neuropathology in cerebral ischemia. Methods Network pharmacology was first used to filtrate the core targets
+    and pathways. Arising from this, JAK2/STAT3 signaling pathway was specifically identified and experimentally verified.
+    Expression of JAK2/STAT3 signaling related proteins in TNC-1 astrocytes subjected to different treatments with BV-2 microglia
+    conditioned medium (CM) was then analyzed by western blot and immunofluorescence staining. Along with the above, expression of
+    the various biomarkers was also evaluated in astrocytes given pretreatment with AG490, the JAK2/STAT3 signaling inhibitor. In
+    tandem, middle cerebral artery occlusion (MCAO) in rats was performed in different experimental groups to detect the
+    expression of the above biomarkers in the cerebral astrocytes. Results Network pharmacology suggests that JAK2/STAT3 signaling
+    pathway is one of the mechanisms by which scutellarin can mitigate the cerebral ischemia damage. In TNC-1 astrocytes, p-JAK2
+    and p-STAT3 expression was significantly up-regulated in microglia CM group. Scutellarin promoted the up-regulation of various
+    markers, and of note, AG490 neutralized the effect of scutellarin. In vivo at 1, 3, and 7d after MCAO, p-JAK2 and p-STAT3
+    expression was significantly increased. Consistent with in vitro results, the rise in expression was augmented by scutellarin.
+    Conclusion It is concluded from this study that scutellarin exerts its neuroprotective effects via activated microglia by
+    activating the astrocyte JAK2/STAT3 signaling pathway. This has given the herbal compound a firm experimental basis for its
+    clinical application.
+
+### P00162 | 2022 | Preprint | Lang: NA
+TI: Comparison of middle cerebral artery occlusion models conducted by Koizumi and Longa methods: A systematic review and meta-
+    analysis of rodent data
+AB: <title>Abstract</title> <p>Ischemic stroke in rodents is usually induced by intraluminal middle cerebral artery occlusion (MCAO)
+    via common carotid artery (CCA) plugging filament invented by Koizumi et al (MCAO-KM), or external carotid artery (CCA)
+    plugging filament created by Longa et al (MCAO-LG). To date, a systematic comparison between the two methods remains missing.
+    Here, we performed a meta-analysis in terms of model establishment, cerebral blood flow (CBF), and cerebral ischemia-
+    reperfusion injury (CIRI) between of them. Literature mining suggests that MCAO-KM brings shorter operation time
+    (<italic>p</italic> = 0.007), higher probability of plugging filament (<italic>p</italic> < 0.001) and molding establishment
+    (<italic>p</italic> = 0.006), lower possibility of subarachnoid hemorrhage (SAH) (<italic>p</italic> = 0.02), larger infarct
+    volume (<italic>p</italic> = 0.003), and severer brain edema (<italic>p</italic> = 0.002) and neurological deficit
+    (<italic>p</italic> = 0.03). Nevertheless, MCAO-LG shows more adequate CBF after ischemia-reperfusion (<italic>p</italic> <
+    0.001), higher model survival rate (<italic>p</italic> = 0.02), and greater infarct rate (<italic>p</italic> = 0.007). In
+    conclusion, the MCAO-KM method is simple to operate with high modeling success rate, and it is suitable for the study of brain
+    edema under long-term hypoperfusion, the MCAO-LG method is highly challenging for novices, and it is suitable for the study of
+    CIRI caused by acute ischemia-reperfusion. These findings are expected to benefit in the selection of intraluminal filament
+    MCAO models prior to undertaking ischemic stroke preclinical effectiveness trials.</p>
+
+### P00163 | 2022 | Preprint | Lang: NA
+TI: Targeted Delivery of Intranasally Administered Cyclovirobuxine D Liposomes to Brain for Treatment Cerebral Ischemia-Reperfusion
+    Injury via Anti-oxidative Stress and Activating Autophagy
+AB: The lack of effective therapy mandates development of treatment for cerebral ischemia-reperfusion injury (CIRI. The previous study
+    suggested that Cyclovirobuxine D (CVBD) encapsulated in Angiopep-conjugated Polysorbate 80-Coated Liposomes showed a better
+    brain targeting by intranasal administration. Therefore, this study focused on the protection and mechanism of CVBD brain-
+    targeted liposomes in treating CIRI. In order to evaluate these, the CIRI rat model was induced by middle cerebral artery
+    occlusion (MCAO)-reperfusion. Pharmacological evaluation was assessed in vivo by general indexs, neurobehavioral scores,
+    triphenyl tetrazolium chloride (TTC) staining, histopathological staining (HE staining and Nissl staining), small animal
+    magnetic resonance imaging, biochemical assay and Western blot. The results show that CVBD liposomes alleviated pathological
+    damage of brain. Futhermore, the protective effect of CVBD liposomes on OGD/R-injured HT22 cell was investigated by cell
+    fusion degree, cell proliferation curve and cell viability. OGD/R-injured HT22 cell was infected by mRFP-GFP-LC3 adenovirus.
+    The autophagosome and autophagy flow were observed by laser confocal microscopy, and autophagy-related protein expressions
+    (LC3, p62 and Beclin 1) were analyzed by Western blot. Meanwhile, the classic autophagy inhibitor, chloroquine, was used to
+    explore the autophagy-regulated mechanism of CVBD brain-targeted liposomes in treating CIRI. In cell model of oxygen and
+    glucose deprivation/re-oxygenation, CVBD liposomes increased cell viability and decreased ROS level. CVBD liposomes improved
+    oxidative stress protein expressions and activated autophagy in vitro. Furthermore, CVBD liposomes reversed the decrease of
+    cell viability, increase of ROS level, and reduction of protein expressions associated to anti-oxidative stress and autophagy
+    induced by chloroquine. Collectively, CVBD liposomes inhibited CIRI via regulating oxidative stress and enhancing autophagy
+    level in vivo and in vitro, showing a great potential in treating CIRI in clinic.
+
+### P00164 | 2022 | Preprint | Lang: NA
+TI: Icariside Ⅱ preconditioning evokes robust neuroprotection against ischemic stroke: Targeting Nrf2 mediated by OXPHOS/NF-
+    κB/ferroptosis pathway
+AB: <h4>Background: </h4> and Purpose: Astrocytic nuclear factor erythroid-derived 2-related factor 2 (Nrf2) is a potential
+    therapeutic target of ischemic preconditioning (IPC). Icariside Ⅱ (ICS Ⅱ) is a naturally occurring flavonoid derived from
+    Herba Epimedii with Nrf2 induction potency. This study was designed to clarify whether ICS Ⅱ simulates IPC neuroprotection and
+    to decipher if the astrocytic-Nrf2 is contributed to ICS Ⅱ preconditioning against ischemic stroke. Experimental Approach:
+    Mice with transient middle cerebral artery occlusion (MCAO)-induced focal cerebral ischemia and oxygen-glucose deprivation
+    (OGD)-injured primary astrocytes were used to explore the neuroprotective of ICS Ⅱ preconditioning. Additionally,
+    Nrf2-deficient mice were pretreated with ICS Ⅱ to determine whether ICS Ⅱ exerts its neuroprotection by activating Nrf2. Key
+    results: ICS Ⅱ pre-treatment dramatically mitigated the cerebral injury in ischemic stroke mice along with restoring long-term
+    recovery. Furthermore, proteomics screening identified Nrf2 is a crucial gene evoked by ICS Ⅱ stimulation and is required for
+    the anti-oxidative effect and anti-inflammatory effect of ICS Ⅱ. Most interestingly, ICS Ⅱ directly bound with Nrf2 and
+    reinforced the transcriptional activity of Nrf2 after MCAO. Moreover, ICS Ⅱ pre-treatment exerted cytoprotective effect on
+    astrocytes after lethal oxygen-glucose deprivation insult via promoting Nrf2 nuclear translocation and mediating OXPHOS/NF-
+    κB/ferroptosis axis. While, abrogated neuroprotection in Nrf2-deficient mice and astrocyte potently supports Nrf2-dependent
+    neuroprotection of ICS Ⅱ. Conclusions and implications: ICS Ⅱ preconditioning confers robust neuroprotection against ischemic
+    stroke via astrocytic Nrf2-mediated OXPHOS/NF-κB/ferroptosis axis, it is concluded that ICS Ⅱ will be serve as a promising
+    Nrf2 activator to rescue ischemic stroke.
+
+### P00165 | 2022 | Preprint | Lang: NA
+TI: TIGAR suppresses ER stress-induced neuronal injury through targeting ATF4-signaling in cerebral ischemia/reperfusion
+AB: Abstract Background and Purpose Previous studies have shown that TIGAR (TP53-induced glycolysis and apoptosis regulator) protects
+    against cerebral ischemia/reperfusion injury via the improvement of the redox and energy homeostasis of neurons. TIGAR is
+    found in the endoplasmic reticulum (ER) and nucleus but its role in ER stress is unclear. This study aimed to investigate the
+    ER and nuclear translocation of TIGAR during ER stress and the influences of the nuclear TIGAR in cerebral
+    ischemia/reperfusion-induced ER stress. Experimental Approach Mice were subjected to the middle cerebral artery
+    occlusion/reperfusion. Cultured neurons were treated with oxygen and glucose deprivation, tunicamycin or thapsigargin. Key
+    Results The increases in ATF4 target genes and ER stress-induced neuronal apoptosis were reduced by overexpression of TIGAR.
+    Furthermore, increases in the localization of TIGAR and ATF4 to the nucleus were observed after in vitro and in vivo cerebral
+    ischemia/reperfusion or ER stress models. The nuclear TIGAR interacts with ATF4 and inhibits the transcription of downstream
+    pro-apoptotic genes of ATF4, resulting in protection against cerebral ischemia/reperfusion injury. Intriguingly, the
+    translocation of TIGAR to the ER and nucleus and inhibition of the transcription of ATF4 is depend on Q141/K145 of TIGAR
+    instead of its phosphatase activity and mitochondrial localization domains. Conclusion and Implications These results suggest
+    that TIGAR translocates to the ER and the nucleus to interact with ATF4 after cerebral ischemia-reperfusion induced ER stress
+    via its Q141/K145. The study uncovered a novel neuroprotective mechanism of TIGAR through regulating ER stress via a
+    ATF4-mediated signaling pathway.
+
+### P00166 | 2022 | Preprint | Lang: NA
+TI: Trilobatin attenuates blood-brain barrier dysfunction induced by cerebral ischemia reperfusion by targeting MMP9: Involvement of
+    APOE4/CypA/NF-κB signaling
+AB: <h4>Background: </h4> and Purpose: Blood-brain barrier (BBB) breakdown is one of the most crucial pathological changes of cerebral
+    ischemia-reperfusion (I/R) injury. Trilobatin (TLB), a naturally occurring food additive, exerts neuroprotective effect
+    against cerebral I/R injury as demonstrated in our previous study. This study was designed to investigate the effect of TLB on
+    disruption of BBB after cerebral I/R injury. Experimental Approach: Rats with focal cerebral ischemia caused by transient
+    middle cerebral artery occlusion (MCAO) and brain microvascular endothelial cells along with human astrocytes to mimic blood
+    brain barrier (BBB) injury caused by oxygen and glucose deprivation (OGD) followed by reoxygenation (OGD/R). Key results: The
+    results showed that TLB effectively maintained the integrity of BBB and inhibited neuronal loss following cerebral I/R
+    challenge. Furthermore, TLB dramatically increased tight junction proteins including ZO-1, occludin and claudin 5, as well as
+    decreased the levels of apolipoprotein E (APOE) 4, cyclophilin A (CypA), and phosphorylated nuclear factor kappa B (NF-κB),
+    thereby reduced proinflammatory cytokines. In addition, TLB also decreased Bax/Bcl-2 ratio and cleaved-caspase 3 level along
+    with reduced the number of apoptotic neurons. Intriguingly, molecular docking and transcriptomics predicted MMP9 was a
+    prominent gene evoked by TLB treatment. Furthermore, the protective effect of TLB on OGD/R-induced the loss of BBB integrity
+    in human brain microvascular endothelial cell and astrocyte co-cultures in vitro was markedly reinforced by knockdown of MMP9.
+    Conclusions and implications: Our findings reveal a novel property of TLB: saving BBB disruption following cerebral I/R via
+    targeting MMP9 and inhibiting APOE4/CypA/NF-κB axis.
+
+### P00167 | 2022 | Preprint | Lang: NA
+TI: Chrysophanol accelerates astrocytic mitochondria transfer to neurons and attenuates the cerebral ischemia-reperfusion injury in
+    rats
+AB: Astrocytes release extracellular functional mitochondria and transfer them into neurons to rescue injured neurons after a stroke.
+    However, there are no reports on drugs that might interfere with intercellular mitochondrial transfer. In this study,
+    chrysophanol (CHR) which had proven to be an effective drug for cerebral ischemia-reperfusion injury (CIRI) was selected as
+    the test drug to investigate whether CHR exerted a neuroprotective role by affecting the astrocytic mitochondrial transfer. We
+    used the astrocyte-neuron co-culture system for establishing an oxygen-glucose deprivation/reoxygenation (OGD/R) cell model in
+    vitro and middle cerebral artery occlusion (MCAO) animal model in vivo, to investigate the effect of CHR on astrocytic
+    mitochondrial transfer efficiency and neurons. The results showed that in the in vitro experiment, CHR improved the neuronal
+    activity and mitochondrial function in the co-culture system by attenuating neuron injury after OGD/R. In the subsequent in
+    vivo experiment, CHR decreased the neurological deficit score and infarction volume, recovered cell morphology, decreased the
+    neuronal apoptosis rate in ischemic penumbra, and improved the CIRI in rats. In addition, the mitochondrial fluorescence probe
+    labeling technique showed that CHR accelerated the transfer of mitochondria from astrocytes to neurons, suggesting that the
+    mitochondrial transfer between astrocytes and neurons might be an important target for CHR to improve ischemic brain injury
+    and that they might also be a potential target for ischemic brain injury drugs.
+
+### P00168 | 2022 | Preprint | Lang: NA
+TI: MicroRNA-196a-3p modulates neural stem cell proliferation against cerebral ischemia/reperfusion injury by ARF4 signaling
+AB: MicroRNA-196a-3p (miR-196a-3p) is known to increase in rat models subjected to middle cerebral artery occlusion (MCAO). In the
+    present work, we aimed to investigate the effects of miR-196a-3p in cerebral ischemia/reperfusion (I/R) injury. Transient
+    cerebral ischemia was induced in C57/BL6 mice subjected to MCAO. Mice were also administered miR-196a-3p antagomir by
+    intracerebroventricular injection. MiR-196a-3p and its target ARF4 levels were quantified and cerebral infarct volume and
+    neuronal apoptosis were evaluated. Primary neural stem cells (NSCs) were activated by oxygen–glucose
+    deprivation/reoxygenation. NSCs were transfected with miR-196a-3p mimics, inhibitors, siARF4, or negative control using
+    Lipofectamine 2000 reagent. ARF4, Ki-67, and Nestin expression levels were assessed using qRT-PCR and western blotting. The
+    proliferation of NSCs was detected by CCK-8 assay and EdU staining. We found that levels of miR-196a-3p expression increased
+    in vivo and in vitro when expression levels of its target ARF4 were decreased. We also found that miR-196a-3p aggravated
+    cerebral I/R injury in vivo. We established that ARF4 is the target of miR-196a-3p using a dual-luciferase assay in vitro.
+    Simultaneously, we observed that miR-196a-3p overexpression or the inhibition of ARF4 inhibited NSC proliferation. MiR-196a-3p
+    inhibited NSC proliferation and aggravated cerebral I/R injury by targeting ARF4.
+
+=== END OF BATCH

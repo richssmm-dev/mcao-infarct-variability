@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01938",
+ "groups": [
+  {
+   "group_id": "R01938_g01",
+   "figure_id": "Fig 7B",
+   "panel": "Cerebral infarction area, Model",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01938_fig7B_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 820,
+    "v0": 0,
+    "p1": 128,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 243,
+   "err_px": 196,
+   "mean": 41.69,
+   "dispersion_value": 3.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "%",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero; legend says SD, n=3 for panel B."
+  }
+ ]
+}

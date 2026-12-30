@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00650",
+ "groups": [
+  {
+   "group_id": "R00650_g01",
+   "figure_id": "Fig 4",
+   "panel": "lesion volume vs time, Day 1 point (MD/MK overlap)",
+   "image": "data/raw/pdf_pages/fig_R00650_f4_D2.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 673,
+    "v0": 0,
+    "p1": 17,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 197,
+   "err_px": 100,
+   "mean": 145.1,
+   "dispersion_value": 29.6,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "MD and MK curves overlap at day 1 (about 143-146); error bar spans about 118-175 (symmetric). Error bar type not identified from the figure."
+  },
+  {
+   "group_id": "R00650_g02",
+   "figure_id": "Fig 8",
+   "panel": "lesion volume vs time, Day 1 point",
+   "image": "data/raw/pdf_pages/fig_R00650_f8_D2.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 673,
+    "v0": 0,
+    "p1": 17,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0,
+   "note": "Unreadable as a single control value: at day 1 MD (about 53 mm3, err bar to about 16 below) and MK (about 84 mm3, err bar top about 115) diverge and the MD upper bar is hidden; cannot tell which curve is the one to extract."
+  }
+ ]
+}

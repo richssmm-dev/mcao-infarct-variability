@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00161",
+ "groups": [
+  {
+   "group_id": "R00161_g01",
+   "figure_id": "Fig 2 (C)",
+   "image": "data/raw/pdf_pages/fig_R00161_g01_V.png",
+   "calibration": {
+    "p0": 662,
+    "v0": 100,
+    "p1": 503,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 418,
+   "err_px": 349,
+   "mean": 253.5,
+   "dispersion_value": 43.4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Control (C) non-transplanted bar. Axis ticks only at 100 and 200 (baseline 0 at px 836 is not exactly collinear), calibrated on 100/200 ticks. Error bar type not stated in the panel. Page render also showed text with some other group values (not this group)."
+  }
+ ]
+}

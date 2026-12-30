@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01248",
+ "groups": [
+  {
+   "group_id": "R01248_g01",
+   "figure_id": "Fig 5C (first bar, tMCAO+vehicle)",
+   "image": "fig_R01248_g01_H.png",
+   "page": 7,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1100,
+    "v0": 0,
+    "p1": 122,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 263,
+   "err_px": 224,
+   "mean": 51.35,
+   "dispersion_value": 2.39,
+   "dispersion_type": "SEM (assumed from caption/figure; cap-outer-edge convention)",
+   "px_per_errorbar": 39,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Bar-top outline centre and cap centre; agrees with previous."
+  }
+ ]
+}

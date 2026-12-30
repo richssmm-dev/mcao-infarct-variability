@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00121",
+ "groups": [
+  {
+   "group_id": "R00121_g01",
+   "figure_id": "Fig 4 right, Series I, TOTAL corr.",
+   "panel": "Series I total",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00121_s1_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 502,
+    "v0": 0,
+    "p1": 66,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 222,
+   "err_px": 99,
+   "mean": 64.2,
+   "dispersion_value": 28.2,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline; error bar upper end read."
+  },
+  {
+   "group_id": "R00121_g02",
+   "figure_id": "Fig 4 right, Series II, TOTAL corr.",
+   "panel": "Series II total",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00121_s2_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 488,
+    "v0": 0,
+    "p1": 55,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 211,
+   "err_px": 104,
+   "mean": 127.9,
+   "dispersion_value": 49.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline; error bar upper end read."
+  },
+  {
+   "group_id": "R00121_g03",
+   "figure_id": "Fig 4 right, Series III, TOTAL corr.",
+   "panel": "Series III total, DMSO (black, middle bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00121_s3_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 495,
+    "v0": 0,
+    "p1": 106,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 244,
+   "err_px": 158,
+   "mean": 129.0,
+   "dispersion_value": 44.3,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero baseline; error bar upper end read. Bar order saline, DMSO, STAZN."
+  },
+  {
+   "group_id": "R00121_g04",
+   "figure_id": "Fig 4 right, Series III, TOTAL corr.",
+   "panel": "Series III total, Saline (dark grey, left bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00121_s3_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 495,
+    "v0": 0,
+    "p1": 106,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 200,
+   "err_px": 60,
+   "mean": 151.7,
+   "dispersion_value": 72.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero baseline; error bar upper end read. Err bar top touches frame top."
+  }
+ ]
+}

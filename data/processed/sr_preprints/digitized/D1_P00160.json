@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00160",
+ "groups": [
+  {
+   "group_id": "P00160_g01",
+   "figure_id": "Fig 4B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00160_p25.png",
+   "page": 25,
+   "calibration": {
+    "axis": "y",
+    "p0": 951,
+    "v0": 0,
+    "p1": 468,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 654,
+   "err_px": 18,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Figure 4B holds the infarct quantification; Figures 5 and 6 are TUNEL and CASP7 in the peri-infarct area and were offered first by the locator. Six bars; MCAO is the untreated control. Caption states mean +/- SEM, n = 6."
+  }
+ ]
+}

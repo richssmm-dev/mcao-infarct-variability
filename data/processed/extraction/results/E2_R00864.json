@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00864",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 60 min filament MCAO; no infarct volume quantified. TTC and MRI shown only as qualitative images; outcomes are cytokines, catecholamine metabolites, spleen ratio.",
+ "ft_where": "Methods: Brain TTC stain; Figures 1-2 legends; Results",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": 2014,
+  "country": "China",
+  "journal": "",
+  "funding_source": "National Natural Science Foundation of China (81271336); Nanjing Municipal Science and Technology Bureau (201201105)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

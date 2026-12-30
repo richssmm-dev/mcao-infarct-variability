@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00905",
+ "groups": [
+  {
+   "group_id": "R00905_g01",
+   "figure_id": "Fig 3C",
+   "panel": "C",
+   "image": "data/raw/pdf_pages/fig_R00905_3C_D1z.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 570,
+    "v0": 0,
+    "p1": 90,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 308,
+   "err_px": 287,
+   "mean": 43.67,
+   "dispersion_value": 3.5,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "First bar (WT I/R). Image upscaled 4x from jpg; error bar drawn upward only."
+  }
+ ]
+}

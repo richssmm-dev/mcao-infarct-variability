@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01342",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse 45-min filament MCAO with negative-control miRNA group, but no infarct volume/size measured; only neutrophil counts, flow cytometry and in vitro work.",
+ "ft_where": "Methods tMCAO surgery and groups; Results (no infarct outcome)",
+ "study": {
+  "doi": "10.21203/rs.2.17389/v1",
+  "first_author": "Li",
+  "year": 2019,
+  "country": "China",
+  "journal": "Research Square preprint (published later in The FASEB Journal)",
+  "funding_source": "National Natural Science Foundation of China; Beijing Natural Science Foundation Program",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

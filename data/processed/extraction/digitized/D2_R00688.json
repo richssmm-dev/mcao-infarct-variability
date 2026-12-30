@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00688",
+ "groups": [
+  {
+   "group_id": "R00688_g02",
+   "figure_id": "Fig 2A (bottom)",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00688_f2A_D2L.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 407,
+    "v0": 0,
+    "p1": 31,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 165,
+   "err_px": 152,
+   "mean": 128.7,
+   "dispersion_value": 6.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Image upscaled 2x; 5th bar (WT female 6-wk)."
+  },
+  {
+   "group_id": "R00688_g03",
+   "figure_id": "Fig 2A (bottom)",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00688_f2A_D2R.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 407,
+    "v0": 0,
+    "p1": 31,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 182,
+   "err_px": 178,
+   "mean": 119.7,
+   "dispersion_value": 2.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Image upscaled 2x; WT male 6-month; N in figure is 9 (text says 6)."
+  },
+  {
+   "group_id": "R00688_g04",
+   "figure_id": "Fig 2A (bottom)",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00688_f2A_D2R.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 407,
+    "v0": 0,
+    "p1": 31,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 187,
+   "err_px": 175,
+   "mean": 117.0,
+   "dispersion_value": 6.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "WT male 6-wk tMCAO day 3; figure N=9."
+  },
+  {
+   "group_id": "R00688_g05",
+   "figure_id": "Fig 2A (bottom)",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00688_f2A_D2R.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 407,
+    "v0": 0,
+    "p1": 31,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 153,
+   "err_px": 146,
+   "mean": 135.1,
+   "dispersion_value": 3.7,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "WT male 6-wk pMCAO day 1; figure N=8."
+  }
+ ]
+}

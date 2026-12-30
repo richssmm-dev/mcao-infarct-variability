@@ -1,0 +1,26 @@
+{
+ "screen_id": "P00058",
+ "groups": [
+  {
+   "group_id": "P00058_g01",
+   "figure_id": "Fig 1d",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00058_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 1641,
+    "v0": 0,
+    "p1": 1188,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 1284,
+   "err_px": 35,
+   "dispersion_type": "SEM",
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.85,
+   "note": "Four bars (sham, MCAO, two carthamin yellow doses); MCAO is the untreated control. Caption states mean +/- SEM and gives no per-group n. The sham bar sits at about 10% infarct area, which is odd for a sham but is what the figure shows."
+  }
+ ]
+}

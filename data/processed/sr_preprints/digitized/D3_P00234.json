@@ -1,0 +1,19 @@
+{
+ "screen_id": "P00234",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00234_g01",
+   "figure_id": "NA",
+   "panel": "MCAO",
+   "mean_value": 45.2,
+   "dispersion_value": 5.6,
+   "dispersion_type": "unclear",
+   "n": 5,
+   "unit": "% infarct volume",
+   "value_source": "text",
+   "confidence_0_to_1": 0.7,
+   "note": "D3 adjudication, from the text reading. The dispersion type is declared nowhere in the paper and n = 5 was inferred from the GFAP panel. Kept as it stands with the type left unclear, which is the honest record and routes the group through both the SD and the SEM scenarios. There is nothing in the paper to resolve it: the text reports a mean infarct volume of 45.2 plus or minus 5.6 per cent and never says what the 5.6 is. The n is an inference from a sibling panel and is marked as such."
+  }
+ ]
+}

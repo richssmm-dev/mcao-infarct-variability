@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01027",
+ "groups": [
+  {
+   "group_id": "R01027_g01",
+   "figure_id": "Fig 1A-b",
+   "panel": "b, red axis 'Cerebral infarct area', M (MCAO model) marker",
+   "image": "oncotarget-07-80872-g001.jpg",
+   "page": 0,
+   "calibration": {
+    "p0": 223,
+    "v0": 100,
+    "p1": 317,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean": 105.0,
+   "dispersion_value": 8.1,
+   "dispersion_type": "SD",
+   "unit": "not printed (red axis 0-120; probably relative/% of model)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.5,
+   "note": "Value re-read correctly, but axis unit is unlabeled; >100 so not % of hemisphere; unit uncertain, low-res jpg"
+  }
+ ]
+}

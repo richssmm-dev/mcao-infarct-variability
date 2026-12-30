@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01618",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Anesthesia-comparison MCAO study (no therapy; groups eligible) but infarct values only in Fig 2/3, split by Longa score, with no per-subgroup n stated.",
+ "ft_where": "Results infarct volume; Fig 2, Fig 3; Table 1",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": 2023,
+  "country": "China",
+  "journal": "",
+  "funding_source": "National Key R&D Program of China; NSFC; Guangdong provincial and Guangzhou funds",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

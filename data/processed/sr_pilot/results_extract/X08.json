@@ -1,0 +1,157 @@
+{
+ "articles": [
+  {
+   "id": "R00182",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO + saline, TTC infarct area, day 7",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "unclear",
+     "occlusion_min": null,
+     "unit_category": "area_slice",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods Brain TTC Staining; Stats (mean ± SD); Figure 1b legend n = 5"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "yes",
+   "note": "Infarct unit and occlusion duration not stated (infarct 'area' from 2 mm TTC slices). One outlier excluded per group. Secondary MCAO group in part 3 has no infarct data."
+  },
+  {
+   "id": "R00186",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "tMCAO untreated, MRI infarct at 72 h",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods MRI; Stats; Figure 2J-K legend n = 10"
+    },
+    {
+     "label": "tMCAO + AAV-Empty vector, MRI infarct at 72 h",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Results section 2; Figure 2K legend n = 10"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Counted tMCAO and AAV-Empty as separate controls; if the vector control is treated as the sole control, count is 1. Values only in figure."
+  },
+  {
+   "id": "R00201",
+   "n_eligible_control_groups": 4,
+   "groups": [
+    {
+     "label": "MCAO/R, no active stimulation (device worn), MRI day 2",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 45,
+     "unit_category": "other",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Results Effects of Hybrid...; Figure 3c legend n = 4"
+    },
+    {
+     "label": "MCAO/R, no active stimulation, MRI day 4",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 45,
+     "unit_category": "other",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Figure 3c legend n = 4"
+    },
+    {
+     "label": "MCAO/R, no active stimulation, MRI day 6",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 45,
+     "unit_category": "other",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Figure 3c legend n = 4"
+    },
+    {
+     "label": "MCAO/R, no active stimulation, MRI day 16",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 45,
+     "unit_category": "other",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Figure 3c legend n = 4"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Unit ambiguous: legend says infarction size (mm2), text says lesion volumes (sum of slice areas). Counted four MRI timepoints, same animals repeated. Day-25 Nissl atrophy not counted."
+  },
+  {
+   "id": "R00202",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO 30 min + vehicle, Fluoro-Jade B infarct, day 10",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 30,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Results 3.1 (39.6% ± 2.9%); Figure 1C legend n = 6; Stats SEM"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "yes",
+   "note": "Acute 24 h experiment had cresyl violet lesion but no infarct value, so not counted. 3 of 37 rats with neurological score 0 excluded."
+  },
+  {
+   "id": "R00205",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO/R 120 min, untreated, TTC infarct at 24 h",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods Infarct volume measurement; Figure 7A legend n = 5; Stats mean ± SD"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct formula (edema-corrected) missing from text so unit unclear; MCAO group received no saline injection explicitly stated. Value only in figure."
+  }
+ ]
+}

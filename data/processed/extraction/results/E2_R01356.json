@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01356",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO with vehicle (CMC-Na) group, but study examines gut flora and pharmacokinetics; no infarct volume reported (only cites previous work).",
+ "ft_where": "Whole text; Results; Discussion",
+ "study": {
+  "doi": "",
+  "first_author": "Li",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "Zhejiang Provincial NSF LY16H280007; NSFC 81503206; Zhejiang TCM Science Research Fund 2020ZB064",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01567",
+ "groups": [
+  {
+   "group_id": "R01567_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01567_1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 221,
+    "v0": 0,
+    "p1": 22,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 72,
+   "err_px": 57,
+   "mean": 44.92,
+   "dispersion_value": 4.53,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% area relative to non-ischemic hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Scramble bar from zero; low-res image, individual points overlap so not read."
+  }
+ ]
+}

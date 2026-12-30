@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00723",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Randomly divided'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD 280–300 g; no between-group baseline comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'The data were analyzed in a researcher-blinded manner.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Infarct n=8/group as allocated; deaths, exclusions and replacements not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Main outcomes reported; monitored blood pressure not shown."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "F-test degrees of freedom inconsistent with stated n=8/group."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Surgical anaesthetic not reported, so anaesthetic item scored 0."
+}

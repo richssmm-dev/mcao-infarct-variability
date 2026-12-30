@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01802",
+ "groups": [
+  {
+   "group_id": "R01802_g01",
+   "figure_id": "Fig 7A",
+   "panel": "A (bar chart)",
+   "image": "data/raw/pdf_pages/fig_R01802_7A_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 167.5,
+    "v0": 0,
+    "p1": 48.75,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 75.5,
+   "err_px": 67.5,
+   "mean": 30.99,
+   "dispersion_value": 2.69,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% area of cerebral infarction",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero baseline, upper error bar only; legend n=6, bar type not stated (text says SD in Methods per batch). Pixel values read on 4x zoom of image crop; px are in original crop coordinates."
+  }
+ ]
+}

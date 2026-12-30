@@ -1,0 +1,157 @@
+{
+ "articles": [
+  {
+   "id": "R00074",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "Model (untreated MCAO), 24 h TTC",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "derivable",
+     "where": "Methods Animal experiments (24 mice, 4 groups); Figure 4B legend"
+    },
+    {
+     "label": "Model + shNC (control lentivirus), 24 h TTC",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "derivable",
+     "where": "Methods Animal experiments; Figure 4B legend"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct unit not stated (volume/area); Model and Model+shNC counted as two distinct control groups, could be one; n derived 24/4."
+  },
+  {
+   "id": "R00076",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "MCAO + PBS, 24 h TTC",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods; Results; Figure 1b legend (n=6 per group)"
+    },
+    {
+     "label": "MCAO + PBS, 72 h TTC",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods; Results; Figure 1b legend (n=6 per group)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Methods say n=15/group but figure legends n=6; infarct as ratio to total slice area (pct_brain assumed)."
+  },
+  {
+   "id": "R00077",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "MCAO 7 d only (untreated), TTC at 7 d",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods MCAO, TTC; Figure 3f-g legend (n=5)"
+    },
+    {
+     "label": "MCAO + scrambled control siRNA, TTC at 7 d",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Figure 3g legend (n=5)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct as % of whole cerebral tissue; MCAO-only and control-siRNA groups counted separately, could be one."
+  },
+  {
+   "id": "R00082",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "T1DM rats, MCAo + PBS, H&E lesion at 14 d",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods Animal model (n=7); Figure 1B legend"
+    },
+    {
+     "label": "non-diabetic rats, MCAo control, H&E lesion at 14 d",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods Animal model (n=5); Results; Figure S1B (supplement)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Non-DM control data only in supplementary Figure S1B (not seen); exclusion by mNSS criteria stated but numbers excluded not given; lesion % of contralateral hemisphere."
+  },
+  {
+   "id": "R00091",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "vehicle (DMSO) + MCAO 60 min, 24 h TTC; core/penumbra/subcortex values",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "mm3",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods IV assessment; Figures 2 and 3 legends (n=7)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct reported per region (core, penumbra, subcortex), no total; counted as one group. NDS table n=6 vs IV n=7. Deaths excluded but no numbers."
+  }
+ ]
+}

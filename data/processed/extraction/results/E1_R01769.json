@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01769",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 90 min filament MCAO group exists, but no infarct volume or size reported; outcomes are neuro score, behaviour, TMAO/H2S, BBB proteins.",
+ "ft_where": "Tables 1-4, Fig 1-2",
+ "study": {
+  "doi": "10.12122/j.issn.1673-4254.2024.02.24",
+  "first_author": "Li",
+  "year": 2024,
+  "country": "China",
+  "journal": "J South Med Univ",
+  "funding_source": "Hubei Provincial Health Commission (WJ2019M024)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

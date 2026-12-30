@@ -1,0 +1,311 @@
+EXTRACTION BATCH pk_P00002 -- 12 preprints: P00002 .. P00052
+
+### P00002 | 2016 | bioRxiv | 10.1101/071555
+TI: Impact of stroke on diurnal heart rate variability in rats
+
+[species]
+  @1560 stroke in rats (n = 13).
+  @7171 established in the adult rat.
+  @9085 the effects of stroke on sleep in Sprague Dawley rats (Ahmed et al.
+[occlusion]
+  @8627 suture into the brain.
+  @9516 anesthetized for removal of the occluding filament 90 minutes following its placement.
+[permanence]
+  @8387 group of animals (n = 6) was subjected to ischemic stroke by transient MCAO for 2 hours.
+[groups_and_n]
+  @2607 comorbidities, or species differences modify the overall response to cortical infarction of autonomic control centers.
+[infarct_values]
+  @21639 confirmed infarction of this region in rats studied here (Figure 2).
+  @25755 Barron SA, Rogovski Z, Hemli J (1994) Autonomic consequences of cerebral hemisphere infarction.
+[figure_captions_with_infarct]
+  Fig. 2 Rat brain after experimental stroke. The pale area represents infarcted tissue after tetrazolium chloride (TTC) staining;
+
+### P00022 | 2020 | bioRxiv | 10.1101/2020.04.22.055087
+TI: Blocking gephyrin phosphorylation or microglia BDNF signaling prevents synapse loss and reduces infarct volume after ischemia
+
+[species]
+  @25140 parietal cortex ipsi- and contralaterally in BL6 WT mice.
+  @29210 MCAO BL6 WT mice.
+  @30186 Replacing the mice on regular diet repopulates microglia cells within 5-7 days.
+[occlusion]
+  @61318 was conducted at 8-9 weeks age using the filament model as described previously 76.
+  @62182 procedures, but the filament was immediately withdrawn after insertion.
+  @77991 cultures by shooting at a distance of 2 cm with a pressure of 200 psi through a nylon mesh.
+[duration]
+  @9415 enhanced synapse preservation at 24 h post MCAO.
+  @21782 and striatum 40, and assayed for glutamatergic and GABAergic synapse loss 24 h post MCAO.
+  @25320 phosphorylated ERK1/2 in the ipsi- but not the contra-lateral hemisphere at 24 h after MCAO (Fig.
+[permanence]
+  @2605 BDNF faciliate synapse plasticity after transient ischemia.
+  @86442 Gerbil Hippocampus Following Transient Cerebral Ischemia.
+  @94480 brain after transient cerebral ischemia.
+[dispersion]
+  @82396 Results are expressed as mean ± sd.
+  @102002 (f) Cumulative probability histogram and mean ±SEM amplitude (p < 0.
+  @102273 (g) Cumulative probability histogram and mean ±SEM amplitude of mIPSCs (p < 0.
+[groups_and_n]
+  @103300 05 (n = 16); Control+TrkB-Fc – 1.
+  @103942 04 (n = 15); Control+TrkB-Fc – 0.
+  @105718 04 (n = 15); Control+anti-proBDNF – 1.
+  @105763 07 (n = 15); Control+anti-p75 NTR – 1.
+  @106290 07 (n = 6); Control+anti-p75NTR – 0.
+  @107961 03 (n = 11); Control+N-9 – 0.
+  @108870 06 (n = 21); Control+PD+G.
+  @109316 08 (n = 11); Control+PD+G.
+[infarct_values]
+  @8121 neurons from apoptosis and decrease infarct volumes in animal models of stroke 31.
+  @37335 measure the infarct volume across brain sections 24 h following MCAO.
+  @37611 in reduced infarct volume in PLX5622 treated mice that does not reach significance.
+  @46740 currents are increased in the peri-infarct area 3 days after ischemia.
+  @54880 NK cells within the first 12 h after MCAO attenuates neurological deficits and infarct volume 69.
+[figure_captions_with_infarct]
+  Figure 5 - Synapse changes in the peri-infarct area of ipsi-lateral hemispheres 24 h following
+
+### P00023 | 2020 | bioRxiv | 10.1101/2020.04.29.068015
+TI: Continuous administration of the p38α inhibitor neflamapimod during the subacute phase after transient ischemia-induced stroke in the rat promotes dose-dependent functional recovery accompanied by increase in brain BDNF protein level
+
+[species]
+  @10749 within the acute phase of photothrombotic stroke in mice [33, 34].
+  @17660 rats were returned to their cages.
+  @22126 For the body swing test, each rat was held approximately one inch from the base of its tail.
+[occlusion]
+  @94689 occlusion without craniectomy in rats.
+[duration]
+  @24171 until Day 42), starting at 48 hours post reperfusion.
+  @29326 occurred on Day 3 at 48 hours post reperfusion.
+[permanence]
+  @4788 via reperfusion or neuroprotection [7, 8].
+  @18014 and on Day 2, at Week 4, and at Week 6 following tMCAO.
+  @18503 healthy animal value was 0 and the maximal deficit value after tMCAO was represented by 18 [50].
+[anaesthesia]
+  @17390 5-2% isoflurane.
+[groups_and_n]
+  @34323 The study included three groups: vehicle (Pluronic F108; n=18), 1.
+[infarct_values]
+  @59571 infarcts in the middle cerebral artery [33, 64].
+
+### P00024 | 2020 | bioRxiv | 10.1101/2020.04.29.069575
+TI: Experimental Stroke Induces Chronic Gut Dysbiosis and Neuroinflammation in Male Mice
+
+[species]
+  @5551 tMCAO compared to sham mice that persisted up to one month post-stroke.
+  @7106 persistent cerebral and intestinal inflammation post-tMCAO in male C57BL/6J mice.
+  @11094 observed changes in species diversity and taxa abundance in mice post-injury [13,14].
+[occlusion]
+  @15016 0 monofilament suture (Doccol, Sharon, MA).
+[duration]
+  @36623 harvested at 24 hours post-MCAO or sham surgery.
+  @53051 cells can be recruited within 24 hours post MCAO [40].
+  @53875 oxide (NO) were upregulated 24 hours post-MCAO compared to sham animals.
+[permanence]
+  @5176 minutes of transient middle cerebral artery occlusion (tMCAO) or sham surgery.
+  @5359 tMCAO on days 0, 3, 14, and 28.
+  @5551 tMCAO compared to sham mice that persisted up to one month post-stroke.
+[dispersion]
+  @99991 represent mean ± SEM; sham n=6 and stroke n=5.
+  @100402 two-way repeated measures ANOVA and represent mean ± SEM; n=5-7 mice/group.
+[groups_and_n]
+  @16839 (tMCAO n=6, sham n=6 total from 3 independent studies).
+  @94589 0001); n=4 sham, n=3 stroke animals.
+  @95764 by Student’s t-test and reported as means ± SEM; n=3 sham, n=2 stroke mice.
+  @99991 represent mean ± SEM; sham n=6 and stroke n=5.
+  @101507 05 is significant; sham n=7, stroke n=5.
+[infarct_values]
+  @64139 reduced cerebral infarct volume [92] post-stroke.
+
+### P00045 | 2020 | Research Square | 10.21203/rs.3.rs-136214/v1
+TI: Comparative Evaluation of Korean White Ginseng and Red Ginseng Efficacies in a Mouse Model of Ischemia/Reperfusion-Induced Stroke
+
+[species]
+  @1243 mouse model and confirmed the underlying mechanisms of action.
+  @4957 employed to establish a stroke model in mice.
+  @6889 IgG pAb, goat anti-mouse IgG, and pAb were purchased from Enzo Life Sciences Inc.
+[occlusion]
+  @37264 craniectomy in rats.
+[duration]
+  @1403 occlusion (MCAO) for 2 h; the size of the infarct area was measured 24 h after MCAO.
+  @11104 24 h of MCAO induction, the mice were sacrificed to perform several assays.
+  @45108 Experimental design in 2 h transient middle cerebral artery occlusion (tMCAO) model.
+[permanence]
+  @9998 the predetermined occlusion time ended in the present experiment (2 h tMCAO).
+  @10319 UK) to detect rCBF and confirm successful occlusion and reperfusion.
+  @26261 reperfusion diseases [48,49].
+[dispersion]
+  @16908 expressed as the mean ± standard deviation (SD), and a p < 0.
+[infarct_values]
+  @926 oxygen supply due to blocked blood vessels, and 80% of all strokes are classified as cerebral infarction.
+  @1403 occlusion (MCAO) for 2 h; the size of the infarct area was measured 24 h after MCAO.
+  @5974 Cresyl violet (CV) and 2,3,5-triphenyl-tetrazolium chloride (TTC) were purchased from Sigma-Aldrich (St.
+  @11678 coronal sections (1 mm thickness) were stained with 2% TTC solution to assess infarct volume.
+  @18152 of the total infarct volume in the ipsilateral hemisphere of the brain was 41.
+  @32545 middle cerebral artery occlusion; TTC, 2,3,5-triphenyl-tetrazolium chloride.
+
+### P00046 | 2020 | Research Square | 10.21203/rs.3.rs-15781/v1
+TI: Microglia-derived FGF21 as a modulator of astrocytic phenotype and cerebral ischemia injury
+
+[species]
+  @11553 mice were assessed for motor, reflex and sensory performance.
+  @11898 made with an angle of 30° using two cardboard pieces, and then mice entered the corner spontaneously.
+  @12210 Forelimb grip strength of mice was tested by a recording grip meter according to reported [30].
+[occlusion]
+  @8456 rubber-coated nylon monofilament was inserted into the right middle cerebral artery (MCA).
+  @15583 Astrocytes were dissected and reseeded on poly-L-lysine-coated plates.
+[duration]
+  @8758 was withdrawn after 80 min to allow reperfusion.
+[permanence]
+  @7193 ameliorate brain damage induced by ischemia/reperfusion.
+  @8758 was withdrawn after 80 min to allow reperfusion.
+  @9116 of reperfusion, and were administered at 24 h intervals for 7 d.
+[groups_and_n]
+  @53219 001 vs the sham group (Striatum) (one-way ANOVA); n=6.
+  @53399 the sham group (one-way ANOVA); n=8.
+  @55404 group (t-test); n=9 for the sham group, n=9 for the WT group, and n=11 for the FGF21 KO group.
+[infarct_values]
+  @54300 GFAP-positive) and microglia (red, Iba1-positive) in the ischemic core (J) and in the boundary zone (K).
+  @54801 assayed by TTC staining at 3 d after MCAO/reperfusion.
+
+### P00047 | 2020 | Research Square | 10.21203/rs.3.rs-19235/v1
+TI: Poly(I:C) preconditioning ameliorates cognitive dysfunction after cerebral I/R injury by inhibiting TRAF6 signaling
+
+[species]
+  @1321 The mice were injected i.
+  @7122 inflammatory injury in a mouse model of intracerebral hemorrhage [20].
+  @7324 neurons from a rat model of cerebral I/R [21].
+[occlusion]
+  @9755 the ﬁlament was withdrawn, the collar suture was tightened, and the skin incision was closed.
+  @41392 craniectomy in rats.
+[duration]
+  @46792 Mice were subjected to cerebral ischemia (60 min) followed by reperfusion (24 h).
+[permanence]
+  @1478 measured after cerebral ischemia-reperfusion.
+  @3492 ischemia/reperfusion (I/R) injury accounts for ~83% of all stroke cases [1].
+  @5316 cerebral ischemia-reperfusion injury.
+[anaesthesia]
+  @9233 isoflurane (3% for induction and 1.
+  @18582 with isoflurane (3% for induction and 1.
+[unit]
+  @15621 of infarct volume = 100 × (unstained volume (mm3)/edema index)/total volume (mm3).
+[dispersion]
+  @19247 The data are shown as the mean ± SD.
+[infarct_values]
+  @15621 of infarct volume = 100 × (unstained volume (mm3)/edema index)/total volume (mm3).
+  @47197 infarct volume (n = 9).
+
+### P00048 | 2020 | Research Square | 10.21203/rs.3.rs-21816/v1
+TI: Root of Angelica gigas Nakai ameliorates ischemic stroke-induced brain injury in mice through the activation of the PI3K/AKT/mTOR and MAPK pathways
+
+[species]
+  @6463 mg/kg bw/day AGmex, which can be converted to 300 mg/kg bw/day for mice.
+  @13526 To study the effect of AGmex, the mice were pre-treated with AGmex before induction of ischemic stroke.
+  @14444 mg/kg bw/day, was administered to the mice in this study at an equivalent dose of 60 mg/kg bw.
+[duration]
+  @34736 Experimental schedule of the 120 min transient middle cerebral artery occlusion (tMCAO) model.
+[permanence]
+  @1315 artery (tMCAO) for 120 min, and the effect of AGmex on the amount of infarction was measured.
+  @7754 AGmex either 24 h prior and/or 1 h prior to the tMCAO surgery.
+  @7816 tMCAO was then performed for 120 min.
+[unit]
+  @14822 33 mm3) and twice at 1,000 mg/kg bw/day (2.
+[dispersion]
+  @35709 All data are expressed as mean ± SD (n = 3).
+  @38366 mean ± SD (n = 3).
+[infarct_values]
+  @1315 artery (tMCAO) for 120 min, and the effect of AGmex on the amount of infarction was measured.
+  @35072 TTC; 2,3,5-triphenyl-tetrazolium chloride; EB; Evans blue.
+
+### P00049 | 2020 | Research Square | 10.21203/rs.3.rs-22724/v1
+TI: Antineuroinflammatory effects of dl-3-n-butylphthalide conferred by stimulation of Foxp3 and Ki-67 in an ischemic stroke model
+
+[species]
+  @4126 depressive-like behavior in rats through the involvement of the Nrf2 and NF-κB pathways.
+  @4329 (LPS)-induced rat model of depression.
+  @8227 The establishment of the rat pMCAO model was in accordance with our previous study.
+[occlusion]
+  @8542 external carotid artery and the proximal end of the common carotid artery were ligated with a suture.
+  @8950 was tied to the distal end of the common carotid artery with a suture to fix it.
+  @34854 craniectomy in rats.
+[permanence]
+  @8227 The establishment of the rat pMCAO model was in accordance with our previous study.
+  @10427 deficit after the establishment of the rat pMCAO model.
+  @17353 than the survival rate of the sham surgery group but higher than that of the pMCAO group.
+[anaesthesia]
+  @8373 35 g/kg chloral hydrate.
+[dispersion]
+  @16466 ± standard deviation (mean ± SD).
+  @39174 The data are presented as the mean ± SD, n = 5.
+
+### P00050 | 2020 | Research Square | 10.21203/rs.3.rs-27606/v1
+TI: Induction of IRG1 following ischemic stroke promotes HO-1 and BDNF expression to alleviate neuroinflammation and restrain ischemic brain injury
+
+[species]
+  @2190 We observed IRG1 was highly induced in the ischemic brain of WT but not IRG1−/− MCAO mice.
+  @4409 antioxidant defense, in mouse and human MΦ stimulated with LPS (6, 7).
+  @7392 Primary MG were generated from P1-P2 neonatal mice previously described (14).
+[occlusion]
+  @8642 confirm the reduction of CBF following suture insertion.
+  @8744 suture was removed to reestablish cerebral blow flow.
+  @9509 by filtration through a 70-µm nylon cell strainer.
+[duration]
+  @39304 the ischemic brains were harvested at 6 hours post-reperfusion.
+  @40122 40 minutes MCAO.
+  @41623 were subjected to 40 minutes MCAO.
+[permanence]
+  @4906 cerebral ischemic/reperfusion injury in animal models (10, 11).
+  @25759 mice against permanent ischemic brain injury (30).
+  @33515 tricarboxylic acid and redox metabolism to mitigate reperfusion injury.
+[dispersion]
+  @11870 All results are given as mean ± SEM.
+[groups_and_n]
+  @44756 harvested from vehicle- and D3T-treated IRG1-/- MCAO mice were subjected to TTC staining.
+[infarct_values]
+  @9107 1% TTC staining.
+  @10241 CTTATGAATCGCCAGCCAATTCTC-3’.
+  @14482 that IRG1−/− MCAO mice exhibited a larger infarct volume than WT MCAO controls (IRG1−/− 55.
+  @14688 IRG1−/− MCAO mice also developed a larger infarct than female WT MCAO controls (IRG1−/− 61.
+  @44756 harvested from vehicle- and D3T-treated IRG1-/- MCAO mice were subjected to TTC staining.
+
+### P00051 | 2020 | Research Square | 10.21203/rs.3.rs-29012/v4
+TI: Neuroprotective effect of Indobufen against pyroptosis following cerebral ischemia-reperfusion injury both in vivo and in vitro
+
+[species]
+  @7758 the operation, the rats with successful surgery according to the behavioral scoring were retained.
+  @8894 day tests, rats were sacrificed by cervical dislocation 30min after the last drug-administration.
+  @10289 taken from rats in each group.
+[occlusion]
+  @32496 without craniectomy in rats.
+[duration]
+  @7546 with 2h of ischemia followed by reperfusion.
+  @8547 In 5-day tests: neurological scoring was conducted at 24 h after reperfusion.
+  @10234 At 24h after MCAO/R, 0.
+[permanence]
+  @1116 ischemia/reperfusion (I/R) injury and its mechanisms remain to be investigated.
+  @1403 reperfusion) was investigated.
+  @4878 therapeutic and preventive effects against ischemia/reperfusion (I/R) injury.
+[dispersion]
+  @15604 The data in this study were expressed as mean ± SD.
+  @38500 Data are shown as mean ± SD, n=8.
+  @39279 Data are shown as mean ±SD, n = 8.
+[infarct_values]
+  @9208 area – right white brain infarction area)/left hemisphere area × 100%.
+  @16634 55%) exhibited a significant reduction in the infarct size (P < 0.
+  @16750 20%) exhibiting better effects on infarction alleviation (P < 0.
+[figure_captions_with_infarct]
+  Fig.3A. Indobufen (20 mg/kg) and Aspirin (10 mg/kg) group showed a marked decrease in infarct size (P
+
+### P00052 | 2020 | Research Square | 10.21203/rs.3.rs-37442/v1
+TI: Neuroprotective Effect Of Musk On Rat Brain Ischemic Model
+
+[species]
+  @990 to study the neuroprotective effect of musk on cerebral ischemia/reperfusion injury model rats.
+  @2125 and TGF- β mRNA express in rats with ischemic stroke induced by MCAO/R.
+  @2380 TGF- β expression of mRNA in ischemic-reperfusion rat model.
+[occlusion]
+  @24141 craniectomy in rats.
+[permanence]
+  @990 to study the neuroprotective effect of musk on cerebral ischemia/reperfusion injury model rats.
+  @1476 reperfusion (MCAO/R) followed by treatment with musk at 50 mg/kg and 100 mg/kg doses.
+  @2380 TGF- β expression of mRNA in ischemic-reperfusion rat model.
+[anaesthesia]
+  @7622 under 2% Isoflurane in a mixture of N2O/O2 (7:3) throughout the surgery.
+[dispersion]
+  @9152 expressed as mean ± standard deviation.

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00009",
+ "groups": [
+  {
+   "group_id": "R00009_g01",
+   "figure_id": "Fig. 1 (ischemic control, saline)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00009_g01_V.png",
+   "calibration": {
+    "p0": 838,
+    "v0": 0,
+    "p1": 41,
+    "v1": 130,
+    "scale": "linear"
+   },
+   "mean_px": 257,
+   "err_px": 211,
+   "mean": 94.8,
+   "dispersion_value": 7.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Page text with the value was incidentally visible when locating the figure."
+  }
+ ]
+}

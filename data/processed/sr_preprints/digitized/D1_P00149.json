@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00149",
+ "groups": [
+  {
+   "group_id": "P00149_g01",
+   "figure_id": "Fig 2C",
+   "panel": "MCAO, cortex",
+   "image": "data/raw/preprint_figures/P00149_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 1333,
+    "v0": 0,
+    "p1": 912,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 1030,
+   "err_px": 41,
+   "dispersion_type": "SEM",
+   "n": 3,
+   "unit": "mm3 (infarction volume, cortex)",
+   "confidence_0_to_1": 0.85,
+   "note": "Panels C, D and E give cortex, hippocampus and striatum for the same animals, so only one can be taken without counting the cohort three times; the cortex is used as the primary region. The control is MCAO with normal saline plus tween 80. Caption states mean +/- SEM; three points are drawn per bar."
+  }
+ ]
+}

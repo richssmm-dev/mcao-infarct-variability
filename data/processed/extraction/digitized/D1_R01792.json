@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01792",
+ "groups": [
+  {
+   "group_id": "R01792_g01",
+   "figure_id": "Fig. 5B",
+   "panel": "B, +eEVs",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01792_F5B_D1.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 747,
+    "v0": 0,
+    "p1": 105,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 382,
+   "err_px": 329,
+   "mean": 28.43,
+   "dispersion_value": 4.2,
+   "dispersion_type": "SD",
+   "points": [
+    32.17,
+    32.17,
+    30.3,
+    29.21,
+    25.31,
+    21.57
+   ],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Six points read; mean line and SD bars drawn (upper 32.55, lower 24.22)."
+  }
+ ]
+}

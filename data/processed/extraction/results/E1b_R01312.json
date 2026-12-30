@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01312",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat permanent MCA thermocoagulation model, but outcomes are mitochondrial respirometry and ELISA markers; no infarct volume or size reported.",
+ "ft_where": "Methods; Results; Figures 1-9; Table 1",
+ "study": {
+  "doi": "10.19163/2307-9266-2019-7-1-20-31",
+  "first_author": "Voronkov",
+  "year": 2019,
+  "country": "Russia",
+  "journal": "Pharmacy & Pharmacology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

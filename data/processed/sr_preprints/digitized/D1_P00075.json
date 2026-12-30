@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00075",
+ "groups": [
+  {
+   "group_id": "P00075_g01",
+   "figure_id": "Fig 2B",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00075_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 781,
+    "v0": 0,
+    "p1": 296,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 559,
+   "err_px": 9,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Five bars; MCAO/R is the untreated control. Caption states three rats per group and mean +/- SD. The whisker is very short for n = 3 - the implied CV is around 0.04 - so this group sits at the extreme low end and should be checked at D2."
+  }
+ ]
+}

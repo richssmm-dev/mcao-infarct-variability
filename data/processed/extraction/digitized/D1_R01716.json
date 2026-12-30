@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01716",
+ "groups": [
+  {
+   "group_id": "R01716_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01716_2C_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 781,
+    "v0": 0,
+    "p1": 141,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 153,
+   "err_px": 74,
+   "mean": 39.25,
+   "dispersion_value": 4.94,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "Infarct area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Pixel coords from a 4x enlargement (offset 190,1060) of the gridded page. Second bar (MCAO). Bar from zero; upper error bar only. Legend does not state SD/SEM; SD taken from protocol extraction."
+  },
+  {
+   "group_id": "R01716_g02",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01716_2C_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 781,
+    "v0": 0,
+    "p1": 141,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": 72,
+   "mean": 41.62,
+   "dispersion_value": 2.69,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "Infarct area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Third bar (MCAO+Vehicle). Same calibration."
+  }
+ ]
+}

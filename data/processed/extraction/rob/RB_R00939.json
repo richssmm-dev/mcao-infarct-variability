@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00939",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"The rats were randomly assigned to one of eight groups (n = 8 for each group)\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult male rats, 251 ± 11 g overall; group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Controlled environment described; random placement not mentioned."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Computerized planimetry; blinding not mentioned."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "288 rats stated, 8 per group analysed; no deaths, exclusions or flow reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, neurological, apoptosis and HSP20 outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Assessment days conflict (NSS 3 vs 7; TUNEL 7 vs 3); rat numbers not reconciled."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Anaesthetic agent not named. Only ambient housing temperature reported. Control is non-exercised MCAO group."
+}

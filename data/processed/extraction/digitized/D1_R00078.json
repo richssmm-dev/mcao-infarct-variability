@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00078",
+ "groups": [
+  {
+   "group_id": "R00078_g01",
+   "figure_id": "Fig 7A",
+   "panel": "control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00078_f7a_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "x",
+    "p0": 202,
+    "v0": 0,
+    "p1": 709,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 591,
+   "err_px": 631,
+   "mean": 30.69,
+   "dispersion_value": 3.16,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 15,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.85,
+   "note": "Horizontal bar; x-axis calibrated."
+  },
+  {
+   "group_id": "R00078_g02",
+   "figure_id": "Fig 7B",
+   "panel": "control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00078_f7b_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "x",
+    "p0": 263,
+    "v0": 0,
+    "p1": 633,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 536,
+   "err_px": 562,
+   "mean": 29.51,
+   "dispersion_value": 2.81,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 15,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.85,
+   "note": "Horizontal bar; x-axis calibrated."
+  },
+  {
+   "group_id": "R00078_g03",
+   "figure_id": "Fig 7C",
+   "panel": "control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00078_f7c_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "x",
+    "p0": 202,
+    "v0": 0,
+    "p1": 706,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 578,
+   "err_px": 625,
+   "mean": 29.84,
+   "dispersion_value": 3.73,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 15,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.85,
+   "note": "Horizontal bar; x-axis calibrated."
+  },
+  {
+   "group_id": "R00078_g04",
+   "figure_id": "Fig 7D",
+   "panel": "control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00078_f7d_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "x",
+    "p0": 263,
+    "v0": 0,
+    "p1": 614,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 543,
+   "err_px": 560,
+   "mean": 23.93,
+   "dispersion_value": 1.45,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 16,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.85,
+   "note": "Horizontal bar; x-axis calibrated."
+  }
+ ]
+}

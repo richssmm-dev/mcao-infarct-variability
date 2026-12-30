@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00607",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Allocation method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 9 weeks, 300-330 g overall; no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Computerised image analysis; blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "'n = 5-7/group, total 150'; deaths, exclusions and exact group n not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume, GFAP and MAP2 results all presented."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Exact n per infarct group not given; no other clear problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "No single vehicle control group; infarct volumes by ischaemia duration shown in figures."
+}

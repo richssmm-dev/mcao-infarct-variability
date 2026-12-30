@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00442",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No randomisation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male ddY, 4 weeks, 22-28 g; physiological parameters not significantly different (n=3)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Cage placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon and caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Masking stated for neurological score and TUNEL counts, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n given as ranges (8-15, 12-14); allocation, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes reported; regional infarct results noted as 'data not shown'."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other problem apparent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "blinded_assessment counted from masked neurological scoring and cell counts; infarct masking not stated."
+}

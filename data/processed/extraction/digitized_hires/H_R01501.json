@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01501",
+ "groups": [
+  {
+   "group_id": "R01501_g02",
+   "figure_id": "Fig 1B",
+   "image": "ijms-22-09660-g001.jpg (native 729 px wide, no PDF)",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 178.3,
+    "v0": 0,
+    "p1": 29.3,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 70,
+   "err_px": 7.3,
+   "mean": 36.34,
+   "dispersion_value": 2.45,
+   "dispersion_type": "error bar (upward only)",
+   "px_per_errorbar": 7,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Only a 729 px source image exists, so no true 600 dpi; read with pixel profiles. Mean = bar-top border centre (70 px), cap centre 62.7 px."
+  }
+ ]
+}

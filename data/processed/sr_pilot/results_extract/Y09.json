@@ -1,0 +1,169 @@
+{
+ "articles": [
+  {
+   "id": "R00207",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "vehicle (0.5% CMC), dMCAO, 14 d TTC, exp 1",
+     "species": "mouse",
+     "occlusion": "distal",
+     "transient_or_permanent": "permanent",
+     "occlusion_min": null,
+     "unit_category": "other",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods 2.4 and 2.9; Fig 2C-D legend n=6; Statistics SEM"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct reported as 'infarction rate' (unit unclear); second-set vehicle group had no infarct measure; vehicle reused across doses counted once."
+  },
+  {
+   "id": "R00213",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "control mouse IgG 100 ug iv, 3 h tMCAO, 24 h TTC",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 180,
+     "unit_category": "other",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods animal model; Fig 6a-b legend n=8 rats per group"
+    },
+    {
+     "label": "vehicle, 3 h tMCAO, 24 h TTC",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 180,
+     "unit_category": "other",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Results Effect of M4M in stroke; Fig 6 legend"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "IgG and vehicle groups counted separately (same model/timepoint); infarct unit is 'infarct area/volume, oedema-corrected', not specified; exclusion numbers not given."
+  },
+  {
+   "id": "R00216",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "tMCAO 2 h, untreated stroke group, TTC (24/48 h reperfusion)",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "other",
+     "dispersion_type": "unclear",
+     "value_source": "text",
+     "n_reported_how": "per_group_statement",
+     "where": "Subjects (n=6 per timepoint); Results: ~49.84% infarct volume; Fig 1A legend"
+    },
+    {
+     "label": "pMCAO 28 h, untreated stroke group, TTC",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "permanent",
+     "occlusion_min": null,
+     "unit_category": "other",
+     "dispersion_type": "unclear",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Subjects (n=6); Fig 1A-B legend"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Control gets no explicit vehicle statement; tMCAO TTC timepoint 24 vs 48 h inconsistent; dispersion 'SD or SE' unspecified; unit of infarct % unclear; control n for TTC not explicit."
+  },
+  {
+   "id": "R00228",
+   "n_eligible_control_groups": 4,
+   "groups": [
+    {
+     "label": "Lrrc8a fl/fl + oil, 40 min MCAo, 72 h TTC (astrocyte KO exp)",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 40,
+     "unit_category": "other",
+     "dispersion_type": "individual_points",
+     "value_source": "figure",
+     "n_reported_how": "range",
+     "where": "Results Fig 3F legend N=10-11; Brain lesion measurements"
+    },
+    {
+     "label": "iaKO (Aldh1l1CreERT2;fl/fl) + oil, no deletion, 72 h TTC",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 40,
+     "unit_category": "other",
+     "dispersion_type": "individual_points",
+     "value_source": "figure",
+     "n_reported_how": "range",
+     "where": "Fig 3F legend N=10-11"
+    },
+    {
+     "label": "fl/+ control, 40 min MCAo, 24 h TTC (brain-wide KO exp)",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 40,
+     "unit_category": "other",
+     "dispersion_type": "individual_points",
+     "value_source": "figure",
+     "n_reported_how": "range",
+     "where": "Fig 5F legend n=8-13/group"
+    },
+    {
+     "label": "fl/fl control, 40 min MCAo, 24 h TTC (brain-wide KO exp)",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 40,
+     "unit_category": "other",
+     "dispersion_type": "individual_points",
+     "value_source": "figure",
+     "n_reported_how": "range",
+     "where": "Fig 5F legend n=8-13/group"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Genetic controls, not classic vehicle; tamoxifen-treated controls excluded as active drug; unit not stated; boxplots assumed individual points; mortality/exclusions only in supplementary figures."
+  },
+  {
+   "id": "R00229",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "DMCI (diabetic + pMCAO, saline), 7 d TTC",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "permanent",
+     "occlusion_min": null,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Grouping and Treatment (30 per group); Fig 4B legend mean+/-SD"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Diabetic (STZ) model; DM-sham and NC have no infarct; analysed n per group not stated (30 allocated); infarct unit unclear."
+  }
+ ]
+}

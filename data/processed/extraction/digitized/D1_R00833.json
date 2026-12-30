@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00833",
+ "groups": [
+  {
+   "group_id": "R00833_g01",
+   "figure_id": "Fig 4b",
+   "panel": "b (MCAO 72 h)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00833_4b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 186,
+    "v0": 0,
+    "p1": 27,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 68,
+   "err_px": 58,
+   "mean": 44.53,
+   "dispersion_value": 3.77,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Time point 72 h assumed for g01 (order 72h, 7d, 14d); bar from zero."
+  },
+  {
+   "group_id": "R00833_g02",
+   "figure_id": "Fig 4b",
+   "panel": "b (MCAO 7 d)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00833_4b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 186,
+    "v0": 0,
+    "p1": 27,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 79,
+   "err_px": 67,
+   "mean": 40.38,
+   "dispersion_value": 4.53,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Time point 7 d assumed for g02."
+  },
+  {
+   "group_id": "R00833_g03",
+   "figure_id": "Fig 4b",
+   "panel": "b (MCAO 14 d)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00833_4b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 186,
+    "v0": 0,
+    "p1": 27,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 112,
+   "err_px": 96,
+   "mean": 27.92,
+   "dispersion_value": 6.04,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Time point 14 d assumed for g03."
+  },
+  {
+   "group_id": "R00833_g04",
+   "figure_id": "Fig 6c (panel D in image)",
+   "panel": "D (MCAO)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00833_6D_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 248,
+    "v0": 0,
+    "p1": 34,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 77,
+   "err_px": 65,
+   "mean": 39.95,
+   "dispersion_value": 2.81,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Legend gives no n; bar from zero."
+  }
+ ]
+}

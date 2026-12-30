@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01092",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'mice were randomly assigned according to the randomization table'. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All male C57BL/6 mice, age 2-3 months, weight 25-30 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Randomization table used; concealment of assignment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'Drug treatment was performed in a blinded manner.'"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'investigators involved in data analysis were blinded to sample identity'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "'A total of 12 mice were excluded' for death or CBF criteria; groups not stated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Behaviour, lesion volume, body weight and angiogenesis outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Day-28 infarct volume in a subset (n=5/group); selection not explained."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Permanent distal MCAO under Avertin. Infarct method details are in an online supplement not in the file."
+}

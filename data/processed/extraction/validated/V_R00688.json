@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00688",
+ "groups": [
+  {
+   "group_id": "R00688_g01",
+   "figure_id": "Fig 2A",
+   "image": "data/raw/figures/R00688/zh89991297940002.jpg",
+   "calibration": {
+    "p0": 353.5,
+    "v0": 0,
+    "p1": 164.5,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 231.5,
+   "err_px": 226.5,
+   "mean": 129.1,
+   "dispersion_value": 5.3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "First bar (WT male, tMCAO day 1) measured by pixel analysis of source image; error bar upper cap."
+  }
+ ]
+}

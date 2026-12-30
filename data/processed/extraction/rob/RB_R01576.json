@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01576",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"The rats were randomly divided into four groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 240-270 g overall; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"investigators were blinded to the treatment status of the rats during all surgical procedures\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of animals for TTC not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for mNSS only, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "35 per MCAO group, TTC n=6; deaths, exclusions and subset allocation unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes all have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Text inconsistencies (intracranial vs \"intraperitoneal\" transplantation); infarct percentage not oedema-corrected."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Temperature control is only a heating pad, no monitoring. Blinded assessment refers to mNSS."
+}

@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00921",
+ "groups": [
+  {
+   "group_id": "R00921_g02",
+   "figure_id": "Fig 5A",
+   "panel": "control bar (0 dose)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00921_g02_D3.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 873,
+    "v0": 0,
+    "p1": 192,
+    "v1": 75,
+    "scale": "linear"
+   },
+   "mean_px": 402,
+   "err_px": 367,
+   "mean": 51.87,
+   "dispersion_value": 3.86,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "% of ipsilateral hemisphere volume",
+   "confidence_0_to_1": 0.9,
+   "closer_to": "D1",
+   "why_they_differed": "D2 low-res error-bar end read slightly high.",
+   "note": "Legend: mean+SEM, n=5 controls; baseline zero; 45 and 30 ticks check at 44.9 and 30.0."
+  }
+ ]
+}

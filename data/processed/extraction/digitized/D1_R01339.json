@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01339",
+ "groups": [
+  {
+   "group_id": "R01339_g01",
+   "figure_id": "Fig 3I",
+   "panel": "I (tMCAO bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01339_Fig3I_D1u.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 712,
+    "v0": 0,
+    "p1": 250,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 336,
+   "err_px": 322,
+   "mean": 20.35,
+   "dispersion_value": 0.76,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of whole brain volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Image is 4x upscaled crop of gr3.jpg (low-res source); bar from zero baseline; legend n=10, SEM."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01300",
+ "groups": [
+  {
+   "group_id": "R01300_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01300_f2c_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1143,
+    "v0": 0,
+    "p1": 165,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 434,
+   "err_px": 370,
+   "mean": 0.29,
+   "dispersion_value": 0.0262,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 12,
+   "unit": "infarct volume (axis label 'Infarct Volume', fraction of total volume)",
+   "confidence_0_to_1": 0.8,
+   "note": "Calibration on 3x upscaled crop. tMCAO (middle bar, horizontal hatch). Error bar upper end used; unit is fraction (0.29 = 29%)."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01658",
+ "groups": [
+  {
+   "group_id": "R01658_g01",
+   "figure_id": "Fig 5A",
+   "image": "fig_R01658_g01_H.png",
+   "page": 8,
+   "dpi": 600,
+   "calibration": {
+    "p0": 971,
+    "v0": 0,
+    "p1": 237,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 332,
+   "err_px": 298,
+   "mean": 52.23,
+   "dispersion_value": 2.78,
+   "dispersion_type": "SEM (upper error bar, cap centre; caption says mean +/- SE)",
+   "px_per_errorbar": 34,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Upper cap centre convention; only upward bar drawn."
+  }
+ ]
+}

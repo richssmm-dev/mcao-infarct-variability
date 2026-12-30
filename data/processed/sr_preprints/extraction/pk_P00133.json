@@ -1,0 +1,237 @@
+{
+ "batch": "pk_P00133",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00133",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "silicone-coated intraluminal filament",
+   "occlusion_duration_min": 60,
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "vehicle",
+     "control_type": "vehicle",
+     "n_analyzed": 5,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "figure_id": "Fig 3F-I",
+     "dispersion_type": "unclear",
+     "note": "dispersion not declared anywhere in the text; read it from the figure"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00134",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "nylon wire",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "I/R",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "unit_reported": "% infarct area of hemisphere",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "dispersion not declared in the text"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00135",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "nylon monofilament",
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO/R model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "SEM"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00136",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Outcome is the dynamic expression of thrombin in the neurovascular unit; infarct volume appears only in citations to other work and to the group's own previous study"
+  },
+  {
+   "screen_id": "P00137",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 90,
+   "anesthetic_agent": "ketamine + xylazine",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "MCAO model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 6,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00138",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "C57BL/6",
+   "sex": "male",
+   "permanence": "transient",
+   "occlusion_method": "6-0 nylon microfilament",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "control (air-exposed), tMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarct ratio",
+     "value_source": "figure",
+     "figure_id": "Fig 3A-C",
+     "dispersion_type": "SD",
+     "note": "text states mean +/- SD except Figures 2 and 3(A,C), which are box and whisker plots - check which panel carries the infarct quantification"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00139",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "chloral hydrate",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "I/R",
+     "control_type": "untreated MCAO",
+     "unit_reported": "brain infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00140",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "MCAO/R",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "ischaemia/reperfusion vehicle (Veh/Con)",
+     "control_type": "vehicle",
+     "n_analyzed": 6,
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "8 allocated per group; the TTC panel caption gives n = 6"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00141",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal thread",
+   "anesthetic_agent": "isoflurane + pentobarbital sodium",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "I/R",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarction volume",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "dispersion not declared in the text"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00142",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Wistar",
+   "sex": "male",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 120,
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "vehicle control",
+     "control_type": "vehicle",
+     "n_analyzed": 6,
+     "unit_reported": "% of contralateral hemisphere",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00143",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "tMCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 12,
+     "unit_reported": "infarction volume",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "12 mice allocated per group"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00144",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal monofilament",
+   "occlusion_duration_min": 120,
+   "anesthetic_agent": "pentobarbital",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "MCAO/R",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "dispersion not declared in the text"
+    }
+   ]
+  }
+ ]
+}

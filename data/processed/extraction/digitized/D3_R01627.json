@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01627",
+ "groups": [
+  {
+   "group_id": "R01627_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01627_g01_D3c.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 596,
+    "v0": 0,
+    "p1": 90,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 167,
+   "err_px": 157,
+   "mean": 42.39,
+   "dispersion_value": 0.99,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% of total volume",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D2",
+   "why_they_differed": "Low-res JPG blur; bar top edge read 1-2 px apart",
+   "note": "Re-measured on 6x upscale (pixel coords refer to upscaled crop, calibration ticks 0/50); one-sided error bar"
+  }
+ ]
+}

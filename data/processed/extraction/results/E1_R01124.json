@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01124",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat filament MCAO with distilled-water model group, but outcomes are VEGF mRNA and Ang-1 expression only; no infarct volume or size reported.",
+ "ft_where": "Results; Tables 1-2",
+ "study": {
+  "doi": "",
+  "first_author": "Yang",
+  "year": 2017,
+  "country": "China",
+  "journal": "Journal of Traditional Chinese Medicine",
+  "funding_source": "International Cooperation Projects of Shaanxi Province (2012-Kw-33-02)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

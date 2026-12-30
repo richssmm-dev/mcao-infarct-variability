@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00160",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00160_g01",
+   "figure_id": "Fig 4B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00160_p25.png",
+   "page": 25,
+   "calibration": {
+    "axis": "y",
+    "p0": 951,
+    "v0": 0,
+    "p1": 468,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 651.0,
+   "err_px": 16.5,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker; the automatic pass found the TTC photographs of panel A before the chart. Panel B, six arms, the red MCAO bar at x 1307 to 1355, top 651; cap rows 631 to 638 centred on 634.5, 22 pixels wide, over an eight-pixel stem. The caption gives mean plus or minus SEM with n = 6. This confirms the first reading rather than changing it. Calibration unchanged."
+  }
+ ]
+}

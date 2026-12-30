@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01889",
+ "groups": [
+  {
+   "group_id": "R01889_g02",
+   "figure_id": "Figure 7a",
+   "image": "data/raw/pdf_pages/fig_R01889_g02_H.png",
+   "page": 12,
+   "dpi": 600,
+   "calibration": {
+    "p0": 620.5,
+    "v0": 0,
+    "p1": 106.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 242.5,
+   "err_px": 226.5,
+   "mean": 58.83,
+   "dispersion_value": 2.49,
+   "dispersion_type": "SEM (assumed)",
+   "px_per_errorbar": 16.0,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": false,
+   "note": "MCAO bar. Cap centre convention (cap rows 225-228). Dispersion 2.49 vs previous 2.025 (about 23% larger); mean agrees. Outer edge of cap would give 2.72."
+  }
+ ]
+}

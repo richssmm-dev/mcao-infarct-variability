@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01724",
+ "groups": [
+  {
+   "group_id": "R01724_g01",
+   "figure_id": "Fig 13D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01724_13D_D2.png",
+   "page": 13,
+   "calibration": {
+    "axis": "y",
+    "p0": 938,
+    "v0": 0,
+    "p1": 60,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 256,
+   "err_px": 180,
+   "mean": 38.84,
+   "dispersion_value": 4.33,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% (cerebral infarction volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; error bar upward only; MCAO model bar (second bar)."
+  }
+ ]
+}

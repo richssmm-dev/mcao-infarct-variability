@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01027",
+ "groups": [
+  {
+   "group_id": "R01027_g01",
+   "figure_id": "Fig 1A-b",
+   "panel": "A-b (red triangle, right axis: cerebral infarct area)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01027_fig1Ab_D1c.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 598,
+    "v0": 20,
+    "p1": 131,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 204,
+   "err_px": 165,
+   "mean": 104.4,
+   "dispersion_value": 8.2,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "unclear (right axis 'Cerebral infarct area', 0-120; likely % of ...)",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-resolution image (upscaled 4x). M group red triangle on right axis; error bar 96.5-112.7 (symmetrical ~8.2). Unit not stated; values near 100 suggest normalisation to the model group, so may not be % of hemisphere."
+  }
+ ]
+}

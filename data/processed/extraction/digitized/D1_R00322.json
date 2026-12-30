@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00322",
+ "groups": [
+  {
+   "group_id": "R00322_g01",
+   "figure_id": "Fig 1A (saline bar)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00322_A_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 619,
+    "v0": 0,
+    "p1": 67,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 169,
+   "err_px": 121,
+   "mean": 32.61,
+   "dispersion_value": 3.48,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bar drawn upward only (mean+SEM)."
+  },
+  {
+   "group_id": "R00322_g02",
+   "figure_id": "Fig 1B (saline)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00322_B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 671,
+    "v0": 0,
+    "p1": 18,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 192,
+   "err_px": 178,
+   "mean": 58.68,
+   "dispersion_value": 1.72,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% area of fifth coronal section",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bar drawn upward only (mean+SEM)."
+  },
+  {
+   "group_id": "R00322_g03",
+   "figure_id": "Fig 1C (WT saline)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00322_C_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 742,
+    "v0": 0,
+    "p1": 37,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 231,
+   "err_px": 214,
+   "mean": 43.49,
+   "dispersion_value": 1.45,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bar drawn upward only (mean+SEM)."
+  },
+  {
+   "group_id": "R00322_g04",
+   "figure_id": "Fig 5 (saline + aCSF bar)",
+   "panel": "Fig 5",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00322_F5_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 1063,
+    "v0": 0,
+    "p1": 52,
+    "v1": 45,
+    "scale": "linear"
+   },
+   "mean_px": 591,
+   "err_px": 554,
+   "mean": 21.01,
+   "dispersion_value": 1.65,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bar drawn upward only (mean+SEM)."
+  }
+ ]
+}

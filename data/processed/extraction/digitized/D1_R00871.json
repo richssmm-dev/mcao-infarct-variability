@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00871",
+ "groups": [
+  {
+   "group_id": "R00871_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00871_1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 641,
+    "v0": 0,
+    "p1": 454,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 498,
+   "err_px": 491,
+   "mean": 0.3059,
+   "dispersion_value": 0.015,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume / contralateral hemisphere (fraction; x100 = %)",
+   "confidence_0_to_1": 0.85,
+   "note": "Pixels in original image nihms651646f1.jpg (calibrated by tick detection). Bar = DX+MCAO (2nd bar; DX+Sham bar empty)."
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01117",
+ "groups": [
+  {
+   "group_id": "R01117_g02",
+   "figure_id": "Fig 3d",
+   "panel": "d MCAO PBS bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01117_g02_D3z.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 651.5,
+    "v0": 0,
+    "p1": 181,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 274,
+   "err_px": 244,
+   "mean": 160.5,
+   "dispersion_value": 12.7,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "closer_to": "D1",
+   "why_they_differed": "D2 error cap read too high on low-resolution render",
+   "note": "Vector-quality 900 dpi render; legend says mean +- SEM"
+  }
+ ]
+}

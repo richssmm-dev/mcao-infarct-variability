@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00130",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "high",
+   "support": "\"Blood pressure was used to divide among groups\"; no random method."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Blood pressure balanced; mixed sexes, with sex and weight by group not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No deaths or exclusions mentioned; analysed n given only as ranges (n=5-10, 6-7)."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, some as not shown or non-significant."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Adoptive-transfer survival given as 48 h in Methods but 6 h in Fig. 5."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Stroke-prone spontaneously hypertensive rats; isoflurane with nitrous oxide; welfare item based on institutional ACUC approval."
+}

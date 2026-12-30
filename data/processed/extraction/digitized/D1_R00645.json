@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00645",
+ "groups": [
+  {
+   "group_id": "R00645_g02",
+   "figure_id": "Fig. 2B",
+   "panel": "NS bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00645_f2b_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 42,
+    "v0": 60,
+    "p1": 1181,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 229,
+   "err_px": 165,
+   "mean": 50.15,
+   "dispersion_value": 3.37,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% of contralateral hemisphere volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero; error bar symmetric (lower end 46.88). Axis labelled Infarct volume (%)."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01049",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Rats \"were allocated to four groups\"; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "high",
+   "support": "Day-1 weight: vehicle group 493 g vs about 404 g in others."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Subgroup selection method not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding of infarct measurement described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "\"None of animals died during the study period\"; n=5 per infarct subgroup."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Weight, caspase-3 and infarct volume all reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Transient versus pMCAo labels conflict; group table duplicates a subgroup."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 2,
+ "notes": "Ketamine/xylazine anaesthesia. Temperature only monitored, maintenance not stated, so scored 0."
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01857",
+ "groups": [
+  {
+   "group_id": "R01857_g02",
+   "figure_id": "Fig 4D",
+   "panel": "D, Longa (2nd bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01857_f4D_D2.png",
+   "page": 13,
+   "calibration": {
+    "axis": "y",
+    "p0": 357,
+    "v0": 0,
+    "p1": 120,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 258,
+   "err_px": 218,
+   "mean": 33.42,
+   "dispersion_value": 13.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-res crop; bar from zero; error bar symmetric."
+  }
+ ]
+}

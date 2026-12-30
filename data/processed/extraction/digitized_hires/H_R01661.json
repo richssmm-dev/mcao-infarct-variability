@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01661",
+ "groups": [
+  {
+   "group_id": "R01661_g01",
+   "figure_id": "Fig 3B",
+   "image": "fig_R01661_g01_H.png",
+   "page": 16,
+   "dpi": 600,
+   "calibration": {
+    "p0": 819,
+    "v0": 0,
+    "p1": 44,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 231.6,
+   "err_px": 214,
+   "mean": 45.48,
+   "dispersion_value": 1.37,
+   "dispersion_type": "SEM (mean of upper 1.36 and lower 1.38 cap centres)",
+   "px_per_errorbar": 17.7,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Cap centre convention; panel is a raster image in the PDF, so edges are slightly blurred."
+  }
+ ]
+}

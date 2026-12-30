@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00833",
+ "groups": [
+  {
+   "group_id": "R00833_g01",
+   "figure_id": "Fig 4b",
+   "panel": "MCAO 72 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00833_f4b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 185,
+    "v0": 0,
+    "p1": 25,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 67,
+   "err_px": 58,
+   "mean": 44.25,
+   "dispersion_value": 3.37,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero baseline."
+  },
+  {
+   "group_id": "R00833_g02",
+   "figure_id": "Fig 4b",
+   "panel": "MCAO 7 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00833_f4b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 185,
+    "v0": 0,
+    "p1": 25,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 78,
+   "err_px": 68,
+   "mean": 40.12,
+   "dispersion_value": 3.76,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero baseline."
+  },
+  {
+   "group_id": "R00833_g03",
+   "figure_id": "Fig 4b",
+   "panel": "MCAO 14 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00833_f4b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 185,
+    "v0": 0,
+    "p1": 25,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 111,
+   "err_px": 97,
+   "mean": 27.75,
+   "dispersion_value": 5.25,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.65,
+   "note": "Bar from zero baseline."
+  },
+  {
+   "group_id": "R00833_g04",
+   "figure_id": "Fig 6 (panel labelled D)",
+   "panel": "MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00833_f6d_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 262,
+    "v0": 0,
+    "p1": 48,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 92,
+   "err_px": 79,
+   "mean": 39.72,
+   "dispersion_value": 3.04,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero baseline; n not given in batch; panel labelled D in image."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00224",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00224_g01",
+   "figure_id": "Fig 8B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00224_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 1768.5,
+    "v0": 0,
+    "p1": 1412.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1476,
+   "err_px": 16.5,
+   "dispersion_type": "unclear",
+   "n": null,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Four arms: sham, MCAO, CX+BP and nimodipine; MCAO is the model control. The infarct was measured after ten days of intervention, the only time point the paper reports for it. Ticks at 1412.5, 1501.5, 1590.5, 1679.5 and 1768.5, 89 pixels per ten per cent. Three asterisks at rows 1440 to 1444, cap rows 1458 to 1461 centred on 1459.5, three-pixel stem to 1475, bar top 1476. Neither caption nor axis says whether the bars are SD or SEM."
+  }
+ ]
+}

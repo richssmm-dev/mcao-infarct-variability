@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01491",
+ "groups": [
+  {
+   "group_id": "R01491_g01",
+   "figure_id": "Fig 1D",
+   "panel": "cerebral infarction rate",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01491_1D_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 238,
+    "v0": 0,
+    "p1": 35,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 75,
+   "err_px": 51,
+   "mean": 48.18,
+   "dispersion_value": 7.09,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% of whole cerebral tissue",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO bar; baseline zero"
+  }
+ ]
+}

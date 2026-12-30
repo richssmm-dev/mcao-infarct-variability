@@ -1,0 +1,35 @@
+{
+ "screen_id": "R01711",
+ "groups": [
+  {
+   "group_id": "R01711_g01",
+   "figure_id": "Fig. 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01711_f3Bz_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 343,
+    "v0": 0,
+    "p1": 82,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 113,
+   "err_px": 101,
+   "mean": 26.44,
+   "dispersion_value": null,
+   "dispersion_type": "range",
+   "points": [
+    27.82,
+    27.47,
+    27.01,
+    23.56
+   ],
+   "n": 4,
+   "unit": "% infarct volume ratio",
+   "confidence_0_to_1": 0.5,
+   "note": "Box plot (median, min-max whiskers); value is median; dispersion_value null, range min 23.56 to max 27.82 (lowest point px 138, highest px 101). Low-resolution crop; 3 of 4 points overlap, point values approximate."
+  }
+ ]
+}

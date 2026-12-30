@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01057",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "JoVE protocol; only an average of about 21 ± 3 mm3 for untreated wild-type mice, with dispersion type unlabelled and n not reported.",
+ "ft_where": "Representative Results",
+ "study": {
+  "doi": "10.3791/54805",
+  "first_author": "Bertrand",
+  "year": 2017,
+  "country": "USA",
+  "journal": "Journal of Visualized Experiments",
+  "funding_source": "HL126559, DA039576, MH098891, MH63022, MH072567, DA027569, NSC 2015/17/B/NZ7/02985; AHA fellowship",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

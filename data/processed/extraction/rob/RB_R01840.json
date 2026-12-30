@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01840",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Mice \"were randomly assigned to sham or induced stroke at ZT06 and Z18 groups\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 12-14 weeks; weights collected but not compared between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Vivarium conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "high",
+   "support": "\"The Surgeon was not blinded to the circadian time point of stroke surgery.\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of animals for each assay not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neuroscore and corner test, not for TTC infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Weight-loss exclusion rule, but no numbers excluded or dead; n=5-10."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported in Results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Group sizes given only as ranges; unedited author manuscript."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Surgical general anaesthetic not reported (only local lidocaine). Blinded assessment credited for behavioural outcomes only."
+}

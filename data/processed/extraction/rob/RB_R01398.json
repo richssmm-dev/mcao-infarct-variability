@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01398",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into four groups'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 280-300 g, 6-8 weeks; no between-group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Standard housing conditions; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for behavioural analysis, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=12 per group; 'three repeats' per assessment; no deaths or exclusions reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Infarct and behaviour said repeated at 30 days; only one set of results reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Contradictory timing: euthanised at 24 h, yet TTC 'repeated' at 30 days."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Blinded assessment applies to behaviour only. Analysed n for infarct volume unclear."
+}

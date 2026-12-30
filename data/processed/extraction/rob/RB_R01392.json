@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01392",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"The mice were randomly allocated to the study groups.\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 18-19 months; weights and group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Pair-housed; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described in main text."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct analysis details are in unavailable supplementary methods."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "One PLXD death at 72 h reported; allocated and analysed n not stated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume, immune cells and deficit scores all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "AFS98 euthanasia timing reported as both 24 h and 72 h."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Author manuscript; supplementary methods not in file, so temperature control and blinding may be reported there. Aged mice counted as comorbidity."
+}

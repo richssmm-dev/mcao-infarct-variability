@@ -1,0 +1,130 @@
+{
+ "screen_id": "R00264",
+ "groups": [
+  {
+   "group_id": "R00264_g01",
+   "figure_id": "Fig 4a (saline bar)",
+   "panel": "a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00264_a_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 393,
+    "v0": 0,
+    "p1": 68,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 100,
+   "err_px": 79,
+   "mean": 45.08,
+   "dispersion_value": 3.23,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "percent of hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bar drawn upward only (mean+SEM)."
+  },
+  {
+   "group_id": "R00264_g02",
+   "figure_id": "Fig 4b (3 d saline bar)",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00264_b_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 395,
+    "v0": 0,
+    "p1": 68,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 168,
+   "err_px": 138,
+   "mean": 34.71,
+   "dispersion_value": 4.59,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "percent of hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bar drawn upward only (mean+SEM)."
+  },
+  {
+   "group_id": "R00264_g03",
+   "figure_id": "Fig 4b (7 d FN saline bar)",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00264_b_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 395,
+    "v0": 0,
+    "p1": 68,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 174,
+   "err_px": 152,
+   "mean": 33.79,
+   "dispersion_value": 3.37,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "percent of hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bar drawn upward only (mean+SEM)."
+  },
+  {
+   "group_id": "R00264_g04",
+   "figure_id": "Fig 4b (7 d BB control bar)",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00264_b_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 395,
+    "v0": 0,
+    "p1": 68,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 162,
+   "err_px": 137,
+   "mean": 35.63,
+   "dispersion_value": 3.82,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "percent of hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bar drawn upward only (mean+SEM). White bar left of BB-94 bar."
+  },
+  {
+   "group_id": "R00264_g05",
+   "figure_id": "Fig 4h (saline bar)",
+   "panel": "h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00264_h_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 443,
+    "v0": 0,
+    "p1": 123,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 238,
+   "err_px": 219,
+   "mean": 160.2,
+   "dispersion_value": 14.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bar drawn upward only (mean+SEM)."
+  }
+ ]
+}

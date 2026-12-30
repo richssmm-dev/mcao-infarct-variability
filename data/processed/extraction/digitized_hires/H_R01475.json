@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01475",
+ "groups": [
+  {
+   "group_id": "R01475_g02",
+   "figure_id": "Fig 3C",
+   "image": "fig_R01475_g02_H3.png",
+   "page": 7,
+   "dpi": 600,
+   "calibration": {
+    "p0": 350.5,
+    "v0": 0,
+    "p1": 122.5,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 114.5,
+   "err_px": 13,
+   "mean": 20.7,
+   "dispersion_value": 1.14,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 13,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Dot plot; mean = centre of middle line, SEM = mean of upper (14 px) and lower (12 px) cap-centre distances. Embedded raster is low-res, caps ~8px thick."
+  }
+ ]
+}

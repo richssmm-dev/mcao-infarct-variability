@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01318",
+ "groups": [
+  {
+   "group_id": "R01318_g01",
+   "figure_id": "Fig 2",
+   "panel": "Zona nekroza, LO+OSMA bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01318_necr_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 324,
+    "v0": 0,
+    "p1": 131,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 241,
+   "err_px": 224,
+   "mean": 12.9,
+   "dispersion_value": 2.64,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of intact hemisphere volume",
+   "confidence_0_to_1": 0.65,
+   "note": "Small low-res crop; bar from zero baseline."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00137",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00137_g01",
+   "figure_id": "Fig 1A",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00137_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 2398,
+    "v0": 0,
+    "p1": 1781,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1926,
+   "err_px": 66,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% cerebral infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Five arms: sham, MCAO and three cornin doses; the MCAO bar is the control, labelled MACO on the axis. Caption gives mean plus or minus SD with n = 6. Ticks at 1781, 1935, 2090, 2244 and 2398, 154.3 pixels per ten per cent. Cap at 1860 over an eight-pixel stem, bar top at 1926."
+  }
+ ]
+}

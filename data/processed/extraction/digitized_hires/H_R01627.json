@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01627",
+ "groups": [
+  {
+   "group_id": "R01627_g01",
+   "figure_id": "Fig 1C",
+   "image": "C:/Users/06444876907/AppData/Local/Temp/claude/s/866623745113/scratchpad/r27c.png/r27d.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 865,
+    "v0": 30,
+    "p1": 530,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 450,
+   "err_px": 425,
+   "mean": 42.39,
+   "dispersion_value": null,
+   "dispersion_type": "SEM/SD not stated; error bar (cap top)",
+   "px_per_errorbar": 1.25,
+   "confidence_0_to_1": 0.2,
+   "agrees_with_previous": false,
+   "note": "I/R bar. Source JPG panel tiny (748 px wide figure); error bar ~1.25 native px (25 px at 20x upscale), unresolved. Apparent cap value would be 0.74 (not reliable). Mean 42.39 matches previous."
+  },
+  {
+   "group_id": "R01627_g02",
+   "figure_id": "Fig 5D",
+   "image": "C:/Users/06444876907/AppData/Local/Temp/claude/s/866623745113/scratchpad/r27g.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1090,
+    "v0": 10,
+    "p1": 357,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 305,
+   "err_px": 283,
+   "mean": 42.13,
+   "dispersion_value": null,
+   "dispersion_type": "SEM/SD not stated; error bar (cap top)",
+   "px_per_errorbar": 1.8,
+   "confidence_0_to_1": 0.2,
+   "agrees_with_previous": true,
+   "note": "I/R bar. Source JPG 787 px wide; error bar ~1.8 native px (22 px at 12x), unresolved. Apparent 0.90 not reliable. Mean 42.13 vs previous 42.06."
+  }
+ ]
+}

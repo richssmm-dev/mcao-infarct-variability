@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00270",
+ "groups": [
+  {
+   "group_id": "R00270_g01",
+   "figure_id": "Fig 1B",
+   "panel": "Model bar",
+   "image": "data/raw/pdf_pages/fig_R00270_fig1b_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 351,
+    "v0": 0,
+    "p1": 57,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 121,
+   "err_px": 91,
+   "mean": 27.4,
+   "dispersion_value": 3.6,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "bar from zero baseline; panel is infarct volume % total ipsilateral hemisphere; legend SE"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "screen_id": "R01751",
+ "groups": [
+  {
+   "group_id": "R01751_g01",
+   "figure_id": "Fig 3",
+   "panel": "violin Media IA (5th)",
+   "image": "data/raw/pdf_pages/fig_R01751_all_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 603,
+    "v0": 0,
+    "p1": 97,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 308,
+   "err_px": null,
+   "mean": 17.49,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "n": 10,
+   "unit": "infarct area %",
+   "confidence_0_to_1": 0.3,
+   "closer_to": "neither",
+   "why_they_differed": "D1 unreadable; D2 centre estimate; violin, no error bar",
+   "note": "Visual estimate of point-cloud mean from 6x upscaled 666px image; dispersion unreadable."
+  },
+  {
+   "group_id": "R01751_g02",
+   "figure_id": "Fig 3",
+   "panel": "violin Media IC (6th)",
+   "image": "data/raw/pdf_pages/fig_R01751_all_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 603,
+    "v0": 0,
+    "p1": 97,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 312,
+   "err_px": null,
+   "mean": 17.25,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "n": 10,
+   "unit": "infarct area %",
+   "confidence_0_to_1": 0.3,
+   "closer_to": "neither",
+   "why_they_differed": "D1 unreadable; D2 centre estimate; violin, no error bar",
+   "note": "Visual estimate; x-axis order is Cell IA, IN, IC, Media IN, IA, IC; dispersion unreadable."
+  },
+  {
+   "group_id": "R01751_g03",
+   "figure_id": "Fig 3",
+   "panel": "violin Media IN (4th)",
+   "image": "data/raw/pdf_pages/fig_R01751_all_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 603,
+    "v0": 0,
+    "p1": 97,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 322,
+   "err_px": null,
+   "mean": 16.66,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "n": 10,
+   "unit": "infarct area %",
+   "confidence_0_to_1": 0.3,
+   "closer_to": "D2",
+   "why_they_differed": "D1 unreadable; D2 centre estimate; violin, no error bar",
+   "note": "Visual estimate; dispersion unreadable."
+  }
+ ]
+}

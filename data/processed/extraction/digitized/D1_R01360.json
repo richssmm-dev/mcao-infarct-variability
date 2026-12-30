@@ -1,0 +1,35 @@
+{
+ "screen_id": "R01360",
+ "groups": [
+  {
+   "group_id": "R01360_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B Total, Saline",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01360_3Bz_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 548,
+    "v0": 0,
+    "p1": 102,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 190,
+   "err_px": 170,
+   "mean": 20.07,
+   "dispersion_value": 1.12,
+   "dispersion_type": "SEM",
+   "points": [
+    22.76,
+    21.08,
+    18.83,
+    17.49
+   ],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Individual points read from squares (centres); mean line and upper SEM cap read. Saline group = control."
+  }
+ ]
+}

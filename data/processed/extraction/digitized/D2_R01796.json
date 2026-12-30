@@ -1,0 +1,130 @@
+{
+ "screen_id": "R01796",
+ "groups": [
+  {
+   "group_id": "R01796_g01",
+   "figure_id": "Fig 5b",
+   "panel": "b MCAO+Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01796_Fig5b_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 329,
+    "v0": 0,
+    "p1": 62,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 157,
+   "err_px": 128,
+   "mean": 0.3221,
+   "dispersion_value": 0.0543,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume as plotted (axis 0-0.5 labelled %; likely fraction)",
+   "confidence_0_to_1": 0.7,
+   "note": "Axis labelled % but scale 0-0.5; bars from zero. Calibration read in zoomed crop pixel frame."
+  },
+  {
+   "group_id": "R01796_g02",
+   "figure_id": "Fig 5b",
+   "panel": "b MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01796_Fig5b_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 329,
+    "v0": 0,
+    "p1": 62,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 154,
+   "err_px": 115,
+   "mean": 0.3277,
+   "dispersion_value": 0.073,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume as plotted (axis 0-0.5 labelled %; likely fraction)",
+   "confidence_0_to_1": 0.7,
+   "note": "Axis labelled % but scale 0-0.5; bars from zero. Upper error bar only."
+  },
+  {
+   "group_id": "R01796_g03",
+   "figure_id": "Fig 2c",
+   "panel": "c WT MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01796_Fig2c_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 281,
+    "v0": 0,
+    "p1": 55,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 108,
+   "err_px": 86,
+   "mean": 0.3062,
+   "dispersion_value": 0.0389,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "corrected infarct volume as plotted (axis 0-0.4 labelled %; likely fraction)",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero; upper error bar only. Legend: n=6 per group, mean+/-SD."
+  },
+  {
+   "group_id": "R01796_g04",
+   "figure_id": "Fig 4b",
+   "panel": "b MCAO+Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01796_Fig4b_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 246,
+    "v0": 0,
+    "p1": 46,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 71,
+   "err_px": 63,
+   "mean": 0.2625,
+   "dispersion_value": 0.012,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "infarct volume as plotted (axis 0-0.3 labelled %; likely fraction)",
+   "confidence_0_to_1": 0.6,
+   "note": "Third bar (navy) taken as MCAO+Vehicle by order Sham, MCAO, Vehicle; small error bar, pixel precision limited."
+  },
+  {
+   "group_id": "R01796_g05",
+   "figure_id": "Fig 4b",
+   "panel": "b MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01796_Fig4b_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 246,
+    "v0": 0,
+    "p1": 46,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 65,
+   "err_px": 57,
+   "mean": 0.2715,
+   "dispersion_value": 0.012,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "infarct volume as plotted (axis 0-0.3 labelled %; likely fraction)",
+   "confidence_0_to_1": 0.6,
+   "note": "Red bar after empty Sham slot; small error bar, pixel precision limited."
+  }
+ ]
+}

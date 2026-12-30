@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00813",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mainly human study; mouse MCAO (sham vs MCAO, n=6) used only for miR-223 qPCR; no mouse infarct volume reported.",
+ "ft_where": "Methods; Results 'Brain and blood miR-223 in ischemic mice'",
+ "study": {
+  "doi": "",
+  "first_author": "Wang",
+  "year": 2014,
+  "country": "China",
+  "journal": "BMC Neurology",
+  "funding_source": "Shanghai Science and Technology Commission #13140903500; NSFC #81070939, #81200943; Shanghai medical association SHNR-003; Shanghai health bureau 20124217",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

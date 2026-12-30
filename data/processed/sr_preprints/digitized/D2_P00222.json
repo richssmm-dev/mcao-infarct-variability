@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00222",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00222_g01",
+   "figure_id": "Fig 8a (Total)",
+   "panel": "Control",
+   "image": "data/raw/preprint_figures/P00222_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 1497.5,
+    "v0": 0,
+    "p1": 1109.5,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 1201,
+   "err_px": 64.5,
+   "dispersion_type": "unclear",
+   "n": 15,
+   "unit": "mm3 (infarct volume)",
+   "confidence_0_to_1": 0.8,
+   "note": "Second reading. Three arms: control, Satureja rechingeri essential oil and the niosome carrying it; the black bars are the control. The panel repeats the three arms over four regions, total, cortex, striatum and piriform amygdala; the total block is the one that matches the review's outcome. TTC at 24 hours after 60 minutes of ischaemia, per the body text above the figure. The first probe locked onto a significance bracket at x 638 instead of the axis; the axis is the 382-pixel column at x 511 to 515, with ticks at 1109.5, 1206, 1303.5, 1400.5 and 1497.5 for 400 down to zero, 97 pixels per hundred cubic millimetres. Cap rows 1135 to 1138 centred on 1136.5, two-pixel stem down to 1199, bar top 1201. Neither the caption nor the text says whether the bars are SD or SEM."
+  }
+ ]
+}

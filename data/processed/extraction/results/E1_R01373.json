@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01373",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Thromboembolic MCAO in control and diabetic rats; authors state infarct size could not be determined at day 14 (fragile tissue).",
+ "ft_where": "Discussion p14 (limitations)",
+ "study": {
+  "doi": "10.1007/s12975-020-00844-7",
+  "first_author": "Abdul",
+  "year": 2021,
+  "country": "USA",
+  "journal": "Transl Stroke Res",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00510",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse filament MCAo with PBS control, but outcomes are tPA, PAI-1, axonal density, synaptophysin, apoptosis; no infarct volume or size reported.",
+ "ft_where": "Results; Figures 4-6; Materials and Methods: MCAo",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "USA",
+  "journal": "",
+  "funding_source": "NINDS grant PO1 NS042345",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

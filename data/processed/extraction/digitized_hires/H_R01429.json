@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01429",
+ "groups": [
+  {
+   "group_id": "R01429_g02",
+   "figure_id": "Fig 1A",
+   "image": "fig_R01429_g02_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 22.67,
+    "v0": 80,
+    "p1": 154.0,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 62.66,
+   "err_px": 57.5,
+   "mean": 55.64,
+   "dispersion_value": 3.14,
+   "dispersion_type": "not stated (SD/SEM unknown)",
+   "px_per_errorbar": 5.16,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Source is a native low-resolution raster (NRR-16-1017-g002.jpg, 657 px wide); upscaling adds no information, so pixels were read at native resolution with sub-pixel edge/centroid estimates and px_per_errorbar is in native source pixels. pMCAO room-air (black) bar; error bar has no distinct cap, only a ~1.5 px wide tick, so the end is the top edge of that tick (row 57.5). Value rests on ~5 native px."
+  }
+ ]
+}

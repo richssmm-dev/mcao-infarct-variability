@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00284",
+ "groups": [
+  {
+   "group_id": "R00284_g01",
+   "figure_id": "Fig 7B",
+   "panel": "Control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00284_f7b_D2.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 355,
+    "v0": 0,
+    "p1": 38,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 154,
+   "err_px": 101,
+   "mean": 19.02,
+   "dispersion_value": 5.02,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": ""
+  }
+ ]
+}

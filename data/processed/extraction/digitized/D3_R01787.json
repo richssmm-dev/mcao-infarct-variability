@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01787",
+ "groups": [
+  {
+   "group_id": "R01787_g01",
+   "figure_id": "Fig. 3B",
+   "panel": "B (I/R bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01787_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 135.2,
+    "v0": 0,
+    "p1": 10.8,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 49.8,
+   "err_px": 45,
+   "mean": 48.05,
+   "dispersion_value": 2.71,
+   "dispersion_type": "SEM",
+   "n": 8,
+   "unit": "infarct area (%)",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D1",
+   "why_they_differed": "Upper error cap hidden by data markers",
+   "note": "Cap partly obscured by markers; lower cap suggests SEM about 2.8."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01909",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse filament MCAO vs sham for Hi-C/RNA-seq; no infarct volume or size measured (only neurological score and genomics).",
+ "ft_where": "Methods; Results",
+ "study": {
+  "doi": "",
+  "first_author": "Patel",
+  "year": 2025,
+  "country": "USA",
+  "journal": "",
+  "funding_source": "NINDS/NIH R01NS115835",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "zero_stated"
+ },
+ "groups": []
+}

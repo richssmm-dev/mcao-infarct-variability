@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01439",
+ "groups": [
+  {
+   "group_id": "R01439_g01",
+   "figure_id": "Fig 2B",
+   "panel": "MCAO WT",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01439_g01_D3.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 932.5,
+    "v0": 0,
+    "p1": 75.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 565.5,
+   "err_px": 540.5,
+   "mean": 21.41,
+   "dispersion_value": 1.46,
+   "dispersion_type": "SEM",
+   "n": 8,
+   "unit": "% infarct ratio",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "neither",
+   "why_they_differed": "Open bar outline: D1/D2 read bar edge or inner side instead of stroke centre.",
+   "note": "Open blue bar; top stroke centre 565.5; cap centre 540.5."
+  }
+ ]
+}

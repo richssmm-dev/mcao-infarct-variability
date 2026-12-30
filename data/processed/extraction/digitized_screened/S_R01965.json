@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01965",
+ "groups": [
+  {
+   "group_id": "R01965_g01",
+   "figure_id": "Fig 6D (left)",
+   "panel": "D Young, stroke control",
+   "image": "12974_2025_3638_Fig6_HTML.jpg",
+   "page": 1,
+   "calibration": {
+    "p0": 1011,
+    "v0": 0,
+    "p1": 849,
+    "v1": 5000000,
+    "scale": "linear"
+   },
+   "mean": 3210000,
+   "dispersion_value": 201000,
+   "dispersion_type": "SEM",
+   "unit": "Area (µm²)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Axis is absolute Area in um2, not a percentage (caption says percent of slice but axis prints um2). Value correct; unit label was wrong."
+  },
+  {
+   "group_id": "R01965_g02",
+   "figure_id": "Fig 6D (right)",
+   "panel": "D Aged, stroke control",
+   "image": "12974_2025_3638_Fig6_HTML.jpg",
+   "page": 1,
+   "calibration": {
+    "p0": 1011,
+    "v0": 0,
+    "p1": 849,
+    "v1": 5000000,
+    "scale": "linear"
+   },
+   "mean": 3179000,
+   "dispersion_value": 348000,
+   "dispersion_type": "SEM",
+   "unit": "Area (µm²)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Axis is absolute Area in um2, not a percentage. Value correct; unit label was wrong."
+  }
+ ]
+}

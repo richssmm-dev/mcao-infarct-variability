@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01361",
+ "groups": [
+  {
+   "group_id": "R01361_g01",
+   "figure_id": "Figure 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01361_Fig1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 195,
+    "v0": 0,
+    "p1": 10,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 47,
+   "err_px": 20,
+   "mean": 48.0,
+   "dispersion_value": 8.76,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 14,
+   "unit": "% infarction rate",
+   "confidence_0_to_1": 0.7,
+   "note": "Second bar (cerebral I/R + vehicle); error bar drawn upward only."
+  }
+ ]
+}

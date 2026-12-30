@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00702",
+ "groups": [
+  {
+   "group_id": "R00702_g02",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00702_b_D3.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 1033,
+    "v0": 0,
+    "p1": 52.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 470,
+   "err_px": 452,
+   "mean": 34.45,
+   "dispersion_value": 1.1,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.65,
+   "closer_to": "D1",
+   "why_they_differed": "Small error bar on low-res bitmap; D2 cap read too high",
+   "note": ""
+  }
+ ]
+}

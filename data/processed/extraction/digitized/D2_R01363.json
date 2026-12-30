@@ -1,0 +1,38 @@
+{
+ "screen_id": "R01363",
+ "groups": [
+  {
+   "group_id": "R01363_g01",
+   "figure_id": "Fig 1d",
+   "panel": "d (WT)",
+   "image": "data/raw/pdf_pages/fig_R01363_F1d_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 776,
+    "v0": 0,
+    "p1": 66,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 452,
+   "err_px": 389,
+   "mean": 45.63,
+   "dispersion_value": 8.9,
+   "dispersion_type": "SD",
+   "points": [
+    56.9,
+    55.2,
+    51.3,
+    41.3,
+    38.6,
+    36.9,
+    37.75
+   ],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Dot plot with mean line and SD bars (upper end 54.51, lower 36.62, mean 45.63); 7 individual points read."
+  }
+ ]
+}

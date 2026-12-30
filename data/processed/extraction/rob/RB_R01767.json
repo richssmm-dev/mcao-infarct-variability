@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01767",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into 5 groups'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 20-25 g; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection stated for behaviour (n=8), not for infarct (n=3)."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Dead mice 'immediately supplemented'; Longa 0 and 4 excluded; numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results presented for the described outcomes."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Replacement of dead mice; '125 mice' stated but 5 groups of 15 described."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Pentobarbital anaesthesia. Only housing temperature reported. Infarct volume n=3 per group."
+}

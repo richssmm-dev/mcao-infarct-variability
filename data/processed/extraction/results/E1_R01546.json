@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01546",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse permanent filament MCAO with wild-type group, but TTC at 6 h is only illustrative (Fig 4); no infarct volume quantified.",
+ "ft_where": "Methods Staining; Results; Fig 4",
+ "study": {
+  "doi": "10.1080/01616412.2022.2051132",
+  "first_author": "Zheng",
+  "year": 2022,
+  "country": "China",
+  "journal": "Neurological Research",
+  "funding_source": "Guangdong Basic and Applied Basic Research Foundation; Guangzhou Municipal Health Commission; Guangzhou First People's Hospital",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

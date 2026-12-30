@@ -1,0 +1,34 @@
+{
+ "screen_id": "R00765",
+ "groups": [
+  {
+   "group_id": "R00765_g02",
+   "figure_id": "Fig. 1A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00765_1A_D2b.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 306,
+    "v0": 0,
+    "p1": 66,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 256,
+   "err_px": 84,
+   "mean": 12.5,
+   "dispersion_value": 43.0,
+   "dispersion_type": "IQR",
+   "points": [
+    9,
+    12.5,
+    55.5
+   ],
+   "n": 9,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot 'No tPA': median 12.5, Q1 9, Q3 55.5, whiskers ~9 to 60; dispersion_value = Q3-median (upper side)"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00222",
+ "groups": [
+  {
+   "group_id": "P00222_g01",
+   "figure_id": "Fig 8a (Total)",
+   "panel": "Control",
+   "image": "data/raw/preprint_figures/P00222_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 1495,
+    "v0": 0,
+    "p1": 1110,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 1202,
+   "err_px": 65,
+   "dispersion_type": "unclear",
+   "n": 3,
+   "unit": "mm3 (total stroke volume)",
+   "confidence_0_to_1": 0.75,
+   "note": "The panel reports four regions - Total, Cortex, Striatum and piriform amygdala - for each of three arms; Total for the untreated Control arm is the one taken, to avoid counting the same animals four times. The paper never says what the error bars are, so the dispersion is recorded as unclear. Sixty Wistar rats were split into four groups of fifteen and each group into five subgroups of three, with stroke volume one of those subgroups, so n = 3. Read from a 12x crop."
+  }
+ ]
+}

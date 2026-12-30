@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00002",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animals were divided into LPS-primed and control groups\"; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male rats, 250-350 g; preischemic physiological variables not different between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Image analysis of infarct; blinding not mentioned."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "108 rats used; group n varies (4-12), allocation and deaths never reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have results, some narrative or \"data not shown\"."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis, pooling or conflict problem apparent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Chloral hydrate anaesthesia. Control infarct n=6 at 24 h."
+}

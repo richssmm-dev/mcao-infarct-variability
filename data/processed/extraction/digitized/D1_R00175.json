@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00175",
+ "groups": [
+  {
+   "group_id": "R00175_g01",
+   "figure_id": "Fig 4",
+   "panel": "HG 3h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00175_f4b_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 308,
+    "v0": 0,
+    "p1": 28,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 68,
+   "err_px": 33,
+   "mean": 25.71,
+   "dispersion_value": 3.75,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "area at risk (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "baseline 0"
+  },
+  {
+   "group_id": "R00175_g02",
+   "figure_id": "Fig 4",
+   "panel": "NG 3h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00175_f4b_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 308,
+    "v0": 0,
+    "p1": 28,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 7,
+   "unit": "area at risk (%)",
+   "confidence_0_to_1": 0.3,
+   "note": "NG 3h bar is not drawn (no visible bar or error bar); value presumably ~0 but not readable; left null"
+  }
+ ]
+}

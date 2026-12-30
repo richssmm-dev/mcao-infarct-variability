@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00993",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"the rats were randomized into four experimental groups.\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "DWI at 6 h: no difference in initial stroke volume among groups (p=0.619)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of the 6 rats per group for synaptophysin not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding described for lesion tracing."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=10 per group stated; deaths after permanent MCAO never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Lesion volume, placement test, synaptic density and callosum thickness all reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Only 300±60 mm3 initial lesions included (rate 25–30%), artificially narrowing control variability."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Author manuscript; all rats received cyclosporine A; female rats; ketamine/xylazine. Text after the reference list not examined."
+}

@@ -1,0 +1,239 @@
+{
+ "label": "B:b001@71e8c97f9e9574febcc8d1a48a36894e587258a9bc300563c5180fb38864b76d",
+ "decisions": [
+  {
+   "id": "R00001",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, electroacupuncture intervention, infarct area reported"
+  },
+  {
+   "id": "R00002",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO, AAV9-Control comparison, infarct size"
+  },
+  {
+   "id": "R00003",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAo with sunflower oil treatment, infarct volume"
+  },
+  {
+   "id": "R00004",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice in vivo plus OGD cells, TTC infarction"
+  },
+  {
+   "id": "R00005",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, siRNA treatment, infarct volume"
+  },
+  {
+   "id": "R00006",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia/reperfusion, EA and TREM2 manipulation, infarct volume"
+  },
+  {
+   "id": "R00007",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO with inhibitor, infarct volume; human cohort also"
+  },
+  {
+   "id": "R00008",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO, control versus postconditioning, infarct ratio"
+  },
+  {
+   "id": "R00009",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse permanent MCAO time course, infarct size measured"
+  },
+  {
+   "id": "R00010",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO model comparison, TTC lesion volume"
+  },
+  {
+   "id": "R00011",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, vehicle versus ANP groups, infarct volume"
+  },
+  {
+   "id": "R00012",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R with LAMP2A overexpression, infarct volume"
+  },
+  {
+   "id": "R00013",
+   "d": "include",
+   "code": "INC",
+   "why": "Transgenic mice focal ischemia, GCV treatment, infarct size"
+  },
+  {
+   "id": "R00014",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO models, ADAMTS13 treatment, lesion volume"
+  },
+  {
+   "id": "R00015",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, FGF20 vesicle treatment, infarct volume"
+  },
+  {
+   "id": "R00016",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient focal ischemia, I-R group, infarct volume"
+  },
+  {
+   "id": "R00017",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice with exosome injections, TTC infarct volume"
+  },
+  {
+   "id": "R00018",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal I-R, I-R versus BCP pretreatment, infarct volume"
+  },
+  {
+   "id": "R00019",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO, model versus DEDTC group, TTC infarct"
+  },
+  {
+   "id": "R00020",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 60 min MCAO, TREM2 manipulation, infarct volumes"
+  },
+  {
+   "id": "R00021",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R with Danhong dosing groups, infarct volume"
+  },
+  {
+   "id": "R00022",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia, vehicle versus t-AUCB, TTC infarct"
+  },
+  {
+   "id": "R00023",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAo in knockout mice and rats, infarct volume"
+  },
+  {
+   "id": "R00024",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO expression study with infarct data; mixed in vitro/human"
+  },
+  {
+   "id": "R00025",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, EA versus vehicle, TTC infarct area"
+  },
+  {
+   "id": "R00026",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, PPI treatment, TTC staining"
+  },
+  {
+   "id": "R00027",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal cerebral ischemia, oxygen pretreatment, TTC infarct volume"
+  },
+  {
+   "id": "R00028",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with or without selenium, TTC staining"
+  },
+  {
+   "id": "R00029",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, NJBE doses, infarct size"
+  },
+  {
+   "id": "R00030",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, miR-503-5p manipulation, infarct volume"
+  },
+  {
+   "id": "R00031",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, ApoA1-M versus saline, infarct volume"
+  },
+  {
+   "id": "R00032",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R stem cell therapy groups, infarct volume"
+  },
+  {
+   "id": "R00033",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO without exercise control, infarct size reported"
+  },
+  {
+   "id": "R00034",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO/R, siRNA-PEG11as, infarct volume"
+  },
+  {
+   "id": "R00035",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 4-h MCAO, control IgG comparison, infarct volume"
+  },
+  {
+   "id": "R00036",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse distal MCAo, PBS control group, lesion volume"
+  },
+  {
+   "id": "R00037",
+   "d": "include",
+   "code": "INC",
+   "why": "Transgenic/knockout mice MCA occlusion, infarct volume"
+  },
+  {
+   "id": "R00038",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model versus emodin groups, TTC infarct volume"
+  },
+  {
+   "id": "R00039",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse FeCl3 distal MCAO, PBS control group, infarct size"
+  }
+ ]
+}

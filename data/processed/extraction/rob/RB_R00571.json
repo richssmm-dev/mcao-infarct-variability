@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00571",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Rats 'divided' into groups; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Body weight 280-320 g overall; groups not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed individually; placement order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "'next four rats' used; no random selection stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding stated for infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Vehicle n=18 at day 3 from groups of 20; losses not explained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct timepoint unclear; volume from H&E 'number of neurons'; funder is a pharmaceutical company."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Chloral hydrate anaesthesia. Treatment began 24 h after reperfusion."
+}

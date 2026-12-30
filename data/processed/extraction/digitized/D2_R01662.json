@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01662",
+ "groups": [
+  {
+   "group_id": "R01662_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01662_Fig1B_D2t.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 147,
+    "v0": 250,
+    "p1": 36,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 99,
+   "err_px": 68,
+   "mean": 314.9,
+   "dispersion_value": 41.9,
+   "dispersion_type": "range",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot; mean=median (px 99). Quartiles 336.5/293.2, whisker top 356.8, bottom 271.6 (min-max whiskers). dispersion_value = median to upper whisker. Upper axis segment (broken axis) ticks 250 and 400 used; low-resolution image."
+  }
+ ]
+}

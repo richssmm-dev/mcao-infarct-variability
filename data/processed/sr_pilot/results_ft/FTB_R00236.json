@@ -1,0 +1,12 @@
+{
+ "label": "FTB:R00236@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00236",
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat suture MCAO with shNC control, but no infarct volume reported; only neuroscore, H&E, MPO, cytokines, glycolysis markers.",
+   "where": "Results, Figure 6 legend; Methods, Construction of an Ischemia/Reperfusion Model"
+  }
+ ]
+}

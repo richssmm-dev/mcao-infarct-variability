@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00388",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Transient MCAO rats; only cyclin immunofluorescence reported. No infarct volume or size quantified for any group.",
+ "ft_where": "Methods, Results",
+ "study": {
+  "doi": "10.1007/s11596-008-0115-8",
+  "first_author": "Chen",
+  "year": 2008,
+  "country": "China",
+  "journal": "J Huazhong Univ Sci Technol [Med Sci]",
+  "funding_source": "National Natural Sciences Foundation of China (No. 30230140); National Basic Research Program of China (2006CB504502)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

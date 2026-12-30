@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00141",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00141_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00141_p13.png",
+   "page": 13,
+   "calibration": {
+    "axis": "y",
+    "p0": 590,
+    "v0": 0,
+    "p1": 292,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 388.0,
+   "err_px": 24.0,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "% infarct percentage (infarct sample over total cerebral tissue sample)",
+   "confidence_0_to_1": 0.9,
+   "note": "Hand re-reading of the whisker, which confirms the first reading rather than changing it. Bar x 1284 to 1333, width 50, top 388; cap rows 363 to 365 centred on 364, 25 pixels wide, over a three-pixel stem running from 366 to 384. The nine-pixel mark at rows 347 to 352 is a significance glyph, separated from the cap by a clear gap. Panel, control group and calibration unchanged from the first reading."
+  }
+ ]
+}

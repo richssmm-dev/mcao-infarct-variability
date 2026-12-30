@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00163",
+ "groups": [
+  {
+   "group_id": "R00163_g03",
+   "figure_id": "Fig 2",
+   "panel": "saline bar, dosing at 6 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00163_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1345,
+    "v0": 0,
+    "p1": 320,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 355,
+   "err_px": 258,
+   "mean": 48.3,
+   "dispersion_value": 4.7,
+   "dispersion_type": "unclear",
+   "n": 19,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D1",
+   "why_they_differed": "Error-bar cap hidden under n label; D2 stopped short.",
+   "note": "Image upscaled 8x from jpg crop; error bar runs up to the (19) label, cap not visible, so dispersion is a lower bound; SD/SEM not stated."
+  }
+ ]
+}

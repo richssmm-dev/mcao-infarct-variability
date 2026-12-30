@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01083",
+ "groups": [
+  {
+   "group_id": "R01083_g01",
+   "figure_id": "Fig 4C",
+   "image": "data/raw/pdf_pages/fig_R01083_g01_H.png",
+   "page": 38,
+   "dpi": 600,
+   "calibration": {
+    "p0": 649,
+    "v0": 0,
+    "p1": 59,
+    "v1": 48,
+    "scale": "linear"
+   },
+   "mean_px": 133,
+   "err_px": 97,
+   "mean": 41.98,
+   "dispersion_value": 3.0,
+   "dispersion_type": "SEM/SD not stated (symmetric caps)",
+   "px_per_errorbar": 37,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Vehicle (red) bar; upper cap 2.93, lower cap 3.09, mean 3.0; cap centre lines."
+  }
+ ]
+}

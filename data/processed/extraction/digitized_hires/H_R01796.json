@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01796",
+ "groups": [
+  {
+   "group_id": "R01796_g04",
+   "figure_id": "Fig 4b",
+   "image": "fig_R01796_b_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 944,
+    "v0": 0,
+    "p1": 97,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 201,
+   "err_px": 174,
+   "mean": 0.2632,
+   "dispersion_value": 0.0095,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 27,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Dpi 1200 crop. Bar identified as MCAO+Vehicle (mean 0.263 matches previous 0.2628; neighbour 1 mg/kg bar is 0.2625 with SD 0.0056). Outer edge of cap used; bar top = top edge of bar."
+  },
+  {
+   "group_id": "R01796_g05",
+   "figure_id": "Fig 4b",
+   "image": "fig_R01796_b_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 944,
+    "v0": 0,
+    "p1": 97,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 179,
+   "err_px": 149,
+   "mean": 0.271,
+   "dispersion_value": 0.0106,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 30,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Dpi 1200 crop. Bar identified as MCAO. Outer edge of cap used; SD per caption."
+  }
+ ]
+}

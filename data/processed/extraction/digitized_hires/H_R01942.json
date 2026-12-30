@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01942",
+ "groups": [
+  {
+   "group_id": "R01942_g01",
+   "figure_id": "Fig 3C (text cites Fig 2C,D)",
+   "image": "fig_R01942_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 817,
+    "v0": 0,
+    "p1": 103,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 345,
+   "err_px": 312,
+   "mean": 52.89,
+   "dispersion_value": 3.69,
+   "dispersion_type": "error bar as drawn (SEM presumed)",
+   "px_per_errorbar": 5.5,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source JPG is only 679 px wide (no more than ~6 px native per error bar); read on 6x Lanczos upscale, pixel coords in that upscaled crop (fig_R01942_g01_H.png), px_per_errorbar given in native source px (upscaled 33/6). Convention: outer edge of cap. Bar = IRI 1d."
+  },
+  {
+   "group_id": "R01942_g02",
+   "figure_id": "Fig 3C (text cites Fig 2C,D)",
+   "image": "fig_R01942_g01_H3.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 817,
+    "v0": 0,
+    "p1": 103,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 323,
+   "err_px": 299,
+   "mean": 55.35,
+   "dispersion_value": 2.69,
+   "dispersion_type": "error bar as drawn (SEM presumed)",
+   "px_per_errorbar": 4.0,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": true,
+   "note": "Source JPG is only 679 px wide (no more than ~6 px native per error bar); read on 6x Lanczos upscale, pixel coords in that upscaled crop (fig_R01942_g01_H.png), px_per_errorbar given in native source px (upscaled 33/6). Convention: outer edge of cap. Bar = IRI 3d. Bar = IRI 3d."
+  }
+ ]
+}

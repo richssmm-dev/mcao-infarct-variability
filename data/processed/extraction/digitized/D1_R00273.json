@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00273",
+ "groups": [
+  {
+   "group_id": "R00273_g01",
+   "figure_id": "Fig 2B",
+   "panel": "vehicle bar",
+   "image": "data/raw/pdf_pages/fig_R00273_f2b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 295,
+    "v0": 0,
+    "p1": 20,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 84,
+   "err_px": 67,
+   "mean": 53.71,
+   "dispersion_value": 4.33,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00273_g02",
+   "figure_id": "Fig 3B",
+   "panel": "nox2+/+ bar",
+   "image": "data/raw/pdf_pages/fig_R00273_f3b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 343,
+    "v0": 0,
+    "p1": 33,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 112,
+   "err_px": 63,
+   "mean": 52.16,
+   "dispersion_value": 11.07,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00273_g03",
+   "figure_id": "Fig 1B",
+   "panel": "24h bar",
+   "image": "data/raw/pdf_pages/fig_R00273_f1b_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 358,
+    "v0": 0,
+    "p1": 37,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 157,
+   "err_px": 117,
+   "mean": 43.83,
+   "dispersion_value": 8.72,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R00273_g04",
+   "figure_id": "Fig 1B",
+   "panel": "72h bar",
+   "image": "data/raw/pdf_pages/fig_R00273_f1b_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 358,
+    "v0": 0,
+    "p1": 37,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 89,
+   "err_px": 53,
+   "mean": 58.66,
+   "dispersion_value": 7.85,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  }
+ ]
+}

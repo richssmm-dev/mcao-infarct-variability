@@ -1,0 +1,19 @@
+{
+ "screen_id": "P00232",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00232_g01",
+   "figure_id": "NA",
+   "panel": "control",
+   "mean_value": 56.69,
+   "dispersion_value": 20.88,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "mm3",
+   "value_source": "text",
+   "confidence_0_to_1": 0.9,
+   "note": "D3 adjudication, from the text reading. The value is reported as a mean with a 95 per cent confidence interval rather than a dispersion, and the allocation of seventeen controls does not match the TTC subset of six. Converted. The control is given as mean 56.69 cubic millimetres with a 95 per cent CI of 34.78 to 78.61, and n = 6 for the TTC subset. With six animals the t multiplier is 2.571, so the standard error is the half-width 21.915 over 2.571, which is 8.524, and the SD is that times the square root of six, which is 20.88. The check runs back exactly: 56.69 plus or minus 2.571 times 8.524 reproduces the stated interval to two decimals. The seventeen is the allocation, not what was stained."
+  }
+ ]
+}

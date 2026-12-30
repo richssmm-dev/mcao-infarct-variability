@@ -1,0 +1,61 @@
+{
+ "screen_id": "R01139",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Earmark numbers used \"to randomly assign animals to the experimental groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 10–12 weeks; body weight by group not reported"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Assignment by earmark number by \"a technical assistant not involved in the analysis\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgeon blinded for genotype; blinding to treatment not stated"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"investigators were blinded to genotype and treatment\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Flow diagrams give allocated, surviving and analysed numbers per group"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume, hematocrit, gene expression and phenotyping reported"
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "An author is Editor-in-Chief of the publishing journal"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 9,
+ "notes": "Blinded induction scored for genotype only. Sample size required eight per group; some groups analysed with six or seven."
+}

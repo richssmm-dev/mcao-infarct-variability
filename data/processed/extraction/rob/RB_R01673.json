@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01673",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Groups defined by genotype; 'randomized for MCAo operation' without a stated method."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Wild-type littermates, but age, sex and weight by group not given in main text."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "'Animals were randomized for MCAo operation, and experimenters were blinded to the genotype.' | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'experimenters were blinded to the genotype'"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'experimenters were blinded to all experiments, which required manual rating'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Exclusion criteria stated (no stroke, outside MCA territory, humane endpoint), numbers not in main text."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Lesions beyond MCA territory excluded, which may narrow control variability; constitutive knockout model."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Anaesthetic and temperature not in main text (referred to published SOP and supplement, not available here). Controls are wild-type littermates."
+}

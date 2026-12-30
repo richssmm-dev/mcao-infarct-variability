@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00512",
+ "groups": [
+  {
+   "group_id": "R00512_g01",
+   "figure_id": "Fig 1c (24 h)",
+   "panel": "c vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00512_c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 344,
+    "v0": 0,
+    "p1": 45,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 97,
+   "err_px": 89,
+   "mean": 0.413,
+   "dispersion_value": 0.013,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "percentage of infarct volume (axis 0-0.5)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; small crop, error bars short."
+  },
+  {
+   "group_id": "R00512_g02",
+   "figure_id": "Fig 1c (6 h)",
+   "panel": "c vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00512_c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 344,
+    "v0": 0,
+    "p1": 45,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 219,
+   "err_px": 207,
+   "mean": 0.209,
+   "dispersion_value": 0.02,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "percentage of infarct volume (axis 0-0.5)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; small crop, error bars short."
+  }
+ ]
+}

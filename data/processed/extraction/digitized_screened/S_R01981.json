@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01981",
+ "groups": [
+  {
+   "group_id": "R01981_g01",
+   "figure_id": "Fig 8a (Total, Control bar)",
+   "panel": "a Total",
+   "image": "fig_R01981_p12.png",
+   "page": 12,
+   "calibration": {
+    "p0": 540,
+    "v0": 0,
+    "p1": 225,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 304.8,
+   "dispersion_value": 67.3,
+   "dispersion_type": "SEM (error bar, assumed)",
+   "unit": "unlabelled (0-400); not a percentage",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Text says percentage of total stroke volume but axis 0-400 unlabelled; regional bars sum to <300 so Total is an absolute volume (likely mm3). Value confirmed; unit not percent."
+  }
+ ]
+}

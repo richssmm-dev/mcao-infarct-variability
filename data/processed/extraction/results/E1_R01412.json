@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01412",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Saline MCAO control in hyperlipidaemic rats exists, but only neuro score, HE histology, qPCR and IHC reported; no infarct volume or size.",
+ "ft_where": "Methods 2.2-2.4; Results 3.1-3.5; Tables 2-4; Figs 1-3",
+ "study": {
+  "doi": "10.11669/cpj.2020.15.006",
+  "first_author": "Li",
+  "year": 2020,
+  "country": "China",
+  "journal": "Chinese Pharmaceutical Journal",
+  "funding_source": "National Natural Science Foundation of China (81874366, 81873226, 81803992); Zhejiang Provincial Natural Science Foundation (LZ17H270001)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "random division into groups (hyperlipidaemic rats)",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

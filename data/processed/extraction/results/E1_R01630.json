@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01630",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse 30 min MCAO, Nestin-Cre LRP1 KO vs control; outcomes are mNSS, blood flow and NSC migration; no infarct/lesion volume reported.",
+ "ft_where": "Results; Fig 1-4",
+ "study": {
+  "doi": "10.1101/2022.08.17.504194",
+  "first_author": "Dietert",
+  "year": 2022,
+  "country": "USA",
+  "journal": "bioRxiv preprint",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

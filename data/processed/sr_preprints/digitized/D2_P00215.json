@@ -1,0 +1,29 @@
+{
+ "screen_id": "P00215",
+ "pass": "D2",
+ "blind": false,
+ "groups": [
+  {
+   "group_id": "P00215_g01",
+   "figure_id": "Fig 5E",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00215_p25.png",
+   "page": 25,
+   "calibration": {
+    "axis": "y",
+    "p0": 1351.5,
+    "v0": 0,
+    "p1": 1037.5,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 1094,
+   "err_px": 8.5,
+   "dispersion_type": "unclear",
+   "n": 6,
+   "unit": "% cerebral infarction area",
+   "confidence_0_to_1": 0.65,
+   "note": "Second reading, not blind: the first reading of this study was made in the same session. Four arms: sham, MCAO, MCAO with MSC exosomes and MCAO with anti-miR-128-3p exosomes; MCAO is the control. Ticks at 1037.5, 1142.5, 1247.5 and 1351.5, 104.7 pixels per five per cent. Two asterisks at 1070 to 1075, cap rows 1083 to 1088 centred on 1085.5, stem 1089 to 1092, bar top 1094. The whisker is only 8.5 pixels, so one pixel is twelve per cent of the dispersion. The caption does not say whether the bars are SD or SEM."
+  }
+ ]
+}

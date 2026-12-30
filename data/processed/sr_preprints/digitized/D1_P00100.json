@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00100",
+ "groups": [
+  {
+   "group_id": "P00100_g01",
+   "figure_id": "Fig 4A",
+   "panel": "Vehicle",
+   "image": "data/raw/preprint_figures/P00100_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 723,
+    "v0": 0,
+    "p1": 332,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 470,
+   "err_px": 38,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% of hemisphere (infarct volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle is the untreated tMCAO control; the sham bar is printed as N/A rather than zero. Measured on cresyl violet sections at 3 days, not TTC at 24 h, and the mean reads 64.7% of the hemisphere, which is high for this literature - the denominator may not be the whole hemisphere as elsewhere. Caption gives mean +/- SEM, n = 6 for the two bar graphs. Read from a 5x crop."
+  }
+ ]
+}

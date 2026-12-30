@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01022",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"randomly assigned to three groups with the use of a lottery-drawing box\""
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All adult male C57BL/6J mice, 10-12 weeks old"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Lottery box used; concealment from assigner not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for outcome assessments"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Microscopic fields randomly selected; random selection of animals not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All outcome assessments were performed by investigators blinded to experimental group assignments\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Exclusion criteria stated (<10%); allocated numbers and per-group exclusions not given; n 6-9"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described behavioural and histological outcomes are reported"
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis problem or conflict identified"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Isoflurane in N2O/O2. Infarct outcome is atrophy volume at 28 days."
+}

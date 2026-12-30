@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01754",
+ "groups": [
+  {
+   "group_id": "R01754_g02",
+   "figure_id": "Fig 1F",
+   "panel": "black bar PNS60",
+   "image": "data/raw/pdf_pages/fig_R01754_all_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 676,
+    "v0": 0,
+    "p1": 72,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 258,
+   "err_px": 226,
+   "mean": 69.21,
+   "dispersion_value": 5.29,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "% brain protection",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D2",
+   "why_they_differed": "D1 misread error bar top",
+   "note": "Upper error bar only; legend lists no error type, SEM assumed."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01193",
+ "groups": [
+  {
+   "group_id": "R01193_g03",
+   "figure_id": "Fig 1c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01193_g03_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 670,
+    "v0": 0,
+    "p1": 374.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 432,
+   "err_px": 414.7,
+   "mean": 48.32,
+   "dispersion_value": 3.52,
+   "dispersion_type": "error bar (type not verified; upper cap centre minus bar top)",
+   "px_per_errorbar": 17.3,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "60 min MCAO bar. Source is a 709x718 JPG, so native resolution only; pixels measured on the native image by pixel analysis (crop PNG is not upscaled). No tick marks: 0 = x-axis line, 60 = axis top/label centre. Lower cap gives 3.3, symmetric within ~0.2."
+  }
+ ]
+}

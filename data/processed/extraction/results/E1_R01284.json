@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01284",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "MCAO rats shown only by representative brain morphology (Fig 1d) and water maze; no quantified infarct volume or size reported.",
+ "ft_where": "Results; Fig 1d",
+ "study": {
+  "doi": "10.1159/000502694",
+  "first_author": "Song",
+  "year": 2019,
+  "country": "China",
+  "journal": "Neuroimmunomodulation",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

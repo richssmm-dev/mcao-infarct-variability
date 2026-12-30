@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00326",
+ "ft_decision": "exclude",
+ "ft_code": "E3",
+ "ft_why": "Photochemical common carotid artery thrombosis with embolisation, not MCA occlusion; multifocal emboli; no MCAO model.",
+ "ft_where": "Abstract; Methods (Surgical preparation, Animal groups)",
+ "study": {
+  "doi": "10.1016/j.jneumeth.2007.01.018",
+  "first_author": "Lozano",
+  "year": 2007,
+  "country": "USA",
+  "journal": "J Neurosci Methods",
+  "funding_source": "NIH NS 27127; American Heart Association",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

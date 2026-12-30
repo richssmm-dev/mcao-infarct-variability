@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01663",
+ "groups": [
+  {
+   "group_id": "R01663_g01",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01663_Fig1b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 233,
+    "v0": 0,
+    "p1": 48,
+    "v1": 800,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": 102,
+   "mean": 510.3,
+   "dispersion_value": 56.2,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar with SEM error bar; individual points visible but not read. Low resolution."
+  }
+ ]
+}

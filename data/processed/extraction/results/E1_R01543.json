@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01543",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse MCAO sevoflurane study reports neurological scores, H&E, Nissl, TUNEL; no infarct volume measured (authors say infarct volume should be assessed in future).",
+ "ft_where": "Methods 2.3-2.7; Discussion last paragraph",
+ "study": {
+  "doi": "10.1111/ejn.15622",
+  "first_author": "Song",
+  "year": 2022,
+  "country": "China",
+  "journal": "European Journal of Neuroscience",
+  "funding_source": "Natural Science Foundation of Hubei Province (2016CFB441); National Natural Science Foundation of China (81870855)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

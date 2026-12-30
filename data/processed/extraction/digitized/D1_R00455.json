@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00455",
+ "groups": [
+  {
+   "group_id": "R00455_g06",
+   "figure_id": "Fig 2A (28-day survival, first bar, saline)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00455_2A_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 462,
+    "v0": 0,
+    "p1": 31,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 137,
+   "err_px": 125,
+   "mean": 105.6,
+   "dispersion_value": 3.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Closed saline bar of 28-day set"
+  }
+ ]
+}

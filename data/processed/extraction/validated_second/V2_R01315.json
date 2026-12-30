@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01315",
+ "groups": [
+  {
+   "group_id": "R01315_g01",
+   "figure_id": "Fig 1C",
+   "image": "fig_R01315_g01_V.png",
+   "calibration": {
+    "p0": 378,
+    "v0": 0,
+    "p1": 99,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 170,
+   "err_px": 156,
+   "mean": 44.73,
+   "dispersion_value": 3.01,
+   "unit": "% infarcted area",
+   "confidence_0_to_1": 0.85,
+   "note": "dispersion = upper error-bar end minus mean"
+  }
+ ]
+}

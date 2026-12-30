@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01215",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"pseudo-randomized based on body weight and baseline behavioral performance\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Groups balanced on body weight, baseline and day-7 behavioural performance."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for behavioural tests."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described; IHC brains were chosen to represent mean infarct volume."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "\"behavioral tests were performed blindly\"; infarct tracing blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "96 rats; analysed n smaller and varying; exclusion criteria given without numbers."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported, some partly as \"data not shown\"."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Vehicle group pools buffered and unbuffered saline; outliers removed by Grubb's test."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Heating pads mentioned only for recovery. No conflict statement in the XML text. Permanent dMCAo; treatment given day 8."
+}

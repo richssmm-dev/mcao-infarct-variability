@@ -1,0 +1,38 @@
+{
+ "screen_id": "R01762",
+ "groups": [
+  {
+   "group_id": "R01762_g01",
+   "figure_id": "Fig 9F",
+   "panel": "F, WT + Dtx",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01762_fig9F_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 804,
+    "v0": 0,
+    "p1": 118,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 357,
+   "err_px": 291,
+   "mean": 32.58,
+   "dispersion_value": 4.81,
+   "dispersion_type": "SEM",
+   "points": [
+    44.9,
+    41.76,
+    41.33,
+    37.54,
+    30.32,
+    21.94,
+    11.95
+   ],
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "7 points visible (batch said n=4; legend says n=4-6/5-7 per group); SEM per legend; image upscaled 6x from f0009.jpg panel F; error bar lower end 28.28 (4.30), upper 37.39 (4.81)"
+  }
+ ]
+}

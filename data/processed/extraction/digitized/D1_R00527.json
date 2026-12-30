@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00527",
+ "groups": [
+  {
+   "group_id": "R00527_g01",
+   "figure_id": "Fig 3b",
+   "panel": "Vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00527_f3b_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 431,
+    "v0": 0,
+    "p1": 30,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 70,
+   "err_px": 42,
+   "mean": 54.0,
+   "dispersion_value": 4.2,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "percent corrected infarction",
+   "confidence_0_to_1": 0.9,
+   "note": ""
+  }
+ ]
+}

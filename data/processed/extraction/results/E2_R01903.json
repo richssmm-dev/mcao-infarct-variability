@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01903",
+ "ft_decision": "exclude",
+ "ft_code": "E1",
+ "ft_why": "File is a one-page retraction notice, not the original article; no data.",
+ "ft_where": "PDF page 1",
+ "study": {
+  "doi": "10.1016/j.ijbiomac.2026.153840",
+  "first_author": "Lyu",
+  "year": 2026,
+  "country": "China",
+  "journal": "International Journal of Biological Macromolecules",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

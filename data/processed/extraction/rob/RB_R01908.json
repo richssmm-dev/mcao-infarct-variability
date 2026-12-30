@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01908",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"Using a random number table, 38 mice were randomized\"."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8-10 weeks, 25-30 g; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "high",
+   "support": "Housed \"within their assigned groups\"; treatments and evaluations followed cage position."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"during both drug administration and data analysis, the experimenters were blinded\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "high",
+   "support": "Evaluations \"performed based on cage position\", not at random."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Experimenters blinded to group assignments during data analysis."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "12 per group allocated, at least 8 analysed; outliers beyond 2 SD excluded, numbers unreported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Serum collected and stored, but no serum result reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Outlier removal (mean ± 2 SD) artificially narrows variability; 38 randomized into 36 places."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Zoletil 50 (tiletamine, ketamine-like NMDA antagonist). One death each in I/R and vitexin groups from unsuccessful induction."
+}

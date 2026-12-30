@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01810",
+ "groups": [
+  {
+   "group_id": "R01810_g01",
+   "figure_id": "Fig 4C",
+   "panel": "infarction rate, Model bar (2nd, green)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01810_p9C_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 890,
+    "v0": 0,
+    "p1": 145,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 357,
+   "err_px": 322,
+   "mean": 28.62,
+   "dispersion_value": 1.88,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% infarction rate",
+   "confidence_0_to_1": 0.8,
+   "note": "Error bar drawn upward only; low-resolution raster in PDF."
+  }
+ ]
+}

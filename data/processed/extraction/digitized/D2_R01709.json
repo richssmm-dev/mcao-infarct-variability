@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01709",
+ "groups": [
+  {
+   "group_id": "R01709_g01",
+   "figure_id": "Fig 1D/1E",
+   "panel": "E (infarct volume %, quantification of 1D)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01709_f1_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 597,
+    "v0": 0,
+    "p1": 413,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 524,
+   "err_px": 517,
+   "mean": 23.8,
+   "dispersion_value": 2.3,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% (infarct volume)",
+   "confidence_0_to_1": 0.65,
+   "note": "Bar from zero; MCAO/R+Vehicle blue bar; error-bar type not read from figure (SD per screening)."
+  }
+ ]
+}

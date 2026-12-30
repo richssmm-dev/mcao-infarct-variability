@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00092",
+ "groups": [
+  {
+   "group_id": "P00092_g01",
+   "figure_id": "Fig 1B right",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00092_p13.png",
+   "page": 13,
+   "calibration": {
+    "axis": "y",
+    "p0": 2448.5,
+    "v0": 0,
+    "p1": 2044.0,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 2145,
+   "err_px": 33.5,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% lesion area",
+   "confidence_0_to_1": 0.75,
+   "note": "MCAO alone is the control and MCAO plus umbilical cord MSC the treatment. The caption says the data are means plus or minus SD and gives the group size as n = 5 or 3, without saying which panel is which, so the 5 the extraction recorded is kept and the ambiguity noted. Bar top, error cap and the significance bracket above it were separated by row profile: the bracket sits near 52 on the scale, the cap near 50 and the bar top near 45. The bar's top edge is anti-aliased over about six pixels, which is the main source of slack in this reading."
+  }
+ ]
+}

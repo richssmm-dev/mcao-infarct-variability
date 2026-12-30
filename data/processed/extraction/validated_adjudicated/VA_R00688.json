@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00688",
+ "groups": [
+  {
+   "group_id": "R00688_g01",
+   "figure_id": "Fig 2A",
+   "image": "zh89991297940002.jpg",
+   "calibration": {
+    "p0": 353.5,
+    "v0": 0,
+    "p1": 164.5,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 231.4,
+   "err_px": 225.5,
+   "mean": 129.2,
+   "dispersion_value": 6.2,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "native-resolution image, pixel-level measurement"
+  }
+ ]
+}

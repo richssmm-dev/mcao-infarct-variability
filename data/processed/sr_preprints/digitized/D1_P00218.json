@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00218",
+ "groups": [
+  {
+   "group_id": "P00218_g01",
+   "figure_id": "Fig 1c",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00218_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "x",
+    "p0": 1771,
+    "v0": 0,
+    "p1": 2044,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 1994,
+   "err_px": 31,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct area of total brain volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Horizontal bar chart, so the calibration runs along x. Four bars; MCAO/R is the untreated control and Iso Ab the isotype-antibody control. Caption gives mean +/- SD, n = 5. Read from a 3x crop of the panel, which is small on the page."
+  }
+ ]
+}

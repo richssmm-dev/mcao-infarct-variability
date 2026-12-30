@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00545",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"All animals were divided into three groups\"; no randomisation mentioned."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Wistar 250-300 g; baseline weight not compared between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described for surgery or care."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded observer for neurological deficits only; infarct measurement blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Rats without deficits excluded; numbers excluded and deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Main described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Very small infarct SEM; inconsistent doses/units; no conflict statement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Blinded assessment refers to neurological score. Post-reperfusion exclusion criterion may remove animals with small infarcts."
+}

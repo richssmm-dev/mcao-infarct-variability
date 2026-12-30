@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01961",
+ "groups": [
+  {
+   "group_id": "R01961_g01",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01961_2A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 926,
+    "v0": 0,
+    "p1": 129,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 421,
+   "err_px": 275,
+   "mean": 19.01,
+   "dispersion_value": 5.49,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "ischemic volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO bar, one-sided error bar"
+  }
+ ]
+}

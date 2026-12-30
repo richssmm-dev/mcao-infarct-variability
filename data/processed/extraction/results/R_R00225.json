@@ -1,0 +1,37 @@
+{
+ "screen_id": "R00225",
+ "ft_decision": "exclude",
+ "ft_code": "E4",
+ "ft_why": "Pharmacokinetic study; all pMCAO rats received [14C]repinotan; no ischaemic control group and no infarct volume reported (autoradiography only).",
+ "ft_where": "Methods; Abstract",
+ "study": {
+  "doi": "10.1002/bdd.458",
+  "first_author": "Schwarz",
+  "year": 2005,
+  "country": "Germany",
+  "journal": "Biopharmaceutics & Drug Disposition",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": [],
+ "reconciliation": [
+  {
+   "field": "ft_code",
+   "group": "",
+   "E1": "E5",
+   "E2": "E4",
+   "final": "E4",
+   "basis": "Methods/Results p~5-6: all pMCAO rats got [14C]repinotan (13 min/5 h/18 h); only non-MCAO control animals, no ischaemic control; E4 is the first failing criterion"
+  }
+ ]
+}

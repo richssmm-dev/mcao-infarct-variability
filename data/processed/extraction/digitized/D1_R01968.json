@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01968",
+ "groups": [
+  {
+   "group_id": "R01968_g01",
+   "figure_id": "Fig 5B",
+   "panel": "5B Vehicle",
+   "image": "data/raw/pdf_pages/fig_R01968_5B_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 322,
+    "v0": 0,
+    "p1": 66,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 128,
+   "err_px": 121,
+   "mean": 30.3,
+   "dispersion_value": 1.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "% infarction size",
+   "confidence_0_to_1": 0.6,
+   "note": "Zero baseline; n visible as 5-6 points, legend gives none for panel B."
+  }
+ ]
+}

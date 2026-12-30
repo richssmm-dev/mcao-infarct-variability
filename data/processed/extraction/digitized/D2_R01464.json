@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01464",
+ "groups": [
+  {
+   "group_id": "R01464_g01",
+   "figure_id": "Fig 1",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01464_1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 177,
+    "v0": 0,
+    "p1": 62,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 72,
+   "err_px": 70,
+   "mean": 0.4565,
+   "dispersion_value": 0.0087,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "infarction rate (axis 0-0.5, labelled %)",
+   "confidence_0_to_1": 0.4,
+   "note": "very small image (184x189 crop); axis likely fraction not percent; MCAO bar (grey), error bar tiny"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01469",
+ "groups": [
+  {
+   "group_id": "R01469_g01",
+   "figure_id": "Fig 7D/E (panel D, MCAO+pc-NC)",
+   "image": "fig_R01469_D_H2.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 91.45,
+    "v0": 20,
+    "p1": 20.8,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 53.8,
+   "err_px": 48.65,
+   "mean": 30.66,
+   "dispersion_value": 1.46,
+   "dispersion_type": "error bar (type not stated)",
+   "px_per_errorbar": 5.15,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source JPG g006 (panel D 'Infarcted Area (%)'), native resolution; pixel-profile. Bar top = outline centre, cap = cap centre. Agrees with previous (30.62 / 1.43). Group identification by value (pc-NC bar higher)."
+  },
+  {
+   "group_id": "R01469_g02",
+   "figure_id": "Fig 7D/E (panel D, MCAO+DMSO)",
+   "image": "fig_R01469_D_H2.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 91.45,
+    "v0": 20,
+    "p1": 20.8,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 57.0,
+   "err_px": 51.85,
+   "mean": 29.75,
+   "dispersion_value": 1.46,
+   "dispersion_type": "error bar (type not stated)",
+   "px_per_errorbar": 5.15,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source JPG g006 panel D, native resolution; pixel-profile. Agrees with previous (29.69 / 1.42). Group identification by value (DMSO bar lower)."
+  }
+ ]
+}

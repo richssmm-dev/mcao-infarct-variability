@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00142",
+ "groups": [
+  {
+   "group_id": "P00142_g01",
+   "figure_id": "Fig 4B",
+   "panel": "VC (vehicle control), day 14",
+   "image": "data/raw/preprint_figures/P00142_p19.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 797,
+    "v0": 0,
+    "p1": 548,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 652,
+   "err_px": 39,
+   "dispersion_type": "SD",
+   "n": 7,
+   "unit": "% of contralateral hemisphere (cortical infarct area)",
+   "confidence_0_to_1": 0.8,
+   "note": "The paper runs an acute-phase and a subacute-phase experiment, each with its own vehicle arm; only the Fig 4B arm is taken so the study's control is not counted twice. The caption states mean +/- SD with n = 7 for panel C and n = 4 for panel D but gives no n for panel B; n = 7 is assumed from the same experiment and flagged."
+  }
+ ]
+}

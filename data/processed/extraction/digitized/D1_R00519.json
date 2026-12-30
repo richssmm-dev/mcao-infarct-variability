@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00519",
+ "groups": [
+  {
+   "group_id": "R00519_g01",
+   "figure_id": "Fig 1B",
+   "panel": "saline bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00519_f1b_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 443,
+    "v0": 0,
+    "p1": 33,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 133,
+   "err_px": 108,
+   "mean": 189,
+   "dispersion_value": 15.3,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "mm3 (axis Cu. mm)",
+   "confidence_0_to_1": 0.85,
+   "note": "n not stated in figure legend (text n=6 for other outcomes)"
+  }
+ ]
+}

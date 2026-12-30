@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00033",
+ "groups": [
+  {
+   "group_id": "R00033_g04",
+   "figure_id": "Fig 2C",
+   "panel": "6 h post-MCAO IgG (black bar, right-most pair)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00033_Fig2C_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 331,
+    "v0": 0,
+    "p1": 29,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 79,
+   "err_px": 53,
+   "mean": 50.07,
+   "dispersion_value": 5.16,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline; upper error bar only; dispersion type not given in legend."
+  }
+ ]
+}

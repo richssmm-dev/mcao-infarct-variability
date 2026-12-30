@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00585",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Groups defined by genotype (transgenic vs wild-type littermates); no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Cerebral blood flow reduction similar; age, weight, sex comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgeon blinding during MCAO not stated."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Brain 'analyzed by an observer unaware of the genotype of the mouse'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=10 WT, 11 Tg analysed; allocated numbers, deaths, exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct and neurological outcomes are reported, partly referring to supplement."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "None identified in main text; detailed methods are in the unavailable supplement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Anaesthetic and temperature control not reported in main text; supplementary methods not assessed."
+}

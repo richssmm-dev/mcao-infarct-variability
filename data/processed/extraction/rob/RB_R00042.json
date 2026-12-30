@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00042",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation to endpoint groups described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Only overall male, 250-300 g; no comparison between endpoint groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of TTC or MRI analysis not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "3 of 24 excluded with reasons: no infarct, death, subcortical infarct."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described imaging and TTC outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "23Na acquisition parameters changed mid-study (13 versus 11 animals)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Single model group, no treatment arm. Exclusions were partly outcome-based (absent or subcortical infarct), which may narrow variability."
+}

@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00844",
+ "groups": [
+  {
+   "group_id": "R00844_g03",
+   "figure_id": "Fig 4E",
+   "panel": "E Vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00844_4E2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 250,
+    "v0": 0,
+    "p1": 28,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 46,
+   "err_px": 34,
+   "mean": 36.76,
+   "dispersion_value": 2.16,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": null,
+   "unit": "% of contralateral hemisphere volume",
+   "confidence_0_to_1": 0.6,
+   "note": "low-res jpg; bar from zero; error type not read from figure"
+  },
+  {
+   "group_id": "R00844_g04",
+   "figure_id": "Fig 4E",
+   "panel": "E Saline bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00844_4E2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 250,
+    "v0": 0,
+    "p1": 28,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 58,
+   "err_px": 42,
+   "mean": 34.59,
+   "dispersion_value": 2.89,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": null,
+   "unit": "% of contralateral hemisphere volume",
+   "confidence_0_to_1": 0.6,
+   "note": "low-res jpg; bar from zero; error type not read from figure"
+  }
+ ]
+}

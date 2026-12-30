@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01695",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Mice were randomly picked from the cages... no specific randomization tool was used\""
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 2-3 months, 28 ± 3 g overall; no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"All experiments and quantifications, as well as data analyses, were performed in a blinded fashion\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All experiments and quantifications... were performed in a blinded fashion\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Exclusions counted, mortality shown in figures, losses replaced."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported, partly in figures and supplement."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Dead animals replaced; infarct only in survivors; 50% WT mortality, authors note mortality bias."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Anaesthetic and temperature not in main text (likely in supplement, not provided). Mice sourced from two suppliers/sites."
+}

@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01808",
+ "groups": [
+  {
+   "group_id": "R01808_g01",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01808_Fig2D_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 292,
+    "v0": 0,
+    "p1": 68,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 144,
+   "err_px": 139,
+   "mean": 16.52,
+   "dispersion_value": 0.56,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "low-res crop; bar from zero; upper whisker only"
+  },
+  {
+   "group_id": "R01808_g02",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01808_Fig2D_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 292,
+    "v0": 0,
+    "p1": 68,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 135,
+   "err_px": 126,
+   "mean": 17.52,
+   "dispersion_value": 1.01,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "low-res crop; bar from zero"
+  },
+  {
+   "group_id": "R01808_g03",
+   "figure_id": "Fig 7C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01808_Fig7C_D2.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 278,
+    "v0": 0,
+    "p1": 41,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 120,
+   "err_px": 116,
+   "mean": 16.67,
+   "dispersion_value": 0.42,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.65,
+   "note": "low-res crop; bar from zero; points overlap"
+  },
+  {
+   "group_id": "R01808_g04",
+   "figure_id": "Fig 7C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01808_Fig7C_D2.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 278,
+    "v0": 0,
+    "p1": 41,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": 108,
+   "mean": 17.19,
+   "dispersion_value": 0.74,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.65,
+   "note": "low-res crop; bar from zero"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00131",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse filament MCAO protein-expression study; injury assessed by TUNEL and protein synthesis incidence maps; no infarct volume or size reported.",
+ "ft_where": "Results; Figs 1-5",
+ "study": {
+  "doi": "10.1007/s00401-003-0789-8",
+  "first_author": "Erdo",
+  "year": 2004,
+  "country": "Germany",
+  "journal": "Acta Neuropathologica",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

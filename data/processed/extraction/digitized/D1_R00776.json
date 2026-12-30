@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00776",
+ "groups": [
+  {
+   "group_id": "R00776_g01",
+   "figure_id": "Fig 3b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00776_f3z_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 353,
+    "v0": 20,
+    "p1": 27,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 93,
+   "err_px": 66,
+   "mean": 51.9,
+   "dispersion_value": 3.31,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% contralateral hemisphere (axis label; text says % volume loss)",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar baseline at 20 (axis starts at 20, not 0). Axis label reads 'Contralateral hemisphere (%)'; only upper error bar drawn."
+  }
+ ]
+}

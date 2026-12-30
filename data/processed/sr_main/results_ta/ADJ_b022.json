@@ -1,0 +1,11 @@
+{
+ "label": "ADJ:b022@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01025",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Outcomes are bladder function and bladder expression only; no brain assessment"
+  }
+ ]
+}

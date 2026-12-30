@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00465",
+ "groups": [
+  {
+   "group_id": "R00465_g01",
+   "figure_id": "Fig 2 right pair",
+   "panel": "Infarct volume, vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00465_fig2R_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 240,
+    "v0": 0,
+    "p1": 40,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 68,
+   "err_px": 40,
+   "mean": 215,
+   "dispersion_value": 35,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.65,
+   "note": "Low-res crop; error bar end at top tick 250 (approx)."
+  }
+ ]
+}

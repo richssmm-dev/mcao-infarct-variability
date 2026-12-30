@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00949",
+ "groups": [
+  {
+   "group_id": "R00949_g02",
+   "figure_id": "Fig 8",
+   "image": "fig_R00949_8_V.png",
+   "calibration": {
+    "p0": 532,
+    "v0": 0,
+    "p1": 79,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 262,
+   "err_px": 216,
+   "mean": 23.84,
+   "dispersion_value": 27.9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "group_label empty; bar assigned by group order (assumed): EP1-/-"
+  }
+ ]
+}

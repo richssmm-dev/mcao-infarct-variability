@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00910",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Mouse MCAO characterisation, but lesion only as per-bregma-level slice areas in seizure subsets (24-48 h, anticonvulsant-treated); no whole-lesion volume per control group.",
+ "ft_where": "Table 1; Results sections 2-3; Fig 3E",
+ "study": {
+  "doi": "10.1016/j.expneurol.2015.04.018",
+  "first_author": "Wu",
+  "year": 2015,
+  "country": "Canada",
+  "journal": "Experimental Neurology",
+  "funding_source": "Canadian Institutes of Health Research; Ontario Brain Institute Epilepsy Research Program; NSERC",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

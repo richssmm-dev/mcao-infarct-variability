@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01779",
+ "groups": [
+  {
+   "group_id": "R01779_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B (file g006)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01779_g6_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 184,
+    "v0": 20,
+    "p1": 34,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 101.5,
+   "err_px": 92.5,
+   "mean": 36.5,
+   "dispersion_value": 1.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% of hemisphere size (infarct size vs contralateral)",
+   "confidence_0_to_1": 0.7,
+   "note": "Axis starts at 20 (open bars, non-zero baseline). Pixels read on native jpg; figure file g006 = Fig 2."
+  },
+  {
+   "group_id": "R01779_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B (file g006)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01779_g6_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 184,
+    "v0": 20,
+    "p1": 34,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 102,
+   "err_px": 94,
+   "mean": 36.4,
+   "dispersion_value": 1.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% of hemisphere size (infarct size vs contralateral)",
+   "confidence_0_to_1": 0.7,
+   "note": "Scramble bar. Axis starts at 20."
+  }
+ ]
+}

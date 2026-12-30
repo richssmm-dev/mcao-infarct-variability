@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01106",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Mice were selected in a random and blinded way\" for pMCAO. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult male littermates; age and weight per group not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Blinded selection mentioned; concealment method not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"selected in a random and blinded way\"; \"observer was blind to the genotype\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described for animals."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"In all measurements the observer was blind to the genotype.\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Infarct n=9 control, 8 KO; starting numbers, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported, some only as not shown."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No further problem identified; authors declare no conflicts."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Only post-operative ambient temperature (28 C) stated; no body temperature control. Groups defined by genotype; permanent distal occlusion."
+}

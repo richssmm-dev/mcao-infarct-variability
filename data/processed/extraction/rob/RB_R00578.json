@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00578",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly assigned\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male SD rats, 280-300 g, 10 weeks old."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Controlled housing described, random placement not."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blind observer stated for neurological scores only, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Animals with inadequate CBF drop \"excluded from analysis\"; numbers and deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Behaviour, infarct, blood gases and enzyme activities reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Analysed n per group for infarct volume not stated."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "MCAO anaesthetic not stated. Temperature values tabulated but no control method described. Blinded assessment applies to neurological scoring only."
+}

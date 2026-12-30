@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00267",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Filament MCAO control infarct given only as 33% hemispheric infarction in text; no dispersion and no n for infarct analysis (Fig 6 is a representative photo).",
+ "ft_where": "Results, Histological studies p.5; Fig 6",
+ "study": {
+  "doi": "10.1191/0960327106ht613oa",
+  "first_author": "Shukla",
+  "year": 2006,
+  "country": "India",
+  "journal": "Human & Experimental Toxicology",
+  "funding_source": "Council of Scientific and Industrial Research, New Delhi",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

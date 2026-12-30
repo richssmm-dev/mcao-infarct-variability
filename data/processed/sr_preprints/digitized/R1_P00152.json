@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00152",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00152_g01",
+   "figure_id": "Fig 1E",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00152_p08.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 2487.0,
+    "v0": 0.0,
+    "p1": 2214.0,
+    "v1": 50.0,
+    "scale": "linear"
+   },
+   "mean_px": 2305.0,
+   "err_px": 27.0,
+   "dispersion_type": "SD",
+   "n": "3-5",
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker, with the calibration re-measured too. The first reading put the baseline at 2526; panel E's own ticks run 2214, 2269, 2323.5, 2378, 2432 and 2487 for 50 down to zero, 54.6 pixels per ten per cent. The two errors cancelled, so the first reading's value of 33.12 is close to the 33.33 this calibration gives, but the pixel coordinates it recorded do not correspond to the figure. The red MCAO/R bar is at x 1191 to 1248, top 2305; cap rows 2277 to 2279 centred on 2278, 27 pixels wide and on the bar's own centre at x 1219.5, over a four-pixel stem."
+  }
+ ]
+}

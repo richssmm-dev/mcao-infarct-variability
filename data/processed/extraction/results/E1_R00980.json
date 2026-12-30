@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00980",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat transient MCAO with saline control, but no infarct volume is quantified; TTC used only to locate peri-infarct tissue for gene expression.",
+ "ft_where": "Methods Tissue Sampling; Results",
+ "study": {
+  "doi": "10.1093/jnen/nlw011",
+  "first_author": "Nardai",
+  "year": 2016,
+  "country": "Hungary",
+  "journal": "Journal of Neuropathology and Experimental Neurology",
+  "funding_source": "Hungarian Scientific Research Fund OTKA K100319 and K112565; NAP_B program; Bolyai Janos Fellowship",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

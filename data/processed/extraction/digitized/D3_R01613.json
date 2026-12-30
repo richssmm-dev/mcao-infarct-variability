@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01613",
+ "groups": [
+  {
+   "group_id": "R01613_g01",
+   "figure_id": "Fig 1",
+   "panel": "MCAO bar",
+   "image": "scratchpad 4x crop of fnagi-14-1015453-g0001.jpg",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1055,
+    "v0": 0,
+    "p1": 75,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 192,
+   "err_px": 152,
+   "mean": 35.22,
+   "dispersion_value": 1.45,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "Thick bar outline and overlapping dots; both read slightly off",
+   "note": "Calibration in 4x frame; mean at centre of bar outline; caps 152/223 give +1.64/-1.26, mean 1.45"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01984",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation of rats to groups not stated"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "SHRs, male, 300–350 g overall; no baseline comparison between groups"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of animals for infarct measurement not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for neurological scoring, not infarct volume"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "118 SHRs used; infarct N=6–7 per group; exclusions not accounted for"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have reported results"
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Day-35 infarct measured only in survivors; treatment began day 7"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 0,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "bioRxiv preprint. Ketamine/xylazine anaesthesia. Mortality shown as survival curve. Blinded assessment applies to neurological score only."
+}

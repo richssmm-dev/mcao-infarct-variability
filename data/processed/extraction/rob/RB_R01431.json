@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01431",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Mice \"were grouped\"; no random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult male C57BL/6J, 20-28 g; age and group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neurological scoring only."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=10 per group analysed; deaths and exclusions never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported in Results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Same n=10 mice reported across behaviour, TTC and tissue assays; timing of procedures inconsistent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Body temperature monitored but control not reported. Blinded neurological scoring not counted for infarct outcome."
+}

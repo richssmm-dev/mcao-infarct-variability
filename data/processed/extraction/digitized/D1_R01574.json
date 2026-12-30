@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01574",
+ "groups": [
+  {
+   "group_id": "R01574_g01",
+   "figure_id": "Fig 2B",
+   "panel": "I/R",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01574_2B_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 447,
+    "v0": 0,
+    "p1": 47,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 167,
+   "err_px": 128,
+   "mean": 42.0,
+   "dispersion_value": 5.85,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% of affected hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Marker centre; error bar symmetric (upper 47.85, lower 35.85); legend Mean+/-SD"
+  }
+ ]
+}

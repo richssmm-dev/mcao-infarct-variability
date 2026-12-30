@@ -1,0 +1,19 @@
+{
+ "screen_id": "P00088",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00088_g01",
+   "figure_id": "NA",
+   "panel": "ischemic control euthyroid (ICN)",
+   "mean_value": 252.0,
+   "dispersion_value": 16.0,
+   "dispersion_type": "SEM",
+   "n": 7,
+   "unit": "mm3",
+   "value_source": "text",
+   "confidence_0_to_1": 0.8,
+   "note": "D3 adjudication, from the text reading. n = 7 was inferred from fourteen animals split into two subgroups rather than stated. The inference stands and n = 7 is kept. The protocol excludes a group only when the number cannot be derived at all, and here it can: fourteen were allocated to the control ischaemic arm and split into one subgroup for infarct size and one for the blood-brain barrier. The value, 252 plus or minus 16 cubic millimetres, is stated in the text."
+  }
+ ]
+}

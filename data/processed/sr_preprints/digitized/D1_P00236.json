@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00236",
+ "groups": [
+  {
+   "group_id": "P00236_g01",
+   "figure_id": "Fig 2B",
+   "panel": "24 h (model)",
+   "image": "data/raw/preprint_figures/P00236_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 935,
+    "v0": 0,
+    "p1": 431,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 485,
+   "err_px": 23,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "% infarct volume ratio",
+   "confidence_0_to_1": 0.75,
+   "note": "Four arms: a naive Control, a Sham, the untreated model at 24 h, and the emodin arm. The 24 h model group is the control for this review; Control here means no surgery at all. Methods say data were expressed as mean +/- standard deviation but give no group size anywhere, so n is left empty. The caption also calls the treated arm high dose while the panel labels it Medium-dose. Read from an 8x crop."
+  }
+ ]
+}

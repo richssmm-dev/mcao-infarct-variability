@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01689",
+ "groups": [
+  {
+   "group_id": "R01689_g01",
+   "figure_id": "Fig 3g",
+   "panel": "B model, corrected formula",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01689_3g_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 1041,
+    "v0": 0,
+    "p1": 38,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 303,
+   "err_px": 239,
+   "mean": 22.07,
+   "dispersion_value": 1.92,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Cerebral infarction rate (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from 0; upper error bar only."
+  },
+  {
+   "group_id": "R01689_g02",
+   "figure_id": "Fig 3f",
+   "panel": "B model, weight method",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01689_3f_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 1043,
+    "v0": 0,
+    "p1": 190,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 581,
+   "err_px": 538,
+   "mean": 16.25,
+   "dispersion_value": 1.51,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Cerebral infarction rate (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from 0; upper error bar only."
+  },
+  {
+   "group_id": "R01689_g03",
+   "figure_id": "Fig 3g",
+   "panel": "C Tween model, corrected formula",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01689_3g_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 1041,
+    "v0": 0,
+    "p1": 38,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 296,
+   "err_px": 256,
+   "mean": 22.28,
+   "dispersion_value": 1.2,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Cerebral infarction rate (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from 0; upper error bar only."
+  },
+  {
+   "group_id": "R01689_g04",
+   "figure_id": "Fig 3f",
+   "panel": "C Tween model, weight method",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01689_3f_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 1043,
+    "v0": 0,
+    "p1": 190,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 592,
+   "err_px": 567,
+   "mean": 15.86,
+   "dispersion_value": 0.88,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Cerebral infarction rate (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from 0; upper error bar only."
+  }
+ ]
+}

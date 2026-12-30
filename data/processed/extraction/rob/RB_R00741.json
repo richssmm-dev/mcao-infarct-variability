@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00741",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "'Animals were allocated by randomization (coin toss)'."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Physiology compared only between genotypes; pharmacological groups not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of coin-toss allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'performed and quantified in a randomized fashion by investigators blinded'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "low",
+   "support": "Groups 'performed and quantified in a randomized fashion'."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct size assessed 'by investigators blinded to the different treatments'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=8 or 7 per group; deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Randomisation described for activator and sirtinol; vehicle allocation not stated."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Surgery details (anaesthetic, temperature) are in an online supplement not in the file, so scored 0."
+}

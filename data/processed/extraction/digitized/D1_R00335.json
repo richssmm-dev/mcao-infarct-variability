@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00335",
+ "groups": [
+  {
+   "group_id": "R00335_g01",
+   "figure_id": "Fig 2B",
+   "panel": "infarct size, Wt",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00335_f2B_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 740,
+    "v0": 0,
+    "p1": 78,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 201,
+   "err_px": 152,
+   "mean": 65.1,
+   "dispersion_value": 5.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero; upper error bar only."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00001",
+ "groups": [
+  {
+   "group_id": "R00001_g04",
+   "figure_id": "Fig. 1 legend / Results text",
+   "image": "fig_vb1_R00001_g04.png",
+   "calibration": {
+    "p0": 578,
+    "v0": 0,
+    "p1": 205,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 392,
+   "err_px": 290,
+   "mean": 39.89,
+   "dispersion_value": 21.880000000000003,
+   "unit": "% of contralateral structure",
+   "confidence_0_to_1": 0.4,
+   "note": "group_label empty; assumed 4th bar (striatum, open). dispersion_value=err-bar length (upper end 61.77). Other bars: cortex hatched 38.8 (err top 54.9), cortex open 26.8 (35.0), striatum hatched 68.6 (75.7)."
+  }
+ ]
+}

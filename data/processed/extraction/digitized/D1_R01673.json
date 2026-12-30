@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01673",
+ "groups": [
+  {
+   "group_id": "R01673_g01",
+   "figure_id": "Figure 6b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01673_fig6_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 140,
+    "v0": 0,
+    "p1": 40,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 89,
+   "err_px": 48,
+   "mean": 15.3,
+   "dispersion_value": 12.3,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": null,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.35,
+   "note": "Median line (median+IQR plot); dispersion = upper whisker minus median; low-resolution JPG, ticks read from full-figure grid; n not stated"
+  },
+  {
+   "group_id": "R01673_g02",
+   "figure_id": "Figure 6c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01673_fig6_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 383,
+    "v0": 0,
+    "p1": 316,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 347,
+   "err_px": 325,
+   "mean": 53.73,
+   "dispersion_value": 32.84,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.2,
+   "note": "Very low-resolution JPG; tick labels barely legible, SD whisker end uncertain (probably overestimated); verify against text"
+  }
+ ]
+}

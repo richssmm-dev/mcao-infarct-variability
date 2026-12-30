@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01589",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'According to body weight... randomly divided into 6 groups'; no sequence generation method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male C57BL/6J, 20 g ± 1 g, grouped according to body weight."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Temperature and humidity given; random housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for those performing analyses."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "TTC: 'investigator who performed the analysis was blinded to the experimental design'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "30 mice, n = 5 per group; deaths and exclusions never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described in vivo outcomes (TTC, TUNEL, qRT-PCR, Western blot) are all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Same n = 5 apparently used for TTC, TUNEL, PCR and blots; tissue allocation not described."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Only housing temperature reported, not body temperature. Pentobarbital anaesthesia. 'Infarct volume' is an infarct area percentage."
+}

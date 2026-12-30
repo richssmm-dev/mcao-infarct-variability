@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01621",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Mice underwent tMCAO and were randomly assigned to different groups' (figure legend) | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male ICR, 25-30 g; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random fields only; random animal selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "184 mice used; CBF exclusions and deaths not counted; group n ranges unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods have results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Ethics approval cites Shanghai Jiao Tong in Methods but Loma Linda in Declarations."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 0,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 3,
+ "notes": "File is the Research Square preprint (not peer reviewed). Outcome is atrophy volume at 14 days. Anaesthetic not stated."
+}

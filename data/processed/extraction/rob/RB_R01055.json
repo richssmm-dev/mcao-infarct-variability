@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01055",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Genetic strain comparison; no random method for scan or histology subsets described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Both congenic strains male, 3-4 months old."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random sampling applied to stereology frames, not to animals."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding of MRI or histology analysis described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "One CNG-Bc mouse excluded with reason; analysed n per time point given."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "MRI and histology outcomes described in methods are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Single-scan and longitudinal cohorts pooled per time point."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Permanent MCAo by cautery under isoflurane. Deaths not mentioned. Conflict disclosure reads 'N/A'."
+}

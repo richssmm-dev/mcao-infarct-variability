@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00719",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male mice 20–30 g; no comparison of groups at baseline."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct areas measured with ImageJ; blinding not mentioned."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths shown for 60-min group; infarct n and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in methods have results reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Number of animals behind infarct volumes not stated; only 'at least 5' per group."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "High lethality in 60-min tMCAO mice (9/10 dead by day 6)."
+}

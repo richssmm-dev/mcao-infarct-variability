@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00018",
+ "groups": [
+  {
+   "group_id": "R00018_g01",
+   "figure_id": "Fig. 4",
+   "panel": "control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00018_Fig4_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 327,
+    "v0": 0,
+    "p1": 32,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 121,
+   "err_px": 108,
+   "mean": 20.95,
+   "dispersion_value": 1.32,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 24,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; upper error bar only; legend states mean +/- SEM of 24-31 animals."
+  },
+  {
+   "group_id": "R00018_g02",
+   "figure_id": "Fig. 5",
+   "panel": "Total lesion, control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00018_Fig5_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 330,
+    "v0": 0,
+    "p1": 33,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 130,
+   "err_px": 121,
+   "mean": 134.7,
+   "dispersion_value": 6.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 17,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Total lesion control bar taken as infarct volume; bar from zero baseline, upper error bar only. Same figure also: cortex control ~79.5 +/- 4.7 mm3 (mean px 212, err px 205), striatum control ~56.6 +/- 2.7 mm3 (px 246, 242). Legend n = 17-22 per group."
+  }
+ ]
+}

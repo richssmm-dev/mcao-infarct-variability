@@ -1,0 +1,61 @@
+{
+ "screen_id": "R01661",
+ "groups": [
+  {
+   "group_id": "R01661_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01661_fig3b_D1.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 737,
+    "v0": 0,
+    "p1": 92,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 247,
+   "err_px": 233,
+   "mean": 45.58,
+   "dispersion_value": 1.3,
+   "dispersion_type": "SEM",
+   "points": [
+    49.21,
+    47.91,
+    45.3,
+    43.63,
+    42.05
+   ],
+   "n": 6,
+   "unit": "Infarction (% Hemisphere)",
+   "confidence_0_to_1": 0.8,
+   "note": "Neg. control LNA group; mean line; 5 distinguishable points (6th likely overlapped)."
+  },
+  {
+   "group_id": "R01661_g02",
+   "figure_id": "Fig 4",
+   "panel": "",
+   "image": "data/raw/pdf_pages/fig_R01661_fig4_D1.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 947,
+    "v0": 0,
+    "p1": 282,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 498,
+   "err_px": 452,
+   "mean": 20.26,
+   "dispersion_value": 2.07,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "Infarct size (% whole brain)",
+   "confidence_0_to_1": 0.7,
+   "note": "Wild Type + si. Control bar (white, left); about 10 dots visible vs legend n=6; points not listed; bar from zero."
+  }
+ ]
+}

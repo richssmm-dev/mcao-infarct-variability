@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00227",
+ "groups": [
+  {
+   "group_id": "R00227_g01",
+   "figure_id": "Fig. 1A",
+   "image": "fig_R00227_g01_V.png",
+   "calibration": {
+    "p0": 467,
+    "v0": 0,
+    "p1": 172,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 172,
+   "err_px": 147,
+   "mean": 100.0,
+   "dispersion_value": 108.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Panel A (total infarct) chosen; dispersion_value is error-bar end (mean+err), not SD/SEM difference."
+  }
+ ]
+}

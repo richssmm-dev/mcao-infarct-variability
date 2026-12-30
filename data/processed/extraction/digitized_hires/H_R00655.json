@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00655",
+ "groups": [
+  {
+   "group_id": "R00655_g01",
+   "figure_id": "Fig 10A (vehicle bar)",
+   "image": "fig_R00655_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 121.4,
+    "v0": 0,
+    "p1": 45.0,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 64.5,
+   "err_px": 61.4,
+   "mean": 37.24,
+   "dispersion_value": null,
+   "dispersion_type": "SE (assumed)",
+   "px_per_errorbar": 3.1,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": true,
+   "note": "Source JPG 640x535 native; error bar only ~3.1 px (cap centre vs bar-top line centre), below 4 px threshold, so left unresolved. Indicative value 2.0 (39.27-37.24), consistent with previous 1.965."
+  }
+ ]
+}

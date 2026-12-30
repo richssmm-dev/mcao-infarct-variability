@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00054",
+ "groups": [
+  {
+   "group_id": "P00054_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00054_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 1268,
+    "v0": 0,
+    "p1": 868,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1010,
+   "err_px": 37,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Scatter with a mean line and SD whiskers. Six points are drawn but they overlap at this resolution, so the mean line and the whisker caps were read instead of the individual points; the two caps gave 3.8 and 3.6 and were averaged. Caption gives mean +/- standard deviation; the methods say six mice per group were euthanised for TTC, which matches the point count. Read from a 5x crop."
+  }
+ ]
+}

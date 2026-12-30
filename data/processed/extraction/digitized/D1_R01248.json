@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01248",
+ "groups": [
+  {
+   "group_id": "R01248_g01",
+   "figure_id": "Fig 5C",
+   "panel": "C tMCAO+vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01248_5Cz_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 388,
+    "v0": 0,
+    "p1": 63,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 109,
+   "err_px": 97,
+   "mean": 51.51,
+   "dispersion_value": 2.21,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero, first (white) bar; error bar upward only."
+  }
+ ]
+}

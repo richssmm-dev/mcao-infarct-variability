@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01429",
+ "groups": [
+  {
+   "group_id": "R01429_g01",
+   "figure_id": "Fig 1A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01429_f1A_D1.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 309,
+    "v0": 0,
+    "p1": 47,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 142,
+   "err_px": 128,
+   "mean": 50.99,
+   "dispersion_value": 4.28,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of ipsilateral brain volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Room air bar; image upscaled 2x; source file NRR-16-1017-g002"
+  },
+  {
+   "group_id": "R01429_g02",
+   "figure_id": "Fig 1A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01429_f1A_D1.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 309,
+    "v0": 0,
+    "p1": 47,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 127,
+   "err_px": 117,
+   "mean": 55.57,
+   "dispersion_value": 3.06,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of ipsilateral brain volume",
+   "confidence_0_to_1": 0.7,
+   "note": "pMCAO room air bar; image upscaled 2x"
+  }
+ ]
+}

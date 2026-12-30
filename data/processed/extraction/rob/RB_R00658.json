@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00658",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Grouping section describes no random allocation."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male mice with weight ranges; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed separately; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding of surgeons or caregivers described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neurological scoring only, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mice scoring <2 excluded; numbers excluded or died not reported; unequal n (9-12)."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No major other problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment refers to neurological score only. Slice thickness given as 1 mm in Methods, 2 mm in legends."
+}

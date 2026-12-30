@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00286",
+ "groups": [
+  {
+   "group_id": "R00286_g03",
+   "figure_id": "Fig 3",
+   "panel": "180 min vehicle bar",
+   "image": "data/raw/pdf_pages/fig_R00286_f3b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 429,
+    "v0": 0,
+    "p1": 68,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 184,
+   "err_px": 163,
+   "mean": 67.87,
+   "dispersion_value": 5.81,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R00286_g04",
+   "figure_id": "Fig 3",
+   "panel": "240 min vehicle bar",
+   "image": "data/raw/pdf_pages/fig_R00286_f3b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 429,
+    "v0": 0,
+    "p1": 68,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 144,
+   "err_px": 119,
+   "mean": 78.95,
+   "dispersion_value": 6.92,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R00286_g07",
+   "figure_id": "Fig 4",
+   "panel": "240 min vehicle bars (total and core)",
+   "image": "data/raw/pdf_pages/fig_R00286_f4_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 584,
+    "v0": 0,
+    "p1": 99,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 99,
+   "err_px": 70,
+   "mean": 400.0,
+   "dispersion_value": 23.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "mean/dispersion = total damage (necrosis+penumbra) bar. Core (necrosis) bar: mean_px 224, value 296.9, err_px 188, SEM 29.7."
+  }
+ ]
+}

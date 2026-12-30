@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01894",
+ "groups": [
+  {
+   "group_id": "R01894_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01894_fig2c_up_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 778,
+    "v0": 0,
+    "p1": 93,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 491,
+   "err_px": 368,
+   "mean": 20.95,
+   "dispersion_value": 8.98,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 19,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Veh column; mean line 491 px, upper SD cap 368 px, lower 614 px (symmetric, 11.97). ~22 dots visible vs n=19 in metadata."
+  }
+ ]
+}

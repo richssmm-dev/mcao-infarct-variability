@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00590",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned to two groups'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Female rats, mNSS 10-13; no behavioural differences before transplantation."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Temperature and light cycle given; cage placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of n=6 subsets not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for behavioural tests, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "18 per group, 10 control deaths, yet subsets of 6 cannot be reconciled."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described outcomes."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Death counts internally inconsistent; possible unreported replacement of animals."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Blinded assessment applies to behavioural tests only. 48 of 65 MCAO rats survived; group allocation was 18 per group."
+}

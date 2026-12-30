@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01732",
+ "groups": [
+  {
+   "group_id": "R01732_g01",
+   "figure_id": "Fig 3",
+   "image": "data/raw/pdf_pages/fig_R01732_g01_V.png",
+   "calibration": {
+    "p0": 809,
+    "v0": 0,
+    "p1": 153,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 188,
+   "err_px": 173,
+   "mean": 28.4,
+   "dispersion_value": 0.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Black bar (ischemic brain injury group) of the cerebral infarction volume panel on page 7; dispersion is error-bar end minus bar top; SD/SEM not stated in figure."
+  }
+ ]
+}

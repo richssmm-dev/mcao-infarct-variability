@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00110",
+ "groups": [
+  {
+   "group_id": "R00110_g02",
+   "figure_id": "Fig 2",
+   "panel": "HR triangle at 24 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00110_S24h.png",
+   "page": 4,
+   "calibration": {
+    "p0": 973,
+    "v0": 0,
+    "p1": 465,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 398,
+   "dispersion_value": 20,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "corrected",
+   "what_was_wrong": "read 4 h text value (407) instead of the 24 h point",
+   "confidence_0_to_1": 0.75,
+   "note": "24 h HR point is n=2 (# in caption); only lower error cap visible, SD from lower cap. 4 h value 406.89+-112.17 is a different time point"
+  }
+ ]
+}

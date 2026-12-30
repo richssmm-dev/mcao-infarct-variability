@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00345",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'divided into six groups'; no random method stated"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 250-310 g; no group comparison for study A"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct estimated 'by an investigator who was blinded to the type of treatment'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Study A group n (11,7,6,6,6) sum to the 36 allocated"
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Study B infarct volume 'data not shown'"
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Partly funded by grant from gas therapy company (GEMI Fund, Linde)"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Isoflurane for MCAO; ketamine/xylazine only for probe implantation a week earlier in study B."
+}

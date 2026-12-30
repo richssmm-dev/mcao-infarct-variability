@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01446",
+ "groups": [
+  {
+   "group_id": "R01446_g01",
+   "figure_id": "Fig 4B",
+   "panel": "day 7, Group 1 (white bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01446_4B_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 420,
+    "v0": 0,
+    "p1": 33,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 94,
+   "err_px": 88,
+   "mean": 294.8,
+   "dispersion_value": 5.5,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 18,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.45,
+   "note": "Small bars on 0-350 axis; coarse pixel resolution (about 1 px = 0.9 mm3)."
+  },
+  {
+   "group_id": "R01446_g02",
+   "figure_id": "Fig 4B",
+   "panel": "day 7, Group 2 (black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01446_4B_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 420,
+    "v0": 0,
+    "p1": 33,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 101,
+   "err_px": 98,
+   "mean": 288.5,
+   "dispersion_value": 2.7,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 19,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Small bars on 0-350 axis; coarse pixel resolution; error bar partly overlapped by neighbouring bar."
+  }
+ ]
+}

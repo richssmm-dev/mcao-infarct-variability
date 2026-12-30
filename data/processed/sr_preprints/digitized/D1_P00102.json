@@ -1,0 +1,32 @@
+{
+ "screen_id": "P00102",
+ "groups": [
+  {
+   "group_id": "P00102_g01",
+   "figure_id": "Fig 2B",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00102_p19.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 733,
+    "v0": 0,
+    "p1": 301,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "points_px": [
+    370,
+    384,
+    423,
+    461,
+    466
+   ],
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "fraction of cerebral infarction volume (axis reads % but is scaled 0 to 0.3, so multiply by 100 for a percentage)",
+   "confidence_0_to_1": 0.85,
+   "note": "I/R is the untreated control; DMSO is the vehicle arm and is kept separate. Two problems with this panel, both recorded rather than corrected. The axis is labelled % but runs 0.0 to 0.3, so the values are fractions - 0.217 means 21.7%. And the caption says results are means +/- SEM, but the whisker reads 0.029 against an SEM of 0.013 computed from the five plotted points, so the bars are SD. The SD here comes from the points, not from the whisker or the caption. Read from a 5x crop. This is the study kept from the P00107 to P00102 duplicate pair."
+  }
+ ]
+}

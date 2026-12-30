@@ -1,0 +1,27 @@
+"﻿""sr-screener 1.0.0 - title/abstract screening log""",
+IDENTIFICATION,
+Records from Sample (5 databases),2000
+Total records identified,2000
+Duplicate records removed,0
+SCREENING (title/abstract),
+Records screened,2000
+Records with a final decision,2000
+Records excluded,131
+"   E1 Publication type (review, meta-analysis, editorial, comment, letter, erratum, protocol, conference abstract, book chapter)",45
+"   E2 Not in vivo rat or mouse (human, other species, in vitro / ex vivo / in silico only)",36
+"   E3 Model not MCAO focal ischaemia (global, photothrombotic, endothelin-1, neonatal hypoxia-ischaemia, haemorrhage, TBI, other organ)",32
+   E6 Brain tissue outcome clearly not assessed,18
+Records advanced to full-text assessment,1869
+   include (eligible on title/abstract),1783
+   unclear (needs the full text),86
+"   of which language outside English (flag, not excluded)",214
+REVIEWER AGREEMENT,
+Records decided by both reviewers,2000
+Observed agreement,0.992
+Cohen's kappa,0.935
+PABAK (prevalence-adjusted),0.984
+Conflicts,16
+Final decisions made by A+B,1984
+Final decisions made by ADJ,16
+,
+AI decisions are decision support. The review team must verify them before reporting (see the methods file for the reporting text).,

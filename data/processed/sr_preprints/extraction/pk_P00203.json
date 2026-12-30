@@ -1,0 +1,212 @@
+{
+ "batch": "pk_P00203",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00203",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 90,
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "tMCAO/R + DMSO",
+     "control_type": "vehicle",
+     "n_analyzed": 5,
+     "unit_reported": "% of contralateral hemisphere",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "kept as the earlier of an overlapping pair with P00210 (same first author Cao G, consecutive Research Square DOIs, identical primer sequences and identical result phrasing)"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00204",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "sex": "male",
+   "weight_g": "200",
+   "permanence": "transient",
+   "occlusion_method": "silicone-coated nylon monofilament",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO/R",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 6,
+     "unit_reported": "cerebral infarction volume",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "dispersion not declared in the text"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00209",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "sex": "male",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "model group",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 12,
+     "unit_reported": "% (pale area mass / total mass)",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "48 rats in four groups of 12"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00210",
+   "eligible": false,
+   "duplicate_of": "P00203",
+   "why": "Overlapping sample with P00203: same first author (Cao G), consecutive Research Square DOIs (rs-3667838 and rs-3860392), identical IL-6 primer sequences and identical phrasing of the infarct result. Counted once, under the earlier DOI"
+  },
+  {
+   "screen_id": "P00211",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Pyroptosis hub-gene bioinformatics; the MCAO rat model is used only to validate gene expression by qRT-PCR, no infarct volume measured"
+  },
+  {
+   "screen_id": "P00212",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "silicon-coated monofilament suture",
+   "anesthetic_agent": "pentobarbital sodium",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "MCAO model",
+     "control_type": "untreated MCAO",
+     "unit_reported": "cerebral infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "SEM"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00213",
+   "eligible": true,
+   "species": "rat",
+   "comorbidity_model": "ovariectomy",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 60,
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "OVX + MCAO/R model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 3,
+     "unit_reported": "cerebral infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "n = 3 per group for the TTC panel; dispersion not declared in the text"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00215",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "MCAO",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO control",
+     "control_type": "vehicle",
+     "n_analyzed": 6,
+     "unit_reported": "infarct area",
+     "value_source": "figure",
+     "dispersion_type": "unclear"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00216",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Permanent MCAO rats versus sham, but the text never quantifies infarct volume, size or area; outcomes are FAPI PET uptake and collagen density"
+  },
+  {
+   "screen_id": "P00217",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 60,
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 72,
+   "groups": [
+    {
+     "group_label": "MCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "dispersion not declared in the text"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00218",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "C57BL/6",
+   "sex": "male",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "occlusion_duration_min": 60,
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "isotype antibody (Iso Ab)",
+     "control_type": "vehicle",
+     "n_analyzed": 3,
+     "unit_reported": "infarct area",
+     "value_source": "figure",
+     "figure_id": "Fig 1",
+     "dispersion_type": "SD",
+     "note": "captions give n = 3, 5 and 6 for different panels; the infarct-area panel states n = 3"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00219",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "permanence": "transient",
+   "occlusion_method": "suture occlusion",
+   "occlusion_duration_min": 120,
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "model (I/R)",
+     "control_type": "untreated MCAO",
+     "unit_reported": "cerebral infarct area",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "TTC performed 3 days after ischaemia-reperfusion"
+    }
+   ]
+  }
+ ]
+}

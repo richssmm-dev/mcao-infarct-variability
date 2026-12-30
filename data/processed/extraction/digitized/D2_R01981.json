@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01981",
+ "groups": [
+  {
+   "group_id": "R01981_g01",
+   "figure_id": "Fig 8a (Total, Control bar)",
+   "panel": "a Total, Control (black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01981_8a_D2z.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 609,
+    "v0": 0,
+    "p1": 178,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 281,
+   "err_px": 208,
+   "mean": 304.4,
+   "dispersion_value": 67.8,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "unlabelled y-axis (text: percentage of total stroke volume)",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero baseline; upper error bar only; legend does not state SD or SEM; y-axis has no unit label and values up to 300+ are inconsistent with a percentage."
+  }
+ ]
+}

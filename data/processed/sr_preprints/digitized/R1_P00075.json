@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00075",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00075_g01",
+   "figure_id": "Fig 2B",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00075_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 781,
+    "v0": 0,
+    "p1": 296,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 553.0,
+   "err_px": 5.5,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Hand re-reading of the whisker. Bar x 1819 to 1925, width 107, top 553: rows 551 and 552 are the transition into the bar and 553 is the first fully dark row. The cap is rows 545 to 550, 57 to 61 pixels wide, centred on 547.5, and it sits straight on the bar with no stem at all, so the whisker is 5.5 pixels, shorter than the cap is thick. The sibling bar at x 2278 to 2386 is drawn the same way, cap 539 to 546 over a top at 547, so the error bars in this figure really are that small. One pixel is eighteen per cent of this dispersion. Panel, control group and calibration unchanged from the first reading."
+  }
+ ]
+}

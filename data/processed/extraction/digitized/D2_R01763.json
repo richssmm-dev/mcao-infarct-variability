@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01763",
+ "groups": [
+  {
+   "group_id": "R01763_g01",
+   "figure_id": "Fig 11C",
+   "panel": "C (CIRI, orange)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01763_11C_D2t.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 322,
+    "v0": 0,
+    "p1": 73,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 155,
+   "err_px": 137,
+   "mean": 26.83,
+   "dispersion_value": 2.89,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "note": ""
+  }
+ ]
+}

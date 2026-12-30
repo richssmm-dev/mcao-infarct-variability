@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01605",
+ "groups": [
+  {
+   "group_id": "R01605_g01",
+   "figure_id": "Fig 8A",
+   "panel": "MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01605_Fig8A_D1.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 470,
+    "v0": 0,
+    "p1": 37,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 153,
+   "err_px": 121,
+   "mean": 58.57,
+   "dispersion_value": 5.91,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 9,
+   "unit": "percentage of infarct size (%)",
+   "confidence_0_to_1": 0.9,
+   "note": "Upper error bar only; legend gives no error-bar type (batch says SD). Bar from zero baseline."
+  }
+ ]
+}

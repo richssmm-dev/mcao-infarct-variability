@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00761",
+ "groups": [
+  {
+   "group_id": "R00761_g01",
+   "figure_id": "Fig. 2b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00761_g01_D3.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 737.5,
+    "v0": 0,
+    "p1": 83.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 143.5,
+   "err_px": 131.5,
+   "mean": 45.41,
+   "dispersion_value": 0.92,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% infarct volume of brain",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D2",
+   "why_they_differed": "Small error bar; D1 read cap end ~1px short",
+   "note": "Ticks and bar outline measured by pixel scan at 600 dpi; SEM per legend."
+  }
+ ]
+}

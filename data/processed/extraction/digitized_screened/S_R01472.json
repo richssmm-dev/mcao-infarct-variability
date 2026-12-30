@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01472",
+ "groups": [
+  {
+   "group_id": "R01472_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01472_g01_S0.png",
+   "page": null,
+   "calibration": {
+    "p0": 232.2,
+    "v0": 0,
+    "p1": 49.4,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean": 174.5,
+   "dispersion_value": 56.9,
+   "dispersion_type": "IQR (box plot; median shown, not mean)",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.7,
+   "note": "Axis printed 'Infarct volume (mm3)' although Methods say ratio to whole brain; value is MCAO model box median 174.5, Q1 129-Q3 186."
+  }
+ ]
+}

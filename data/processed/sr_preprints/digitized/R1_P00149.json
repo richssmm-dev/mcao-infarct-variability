@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00149",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00149_g01",
+   "figure_id": "Fig 2C",
+   "panel": "MCAO, cortex",
+   "image": "data/raw/preprint_figures/P00149_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 1333,
+    "v0": 0,
+    "p1": 912,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 1029.0,
+   "err_px": 31.5,
+   "dispersion_type": "SEM",
+   "n": 3,
+   "unit": "mm3 (infarction volume, cortex)",
+   "confidence_0_to_1": 0.8,
+   "note": "Hand re-reading of the whisker; the automatic pass found the TTC photographs of panel B first. Panel C, cortex, the MCAO bar is diagonally hatched at x 1274 to 1358, top 1029, centre 1316. Reading up the column: markers at rows 982 to 994 whose widths climb, then a flat run at 995 to 1000, 44 pixels wide and centred on 1317.5, then the six-pixel stem down to 1028. The flat run centred on the bar's own axis is the cap, so its centre is 997.5 and the whisker 31.5 pixels. The first reading's 41 pixels reach up into the markers. The caption gives mean plus or minus SEM. Calibration unchanged."
+  }
+ ]
+}

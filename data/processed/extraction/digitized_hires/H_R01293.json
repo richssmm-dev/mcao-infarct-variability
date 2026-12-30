@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01293",
+ "groups": [
+  {
+   "group_id": "R01293_g01",
+   "figure_id": "Fig 5d",
+   "image": "fig_R01293_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 602,
+    "v0": 0,
+    "p1": 29,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 102,
+   "err_px": 75,
+   "mean": 43.63,
+   "dispersion_value": 2.36,
+   "dispersion_type": "error bar (SD or SEM not resolved from figure)",
+   "px_per_errorbar": 27,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "MCAO bar. Source JPG is only 778x434 px (panel about 70 native px for 0-50), so the 600 dpi crop is an 8x Lanczos upscale of the native image; true resolution is about 3.4 native px per error bar. Cap centre line used."
+  }
+ ]
+}

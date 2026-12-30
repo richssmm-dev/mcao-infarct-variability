@@ -1,0 +1,135 @@
+{
+ "review_title": "MCAO control-group infarct variability (mcao-variability)",
+ "exclusion_codes": [
+  {
+   "code": "E1",
+   "short": "publication type",
+   "label": "Publication type (review, meta-analysis, editorial, comment, letter, erratum, protocol, conference abstract, book chapter)"
+  },
+  {
+   "code": "E2",
+   "short": "not in vivo rodent",
+   "label": "Not in vivo rat or mouse (human, other species, in vitro / ex vivo / in silico only)"
+  },
+  {
+   "code": "E3",
+   "short": "model not MCAO",
+   "label": "Model not MCAO focal ischaemia (global, photothrombotic, endothelin-1, neonatal hypoxia-ischaemia, haemorrhage, TBI, other organ)"
+  },
+  {
+   "code": "E4",
+   "short": "no control group",
+   "label": "No ischaemic vehicle/untreated control group (explicit)"
+  },
+  {
+   "code": "E6",
+   "short": "no brain outcome",
+   "label": "Brain tissue outcome clearly not assessed"
+  },
+  {
+   "code": "E9",
+   "short": "other",
+   "label": "Other (explained)"
+  }
+ ],
+ "ft_exclusion_codes": [
+  {
+   "code": "E1",
+   "short": "publication type",
+   "label": "Not an original primary full article"
+  },
+  {
+   "code": "E2",
+   "short": "not in vivo rodent",
+   "label": "Not in vivo rat or mouse"
+  },
+  {
+   "code": "E3",
+   "short": "model not MCAO",
+   "label": "Model not MCAO focal ischaemia"
+  },
+  {
+   "code": "E4",
+   "short": "no control group",
+   "label": "No eligible ischaemic vehicle/untreated control group"
+  },
+  {
+   "code": "E5",
+   "short": "no infarct volume",
+   "label": "Infarct volume of the control group not reported"
+  },
+  {
+   "code": "E6",
+   "short": "no dispersion or n",
+   "label": "Dispersion or n of the control group not reported and not derivable"
+  },
+  {
+   "code": "E7",
+   "short": "duplicate data",
+   "label": "Same control group reported in another included article"
+  },
+  {
+   "code": "E9",
+   "short": "other",
+   "label": "Other (explained)"
+  }
+ ],
+ "core_criteria": [
+  "rats or mice in vivo",
+  "MCAO / focal cerebral ischaemia model"
+ ],
+ "personas": {
+  "A": "You are REVIEWER A, an experimental stroke researcher who has performed and published MCAO studies in rats and mice.",
+  "B": "You are REVIEWER B, a systematic-review methodologist experienced in preclinical (animal) systematic reviews and meta-research."
+ },
+ "conflict_policy": "adjudicate",
+ "qc": {
+  "near_miss": {
+   "species": [
+    "\\brats?\\b",
+    "\\bmice\\b",
+    "\\bmouse\\b",
+    "rodent"
+   ],
+   "model": [
+    "middle cerebral artery",
+    "\\bt?p?MCAO?\\b",
+    "focal (cerebral )?isch"
+   ]
+  },
+  "random_exclusion_sample": 100,
+  "random_seed": 2026,
+  "policy": "advance"
+ },
+ "seeds": [],
+ "languages_allowed": [
+  "English"
+ ],
+ "models": {
+  "A": "sonnet",
+  "B": "sonnet",
+  "ADJ": "sonnet",
+  "QC": "sonnet",
+  "FTA": "sonnet",
+  "FTB": "sonnet",
+  "FTADJ": "sonnet"
+ },
+ "model_labels": {
+  "A": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+  "B": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+  "ADJ": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+  "QC": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+  "FTA": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+  "FTB": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+  "FTADJ": "Claude Sonnet 5.5 (claude-sonnet-5-5)"
+ },
+ "agent_type": "",
+ "batching": {
+  "max_records": 50,
+  "max_chars": 90000,
+  "wrap": 150
+ },
+ "dedup": {
+  "doi_title_guard": true
+ }
+}

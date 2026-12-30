@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01700",
+ "groups": [
+  {
+   "group_id": "R01700_g03",
+   "figure_id": "Fig 8B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01700_g03_H.png",
+   "page": 13,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 1503,
+    "v0": 0,
+    "p1": 158,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 433,
+   "err_px": 375,
+   "mean": 198.9,
+   "dispersion_value": 10.8,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 58,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Vehicle bar. Mean taken as midpoint of the two symmetric caps (375 and 491 px, centre of cap lines); bar top line centre gives 197.6. Dispersion = half cap-to-cap distance (58 px)."
+  }
+ ]
+}

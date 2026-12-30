@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00231",
+ "groups": [
+  {
+   "group_id": "R00231_g05",
+   "figure_id": "Fig 2C",
+   "panel": "Permanent MCAO (1h) T1/T2/ADC",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00231_fig2c_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 678,
+    "v0": 0,
+    "p1": 93,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 3,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0,
+   "note": "Three sequences shown for permanent MCAO (T1 76.6 +/-9.8, T2 ~6.5, ADC 99.3 +/-20.8); which one corresponds to the group is unclear; left null"
+  }
+ ]
+}

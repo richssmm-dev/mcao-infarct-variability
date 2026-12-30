@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00655",
+ "groups": [
+  {
+   "group_id": "R00655_g01",
+   "figure_id": "Fig 10A",
+   "panel": "vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00655_f10a_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 477,
+    "v0": 0,
+    "p1": 97,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 193,
+   "err_px": 178,
+   "mean": 37.37,
+   "dispersion_value": 1.97,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Upscaled 5x crop of panel A (source image low resolution); error bar type not stated in text; error bar upper end only. Axis in % (type of % unclear)."
+  }
+ ]
+}

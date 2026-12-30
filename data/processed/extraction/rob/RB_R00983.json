@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00983",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"rats were then randomly assigned to seven groups of six animals each\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male rats, 140-170 g; \"no significant differences between the body weights among the groups\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for neurological scoring, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=6 per group throughout; deaths, exclusions or replacements in diabetic MCAO not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All outcomes described in Methods are reported in Results."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No further problem affecting the control infarct estimate identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 7,
+ "notes": "Diabetic (STZ plus high-fat diet) rats. Blinded assessment credited for neurological scoring only."
+}

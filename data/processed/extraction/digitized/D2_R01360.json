@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01360",
+ "groups": [
+  {
+   "group_id": "R01360_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B Total",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01360_Fig3B_D2z.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 264,
+    "v0": 0,
+    "p1": 87,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 121,
+   "err_px": 112,
+   "mean": 20.2,
+   "dispersion_value": 1.27,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Saline group (squares); axis is infarct volume in mm3, not percentage as in the batch unit field. Low-resolution crop; individual points partly overlap."
+  }
+ ]
+}

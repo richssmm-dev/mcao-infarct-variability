@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00200",
+ "groups": [
+  {
+   "group_id": "P00200_g01",
+   "figure_id": "Fig 1b",
+   "panel": "tMCAO",
+   "image": "data/raw/preprint_figures/P00200_p19.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 751,
+    "v0": 0,
+    "p1": 328,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 621,
+   "err_px": 8,
+   "dispersion_type": "SEM",
+   "n": 3,
+   "unit": "% infarct size, summed over six slices as a share of the non-ischaemic hemisphere, edema-corrected",
+   "confidence_0_to_1": 0.8,
+   "note": "tMCAO alone is the control; EtOH+tMCAO is the alcohol exposure that worsens the infarct, and NC and EtOH without ischaemia are printed as ND rather than zero. Methods say data were expressed as mean +/- SEM and the caption gives n = 3 for this panel (n = 5 for the rotarod). Read from a 9x crop."
+  }
+ ]
+}

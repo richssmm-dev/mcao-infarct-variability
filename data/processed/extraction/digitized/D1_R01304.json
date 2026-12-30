@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01304",
+ "groups": [
+  {
+   "group_id": "R01304_g01",
+   "figure_id": "Fig 1(f)",
+   "panel": "f, Neg 1st time point",
+   "image": "data/raw/pdf_pages/fig_R01304_f1f_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 581,
+    "v0": 0,
+    "p1": 93,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 215,
+   "err_px": 175,
+   "mean": 45.0,
+   "dispersion_value": 4.92,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Panel f x-axis labelled I/R 12h, 24h, 48h whereas caption/legend says 24, 48, 72 h; mapped by bar order (first, second, third Neg bar). Neg = black bar. Upper error end used."
+  },
+  {
+   "group_id": "R01304_g02",
+   "figure_id": "Fig 1(f)",
+   "panel": "f, Neg 2nd time point",
+   "image": "data/raw/pdf_pages/fig_R01304_f1f_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 581,
+    "v0": 0,
+    "p1": 93,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 306,
+   "err_px": 272,
+   "mean": 33.81,
+   "dispersion_value": 4.18,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Panel f x-axis labelled I/R 12h, 24h, 48h whereas caption/legend says 24, 48, 72 h; mapped by bar order (first, second, third Neg bar). Neg = black bar. Upper error end used."
+  },
+  {
+   "group_id": "R01304_g03",
+   "figure_id": "Fig 1(f)",
+   "panel": "f, Neg 3rd time point",
+   "image": "data/raw/pdf_pages/fig_R01304_f1f_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 581,
+    "v0": 0,
+    "p1": 93,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 404,
+   "err_px": 383,
+   "mean": 21.76,
+   "dispersion_value": 2.58,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Panel f x-axis labelled I/R 12h, 24h, 48h whereas caption/legend says 24, 48, 72 h; mapped by bar order (first, second, third Neg bar). Neg = black bar. Upper error end used."
+  }
+ ]
+}

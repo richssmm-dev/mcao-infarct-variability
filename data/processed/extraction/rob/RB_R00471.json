@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00471",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Randomly\" injected lactate or vehicle. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male ICR-CD1, weight ranges only; groups not compared at baseline."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Method of concealing allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Isoflurane experiments blinded throughout; ketamine-xylazine experiment unblinded at injection."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Lesion area determined \"by an examiner blinded for the treatment group\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Figure group sizes sum to the 13 and 26 mice stated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Lesion volumes, neuroscore, physiology and weight loss reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis problem for in vivo data; conflicts declared absent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Ketamine used in the 30-min experiment (isoflurane in others). Blinded induction applies to isoflurane experiments only. One-tailed tests."
+}

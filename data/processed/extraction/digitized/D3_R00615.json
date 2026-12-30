@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00615",
+ "groups": [
+  {
+   "group_id": "R00615_g01",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00615_g01_D3c.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 705,
+    "v0": 0,
+    "p1": 131,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 275,
+   "err_px": 194,
+   "mean": 29.97,
+   "dispersion_value": 5.64,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.65,
+   "closer_to": "D1",
+   "why_they_differed": "Different zero-baseline pixel calibration on a low-resolution JPG.",
+   "note": "Image upscaled 4x (crop 0-300 x 0-200 of original); control bar."
+  }
+ ]
+}

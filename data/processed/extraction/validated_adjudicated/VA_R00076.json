@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00076",
+ "groups": [
+  {
+   "group_id": "R00076_g02",
+   "figure_id": "Fig 1",
+   "image": "fig_R00076_g02_V.png",
+   "calibration": {
+    "p0": 735,
+    "v0": 0,
+    "p1": 70,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 710,
+   "err_px": null,
+   "mean": 5.3,
+   "dispersion_value": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Total-series circle at 3 h overlaps other markers near origin; estimated ~5 (1 h circle ~5.8, 6 h ~9.1). Error bar not separable."
+  }
+ ]
+}

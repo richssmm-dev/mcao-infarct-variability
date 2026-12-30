@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01346",
+ "groups": [
+  {
+   "group_id": "R01346_g01",
+   "figure_id": "Fig 4b",
+   "panel": "b (Lenti box)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01346_F4b_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 324,
+    "v0": 0,
+    "p1": 63,
+    "v1": 1,
+    "scale": "linear"
+   },
+   "mean_px": 157,
+   "err_px": 102,
+   "mean": 0.6398,
+   "dispersion_value": 0.4023,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 6,
+   "unit": "relative infarct area",
+   "confidence_0_to_1": 0.8,
+   "note": "Box plot: median 0.640 (px157), Q1 0.448 (px207), Q3 0.851 (px102), whiskers 0.272 (px253) to 0.885 (px93); dispersion_value = IQR (Q3-Q1)."
+  }
+ ]
+}

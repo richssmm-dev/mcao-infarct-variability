@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00282",
+ "groups": [
+  {
+   "group_id": "R00282_g01",
+   "figure_id": "Fig 2D (DWI, 1 day, control bar)",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00282_2D_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 671.5,
+    "v0": 0,
+    "p1": 90.5,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 119,
+   "err_px": 104,
+   "mean": 380.4,
+   "dispersion_value": 10.3,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "one-sided upper error bar; legend does not state error type, SD per extraction"
+  }
+ ]
+}

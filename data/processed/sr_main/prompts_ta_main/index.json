@@ -1,0 +1,1362 @@
+[
+ {
+  "label": "A:b002@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b002.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b002@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b002.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b003@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b003.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b003@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b003.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b004@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b004.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b004@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b004.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b005@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b005.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b005@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b005.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b006@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b006.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b006@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b006.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b007@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b007.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b007@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b007.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b008@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b008.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b008@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b008.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b009@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b009.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b009@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b009.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b010@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b010.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b010@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b010.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b011@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b011.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b011@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b011.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b013@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b013.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b013@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b013.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b014@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b014.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b014@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b014.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b015@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b015.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b015@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b015.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b016@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b016.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b016@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b016.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b017@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b017.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b017@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b017.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b018@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b018.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b018@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b018.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b019@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b019.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b019@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b019.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b020@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b020.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b020@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b020.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b021@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b021.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b021@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b021.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b022@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b022.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b022@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b022.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b024@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b024.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b024@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b024.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b025@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b025.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b025@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b025.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b026@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b026.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b026@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b026.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b027@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b027.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b027@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b027.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b028@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b028.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b028@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b028.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b029@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b029.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b029@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b029.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b030@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b030.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b030@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b030.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b031@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b031.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b031@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b031.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b032@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b032.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b032@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b032.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b033@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b033.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b033@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b033.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b035@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b035.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b035@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b035.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b036@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b036.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b036@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b036.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b037@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b037.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b037@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b037.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b038@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b038.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b038@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b038.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b039@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b039.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b039@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b039.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b040@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b040.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b040@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b040.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b041@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b041.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b041@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b041.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b042@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b042.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b042@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b042.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b043@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b043.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b043@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b043.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "A:b044@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/A_b044.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "B:b044@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_main/B_b044.txt",
+  "model": "sonnet"
+ }
+]

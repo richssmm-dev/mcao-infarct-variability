@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00033",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Cohorts 'were given' treatments; no randomisation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Overall age 7-9 weeks, 22-26 g; sex and per-group weights not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding of planimetry described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mortality shown graphically; infarct analysed n and handling of dead or inadequate animals unreported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Expression, blood flow, deficits, mortality, infarct and MPO results all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Second-dose timing differs between Methods (90 min after ischemia) and Results (30 min after reperfusion)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Ketamine/xylazine anaesthesia. Differential mortality may bias control infarct volumes."
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00990",
+ "groups": [
+  {
+   "group_id": "R00990_g02",
+   "figure_id": "Fig 1 (control bar, 3 h)",
+   "image": "fig_R00990_g02_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 906,
+    "v0": 0,
+    "p1": 117,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 289,
+   "err_px": 247.5,
+   "mean": 78.2,
+   "dispersion_value": 5.26,
+   "dispersion_type": "upper error bar (type not stated)",
+   "px_per_errorbar": 41.5,
+   "confidence_0_to_1": 0.75,
+   "agrees_with_previous": true,
+   "note": "Cap is thin and faint at 600 dpi; centre ~247.5 px (+/-1.5). Upper bar only, cap centre convention."
+  }
+ ]
+}

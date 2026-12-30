@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00591",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Allocation to groups not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SHR, 13 weeks; weights and group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only clinical evaluator stated blinded."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for motor evaluation, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "8 rats per group; no mention of deaths or exclusions."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described outcomes."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No specific unit-of-analysis problem identified; conflicts of interest not addressed."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Ketamine-xylazine anaesthesia. Spontaneously hypertensive rats. Blinded assessment refers to motor disability score."
+}

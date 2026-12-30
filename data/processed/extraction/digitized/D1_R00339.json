@@ -1,0 +1,98 @@
+{
+ "screen_id": "R00339",
+ "groups": [
+  {
+   "group_id": "R00339_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00339_f4b_D1.png",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0,
+   "note": "Line plot at 4 d (F/F); source JPG only 640x339 px, error bars not resolvable; unreadable."
+  },
+  {
+   "group_id": "R00339_g02",
+   "figure_id": "Fig 8C",
+   "panel": "C pretreatment, V bar HIF-1aF/F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00339_f8c_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 181,
+    "v0": 0,
+    "p1": 12,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 84,
+   "err_px": 70,
+   "mean": 34.44,
+   "dispersion_value": 4.97,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero baseline; axis ticks interpolated by 6 equal intervals; low-res image."
+  },
+  {
+   "group_id": "R00339_g03",
+   "figure_id": "Fig 9",
+   "panel": "F/F, N at 4 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00339_f9ff_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 183,
+    "v0": 10,
+    "p1": 26,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 116,
+   "err_px": 101,
+   "mean": 31.34,
+   "dispersion_value": 4.77,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Line plot, normoxia marker at 4 h; low-res; error bar upper end read."
+  },
+  {
+   "group_id": "R00339_g04",
+   "figure_id": "Fig 9",
+   "panel": "WT, N at 4 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00339_f9wt_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 183,
+    "v0": 10,
+    "p1": 26,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 110,
+   "err_px": 96,
+   "mean": 33.25,
+   "dispersion_value": 4.46,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Line plot, normoxia marker at 4 h; low-res; error bar upper end read."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01223",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat tMCAO with saline control, but infarct size only shown as representative MRI image; no infarct volume or area values reported for the saline group.",
+ "ft_where": "Results (MRI section, Fig 1); Methods histology",
+ "study": {
+  "doi": "10.31925/farmacia.2018.4.7",
+  "first_author": "Hutanu",
+  "year": 2018,
+  "country": "Romania",
+  "journal": "Farmacia",
+  "funding_source": "Internal Research Grant, University of Medicine and Pharmacy Targu-Mures (17803/1/22.12.2015); Studium Prospero Foundation",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

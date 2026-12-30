@@ -1,0 +1,83 @@
+{
+ "screen_id": "R01694",
+ "groups": [
+  {
+   "group_id": "R01694_g01",
+   "figure_id": "Fig 5B (Hemisphere)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01694_5B3_D3.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 655,
+    "v0": 0,
+    "p1": 140,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 376,
+   "err_px": 31,
+   "mean": 54.17,
+   "dispersion_value": 6.0,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.55,
+   "closer_to": "D1",
+   "why_they_differed": "D2 error bar read too tall on blurry low-res image",
+   "note": ""
+  },
+  {
+   "group_id": "R01694_g03",
+   "figure_id": "Fig 6B (Hemisphere)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01694_6B_D3.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 640,
+    "v0": 0,
+    "p1": 140,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 298,
+   "err_px": 52,
+   "mean": 68.4,
+   "dispersion_value": 10.4,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D1",
+   "why_they_differed": "D2 error cap read too low on blurry bar",
+   "note": ""
+  },
+  {
+   "group_id": "R01694_g04",
+   "figure_id": "Fig 6G (Hemisphere)",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01694_6G_D3.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 800,
+    "v0": 0,
+    "p1": 290,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 522,
+   "err_px": 46,
+   "mean": 54.51,
+   "dispersion_value": 9.0,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D1",
+   "why_they_differed": "D2 error bar cap misjudged; D1 SD matches",
+   "note": ""
+  }
+ ]
+}

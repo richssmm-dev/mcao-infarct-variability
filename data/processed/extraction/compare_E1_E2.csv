@@ -1,0 +1,554 @@
+screen_id,level,group,field,E1,E2
+R00024,group,"1: wild-type (+/+) littermates, 4 / wild-type (+/+) littermates, 4",assessment_timepoint_h,24,24.75
+R00024,group,"2: wild-type (+/+) littermates, 2 / wild-type (+/+) littermates, 2",assessment_timepoint_h,24,26
+R00034,article,,ft_decision,exclude,include
+R00034,article,,ft_code,E7,INC
+R00034,article,,n_primary_groups,0,18
+R00042,article,,n_primary_groups,4,1
+R00042,group,1: untreated 30-min 3-vessel (dis / 3-vessel MCAO (distal clip + b,n_analyzed,4,6
+R00042,group,1: untreated 30-min 3-vessel (dis / 3-vessel MCAO (distal clip + b,assessment_timepoint_h,48,24
+R00043,group,2: DMSO vehicle (DMSO vs PBS comp / DMSO (pilot comparison vs PBS),infarct_method,TTC,other
+R00043,group,5: PBS control (DMSO vs PBS compa / PBS control for DMSO (pilot co,infarct_method,TTC,other
+R00050,group,"1: Untreated PMCAO 24 h TTC / untreated PMCAO, 24 h TTC",n_analyzed,5,3
+R00050,group,"2: Untreated PMCAO 48 h TTC / untreated PMCAO, 48 h TTC",n_analyzed,5,3
+R00050,group,"3: Untreated PMCAO 72 h TTC / untreated PMCAO, 72 h TTC",n_analyzed,5,3
+R00054,article,,ft_code,E5,E4
+R00061,article,,n_primary_groups,3,2
+R00070,article,,ft_code,E5,E4
+R00074,group,1: Control LPS (Ringer's solution / Ringer control for LPS experim,unit_category,pct_hemisphere_contra,pct_unspecified
+R00074,group,2: Control sLex (Ringer's solutio / Ringer control for sLex experi,unit_category,pct_hemisphere_contra,pct_unspecified
+R00077,group,"1: saline infusion started 1 h af / saline t-MCA 2 h, infusion sta",unit_category,pct_unspecified,area_slice
+R00077,group,"2: saline infusion, p-MCAO 24 h / saline p-MCA 24 h, section -0.",unit_category,pct_unspecified,area_slice
+R00077,group,"3: saline infusion, p-MCAO 72 h / saline p-MCA 72 h, section -0.",unit_category,pct_unspecified,area_slice
+R00077,group,"4: saline infusion from MCAO star / saline t-MCA 2 h occlusion, 22",unit_category,pct_unspecified,area_slice
+R00085,group,1: Stroke with systemic saline in / stroke + systemic saline infus,assessment_timepoint_h,50,48
+R00085,group,"2: Stroke, no infusion, 2 h MCAO  / stroke, no infusion",assessment_timepoint_h,50,48
+R00092,article,,n_primary_groups,5,7
+R00092,group,"4: Saline i.c.v., 30 min MCAO, 3  / untreated 30 min MCAO, 14 d",n_analyzed,9,8
+R00092,group,"4: Saline i.c.v., 30 min MCAO, 3  / untreated 30 min MCAO, 14 d",assessment_timepoint_h,72,336
+R00092,group,"5: Saline i.c.v. plus 7 d saline  / saline icv, 30 min MCAO, 3 d",n_analyzed,17,9
+R00092,group,"5: Saline i.c.v. plus 7 d saline  / saline icv, 30 min MCAO, 3 d",assessment_timepoint_h,336,72
+R00103,group,"1: saline control, 2-h MCAO, 96 h / saline control 2 h MCAO, 96 h ",assessment_timepoint_h,98,96
+R00110,group,"1: HR saline hyperglycemic, DWI 4 / saline-treated normoglycemic (",infarct_mean,,140.95
+R00110,group,"1: HR saline hyperglycemic, DWI 4 / saline-treated normoglycemic (",dispersion_value,,65.49
+R00110,group,"1: HR saline hyperglycemic, DWI 4 / saline-treated normoglycemic (",n_analyzed,2,5
+R00110,group,"1: HR saline hyperglycemic, DWI 4 / saline-treated normoglycemic (",assessment_timepoint_h,24,4
+R00110,group,"1: HR saline hyperglycemic, DWI 4 / saline-treated normoglycemic (",value_source,figure,text
+R00110,group,"2: NR saline normoglycemic, DWI 4 / saline-treated hyperglycemic (",infarct_mean,,406.89
+R00110,group,"2: NR saline normoglycemic, DWI 4 / saline-treated hyperglycemic (",dispersion_value,,112.17
+R00110,group,"2: NR saline normoglycemic, DWI 4 / saline-treated hyperglycemic (",n_analyzed,5,9
+R00110,group,"2: NR saline normoglycemic, DWI 4 / saline-treated hyperglycemic (",assessment_timepoint_h,24,4
+R00110,group,"2: NR saline normoglycemic, DWI 4 / saline-treated hyperglycemic (",value_source,figure,text
+R00114,group,"1: vehicle (1% DMSO/PBS) for DHE  / vehicle, pretreatment cohort 1",assessment_timepoint_h,24.5,24
+R00114,group,"2: vehicle for DHE 50 mg/kg pretr / vehicle, pretreatment cohort 5",assessment_timepoint_h,24.5,24
+R00114,group,"3: vehicle for DHE 25 mg/kg pretr / vehicle, pretreatment cohort 2",assessment_timepoint_h,24.5,24
+R00114,group,"4: vehicle for DHE 25 mg/kg delay / vehicle, delayed treatment 1 h",assessment_timepoint_h,24.5,24
+R00114,group,"5: vehicle for DHE 25 mg/kg delay / vehicle, delayed treatment 2 h",assessment_timepoint_h,24.5,24
+R00116,article,,ft_decision,exclude,include
+R00116,article,,ft_code,E6,INC
+R00116,article,,n_primary_groups,0,2
+R00117,group,"1: pMCAO untreated rats, infarct  / pMCAO untreated (nontreated/ve",occlusion_method,distal_ligation,other
+R00118,group,"6: vehicle Sprague-Dawley tMCAO,  / vehicle Sprague-Dawley tMCAO 2",n_analyzed,4,
+R00118,group,7: vehicle Wistar tMCAO + permane / vehicle Wistar tMCAO 2 h (+ pe,n_analyzed,4,
+R00123,article,,n_primary_groups,11,5
+R00123,group,"1: Untreated MCAO time-course, ki / Vehicle i.c.v. 2 h after MCAO,",n_analyzed,4,7
+R00123,group,"1: Untreated MCAO time-course, ki / Vehicle i.c.v. 2 h after MCAO,",assessment_timepoint_h,2,24
+R00123,group,"1: Untreated MCAO time-course, ki / Vehicle i.c.v. 2 h after MCAO,",dispersion_type,SEM,SD
+R00123,group,"2: Untreated MCAO time-course, ki / Vehicle i.c.v. 3 h after MCAO,",n_analyzed,4,7
+R00123,group,"2: Untreated MCAO time-course, ki / Vehicle i.c.v. 3 h after MCAO,",assessment_timepoint_h,4,24
+R00123,group,"2: Untreated MCAO time-course, ki / Vehicle i.c.v. 3 h after MCAO,",dispersion_type,SEM,SD
+R00123,group,"3: Untreated MCAO time-course, ki / Vehicle i.c.v. 1 h after MCAO,",n_analyzed,4,10
+R00123,group,"3: Untreated MCAO time-course, ki / Vehicle i.c.v. 1 h after MCAO,",assessment_timepoint_h,6,24
+R00123,group,"3: Untreated MCAO time-course, ki / Vehicle i.c.v. 1 h after MCAO,",dispersion_type,SEM,SD
+R00123,group,"4: Untreated MCAO time-course, ki / Vehicle (saline i.c.v.) 48 h, ",infarct_mean,,164
+R00123,group,"4: Untreated MCAO time-course, ki / Vehicle (saline i.c.v.) 48 h, ",n_analyzed,4,11
+R00123,group,"4: Untreated MCAO time-course, ki / Vehicle (saline i.c.v.) 48 h, ",assessment_timepoint_h,8,48
+R00123,group,"4: Untreated MCAO time-course, ki / Vehicle (saline i.c.v.) 48 h, ",dispersion_type,SEM,SD
+R00123,group,"4: Untreated MCAO time-course, ki / Vehicle (saline i.c.v.) 48 h, ",value_source,figure,text
+R00123,group,"5: Untreated MCAO time-course, ki / Vehicle (saline i.c.v.) 24 h, ",infarct_mean,,195
+R00123,group,"5: Untreated MCAO time-course, ki / Vehicle (saline i.c.v.) 24 h, ",n_analyzed,5,6
+R00123,group,"5: Untreated MCAO time-course, ki / Vehicle (saline i.c.v.) 24 h, ",assessment_timepoint_h,12,24
+R00123,group,"5: Untreated MCAO time-course, ki / Vehicle (saline i.c.v.) 24 h, ",dispersion_type,SEM,SD
+R00123,group,"5: Untreated MCAO time-course, ki / Vehicle (saline i.c.v.) 24 h, ",value_source,figure,text
+R00130,group,"2: PBS intranasal single toleriza / PBS single tolerization, 48 h",n_analyzed,5,10
+R00138,group,1: Transient (2 h) MCA clip + bil / Permanent MCA clip + bilateral,infarct_mean,,108
+R00138,group,1: Transient (2 h) MCA clip + bil / Permanent MCA clip + bilateral,dispersion_value,,11
+R00138,group,1: Transient (2 h) MCA clip + bil / Permanent MCA clip + bilateral,n_analyzed,6,7
+R00138,group,1: Transient (2 h) MCA clip + bil / Permanent MCA clip + bilateral,value_source,figure,text
+R00138,group,2: Permanent MCA clip + bilateral / Transient (2 h) MCA clip + bil,infarct_mean,,157
+R00138,group,2: Permanent MCA clip + bilateral / Transient (2 h) MCA clip + bil,dispersion_value,,18
+R00138,group,2: Permanent MCA clip + bilateral / Transient (2 h) MCA clip + bil,n_analyzed,7,6
+R00138,group,2: Permanent MCA clip + bilateral / Transient (2 h) MCA clip + bil,value_source,figure,text
+R00152,article,,n_primary_groups,2,1
+R00152,group,"1: Fibroblast injection control,  / DMEM-injected ischemic control",infarct_mean,37.9,38.7
+R00152,group,"1: Fibroblast injection control,  / DMEM-injected ischemic control",dispersion_value,3.8,4.9
+R00152,group,"1: Fibroblast injection control,  / DMEM-injected ischemic control",n_analyzed,6,7
+R00161,article,,n_primary_groups,1,6
+R00161,group,1: MCAO without cell transplantat / medium alone i.v. at 3 h after,infarct_mean,258,
+R00161,group,1: MCAO without cell transplantat / medium alone i.v. at 3 h after,dispersion_value,55,
+R00161,group,1: MCAO without cell transplantat / medium alone i.v. at 3 h after,value_source,text,figure
+R00175,article,,n_primary_groups,1,2
+R00175,group,"1: Normoglycaemic ischaemia (NG), / normoglycemic ischemia, untrea",unit_category,area_slice,pct_unspecified
+R00175,group,"1: Normoglycaemic ischaemia (NG), / normoglycemic ischemia, untrea",occlusion_method,other,filament
+R00202,group,"1: PAR-2 wild-type, 60-min tMCAO, / WT 60 min tMCAO, 24 h histolog",assessment_timepoint_h,25,24
+R00217,article,,n_primary_groups,4,2
+R00217,group,"1: cPKC-KO male, HPCD vehicle i.p / wild-type C57BL/6 female, untr",infarct_mean,,11.6
+R00217,group,"1: cPKC-KO male, HPCD vehicle i.p / wild-type C57BL/6 female, untr",dispersion_value,,1.2
+R00217,group,"1: cPKC-KO male, HPCD vehicle i.p / wild-type C57BL/6 female, untr",n_analyzed,4,7
+R00217,group,"1: cPKC-KO male, HPCD vehicle i.p / wild-type C57BL/6 female, untr",value_source,figure,text
+R00217,group,"2: WT C57BL/6 male, HPCD vehicle  / wild-type C57BL/6 male, untrea",infarct_mean,,33
+R00217,group,"2: WT C57BL/6 male, HPCD vehicle  / wild-type C57BL/6 male, untrea",dispersion_value,,2.8
+R00217,group,"2: WT C57BL/6 male, HPCD vehicle  / wild-type C57BL/6 male, untrea",n_analyzed,7,6
+R00217,group,"2: WT C57BL/6 male, HPCD vehicle  / wild-type C57BL/6 male, untrea",value_source,figure,text
+R00224,article,,ft_decision,include,unclear
+R00224,article,,ft_code,INC,UNC
+R00224,article,,n_primary_groups,1,0
+R00225,article,,ft_code,E5,E4
+R00230,article,,n_primary_groups,3,2
+R00230,group,"1: tPA KO mouse saline / WT C57BL/6 mice, saline, 2 h M",infarct_mean,88,116
+R00230,group,"1: tPA KO mouse saline / WT C57BL/6 mice, saline, 2 h M",dispersion_value,9,7
+R00230,group,"1: tPA KO mouse saline / WT C57BL/6 mice, saline, 2 h M",n_analyzed,8,6
+R00230,group,"2: WT mouse saline / SHR rats, saline at reperfusio",infarct_mean,116,303
+R00230,group,"2: WT mouse saline / SHR rats, saline at reperfusio",dispersion_value,7,36
+R00230,group,"2: WT mouse saline / SHR rats, saline at reperfusio",n_analyzed,8,6
+R00230,group,"2: WT mouse saline / SHR rats, saline at reperfusio",species,mouse,rat
+R00231,article,,n_primary_groups,2,1
+R00231,group,"1: permanent MCAO, MR lesion area / transient 30 min, T2 lesion at",infarct_mean,,354
+R00231,group,"1: permanent MCAO, MR lesion area / transient 30 min, T2 lesion at",dispersion_value,,283
+R00231,group,"1: permanent MCAO, MR lesion area / transient 30 min, T2 lesion at",n_analyzed,3,8
+R00231,group,"1: permanent MCAO, MR lesion area / transient 30 min, T2 lesion at",assessment_timepoint_h,1.5,24
+R00231,group,"1: permanent MCAO, MR lesion area / transient 30 min, T2 lesion at",dispersion_type,unclear,SD
+R00231,group,"1: permanent MCAO, MR lesion area / transient 30 min, T2 lesion at",unit_category,area_slice,mm3
+R00231,group,"1: permanent MCAO, MR lesion area / transient 30 min, T2 lesion at",value_source,figure,text
+R00233,group,1: oil (sesame oil capsule) ovari / oil-treated (sesame oil capsul,value_source,text,figure
+R00238,group,"2: wild-type, 20 min MCAO, infarc / wild-type untreated, 20 min MC",assessment_timepoint_h,1344,168
+R00256,group,1: vehicle (1% BSA/PBS) given bef / vehicle (1% BSA/PBS) given imm,assessment_timepoint_h,24,25.5
+R00256,group,1: vehicle (1% BSA/PBS) given bef / vehicle (1% BSA/PBS) given imm,unit_category,mm3,other
+R00256,group,2: vehicle (BSA) given after repe / vehicle given at reperfusion/a,assessment_timepoint_h,24,25.5
+R00269,group,"2: Control diet 12 months, 45 min / Control diet 12 months, 45 min",dispersion_type,SD,unclear
+R00273,article,,n_primary_groups,4,3
+R00273,group,"1: nox2+/+ wild-type littermates  / nox2+/+ wild-type littermates,",unit_category,mm3,other
+R00273,group,"2: untreated ischemic control 24  / vehicle (H2O pH 12) for NS398,",n_analyzed,5,6
+R00273,group,"2: untreated ischemic control 24  / vehicle (H2O pH 12) for NS398,",assessment_timepoint_h,24,72
+R00273,group,"2: untreated ischemic control 24  / vehicle (H2O pH 12) for NS398,",unit_category,mm3,other
+R00273,group,3: untreated ischemic control 72  / wild-type littermates for COX-,n_analyzed,5,6
+R00273,group,3: untreated ischemic control 72  / wild-type littermates for COX-,unit_category,mm3,other
+R00283,group,"1: model control (MCAO + saline i / model control, saline iv 30 mi",unit_category,pct_brain,area_slice
+R00288,group,"1: saline i.p., permanent MCAO, T / saline control, permanent MCAO",occlusion_method,distal_ligation,filament
+R00290,group,"1: vehicle 0.2 ml 0.9% NaCl i.p., / vehicle 0.2 ml 0.9% NaCl, perm",unit_category,mm3,other
+R00293,group,"1: ischemic untreated, neurologic / Ischemic untreated, neurologic",infarct_mean,65.7,
+R00293,group,"1: ischemic untreated, neurologic / Ischemic untreated, neurologic",dispersion_value,1.97,
+R00293,group,"1: ischemic untreated, neurologic / Ischemic untreated, neurologic",unit_category,pct_hemisphere_ipsi,mm3
+R00293,group,"1: ischemic untreated, neurologic / Ischemic untreated, neurologic",value_source,text,figure
+R00293,group,"2: ischemic untreated, neurologic / Ischemic untreated, neurologic",infarct_mean,66.43,
+R00293,group,"2: ischemic untreated, neurologic / Ischemic untreated, neurologic",dispersion_value,0.38,
+R00293,group,"2: ischemic untreated, neurologic / Ischemic untreated, neurologic",unit_category,pct_hemisphere_ipsi,mm3
+R00293,group,"2: ischemic untreated, neurologic / Ischemic untreated, neurologic",value_source,text,figure
+R00295,article,,n_primary_groups,5,4
+R00295,group,"2: saline iv, 1 h tMCAO, 24 h TTC / saline iv, permanent MCAO, 24 ",n_analyzed,4,3
+R00295,group,"4: saline ip, permanent MCAO, 24  / saline ip, permanent MCAO, 24 ",n_analyzed,5,4
+R00317,group,"1: icv vehicle, 90 min tMCAO, 72  / control icv vehicle (1 ul/h), ",dispersion_type,unclear,SD
+R00320,group,"1: vehicle ip, warmed to 31 C dur / Vehicle, warmed to 31C",assessment_timepoint_h,24,28
+R00320,group,"2: vehicle (1% Tween) ip, room te / Vehicle, room temperature",assessment_timepoint_h,24,28
+R00322,article,,n_primary_groups,4,3
+R00322,group,"2: saline, time-course of LPS pre / Saline i.p., wild-type control",unit_category,area_slice,pct_hemisphere_ipsi
+R00322,group,3: saline-treated wild-type (B612 / Saline i.p. + i.c.v. artificia,n_analyzed,6,8
+R00324,group,"1: Saline iv at reperfusion, 24 h / Saline iv at reperfusion",infarct_mean,,53
+R00324,group,"1: Saline iv at reperfusion, 24 h / Saline iv at reperfusion",value_source,figure,text
+R00331,article,,n_primary_groups,1,3
+R00335,group,"1: Wild-type littermates / wild-type littermate, 2 h tMCA",assessment_timepoint_h,24,26
+R00335,group,"1: Wild-type littermates / wild-type littermate, 2 h tMCA",unit_category,other,pct_unspecified
+R00338,group,"1: MCAO + DMSO (vehicle) / MCAO untreated, TTC 7 d",unit_category,other,pct_unspecified
+R00338,group,"2: MCAO untreated / MCAO + DMSO vehicle, TTC 7 d",unit_category,other,pct_unspecified
+R00339,article,,n_primary_groups,4,1
+R00339,group,"1: HIF-1aF/F (Cre-negative litter / HIF-1aF/F (floxed, no Cre) con",assessment_timepoint_h,24,96
+R00342,group,"2: vehicle, permanent MCAO, MRI T / Vehicle, permanent MCAO, MRI T",unit_category,mm3,other
+R00343,article,,n_primary_groups,5,4
+R00343,group,3: vehicle (intralipid) 1 h after / Intralipid vehicle 10 min pre-,n_analyzed,9,10
+R00347,article,,ft_decision,include,unclear
+R00347,article,,ft_code,INC,UNC
+R00347,article,,n_primary_groups,3,0
+R00359,article,,n_primary_groups,2,1
+R00359,group,"1: untreated I/R (2 h MCAo + 2 h  / I/R untreated, 2 h MCAO + 24 h",infarct_mean,,290.6
+R00359,group,"1: untreated I/R (2 h MCAo + 2 h  / I/R untreated, 2 h MCAO + 24 h",dispersion_value,,36.2
+R00359,group,"1: untreated I/R (2 h MCAo + 2 h  / I/R untreated, 2 h MCAO + 24 h",n_analyzed,13,5
+R00359,group,"1: untreated I/R (2 h MCAo + 2 h  / I/R untreated, 2 h MCAO + 24 h",assessment_timepoint_h,4,24
+R00359,group,"1: untreated I/R (2 h MCAo + 2 h  / I/R untreated, 2 h MCAO + 24 h",unit_category,pct_unspecified,mm3
+R00359,group,"1: untreated I/R (2 h MCAo + 2 h  / I/R untreated, 2 h MCAO + 24 h",value_source,figure,text
+R00359,group,"1: untreated I/R (2 h MCAo + 2 h  / I/R untreated, 2 h MCAO + 24 h",infarct_method,MRI,TTC
+R00365,group,"1: nonalcohol-fed (diet control), / nonalcohol-fed (liquid diet) c",assessment_timepoint_h,26,24
+R00365,group,"2: nonalcohol-fed (diet control), / nonalcohol-fed (liquid diet) c",assessment_timepoint_h,26,24
+R00368,group,"1: untreated stroke mice, in vivo / untreated stroke (30 min MCAO)",assessment_timepoint_h,,96
+R00375,group,1: vehicle (distilled water IP) g / vehicle (distilled water) grou,assessment_timepoint_h,25,24
+R00382,group,1: vehicle (saline with <5% DMSO) / vehicle (saline <5% DMSO) 24 h,unit_category,pct_brain,pct_unspecified
+R00383,group,"1: saline vehicle, 2 h MCAO, 24 h / saline vehicle, 2 h MCAO + 24 ",assessment_timepoint_h,26,24
+R00383,group,"1: saline vehicle, 2 h MCAO, 24 h / saline vehicle, 2 h MCAO + 24 ",unit_category,mm3,other
+R00385,group,"1: Egr1+/+ wild-type littermates, / Egr1+/+ wild-type littermate m",unit_category,mm3,
+R00385,group,"1: Egr1+/+ wild-type littermates, / Egr1+/+ wild-type littermate m",infarct_method,TTC,histology
+R00386,article,,n_primary_groups,1,2
+R00386,group,"1: Control room air / Control room air, 7 days, tota",infarct_mean,244,150
+R00386,group,"1: Control room air / Control room air, 7 days, tota",dispersion_value,70,25
+R00386,group,"1: Control room air / Control room air, 7 days, tota",assessment_timepoint_h,24,168
+R00387,group,"1: Vehicle (saline) / Vehicle (saline) 24 h TTC, pMC",n_analyzed,12,
+R00394,article,,ft_code,INC,
+R00394,group,"1: PBS injection / PBS control, infarct area at 2",n_analyzed,15,
+R00396,article,,n_primary_groups,1,4
+R00396,group,"1: CD-1 control day 1 / CD-1 control, 1 d after pMCAO",unit_category,other,
+R00404,article,,ft_code,E6,E5
+R00411,group,1: rat vehicle (45% cyclodextran) / rat vehicle (45% cyclodextran),unit_category,,mm3
+R00411,group,2: mouse vehicle (45% cyclodextra / mouse vehicle (45% cyclodextra,unit_category,pct_hemisphere_ipsi,pct_hemisphere_contra
+R00412,group,1: rat MCAO + saline ip 10 min af / rat MCAO + saline 10 min post-,infarct_method,other,TTC
+R00412,group,2: mouse wild-type MCAO + vehicle / mouse wild-type MCAO untreated,infarct_method,other,TTC
+R00412,group,3: rat MCAO + DMSO vehicle ip 10  / rat MCAO + DMSO 10% vehicle 10,infarct_method,other,TTC
+R00412,group,4: rat MCAO + DMSO vehicle ip 1 h / rat MCAO + vehicle 1 h post-oc,infarct_method,other,TTC
+R00414,group,1: rat pMCAO model group (vehicle / pMCAO model (vehicle/saline) 2,unit_category,pct_hemisphere_ipsi,pct_brain
+R00442,group,"3: DMSO vehicle, post-treatment ( / DMSO vehicle, post-treatment p",assessment_timepoint_h,24,
+R00444,group,"1: PBS control 4 wk, SHR / PBS control (i.v., 24 h after ",assessment_timepoint_h,672,696
+R00451,group,"1: Normoxia (vehicle CMC), 22 h T / Vehicle (0.5% CMC i.p.), exper",n_analyzed,10,
+R00451,group,"1: Normoxia (vehicle CMC), 22 h T / Vehicle (0.5% CMC i.p.), exper",assessment_timepoint_h,24,168
+R00451,group,"1: Normoxia (vehicle CMC), 22 h T / Vehicle (0.5% CMC i.p.), exper",unit_category,mm3,other
+R00451,group,"1: Normoxia (vehicle CMC), 22 h T / Vehicle (0.5% CMC i.p.), exper",infarct_method,TTC,histology
+R00451,group,"2: Vehicle (0.5% CMC), 7 day cres / Normoxia (room air, no NBO), e",n_analyzed,12,10
+R00451,group,"2: Vehicle (0.5% CMC), 7 day cres / Normoxia (room air, no NBO), e",assessment_timepoint_h,168,22
+R00451,group,"2: Vehicle (0.5% CMC), 7 day cres / Normoxia (room air, no NBO), e",unit_category,other,mm3
+R00451,group,"2: Vehicle (0.5% CMC), 7 day cres / Normoxia (room air, no NBO), e",infarct_method,histology,TTC
+R00451,group,"3: Vehicle (0.5% CMC), 22 h TTC,  / Vehicle (0.5% CMC i.p.), exper",assessment_timepoint_h,24,22
+R00451,group,"4: Vehicle (0.5% CMC), 22 h TTC,  / Vehicle (0.5% CMC i.p.), exper",assessment_timepoint_h,24,22
+R00455,article,,n_primary_groups,4,6
+R00455,group,"3: TAT-HA, single injection, 28-d / saline, day 28 survival, two-i",infarct_mean,96.7,96.0
+R00455,group,"3: TAT-HA, single injection, 28-d / saline, day 28 survival, two-i",dispersion_value,20.0,9.0
+R00455,group,"4: saline, 4-day survival, TTC / TAT-HA single injection at rep",infarct_mean,109.0,96.7
+R00455,group,"4: saline, 4-day survival, TTC / TAT-HA single injection at rep",dispersion_value,14.0,20.0
+R00455,group,"4: saline, 4-day survival, TTC / TAT-HA single injection at rep",assessment_timepoint_h,96,672
+R00465,group,"1: vehicle (saline x4 IV), 24 h T / saline x4 IV (1 h before MCAO ",assessment_timepoint_h,24,26
+R00477,group,1: Socially isolated MCAO (standa / socially isolated MCAO (standa,assessment_timepoint_h,72,73
+R00477,group,2: Isolated -> Partition MCAO / isolated then partition housin,assessment_timepoint_h,72,73
+R00482,group,1: vehicle-injected naive 20 min  / naive mice vehicle (PJ34 carry,infarct_method,other,TTC
+R00482,group,"2: sham 20 min MCAO / sham BCCAO then 20-min MCAO, 7",infarct_method,other,TTC
+R00482,group,"3: sham 30 min MCAO / sham BCCAO then 30-min MCAO, 7",infarct_method,other,TTC
+R00482,group,"4: sham 1 h MCAO / sham BCCAO then 60-min MCAO, 7",infarct_method,other,TTC
+R00482,group,"5: sham 2 h MCAO / sham BCCAO then 120-min MCAO, ",infarct_method,other,TTC
+R00484,group,"1: 2 h MCAO, untreated, sacrifice / untreated MCAO 2 h, killed at ",unit_category,pct_unspecified,pct_hemisphere_ipsi
+R00484,group,"2: 2 h MCAO, untreated, sacrifice / untreated MCAO 2 h, killed at ",unit_category,pct_unspecified,pct_hemisphere_ipsi
+R00486,article,,n_primary_groups,2,1
+R00486,group,"1: untreated MCAO CD11c/EYFP Tg,  / CD11c/EYFP Tg MCAO untreated, ",dispersion_type,SEM,unclear
+R00509,group,1: WT vehicle (saline) cortical i / WT vehicle (saline) 1.5 h MCAO,unit_category,pct_hemisphere_ipsi,pct_brain
+R00517,article,,n_primary_groups,3,2
+R00534,group,1: Non-exercise with operation / non-exercise with operation (u,unit_category,,pct_hemisphere_contra
+R00537,group,"1: Saline control (i.p. 15 min pr / saline control, total hemisphe",infarct_mean,30.0,48.8
+R00537,group,"1: Saline control (i.p. 15 min pr / saline control, total hemisphe",dispersion_value,9.1,11.5
+R00537,group,"1: Saline control (i.p. 15 min pr / saline control, total hemisphe",unit_category,pct_unspecified,pct_hemisphere_ipsi
+R00537,group,"1: Saline control (i.p. 15 min pr / saline control, total hemisphe",value_source,text,table
+R00546,group,"1: saline 2-h MCAO, 24 h TTC / Saline iv, 2 h MCAO, 24 h TTC",unit_category,other,mm3
+R00548,group,"1: vehicle (saline) 2-h MCAO, 24  / vehicle (normal saline) 2 h MC",assessment_timepoint_h,26,24
+R00553,article,,ft_decision,unclear,exclude
+R00553,article,,ft_code,UNC,E1
+R00575,article,,ft_code,,INC
+R00583,article,,n_primary_groups,1,2
+R00583,group,"1: control (MCAO, no transplant), / control rats, TTC infarct volu",unit_category,other,mm3
+R00591,article,,n_primary_groups,1,2
+R00592,group,"1: ephrin-B3+/+ wild-type, 30 min / ephrin-B3+/+ wild type + DMSO,",n_analyzed,7,
+R00596,group,1: vehicle (3:1 PBS:DMSO) 1 h MCA / Vehicle control (3:1 PBS:DMSO),assessment_timepoint_h,25,24
+R00612,group,"1: Saline control 2 h MCAO, 48 h  / saline control, 2 h MCAO, 48 h",assessment_timepoint_h,50,48
+R00613,group,"1: Ischemia (saline i.v.) 2 h MCA / ischemia + saline, 2 h MCAO, 2",n_analyzed,5,6
+R00613,group,"1: Ischemia (saline i.v.) 2 h MCA / ischemia + saline, 2 h MCAO, 2",assessment_timepoint_h,26,24
+R00618,article,,n_primary_groups,1,2
+R00618,group,1: all ischaemic animals (120 min / Subcortical/no infarct on D1 (,infarct_mean,,41
+R00618,group,1: all ischaemic animals (120 min / Subcortical/no infarct on D1 (,dispersion_value,,51
+R00618,group,1: all ischaemic animals (120 min / Subcortical/no infarct on D1 (,n_analyzed,9,4
+R00618,group,1: all ischaemic animals (120 min / Subcortical/no infarct on D1 (,dispersion_type,individual_points,SD
+R00618,group,1: all ischaemic animals (120 min / Subcortical/no infarct on D1 (,value_source,table,text
+R00619,group,1: ischaemia + saline vehicle (i. / Ischemia + vehicle (saline),assessment_timepoint_h,25,24
+R00622,group,"1: saline at 3 h, MRI 1 d after t / Saline, given 3 h after MCAO",assessment_timepoint_h,27,24
+R00622,group,"2: saline at 6 h, MRI 1 d after t / Saline, given 6 h after MCAO",assessment_timepoint_h,30,24
+R00640,group,"2: DMSO vehicle, pMCAO, 24 h, SD  / pMCAO male SD rats, DMSO vehic",dispersion_type,range,individual_points
+R00640,group,"3: Saline vehicle, tMCAO 2 h, 48  / tMCAO male SD rats 2 h, saline",dispersion_type,range,individual_points
+R00640,group,"4: Saline vehicle, pMCAO, 24 h, S / pMCAO male SD rats, saline veh",dispersion_type,range,individual_points
+R00640,group,"5: DMSO vehicle, tMCAO 2 h, 48 h, / tMCAO male SD rats 2 h, DMSO v",dispersion_type,range,individual_points
+R00642,group,1: ischemia/reperfusion without 3 / saline i.c.v. after 90-min tMC,unit_category,,mm3
+R00650,article,,ft_decision,include,unclear
+R00650,article,,ft_code,INC,UNC
+R00650,article,,n_primary_groups,2,0
+R00652,article,,n_primary_groups,2,1
+R00665,group,"1: 90-min transient MCAO, day-14  / 90-min MCAO untreated, 14 d in",value_source,figure,text
+R00665,group,"2: 120-min transient MCAO, day-14 / 120-min MCAO untreated, 14 d i",value_source,figure,text
+R00677,group,1: control (distilled water gavag / Control (distilled water gavag,n_analyzed,6,7
+R00681,article,,n_primary_groups,2,1
+R00681,group,"1: WT untreated 2 h tMCAO, apocyn / WT C57BL/6 untreated, 2 h MCAO",infarct_mean,,31.5
+R00681,group,"1: WT untreated 2 h tMCAO, apocyn / WT C57BL/6 untreated, 2 h MCAO",dispersion_value,,3.3
+R00681,group,"1: WT untreated 2 h tMCAO, apocyn / WT C57BL/6 untreated, 2 h MCAO",n_analyzed,,8
+R00681,group,"1: WT untreated 2 h tMCAO, apocyn / WT C57BL/6 untreated, 2 h MCAO",assessment_timepoint_h,,24
+R00681,group,"1: WT untreated 2 h tMCAO, apocyn / WT C57BL/6 untreated, 2 h MCAO",dispersion_type,unclear,SEM
+R00681,group,"1: WT untreated 2 h tMCAO, apocyn / WT C57BL/6 untreated, 2 h MCAO",value_source,figure,text
+R00690,article,,n_primary_groups,4,2
+R00690,group,"1: HALO no (small/negligible cort / Untreated rats, halothane anes",infarct_mean,51,
+R00690,group,"1: HALO no (small/negligible cort / Untreated rats, halothane anes",dispersion_value,16,
+R00690,group,"1: HALO no (small/negligible cort / Untreated rats, halothane anes",n_analyzed,9,23
+R00690,group,"2: ISO no (small/negligible corti / Untreated rats, isoflurane ane",infarct_mean,52,
+R00690,group,"2: ISO no (small/negligible corti / Untreated rats, isoflurane ane",dispersion_value,24,
+R00690,group,"2: ISO no (small/negligible corti / Untreated rats, isoflurane ane",n_analyzed,7,32
+R00701,group,1: MCAO + saline / MCAO + saline 2 ml/kg i.p. twi,assessment_timepoint_h,,336
+R00727,group,"1: vehicle (saline) pMCAO, MRI 72 / saline vehicle pMCAO, MRI 24 h",assessment_timepoint_h,72,24
+R00729,group,"1: MCAo + vehicle (saline), TTC 2 / MCAo + saline vehicle, 24 h TT",n_analyzed,4,
+R00729,group,"1: MCAo + vehicle (saline), TTC 2 / MCAo + saline vehicle, 24 h TT",assessment_timepoint_h,24,26
+R00735,article,,ft_code,E4,E5
+R00779,article,,n_primary_groups,1,2
+R00779,group,"1: vehicle i.p. 60 min tMCAO, 48  / vehicle, pre+post protocol, 48",unit_category,pct_unspecified,pct_hemisphere_ipsi
+R00808,group,"2: saline vehicle, filament MCAO  / MCAO 6 h, vehicle (saline) 7 d",assessment_timepoint_h,168,174
+R00812,group,1: saline control 60 min tMCAO 24 / control (saline i.v.) 24 h rep,assessment_timepoint_h,24,25
+R00816,group,1: saline control 24 h TTC / control (saline i.p. 20 min pr,assessment_timepoint_h,24,25.5
+R00822,article,,n_primary_groups,3,2
+R00822,group,"1: MCAO diabetic, part 1, 24 h TT / diabetic MCAO (untreated), 60 ",assessment_timepoint_h,24,25
+R00822,group,"1: MCAO diabetic, part 1, 24 h TT / diabetic MCAO (untreated), 60 ",unit_category,other,pct_hemisphere_contra
+R00822,group,"2: MCAO diabetic, part 2, 24 h TT / diabetic Vehicle(A, apocynin v",assessment_timepoint_h,24,25
+R00822,group,"2: MCAO diabetic, part 2, 24 h TT / diabetic Vehicle(A, apocynin v",unit_category,other,pct_hemisphere_contra
+R00833,article,,n_primary_groups,4,2
+R00836,group,1: vehicle (saline) under warfari / Vehicle (saline) under warfari,assessment_timepoint_h,27,24
+R00849,article,,ft_decision,exclude,include
+R00849,article,,ft_code,E5,INC
+R00849,article,,n_primary_groups,0,1
+R00855,article,,ft_decision,exclude,include
+R00855,article,,ft_code,E1,INC
+R00855,article,,n_primary_groups,0,1
+R00859,article,,n_primary_groups,10,5
+R00859,group,"1: Vehicle pMCAO, MRI 24h (TMF ex / vehicle for TDO inhibitor 680C",n_analyzed,5,6
+R00859,group,"1: Vehicle pMCAO, MRI 24h (TMF ex / vehicle for TDO inhibitor 680C",assessment_timepoint_h,24,48
+R00859,group,"1: Vehicle pMCAO, MRI 24h (TMF ex / vehicle for TDO inhibitor 680C",unit_category,pct_hemisphere_contra,pct_hemisphere_ipsi
+R00859,group,"1: Vehicle pMCAO, MRI 24h (TMF ex / vehicle for TDO inhibitor 680C",infarct_method,MRI,TTC
+R00859,group,"2: Vehicle tMCAO (60 min), TTC (l / vehicle (DMSO) i.p. 10 min aft",n_analyzed,5,7
+R00859,group,"2: Vehicle tMCAO (60 min), TTC (l / vehicle (DMSO) i.p. 10 min aft",assessment_timepoint_h,24,48
+R00859,group,"2: Vehicle tMCAO (60 min), TTC (l / vehicle (DMSO) i.p. 10 min aft",unit_category,pct_hemisphere_contra,pct_hemisphere_ipsi
+R00859,group,"3: Vehicle pMCAO, TTC 48h (IDO in / AhR+/+ (WT) vehicle, MRI 24 h",n_analyzed,6,7
+R00859,group,"3: Vehicle pMCAO, TTC 48h (IDO in / AhR+/+ (WT) vehicle, MRI 24 h",assessment_timepoint_h,48,24
+R00859,group,"3: Vehicle pMCAO, TTC 48h (IDO in / AhR+/+ (WT) vehicle, MRI 24 h",unit_category,pct_hemisphere_contra,pct_hemisphere_ipsi
+R00859,group,"3: Vehicle pMCAO, TTC 48h (IDO in / AhR+/+ (WT) vehicle, MRI 24 h",infarct_method,TTC,MRI
+R00859,group,"4: Vehicle pMCAO, TTC 48h (TDO in / vehicle for L-Kyn, TTC 48 h",n_analyzed,6,10
+R00859,group,"4: Vehicle pMCAO, TTC 48h (TDO in / vehicle for L-Kyn, TTC 48 h",unit_category,pct_hemisphere_contra,pct_hemisphere_ipsi
+R00859,group,"5: Vehicle (DMSO) pMCAO, TTC 48h; / AhR+/+ vehicle, MRI 48 h (L-Ky",n_analyzed,7,11
+R00859,group,"5: Vehicle (DMSO) pMCAO, TTC 48h; / AhR+/+ vehicle, MRI 48 h (L-Ky",unit_category,pct_hemisphere_contra,other
+R00859,group,"5: Vehicle (DMSO) pMCAO, TTC 48h; / AhR+/+ vehicle, MRI 48 h (L-Ky",infarct_method,TTC,MRI
+R00861,article,,n_primary_groups,8,13
+R00861,group,"1: XYF gonad-intact, no treatment / XYF intact, 72 h",infarct_mean,30.8,30.16
+R00861,group,"1: XYF gonad-intact, no treatment / XYF intact, 72 h",dispersion_value,5.09,5.65
+R00861,group,"1: XYF gonad-intact, no treatment / XYF intact, 72 h",n_analyzed,9,7
+R00861,group,"1: XYF gonad-intact, no treatment / XYF intact, 72 h",assessment_timepoint_h,24,72
+R00861,group,"2: XXF gonad-intact, no treatment / XYF intact, 24 h",infarct_mean,34.9,30.8
+R00861,group,"2: XXF gonad-intact, no treatment / XYF intact, 24 h",dispersion_value,3.9,5.09
+R00861,group,"3: XXM gonad-intact, no treatment / XXF intact, 72 h",infarct_mean,41.9,31.48
+R00861,group,"3: XXM gonad-intact, no treatment / XXF intact, 72 h",dispersion_value,2.57,4.31
+R00861,group,"3: XXM gonad-intact, no treatment / XXF intact, 72 h",n_analyzed,9,7
+R00861,group,"3: XXM gonad-intact, no treatment / XXF intact, 72 h",assessment_timepoint_h,24,72
+R00861,group,"4: XYM gonad-intact, no treatment / XXF intact, 24 h",infarct_mean,43.9,34.9
+R00861,group,"4: XYM gonad-intact, no treatment / XXF intact, 24 h",dispersion_value,3.1,3.9
+R00861,group,5: XXM gonadectomised + sesame oi / WTM gonadectomized + oil vehic,infarct_mean,46.3,35.5
+R00861,group,5: XXM gonadectomised + sesame oi / WTM gonadectomized + oil vehic,dispersion_value,3.3,5.6
+R00861,group,5: XXM gonadectomised + sesame oi / WTM gonadectomized + oil vehic,n_analyzed,4,7
+R00861,group,"6: XXF gonadectomised + sesame oi / XXM intact, 72 h",infarct_mean,49.42,40.9
+R00861,group,"6: XXF gonadectomised + sesame oi / XXM intact, 72 h",dispersion_value,3.3,2.39
+R00861,group,"6: XXF gonadectomised + sesame oi / XXM intact, 72 h",n_analyzed,4,7
+R00861,group,"6: XXF gonadectomised + sesame oi / XXM intact, 72 h",assessment_timepoint_h,,72
+R00861,group,"7: XYM gonadectomised + sesame oi / XXM intact, 24 h",infarct_mean,50.26,41.9
+R00861,group,"7: XYM gonadectomised + sesame oi / XXM intact, 24 h",dispersion_value,4.9,2.57
+R00861,group,"7: XYM gonadectomised + sesame oi / XXM intact, 24 h",n_analyzed,4,9
+R00861,group,"7: XYM gonadectomised + sesame oi / XXM intact, 24 h",assessment_timepoint_h,,24
+R00861,group,"8: XYF gonadectomised + sesame oi / XYM intact, 24 h",infarct_mean,53.7,43.9
+R00861,group,"8: XYF gonadectomised + sesame oi / XYM intact, 24 h",dispersion_value,1.6,3.1
+R00861,group,"8: XYF gonadectomised + sesame oi / XYM intact, 24 h",n_analyzed,4,9
+R00861,group,"8: XYF gonadectomised + sesame oi / XYM intact, 24 h",assessment_timepoint_h,,24
+R00863,group,1: MCAO model group (no treatment / MCAO model group (no treatment,unit_category,pct_hemisphere_contra,pct_unspecified
+R00902,group,"1: model group (no treatment), in / Control (MCAo, no acupuncture)",assessment_timepoint_h,,60
+R00902,group,"2: control group (no treatment),  / Model (MCAo, no acupuncture), ",assessment_timepoint_h,60,
+R00912,group,1: model (I/R + saline) 24 h TTC / model group (MCAO + normal sal,n_analyzed,7,5
+R00921,group,2: intranasal vehicle 3 h after p / intranasal vehicle 72 h TTC (3,dispersion_type,unclear,SEM
+R00921,group,3: intranasal vehicle 3 h after p / intranasal vehicle 7 d TTC (3 ,dispersion_type,unclear,SEM
+R00921,group,4: icv vehicle (saline minipump)  / icv vehicle (saline minipump) ,dispersion_type,unclear,SEM
+R00951,article,,n_primary_groups,1,2
+R00951,group,"1: mTNF wt/wt littermate, distal  / mTNF wt/wt littermates, pMCAO,",infarct_mean,43,33
+R00951,group,"1: mTNF wt/wt littermate, distal  / mTNF wt/wt littermates, pMCAO,",dispersion_value,4,7
+R00951,group,"1: mTNF wt/wt littermate, distal  / mTNF wt/wt littermates, pMCAO,",assessment_timepoint_h,24,120
+R00995,group,1: PBS ip daily from 1 h after MC / PBS control 3 d cresyl violet,unit_category,other,mm3
+R00999,group,1: Aged male tat-SCR 30 min post- / aged male tat-SCR 30 min post-,infarct_mean,,34.6
+R00999,group,1: Aged male tat-SCR 30 min post- / aged male tat-SCR 30 min post-,dispersion_value,,1.7
+R01010,group,"1: WT, 60 min tMCAO, cresyl viole / WT, 60 min tMCAO, 48 h (vs C4-",unit_category,other,
+R01010,group,"2: Isotype control antibody (ET90 / Isotype control antibody (IC),",unit_category,other,
+R01010,group,"3: WT, 60 min tMCAO, cresyl viole / WT, 60 min tMCAO, 48 h (vs MAS",unit_category,other,
+R01010,group,"4: WT, 60 min tMCAO, cresyl viole / WT, 60 min tMCAO, 48 h (vs MAS",unit_category,other,
+R01010,group,"5: WT, 60 min tMCAO, cresyl viole / WT, 60 min tMCAO, 48 h (vs fB-",unit_category,other,
+R01010,group,"6: WT, 3VO (permanent MCA coagula / WT female, 3VO (permanent MCA ",unit_category,other,
+R01022,group,"1: saline vehicle + regular diet, / Vehicle (0.9% NaCl i.p. daily ",unit_category,other,mm3
+R01034,article,,n_primary_groups,2,3
+R01034,group,"1: Control (no HBO), proteomic co / Wild-type (no HBO), infarct vo",n_analyzed,8,6
+R01034,group,"1: Control (no HBO), proteomic co / Wild-type (no HBO), infarct vo",dispersion_type,SEM,unclear
+R01034,group,"2: Con (normobaric air chamber, n / Control (no HBO), infarct volu",n_analyzed,9,8
+R01034,group,"2: Con (normobaric air chamber, n / Control (no HBO), infarct volu",unit_category,mm3,pct_unspecified
+R01034,group,"2: Con (normobaric air chamber, n / Control (no HBO), infarct volu",infarct_method,MRI,TTC
+R01039,group,1: model group (0.5% CMC-Na) TTC  / model group (0.5% CMC-Na vehic,unit_category,area_slice,pct_brain
+R01039,group,2: model group (0.5% CMC-Na) TTC  / model group (0.5% CMC-Na vehic,unit_category,area_slice,pct_brain
+R01045,group,"1: MCAO + saline, TTC 24 h after  / MCAO + saline, TTC (retigabine",assessment_timepoint_h,26,24
+R01062,group,"1: vehicle-treated tMCAO (no lent / tMCAO + vehicle 22 h TTC, shRN",unit_category,pct_brain,pct_unspecified
+R01062,group,"2: vehicle (10% Tween 80) tMCAO,  / tMCAO + vehicle (10% Tween 80)",unit_category,pct_brain,pct_unspecified
+R01062,group,3: non-target control shRNA lenti / tMCAO + non-target control shR,unit_category,pct_brain,pct_unspecified
+R01065,article,,n_primary_groups,3,4
+R01065,group,"2: vehicle + MCAO / MCAO (untreated) 72 h TTC, BTB",assessment_timepoint_h,24,72
+R01072,group,1: saline vehicle (7 d pretreatme / vehicle (saline) MCAO 24 h TTC,n_analyzed,7,6
+R01073,article,,n_primary_groups,1,2
+R01073,group,"1: PBS control (G2), H&E infarct  / G2 control: MCAO + 200 uL PBS,",unit_category,other,mm3
+R01087,group,1: cPKCg+/+ wild-type MCAO 1 h /  / wild-type cPKCgamma+/+ MCAO 1 ,assessment_timepoint_h,25,24
+R01090,group,1: non-diabetic+MCAO / non-diabetic + MCAO 24 h TTC,unit_category,area_slice,other
+R01090,group,2: diabetic+MCAO / STZ-diabetic + MCAO 24 h TTC (,unit_category,area_slice,other
+R01139,article,,n_primary_groups,2,4
+R01139,group,1: Faim2+/+ (wild-type) saline ve / Faim2-/- vehicle (EPO 3x90000 ,n_analyzed,7,6
+R01139,group,2: Faim2+/+ (wild-type) saline ve / Faim2+/+ vehicle (EPO 3x90000 ,n_analyzed,9,7
+R01142,group,"1: MCAO/R (saline) 1.5 h, 7 d TTC / MCAO/R (saline) 7 d TTC",unit_category,area_slice,pct_brain
+R01149,group,1: Vehicle control (oral) / vehicle control oral 24 h TTC,assessment_timepoint_h,24,26
+R01149,group,1: Vehicle control (oral) / vehicle control oral 24 h TTC,value_source,figure,text
+R01155,article,,n_primary_groups,1,2
+R01160,group,"1: Cdk1lox/lox Ctrl (vehicle), 1  / Ctrl (Cdk1 lox/lox) vehicle, 1",assessment_timepoint_h,24,25
+R01167,group,"1: I/R + DMSO vehicle, 24 h after / I/R + icv DMSO 5 ul, 90 min MC",assessment_timepoint_h,25.5,24
+R01167,group,"1: I/R + DMSO vehicle, 24 h after / I/R + icv DMSO 5 ul, 90 min MC",unit_category,pct_unspecified,pct_hemisphere_ipsi
+R01182,article,,n_primary_groups,2,4
+R01182,group,"2: MCAO mock surgery, delayed-spl / MCAO (mock surgery, no splenec",assessment_timepoint_h,120,672
+R01182,group,"2: MCAO mock surgery, delayed-spl / MCAO (mock surgery, no splenec",infarct_method,TTC,histology
+R01188,group,1: 20% LCT emulsion i.v. from 1 h / LCT emulsion (stroke),n_analyzed,11,10
+R01191,group,"1: AKAP1+/+ wild-type, 30 min MCA / AKAP1+/+ wild-type littermates",dispersion_type,individual_points,CI
+R01204,group,"1: MCAO vehicle 72 h TTC / MCAO + vehicle, day 3 TTC",occlusion_method,other,filament
+R01207,group,"1: I/R group (untreated MCAO) 24  / I/R group (untreated), 24 h TT",occlusion_method,other,filament
+R01211,group,1: tMCAo + vehicle (saline + 1.1% / tMCAo + vehicle (saline 1.1% D,n_analyzed,13,
+R01211,group,1: tMCAo + vehicle (saline + 1.1% / tMCAo + vehicle (saline 1.1% D,unit_category,mm3,other
+R01222,group,1: MCAO/R control (normal saline) / MCAO/R + normal saline 24 h TT,assessment_timepoint_h,26,24
+R01231,group,"1: MCAO untreated, 24 h TTC / MCAO untreated 24 h TTC",n_analyzed,12,
+R01231,group,"1: MCAO untreated, 24 h TTC / MCAO untreated 24 h TTC",unit_category,pct_hemisphere_ipsi,pct_hemisphere_contra
+R01231,group,"2: Vehicle (DMSO), 24 h TTC / MCAO + DMSO vehicle 24 h TTC",n_analyzed,12,
+R01231,group,"2: Vehicle (DMSO), 24 h TTC / MCAO + DMSO vehicle 24 h TTC",unit_category,pct_hemisphere_ipsi,pct_hemisphere_contra
+R01240,article,,n_primary_groups,5,2
+R01240,group,"1: I/R + vehicle (0.1% DMSO, cist / I/R 24 h reperfusion (untreate",n_analyzed,3,6
+R01240,group,"2: I/R 24 h reperfusion, untreate / I/R + vehicle (0.1% DMSO, cist",infarct_mean,,26
+R01240,group,"2: I/R 24 h reperfusion, untreate / I/R + vehicle (0.1% DMSO, cist",n_analyzed,6,3
+R01240,group,"2: I/R 24 h reperfusion, untreate / I/R + vehicle (0.1% DMSO, cist",value_source,figure,text
+R01246,article,,n_primary_groups,4,1
+R01246,group,"1: Vehicle (saline) MCAO, single  / MCAO + saline vehicle, 24 h TT",infarct_mean,,22.77
+R01246,group,"1: Vehicle (saline) MCAO, single  / MCAO + saline vehicle, 24 h TT",dispersion_value,,0.61
+R01246,group,"1: Vehicle (saline) MCAO, single  / MCAO + saline vehicle, 24 h TT",n_analyzed,5,29
+R01246,group,"1: Vehicle (saline) MCAO, single  / MCAO + saline vehicle, 24 h TT",value_source,figure,text
+R01268,group,"1: Saline model group, 24 h TTC / Model (saline iv after reperfu",value_source,text,figure
+R01278,article,,n_primary_groups,2,1
+R01278,group,"1: vehicle, microglia-depleted Cx / Vehicle (BSA + proline, iv 3 h",n_analyzed,4,8
+R01279,article,,n_primary_groups,2,1
+R01279,group,"1: MCAO control, no ASA+CPG, low- / MCAO control (no pretreatment,",n_analyzed,,10
+R01302,group,1: vehicle-ischemia (saline) 24 h / Vehicle-ischemia (saline gavag,infarct_mean,,42
+R01302,group,1: vehicle-ischemia (saline) 24 h / Vehicle-ischemia (saline gavag,value_source,figure,text
+R01318,group,1: ЛО+ОСМА: sham-operated (no ute / Sham-operated (no oophorohyste,n_analyzed,,10
+R01339,article,,n_primary_groups,1,2
+R01345,group,"1: water-gavage control 24 h repe / water-gavage control, 90 min M",unit_category,pct_hemisphere_ipsi,pct_unspecified
+R01360,group,"1: MCAO + intranasal saline 12 h, / MCAO + intranasal saline 12 h ",unit_category,mm3,pct_hemisphere_contra
+R01364,group,"1: MCAO (untreated) / t-MCAO untreated 120 min, TTC ",unit_category,area_slice,pct_unspecified
+R01368,group,1: MCAO + vehicle (2-hydroxyethyl / MCAO + vehicle (2-hydroxyethyl,n_analyzed,3,6
+R01403,article,,n_primary_groups,2,4
+R01428,article,,n_primary_groups,3,6
+R01428,group,"2: MCAO + scrambled shRNA control / MCAO untreated, 12 h TTC (time",assessment_timepoint_h,24,12
+R01428,group,"3: MCAO + empty control vector, 2 / MCAO untreated, 6 h TTC (time ",assessment_timepoint_h,24,6
+R01433,group,"1: MCAO untreated 14 d toluidine  / MCAO untreated, 14 d histology",unit_category,pct_hemisphere_contra,pct_hemisphere_ipsi
+R01440,article,,n_primary_groups,3,4
+R01443,group,"1: MCAO/R untreated, 2 h occlusio / MCAO/R untreated, 2 h occlusio",unit_category,other,area_slice
+R01449,group,"2: tMCAO+Veh, P10 rat, 2 months ( / tMCAO + vehicle, P10, hemisphe",assessment_timepoint_h,1488,1440
+R01475,article,,n_primary_groups,2,3
+R01476,group,"1: MCAO + 0.5% CMC-Na (i.g.) vehi / MCAO + 0.5% CMC-Na vehicle, MR",assessment_timepoint_h,25.5,24
+R01476,group,"1: MCAO + 0.5% CMC-Na (i.g.) vehi / MCAO + 0.5% CMC-Na vehicle, MR",unit_category,pct_unspecified,other
+R01499,group,"1: MCAO control (no EA), 7 d NeuN / MCAO control (no EA), 7 d NeuN",unit_category,pct_brain,pct_unspecified
+R01504,group,"1: 7-min MCAO, 24 h MRI / 8-min MCAO, untreated, 24 h MR",dispersion_type,unclear,individual_points
+R01504,group,"2: 8-min MCAO, 24 h MRI / 7-min MCAO, untreated, 24 h MR",dispersion_type,unclear,individual_points
+R01504,group,"3: 10-min MCAO, 24 h MRI / 10-min MCAO, untreated, 24 h M",n_analyzed,6,2
+R01504,group,"4: 9-min MCAO, 24 h MRI / 9-min MCAO, untreated, 24 h MR",n_analyzed,6,1
+R01553,group,"1: MCAO (untreated, compared with / MCAO model group (untreated) 7",unit_category,pct_unspecified,pct_brain
+R01567,group,1: MCAO + scramble siRNA nanopart / scramble siRNA nanoparticles i,infarct_mean,40,
+R01567,group,1: MCAO + scramble siRNA nanopart / scramble siRNA nanoparticles i,value_source,text,figure
+R01575,article,,n_primary_groups,1,2
+R01575,group,1: Prdx1+/+ wild-type 24 h TTC / WT recipients of Prdx1+/+ bone,n_analyzed,18,8
+R01586,group,"1: MCAO untreated (group 2) 24 h  / MCAO untreated group 2, 24 h r",assessment_timepoint_h,24,
+R01591,article,,n_primary_groups,1,2
+R01620,group,"1: agomir-NC + MCAO (24 h TTC) / agomir-NC + MCAO, 24 h reperfu",assessment_timepoint_h,24,26
+R01620,group,"2: MCAO untreated (24 h TTC) / MCAO untreated, 24 h reperfusi",assessment_timepoint_h,24,26
+R01627,group,"1: I/R solvent, dose-response exp / I/R solvent control, experimen",assessment_timepoint_h,24,25.5
+R01627,group,"2: I/R solvent, CCT020312 experim / I/R solvent control, experimen",assessment_timepoint_h,24,25.5
+R01636,group,"1: model group (restrained, no el / Model group (MCAO, restrained,",unit_category,pct_brain,pct_unspecified
+R01636,group,"2: model group (restrained, no el / Model group (MCAO, restrained,",unit_category,pct_brain,pct_unspecified
+R01636,group,"3: model group (restrained, no el / Model group (MCAO, restrained,",unit_category,pct_brain,pct_unspecified
+R01636,group,"4: model group (restrained, no el / Model group (MCAO, restrained,",unit_category,pct_brain,pct_unspecified
+R01636,group,"5: model group (restrained, no el / Model group (MCAO, restrained,",unit_category,pct_brain,pct_unspecified
+R01651,group,1: Vehicle (NS) tMCAO - dose-resp / Vehicle (saline at 0 h after r,n_analyzed,6,
+R01651,group,1: Vehicle (NS) tMCAO - dose-resp / Vehicle (saline at 0 h after r,assessment_timepoint_h,24,26
+R01651,group,2: Model (solvent+NS) tMCAO - U01 / Vehicle (saline i.p. 10 min af,assessment_timepoint_h,24,26
+R01651,group,3: Vehicle (NS at 0 h) tMCAO - ti / Model group (DMSO ICV 30 min b,n_analyzed,9,6
+R01651,group,3: Vehicle (NS at 0 h) tMCAO - ti / Model group (DMSO ICV 30 min b,assessment_timepoint_h,24,26
+R01661,group,"1: CD1 mice, negative-control LNA / Neg. control (scrambled LNA) C",unit_category,pct_hemisphere_ipsi,pct_unspecified
+R01682,group,1: Lesion (rMCAo + saline i.p.) / Lesion (rMCAo + saline) 24 h T,unit_category,pct_unspecified,pct_brain
+R01692,group,1: dMCAO alone (no hypoxia pretre / dMCAO (no hypoxia pretreatment,infarct_method,other,histology
+R01702,group,"1: MCAO untreated 1 d TTC (part 1 / MCAO (no treatment) 1 d TTC, p",n_analyzed,,18
+R01702,group,"2: MCAO untreated 3 d TTC (part 1 / MCAO (no treatment) 3 d TTC, p",n_analyzed,,18
+R01702,group,"3: MCAO untreated 7 d TTC (part 1 / MCAO (no treatment) 7 d TTC, p",n_analyzed,,18
+R01702,group,"4: MCAO untreated 3 d TTC (part 2 / MCAO (no treatment) 3 d TTC, p",n_analyzed,,30
+R01728,article,,n_primary_groups,2,4
+R01728,group,"1: ZDL lean ischemia (no RIPostC) / ZDL lean rats, MCAO 90 min, no",infarct_mean,123.7,118.1
+R01728,group,"1: ZDL lean ischemia (no RIPostC) / ZDL lean rats, MCAO 90 min, no",dispersion_value,18.47,9.33
+R01728,group,"1: ZDL lean ischemia (no RIPostC) / ZDL lean rats, MCAO 90 min, no",n_analyzed,5,7
+R01728,group,"1: ZDL lean ischemia (no RIPostC) / ZDL lean rats, MCAO 90 min, no",infarct_method,TTC,histology
+R01728,group,"2: ZDF obese ischemia (no RIPostC / ZDL lean rats, MCAO 90 min, no",infarct_mean,210.5,123.7
+R01728,group,"2: ZDF obese ischemia (no RIPostC / ZDL lean rats, MCAO 90 min, no",dispersion_value,22.21,18.47
+R01752,group,"1: MCAO untreated, 72 h reperfusi / MCAO 1 h, untreated, TTC 72 h",assessment_timepoint_h,73,72
+R01752,group,"2: MCAO + sh-NC lentivirus, 72 h  / MCAO 1 h + sh-NC lentivirus (i",assessment_timepoint_h,73,72
+R01754,group,1: tMCAo + normal saline / tMCAo 60 min + normal saline i,unit_category,other,pct_hemisphere_contra
+R01754,group,2: tMCAo + PNS60 (control fluid) / tMCAo 60 min + PNS60 (pressuri,unit_category,other,pct_hemisphere_contra
+R01754,group,"3: tMCAo untreated / tMCAo 60 min, no treatment, TT",unit_category,other,pct_hemisphere_contra
+R01758,group,"2: recurrent MCAO (two procedures / recurrent MCAO (2 x 30 min), T",assessment_timepoint_h,48,
+R01764,group,"1: I/R + saline / I/R + saline, TTC infarct rati",n_analyzed,,6
+R01789,group,1: I/R (untreated) 24 h TTC / I/R (untreated) TTC 24 h,unit_category,pct_unspecified,other
+R01789,group,2: I/R + shNC adenovirus 24 h TTC / I/R + shNC adenovirus TTC 24 h,unit_category,pct_unspecified,other
+R01802,group,1: MCAO group (untreated) 2 h MCA / MCAO (untreated),unit_category,other,pct_unspecified
+R01808,article,,n_primary_groups,4,2
+R01813,group,"1: MCAO/R model (no minocycline), / MCAO/R model group",assessment_timepoint_h,73,72
+R01815,group,"1: WT MCAO + olive oil, 24 h TTC / WT MCAO + olive oil",dispersion_type,unclear,SEM
+R01827,group,"1: Stroke (MCAO 60 min / 23 h rep / Stroke (MCAO/R, no treatment)",unit_category,area_slice,pct_brain
+R01832,group,"1: MCAO + PBS, 24 h TTC / MCAO + PBS",unit_category,pct_brain,pct_unspecified
+R01847,group,1: tMCAO + PBS via CCA (VEGF-C156 / tMCAO + PBS via CCA microcathe,unit_category,other,pct_brain
+R01847,group,"2: tMCAO + DMSO (MAZ51 control) / tMCAO + DMSO (i.p. days 0,2,4,",unit_category,other,pct_brain
+R01847,group,"3: tMCAO untreated (time course) / tMCAO untreated, MRI day 3",unit_category,other,pct_brain
+R01852,article,,ft_decision,include,exclude
+R01852,article,,ft_code,INC,E5
+R01852,article,,n_primary_groups,2,0
+R01869,group,1: MCAO/R + empty vector lentivir / MCAO/R + empty vector lentivir,n_analyzed,6,
+R01869,group,2: MCAO/R untreated (no vector) T / MCAO/R untreated (no lentiviru,n_analyzed,6,
+R01874,article,,n_primary_groups,1,2
+R01874,group,"1: MCAO untreated, 60 min, 72 h T / MCAO untreated, 72 h TTC",unit_category,,pct_unspecified
+R01881,article,,ft_decision,unclear,exclude
+R01881,article,,ft_code,UNC,E6
+R01884,group,"1: Model (tMCAO, untreated) day 7 / tMCAO model group (untreated) ",dispersion_type,SEM,individual_points
+R01892,group,"1: MCAO + normal saline, 72 h TTC / MCAO + normal saline (IN) 90 m",unit_category,pct_unspecified,pct_brain
+R01899,group,"1: AAV-CON + MCAO / tMCAO/R + AAV-CON, 24 h TTC (I",assessment_timepoint_h,,24
+R01899,group,"1: AAV-CON + MCAO / tMCAO/R + AAV-CON, 24 h TTC (I",unit_category,pct_unspecified,other
+R01899,group,"2: MCAO/R (24 h) untreated / tMCAO/R untreated MCAO group, ",unit_category,pct_hemisphere_contra,other
+R01908,group,"1: I/R group, saline vehicle iv,  / I/R + saline vehicle, 24 h TTC",dispersion_type,unclear,individual_points
+R01939,article,,ft_decision,unclear,include
+R01939,article,,ft_code,UNC,INC
+R01939,article,,n_primary_groups,0,1
+R01943,article,,n_primary_groups,2,1
+R01945,article,,ft_decision,unclear,include
+R01945,article,,ft_code,UNC,INC
+R01945,article,,n_primary_groups,0,1
+R01946,group,1: Model (MCAO + saline nasal) 72 / Model (MCAO + saline nasal) 72,unit_category,area_slice,other
+R01955,article,,ft_code,INC,
+R01955,group,"1: MCAO saline control, TTC after / MCAO + saline control, permane",assessment_timepoint_h,72,
+R01963,group,"1: CIR (MCAO/R, no treatment) / CIR (MCAO/R, no treatment) TTC",assessment_timepoint_h,,168
+R01968,group,"1: tMCAO vehicle 3 d TTC / tMCAO-vehicle, 60 min, TTC day",unit_category,pct_hemisphere_contra,pct_brain
+R01975,article,,n_primary_groups,4,2
+R01975,group,"1: Mild ischemia 45 min, 15 d TTC / mild ischaemia 45 min, no trea",n_analyzed,,6
+R01975,group,"1: Mild ischemia 45 min, 15 d TTC / mild ischaemia 45 min, no trea",assessment_timepoint_h,360,48
+R01975,group,"1: Mild ischemia 45 min, 15 d TTC / mild ischaemia 45 min, no trea",dispersion_type,individual_points,unclear
+R01975,group,"2: Moderate ischemia 60 min, 15 d / moderate ischaemia 60 min, no ",n_analyzed,,6
+R01975,group,"2: Moderate ischemia 60 min, 15 d / moderate ischaemia 60 min, no ",assessment_timepoint_h,360,48
+R01975,group,"2: Moderate ischemia 60 min, 15 d / moderate ischaemia 60 min, no ",dispersion_type,individual_points,unclear
+R01981,group,"1: MCAO control, normal saline, 6 / Control (MCAO + normal saline)",unit_category,pct_unspecified,other
+R01986,article,,n_primary_groups,2,3
+R01986,group,1: Stroke (no RIC) male 72 h TTC / Stroke (no RIC) males 72 h TTC,unit_category,other,pct_brain
+R01986,group,1: Stroke (no RIC) male 72 h TTC / Stroke (no RIC) males 72 h TTC,occlusion_method,other,distal_ligation
+R01986,group,2: Stroke (no RIC) female 72 h TT / Stroke (no RIC) females 72 h T,unit_category,other,pct_brain
+R01986,group,2: Stroke (no RIC) female 72 h TT / Stroke (no RIC) females 72 h T,occlusion_method,other,distal_ligation

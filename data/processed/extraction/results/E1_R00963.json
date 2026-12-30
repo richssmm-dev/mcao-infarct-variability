@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00963",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO model with water-treated control, but infarct volume not measured; outcomes are neurological scores, HE morphology, ICAM-1 and COX-2 immunohistochemistry.",
+ "ft_where": "Results; Tables 1-6; Figs 1-3",
+ "study": {
+  "doi": "10.1007/s00706-014-1359-6",
+  "first_author": "Guo",
+  "year": 2015,
+  "country": "China",
+  "journal": "Monatshefte fur Chemie",
+  "funding_source": "China Postdoctoral Science Foundation; Natural Science Foundation of Jiangsu; National Natural Science Foundation of China; other Chinese provincial grants",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

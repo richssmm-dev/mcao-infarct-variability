@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01958",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Mice were divided randomly into four groups'; no method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 6 weeks, 18-22 g overall; no per-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neurological score only, not TTC infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "8 mice per group allocated; Fig. 2 reports n = 4; no explanation."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated infarct, neurological and in vitro outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear additional problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment applies to neurological score only. Rat experiment is pharmacokinetic; infarct data come from mice."
+}

@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01467",
+ "groups": [
+  {
+   "group_id": "R01467_g01",
+   "figure_id": "Fig 6b",
+   "panel": "b",
+   "image": "data/raw/pdf_pages/fig_R01467_b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 188.3,
+    "v0": 0,
+    "p1": 30,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 68,
+   "err_px": 51.3,
+   "mean": 22.8,
+   "dispersion_value": 3.16,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "infarct area %",
+   "confidence_0_to_1": 0.8,
+   "note": "IgG bar; pixels from 3x upscaled view /3; upper error bar only"
+  },
+  {
+   "group_id": "R01467_g02",
+   "figure_id": "Fig 6b",
+   "panel": "b",
+   "image": "data/raw/pdf_pages/fig_R01467_b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 188.3,
+    "v0": 0,
+    "p1": 30,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 60.7,
+   "err_px": 47.3,
+   "mean": 24.18,
+   "dispersion_value": 2.54,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "infarct area %",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle bar; upper error bar only"
+  }
+ ]
+}

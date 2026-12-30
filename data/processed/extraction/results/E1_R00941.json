@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00941",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Data-in-Brief microarray protocol paper on mouse PMCAO with saline control; ischaemia confirmed by TTC but no infarct volume or size reported.",
+ "ft_where": "Whole article; Table 1 lists body weight and neurological grade only",
+ "study": {
+  "doi": "",
+  "first_author": "Rakwal",
+  "year": 2015,
+  "country": "Japan",
+  "journal": "Data in Brief",
+  "funding_source": "KAKENHI grants; MEXT Support Program for the Strategic Research Foundation at Showa University",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "no",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "no",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

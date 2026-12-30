@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01822",
+ "groups": [
+  {
+   "group_id": "R01822_g01",
+   "figure_id": "Fig 7C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01822_F7C_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 216,
+    "v0": 0,
+    "p1": 15,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 97,
+   "err_px": 94,
+   "mean": 29.6,
+   "dispersion_value": 0.75,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "I/R 24h bar (second bar, labelled I/R). Low-resolution JPG; error bar small, upper end only. Dispersion type SD per Methods."
+  }
+ ]
+}

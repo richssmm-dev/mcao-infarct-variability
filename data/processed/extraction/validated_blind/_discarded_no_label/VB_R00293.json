@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00293",
+ "groups": [
+  {
+   "group_id": "R00293_g02",
+   "figure_id": "Fig 1",
+   "image": "fig_V293_g02.png",
+   "calibration": {
+    "p0": 1208,
+    "v0": 0,
+    "p1": 170,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 207,
+   "err_px": 197,
+   "mean": 66.0,
+   "dispersion_value": 1.2,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.3,
+   "note": "Only figure found is a stacked bar of volumes in mm3 (ischemic cortex over non-ischemic cortex), not % area as the hint says. group_label empty; measured N.E.<12 ischemic segment = top 115.7 minus grey boundary 49.7; err is the SEM bar on the top of the stack. Total stack height 115.7, non-ischemic 49.7."
+  }
+ ]
+}

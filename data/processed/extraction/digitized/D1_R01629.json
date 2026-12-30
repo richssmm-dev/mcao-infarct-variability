@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01629",
+ "groups": [
+  {
+   "group_id": "R01629_g01",
+   "figure_id": "Fig 8J",
+   "panel": "J",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01629_8_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1206,
+    "v0": 0,
+    "p1": 888,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 968,
+   "err_px": 920,
+   "mean": 22.45,
+   "dispersion_value": 4.53,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "infarct area (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Model (PBS) bar; image upscaled 2x"
+  },
+  {
+   "group_id": "R01629_g02",
+   "figure_id": "Fig 8K",
+   "panel": "K",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01629_8_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1215,
+    "v0": 0,
+    "p1": 888,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 963,
+   "err_px": 914,
+   "mean": 23.12,
+   "dispersion_value": 4.49,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "infarct area (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Model (PBS) bar"
+  },
+  {
+   "group_id": "R01629_g03",
+   "figure_id": "Fig 8L",
+   "panel": "L",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01629_8_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1213,
+    "v0": 0,
+    "p1": 884,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 948,
+   "err_px": 906,
+   "mean": 24.16,
+   "dispersion_value": 3.83,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "infarct area (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Model (PBS) bar"
+  },
+  {
+   "group_id": "R01629_g04",
+   "figure_id": "Fig 10F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01629_10_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1380,
+    "v0": 0,
+    "p1": 971,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 1039,
+   "err_px": 1028,
+   "mean": 25.01,
+   "dispersion_value": 0.81,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 12,
+   "unit": "infarct area (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Model bar"
+  }
+ ]
+}

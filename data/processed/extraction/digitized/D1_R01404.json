@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01404",
+ "groups": [
+  {
+   "group_id": "R01404_g01",
+   "figure_id": "Fig 1D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01404_Fig1D_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 134,
+    "v0": 0,
+    "p1": 20,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 50,
+   "err_px": 45,
+   "mean": 29.47,
+   "dispersion_value": 1.76,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.55,
+   "note": "Model bar; low-resolution image, tick spacing ambiguous; value consistent with bar just below 30 tick in whole-figure view."
+  }
+ ]
+}

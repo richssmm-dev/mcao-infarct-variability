@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01937",
+ "groups": [
+  {
+   "group_id": "R01937_g01",
+   "figure_id": "Fig 1D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01937_Hng.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 77,
+    "v0": 40,
+    "p1": 552.5,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 213.15,
+   "err_px": 197,
+   "mean": 28.55,
+   "dispersion_value": 1.36,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 16.2,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": false,
+   "note": "MCAO/R+LV-NC bar. Mean taken as midpoint of upper (cap centre row 197) and lower (229.3) caps = 213.15, which coincides with the outer edge of the bar outline (rows 213-218; outline centre 215.7 would give mean 28.33, SEM 1.58). Upper cap to midpoint = lower cap to midpoint = 1.36. Previous 28.24 / 1.51 used outline centre."
+  },
+  {
+   "group_id": "R01937_g02",
+   "figure_id": "Fig 1D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01937_Hng.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 77,
+    "v0": 40,
+    "p1": 552.5,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 182.25,
+   "err_px": 168,
+   "mean": 31.15,
+   "dispersion_value": 1.19,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 14.25,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "MCAO/R bar. Mean as midpoint of caps (upper cap centre row 168, lower 196.5 = 182.25; outer edge of outline). Outline centre (184.8) would give 30.93 and SEM 1.41. Ticks at 77 (40) and 552.5 (0)."
+  }
+ ]
+}

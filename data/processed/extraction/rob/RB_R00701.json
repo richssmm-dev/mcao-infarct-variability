@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00701",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"rats were randomly divided into the following 3 groups\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 220-250 g; Table 1: no physiological differences between groups, including pre-ischemia."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Individual cages; random placement not mentioned."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only behavioural observations blinded; infarct measurement blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "20-25 per group allocated; infarct n=8, neuro n=12; deaths and attrition unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Methods describe total, cortical and subcortical infarction; only one total volume reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Table 1 occlusion pO2 duplicates pCO2 values; neurological assessment timing inconsistent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "No conflict statement in the supplied XML text. Treatment began 24 h after reperfusion; infarct measured after 14 days."
+}

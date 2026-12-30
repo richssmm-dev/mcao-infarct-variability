@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00159",
+ "groups": [
+  {
+   "group_id": "R00159_g01",
+   "figure_id": "Fig 2 T2 24h",
+   "image": "fig_R00159_g01_V2.png",
+   "calibration": {
+    "p0": 551,
+    "v0": 0,
+    "p1": 76,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 198,
+   "err_px": 187,
+   "mean": 260.1,
+   "dispersion_value": 8.1,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Legend masked; control assumed = upper (diamond) series, HBO = lower (square) series."
+  },
+  {
+   "group_id": "R00159_g02",
+   "figure_id": "Fig 2 T2 48h",
+   "image": "fig_R00159_g01_V2.png",
+   "calibration": {
+    "p0": 551,
+    "v0": 0,
+    "p1": 76,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 157,
+   "err_px": 143,
+   "mean": 290.3,
+   "dispersion_value": 10.3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Legend masked; control assumed = upper (diamond) series. Same image as g01."
+  }
+ ]
+}

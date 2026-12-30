@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00769",
+ "groups": [
+  {
+   "group_id": "R00769_g01",
+   "figure_id": "Fig 1A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00769_1A_D2b.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 337,
+    "v0": 0,
+    "p1": 48,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 287,
+   "err_px": 273,
+   "mean": 8.651,
+   "dispersion_value": 2.42,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00769_g02",
+   "figure_id": "Fig 1A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00769_1A_D2b.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 337,
+    "v0": 0,
+    "p1": 48,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 268,
+   "err_px": 262,
+   "mean": 11.94,
+   "dispersion_value": 1.04,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00769_g03",
+   "figure_id": "Fig 1A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00769_1A_D2b.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 337,
+    "v0": 0,
+    "p1": 48,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 262,
+   "err_px": 230,
+   "mean": 12.98,
+   "dispersion_value": 5.53,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00769_g04",
+   "figure_id": "Fig 1A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00769_1A_D2b.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 337,
+    "v0": 0,
+    "p1": 48,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 196,
+   "err_px": 147,
+   "mean": 24.39,
+   "dispersion_value": 8.48,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

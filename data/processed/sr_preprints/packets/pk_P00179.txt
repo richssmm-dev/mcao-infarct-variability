@@ -1,0 +1,291 @@
+EXTRACTION BATCH pk_P00179 -- 12 preprints: P00179 .. P00190
+
+### P00179 | 2023 | Research Square | 10.21203/rs.3.rs-2709365/v1
+TI: Serum phosphorylated α-synuclein: A potential biomarker of poststroke cognitive impairment
+
+[species]
+  @1535 cerebral artery occlusion (dMCAO) mice and hypoxia mice.
+  @1936 cerebral infarct in dMCAO mice.
+  @2042 chronic hypoxia mice, thus suggesting that hypoxia is the internal cause of α-syn pathology.
+[occlusion]
+  @1535 cerebral artery occlusion (dMCAO) mice and hypoxia mice.
+  @1936 cerebral infarct in dMCAO mice.
+  @7660 artery was electrocoagulated[33].
+[anaesthesia]
+  @7482 Under isoflurane anesthesia (induction dose: 3%; maintenance dose: 1.
+[dispersion]
+  @14734 Data were expressed as mean ± SEM or mean ± SD, and p < 0.
+  @44696 (B) Rotarod test, (C) Novel object recognition test (mean ± SEM, n = 10).
+  @44992 (E) Statistical graph of the quantification of Nissl staining data from (D) (mean ± SEM, n = 3).
+[infarct_values]
+  @16626 rendering results of Map2, and the average infarct volume was 10.
+
+### P00180 | 2023 | Research Square | 10.21203/rs.3.rs-2709910/v1
+TI: SIRT2/HSF1/PERK pathway is essential for melatonin-alleviated endoplasmic reticulum stress in cerebral ischemic/reperfusion injury
+
+[species]
+  @7054 right side of the rat's neck was cut diagonally upward at the thyroid gland by 0.
+  @7672 trachea should not be compressed to affect the breathing of the rat.
+  @10492 was sutured and the rats were placed in a single cage in the observation room.
+[duration]
+  @1439 Melatonin was treated 30 min before MCAO-R.
+  @6331 injected intraperitoneally 30 min before the onset of MCAO and reperfusion respectively [25].
+  @10802 24h after reperfusion [26].
+[permanence]
+  @1133 cerebral ischemic/reperfusion (CI/R) damage, while the mechanism remains unclear.
+  @2758 vessel is associated with paradoxical reperfusion injury [1].
+  @6331 injected intraperitoneally 30 min before the onset of MCAO and reperfusion respectively [25].
+[dispersion]
+  @13465 The experimental data is expressed as mean ± SD.
+  @35800 Data represent mean ± SD (n = 3 per group).
+[infarct_values]
+  @11227 ratio of (infarct volume/the whole brain volume) × 100% [27].
+
+### P00181 | 2023 | Research Square | 10.21203/rs.3.rs-2775500/v1
+TI: Polygalasaponin F ameliorates middle cerebral artery occlusion-induced focal ischemia in rats through inhibiting TXNIP/NLRP3 signaling pathway
+
+[species]
+  @2515 caspase-1, IL-1β, and IL-18 in MCAO-induced focal ischemia rats.
+  @2918 demonstrated the therapeutic effects of PGSF on MCAO-induced focal ischemia rats.
+  @6772 of 100 µg / ml PGSF can improve brain tissue injury in the cerebral ischemia rat model (Zhou et al.
+[occlusion]
+  @11232 the CCA, and a monofilament (0.
+  @44852 craniectomy in rats[J].
+[duration]
+  @11761 Measurements of relevant indicators were performed at 24 h after reperfusion.
+[permanence]
+  @4785 vascular reperfusion may lead to focal ischemia (Xu et al.
+  @5304 ischemia-reperfusion injury (CIRI) via the PI3K/Akt/HIF pathway (Wei et al.
+  @11544 ischemia to induce reperfusion injury.
+[anaesthesia]
+  @10634 with 1% pentobarbital 8 sodium (60 mg/kg i.
+[unit]
+  @16396 balanced salt solution, cut into sections of 1 mm3, digested with 0.
+[dispersion]
+  @21321 present study was presented as the mean ± standard deviation (SD).
+  @48274 Data are presented as the mean ± SD.
+  @50450 presented as the mean ± SD.
+[groups_and_n]
+  @22768 infarcted brain tissue was stained white; there was no white infarcted area in the Sham group (Fig.
+[infarct_values]
+  @48877 decreased the infarct volume in MCAO-induced focal ischemia rats (n=6 per group).
+
+### P00182 | 2023 | Research Square | 10.21203/rs.3.rs-2777379/v1
+TI: Glymphatic improves inflammation and apoptosis after cerebral ischemia-reperfusion injury in mice through ERK signaling pathway
+
+[species]
+  @1594 Ischemic stroke was induced using the mice middle cerebral artery occlusion (MCAO) model.
+  @1981 immunofluorescence staining were performed in all mice in sequence.
+  @6063 30 g) C57/BL6 male mice (Hunan Slack Co.
+[occlusion]
+  @34528 without craniectomy in rats.
+[duration]
+  @6782 MCA, after 90 min of ischemia, the embolic wire was pulled out to realize reperfusion.
+[permanence]
+  @6782 MCA, after 90 min of ischemia, the embolic wire was pulled out to realize reperfusion.
+  @15694 that in the reperfusion group (t (8) = 2.
+  @28782 inflammatory mechanism of CCN1 after cerebral ischemia-reperfusion injury is still unclear.
+[dispersion]
+  @14710 All data were expressed as mean ±standard deviation (SD).
+  @40264 data were expressed as mean ±standard deviation.
+  @41014 mean ±standard deviation.
+[groups_and_n]
+  @43389 and control rats, n = 5.
+[infarct_values]
+  @16585 inflow after infarction (t (8) = 2.
+  @22238 stroke and periinfarct AQP4 polarization [18].
+  @28576 early biomarker of myocardial infarction, kidney injury, and liver I/R injury [41,42,43].
+  @40410 Astrocyte hyperplasia and AQP4 expression pattern around infarction in two groups of mice.
+  @40804 polarization and GFAP area in periinfarction cortex among three groups, n = 5.
+  @41278 inflow (green) in the infarct cortex, n=5.
+  @41379 deposition of Aβ (green) in the infarct cortex, n=5.
+  @42626 In mice, astrocyte hyperplasia and CCN1 expression patterns around infarction.
+  @42726 GFAP (red) and CCN1 (green) in the periinfarction cortex of three groups of mice, n = 5.
+  @43706 polarization and Iba-1 area in the periinfarction cortex, n = 5.
+
+### P00183 | 2023 | Research Square | 10.21203/rs.3.rs-2798705/v1
+TI: Circular RNA Expression Profiles Are Significantly Altered after Cerebral Ischemia‒Reperfusion Injury in Different Parts of the Rat Brain
+
+[species]
+  @1166 Using the MCAO technique, the adult male Sprague-Dawley rat model was created.
+  @8900 Blinded evaluations of rats were conducted.
+  @8960 research, rats with neurological ratings between 1 and 3 were chosen.
+[occlusion]
+  @7852 nylon thread was removed after 3 hours, and the wound was sutured.
+[duration]
+  @8423 phase and the 24 hours reperfusion period.
+[permanence]
+  @7123 to the cerebral ischemia-reperfusion group (I/R) and the sham-operation group (sham).
+  @8423 phase and the 24 hours reperfusion period.
+[dispersion]
+  @52449 Values are mean ± SEM; *** refers to P < 0.
+[groups_and_n]
+  @15009 sham group, the infarcted cerebral area of the I/R group considerably increased (P = 0.
+  @15313 in all the brain samples (sham group, I/R group; n = 3 per group).
+[infarct_values]
+  @15009 sham group, the infarcted cerebral area of the I/R group considerably increased (P = 0.
+
+### P00184 | 2023 | Research Square | 10.21203/rs.3.rs-2807085/v1
+TI: Hyperglycemia induces microglial pyroptosis via activation of NLRP3 inflammasome: implication in neurological impairment during ischemia stroke
+
+[species]
+  @5019 The mice in the NLRP3−/− + IR + HG group were treated with IR and HG.
+  @6407 used to assess the coordination and body strength of mice.
+  @12781 There was no significant difference in the baseline body weight of mice in the four groups.
+[occlusion]
+  @5828 suture was removed for reperfusion.
+[permanence]
+  @5514 As previously described, MCAO was used to establish transient focal cerebral ischemia [13].
+  @5828 suture was removed for reperfusion.
+  @26267 Activation-Mediated Pyroptosis Aggravates Myocardial Ischemia/Reperfusion Injury in Diabetic Rats.
+[anaesthesia]
+  @5201 with sodium pentobarbital (30 mg/kg) before surgery.
+[dispersion]
+  @27485 Data are shown as mean ± SEM.
+
+### P00185 | 2023 | Research Square | 10.21203/rs.3.rs-2829651/v1
+TI: Inhibition of the JAK2/STAT3 Signaling Pathway by Piperine Confers Neuroprotection in Rats with Ischemic Stroke
+
+[species]
+  @9309 before the rats were put under anesthesia once again.
+  @11209 period of reperfusion, rats were given 1% pentobarbital sodium (50 mg/kg, I.
+  @15380 took the rat to enter the box determined the score.
+[permanence]
+  @2596 Inflammation plays a significant part in cerebral ischemia/reperfusion (I/R) injury.
+  @11209 period of reperfusion, rats were given 1% pentobarbital sodium (50 mg/kg, I.
+  @26658 reperfusion injury [36, 37].
+[anaesthesia]
+  @11209 period of reperfusion, rats were given 1% pentobarbital sodium (50 mg/kg, I.
+[infarct_values]
+  @1780 AG490 in vivo, as demonstrated by TTC, HE, and TUNEL staining.
+  @11107 To gauge the infarct size, TTC (Sigma, V900570, St.
+  @11513 incubated in 2% TTC at 37°C for 30 min, and finally fixed in 4% paraformaldeh.
+  @11825 whole ipsilateral hemisphere area was multiplied by 100% to determine the infarct volume percentage.
+  @27695 ischemic core area die within minutes, while this process takes several hours in the penumbra area [42].
+
+### P00186 | 2023 | Research Square | 10.21203/rs.3.rs-2975353/v1
+TI: NOD-like-receptor signaling pathway mediates inflammation and triggers cerebral injury in cerebral venous thrombosis
+
+[species]
+  @1091 We used a CVT model in rats to elucidate the mechanism of neurological damage.
+  @1471 upregulated signaling pathways in the CVT rat brain.
+  @1835 T2 hyperintensity and neurological impairment compared to sham rats.
+[anaesthesia]
+  @7783 with isoflurane.
+[dispersion]
+  @12023 mean ± SEM from three to five independent experiments.
+  @33806 All data are presented as the means ± SEM.
+[groups_and_n]
+  @34250 expressed genes in the Sham, MCAO and CVT groups (n = 3).
+  @34456 compared with the Sham and MCAO groups (n = 3).
+  @35557 that in Sham group brain tissue (n = 5).
+  @35659 and CD11b/c+ microglial cells compared to the Sham groups (n = 5).
+  @35863 staining for Iba-1 and Nod-2 in Sham and CVT group brain tissue (n = 5).
+  @37559 CD11b/c+ microglial cells in the Sham, CVT+Ctrl and CVT+GSK717 groups (n = 5).
+[infarct_values]
+  @7679 them, T2-weighted imaging was utilized for the assessment of infarct volume.
+  @12974 on both sides of the SSS and spread to the adjacent cortex, with a maximum infarction area of 10.
+  @18156 around the infarction area and a significant increase in Nod-2 expression in Iba-1+ microglia (Fig.
+  @19001 weighted imaging showed that the maximum infarction areas were reduced by approximately 6.
+  @20680 the infarction location in the CVT + GSK717 group compared with the CVT group (Fig.
+  @20987 GSK717 reduced Iba-1+ microglial cell numbers and the expression of Nod-2 in the infarct area (Fig.
+  @22031 CVT involves both infarction and hemorrhage, and its pathological mechanism is intricate[17].
+
+### P00187 | 2023 | Research Square | 10.21203/rs.3.rs-3052770/v1
+TI: MSCs-derived exosomes containing miR-486-5p attenuates cerebral ischemia and reperfusion (I/R) injury through inhibiting PTEN
+
+[species]
+  @4121 in angiogenesis of mice after MI [12].
+  @4370 both in MCAO-induced mouse and OGD-stimulated cells under ischemic stroke condition [13, 14].
+  @5271 the adult C57BL/6J mice (4–6 week) reported by previous study [17].
+[occlusion]
+  @6262 was conducted via withdrawing the suture.
+[permanence]
+  @21030 Kalogeris T, Baines CP, Krenz M, Korthuis RJ (2012) Cell biology of ischemia/reperfusion injury.
+  @22283 cerebral ischemia-reperfusion injury by regulating miR-486-5p and GAB2.
+[anaesthesia]
+  @7062 pentobarbital, and brains were quickly removed incubated with a TTC solution (0.
+[dispersion]
+  @11082 Data were presented as the mean ± SD method.
+[infarct_values]
+  @2581 pathogenic conditions including myocardial infarction (MI) and cerebral stroke [1, 2].
+  @7062 pentobarbital, and brains were quickly removed incubated with a TTC solution (0.
+  @7255 by: size= (infarcted volume/total brain volume) × 100%.
+
+### P00188 | 2023 | Research Square | 10.21203/rs.3.rs-3054119/v1
+TI: Effect of betulinic acid nanoparticles activating CB2 receptor on microglial polarization in ischemic brain injury
+
+[species]
+  @8463 brains from normal mice without MCAO induction were used as controls.
+  @11531 8-week-old male C57/BL6J mice, ~ 20 g each, were purchased from SANXIA Laboratory Animal Center.
+  @11628 Mice were group-housed with a 12 h light/ dark cycle and given free access to food and water.
+[sex_weight]
+  @11531 8-week-old male C57/BL6J mice, ~ 20 g each, were purchased from SANXIA Laboratory Animal Center.
+[occlusion]
+  @12838 The occlusion lasted fpr 90 minutes, and the suture was removed to allow reperfusion.
+  @14379 antagonist SR144528, respectively, at 0, 24 and 48 h after the suture was withdrawn.
+  @23331 NPs with CB2 inhibitor, respectively, via the tail vein after suture plug was pulled out.
+[duration]
+  @12838 The occlusion lasted fpr 90 minutes, and the suture was removed to allow reperfusion.
+[permanence]
+  @1110 Ischemic stroke is a leading cause of mortality and permanent disability worldwide.
+  @2388 and permanent disability worldwide[1].
+  @12838 The occlusion lasted fpr 90 minutes, and the suture was removed to allow reperfusion.
+[anaesthesia]
+  @12015 5-1% isoflurane in oxygen.
+[dispersion]
+  @15424 All data were expressed quantitatively as the mean ± standard deviation (S.
+[infarct_values]
+  @1928 infarct volume and neurological deficit, which could be reversed by CB2 inhibitor.
+  @22849 encapsulated with Rho B and C6 could effectively accumulate in ischemic area (Fig.
+
+### P00189 | 2023 | Research Square | 10.21203/rs.3.rs-3100208/v1
+TI: Neuroprotection by Post-Stroke Administration of the Slow-Releasing Hydrogen Sulfide (H2S) Delivery Molecule AP39: Novel Insight into Stroke Therapy.
+
+[species]
+  @1790 achieve this, we employed a rat model of 90-minute middle cerebral artery occlusion (MCAO).
+  @20649 detected in the rat brain structures were expressed in nM.
+  @20989 For RT‒qPCR analysis, the rats were decapitated at 24 h after reperfusion or sham operation (n = 8).
+[occlusion]
+  @13554 excluding the insertion of the filament into the artery.
+  @65017 occlusion without craniectomy in rats.
+[duration]
+  @1891 intravenous dose of AP39 (100 nmol/kg) was administered 10 minutes after reperfusion.
+  @10065 activity of AP39 administered 10 min after restoring the cerebral blood flow, that is 100 min after MCAO.
+  @20989 For RT‒qPCR analysis, the rats were decapitated at 24 h after reperfusion or sham operation (n = 8).
+[permanence]
+  @1891 intravenous dose of AP39 (100 nmol/kg) was administered 10 minutes after reperfusion.
+  @6761 (NaSH), in models of ischemia/reperfusion (I/R) or oxygen glucose deprivation (OGD) (Luo et al.
+  @11966 after reperfusion at a concentration of 100 nmol/kg b.
+[anaesthesia]
+  @12654 5% isoflurane for maintenance.
+  @28323 xylazine (20 mg/kg).
+[dispersion]
+  @73904 of ipsilateral hemisphere, shown as the mean ± SEM (n = 6).
+  @74743 are expressed as the mean ± SEM; *p<0.
+  @76488 as the mean ± SEM.
+[edema_corr]
+  @73801 ipsilateral brain hemisphere corrected for oedema.
+[groups_and_n]
+  @20989 For RT‒qPCR analysis, the rats were decapitated at 24 h after reperfusion or sham operation (n = 8).
+[infarct_values]
+  @33324 MCAO resulted in the formation of infarction which covered 33.
+  @33425 Treatment with AP39, 10 min after MCAO, significantly reduced the infarct volume 17.
+
+### P00190 | 2023 | Research Square | 10.21203/rs.3.rs-3123234/v1
+TI: Recombinant growth arrest-specific protein 6 protects the blood–brain barrier by regulating microglia polarization via the GAS6/Axl/SOCS pathway in post-stroke hemorrhagic transformation model
+
+[species]
+  @1752 artery occlusion and reperfusion (MCAO/R) surgery 15min later in rats.
+  @15339 mouse anti-claudin-5 (Thermo Fisher Scientific, Waltham, MA, USA).
+  @17426 rats at 72 h (Fig.
+[duration]
+  @9644 groups were intraperitoneally injected with PBS (6 mL/kg) 15 min before sham-operated MCAO or MCAO.
+  @10153 24 h or 72 h after reperfusion.
+  @10587 assessments were performed 24 h after reperfusion.
+[permanence]
+  @1752 artery occlusion and reperfusion (MCAO/R) surgery 15min later in rats.
+  @3427 permanent disability and mortality worldwide [1].
+  @8908 the right lateral ventricles of the contralateral cortex at the start of reperfusion.
+[dispersion]
+  @16164 All data are presented as mean ± standard deviation (SD).

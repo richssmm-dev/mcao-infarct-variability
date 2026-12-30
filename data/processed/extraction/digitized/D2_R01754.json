@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01754",
+ "groups": [
+  {
+   "group_id": "R01754_g01",
+   "figure_id": "Fig 1F",
+   "panel": "grey bar, tMCAo NS treatment",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01754_fig1c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 462,
+    "v0": 0,
+    "p1": 84,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 191,
+   "err_px": 181,
+   "mean": 71.69,
+   "dispersion_value": 2.65,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% brain protection",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar from zero baseline; upper error bar only (legend lists no error type; SEM per extraction). Source image low resolution (upscaled 5x)."
+  },
+  {
+   "group_id": "R01754_g02",
+   "figure_id": "Fig 1F",
+   "panel": "black bar, tMCAo PNS60 treatment",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01754_fig1c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 462,
+    "v0": 0,
+    "p1": 84,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 201,
+   "err_px": 181,
+   "mean": 69.05,
+   "dispersion_value": 5.29,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% brain protection",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar from zero baseline; upper error bar only (legend lists no error type; SEM per extraction). Source image low resolution (upscaled 5x)."
+  },
+  {
+   "group_id": "R01754_g03",
+   "figure_id": "Fig 1F",
+   "panel": "tan bar, tMCAo w/o treatment",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01754_fig1c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 462,
+    "v0": 0,
+    "p1": 84,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 238,
+   "err_px": 227,
+   "mean": 59.26,
+   "dispersion_value": 2.91,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% brain protection",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar from zero baseline; upper error bar only (legend lists no error type; SEM per extraction). Source image low resolution (upscaled 5x)."
+  }
+ ]
+}

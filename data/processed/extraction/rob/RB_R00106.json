@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00106",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned' to training conditions; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Female rats 260-300 g; no comparison between groups reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed in same facility; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "35 rats; exclusion criteria stated, but exclusions, deaths and group n not reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "14- and 28-day groups studied; infarct volume reported only at 28 days."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear additional source of bias identified; no conflict statement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Allocation occurred five days after MCAO. F(2,15) implies 18 rats in the 28-day infarct analysis."
+}

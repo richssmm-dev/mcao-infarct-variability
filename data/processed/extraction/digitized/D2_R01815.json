@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01815",
+ "groups": [
+  {
+   "group_id": "R01815_g01",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01815_Fig1c_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 382,
+    "v0": 0,
+    "p1": 9,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 49,
+   "err_px": 44,
+   "mean": 44.64,
+   "dispersion_value": 0.67,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "% infarcted volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Error bar type not stated in legend; bar from zero baseline. Control = MCAO bar."
+  },
+  {
+   "group_id": "R01815_g02",
+   "figure_id": "Fig 2a",
+   "panel": "a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01815_Fig2a_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 550,
+    "v0": 0,
+    "p1": 49,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 152,
+   "err_px": 140,
+   "mean": 39.72,
+   "dispersion_value": 1.2,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "GPR30 KO MCAO (first bar after con); error bar type not stated; bar from zero baseline."
+  }
+ ]
+}

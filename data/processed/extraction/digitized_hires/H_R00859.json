@@ -1,0 +1,189 @@
+{
+ "screen_id": "R00859",
+ "groups": [
+  {
+   "group_id": "R00859_g01",
+   "figure_id": "Fig 2B Veh",
+   "image": "data/raw/pdf_pages/fig_R00859_g01_H.png",
+   "page": 31,
+   "dpi": 600,
+   "calibration": {
+    "p0": 84,
+    "v0": 17.5,
+    "p1": 955.5,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 191.5,
+   "err_px": 150,
+   "mean": 15.34,
+   "dispersion_value": 0.83,
+   "dispersion_type": "SEM (assumed from legend)",
+   "px_per_errorbar": 41.5,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Embedded raster (~100 dpi, upsampled blocks of ~2-6 px); cap centre 150, bar-top outline centre 191.5. Calibration from tick centres 17.5 (84) and 0 (955.5)."
+  },
+  {
+   "group_id": "R00859_g02",
+   "figure_id": "Fig 2E AhR+/+ Veh",
+   "image": "data/raw/pdf_pages/fig_R00859_g02_H.png",
+   "page": 31,
+   "dpi": 600,
+   "calibration": {
+    "p0": 294.5,
+    "v0": 17.5,
+    "p1": 1051,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 342.5,
+   "err_px": 317,
+   "mean": 16.39,
+   "dispersion_value": 0.59,
+   "dispersion_type": "SEM (assumed from legend)",
+   "px_per_errorbar": 25.5,
+   "confidence_0_to_1": 0.65,
+   "agrees_with_previous": false,
+   "note": "Embedded raster, blurred; cap rows 315-319 (centre 317), grey bar-top outline centre 342.5. Dispersion 0.59 vs previous 0.685; mean 16.39 vs 16.33."
+  },
+  {
+   "group_id": "R00859_g03",
+   "figure_id": "Suppl Fig 3A Veh",
+   "image": "data/raw/pdf_pages/fig_R00859_g03_H.png",
+   "page": 54,
+   "dpi": 600,
+   "calibration": {
+    "p0": 99.5,
+    "v0": 17.5,
+    "p1": 1310,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 249.5,
+   "err_px": 189.5,
+   "mean": 15.33,
+   "dispersion_value": 0.87,
+   "dispersion_type": "SEM (assumed from legend)",
+   "px_per_errorbar": 60.0,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Sharp vector-like strokes; cap centre 189.5, bar-top outline centre 249.5."
+  },
+  {
+   "group_id": "R00859_g05",
+   "figure_id": "Suppl Fig 4D WT Veh",
+   "image": "data/raw/pdf_pages/fig_R00859_g05_H.png",
+   "page": 55,
+   "dpi": 600,
+   "calibration": {
+    "p0": 117,
+    "v0": 17.5,
+    "p1": 926.5,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 225,
+   "err_px": 202.7,
+   "mean": 15.17,
+   "dispersion_value": 0.48,
+   "dispersion_type": "SEM (assumed from legend)",
+   "px_per_errorbar": 22.30000000000001,
+   "confidence_0_to_1": 0.75,
+   "agrees_with_previous": true,
+   "note": "Cap centre 202.7 (partly crossed by an overlay grid line at y=200), bar-top outline centre 225."
+  },
+  {
+   "group_id": "R00859_g07",
+   "figure_id": "Fig 5F AhR+/+ Veh (grey bar)",
+   "image": "data/raw/pdf_pages/fig_R00859_g07_H.png",
+   "page": 34,
+   "dpi": 600,
+   "calibration": {
+    "p0": 58,
+    "v0": 28,
+    "p1": 764.5,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 371.2,
+   "err_px": 351.5,
+   "mean": 15.59,
+   "dispersion_value": 0.78,
+   "dispersion_type": "SEM (assumed from legend)",
+   "px_per_errorbar": 19.69999999999999,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": true,
+   "note": "Light-grey error bar in blurred raster (source blocks ~6 px); cap only faintly visible (~244 vs 255 grey) over rows 346-356, centre estimated 351.5 (overlay grid line at y=350); bar top estimated from partial-coverage row 369-374. Uncertainty of cap position about +/-4 px (~0.15 units)."
+  },
+  {
+   "group_id": "R00859_g08",
+   "figure_id": "Fig 6A Veh",
+   "image": "data/raw/pdf_pages/fig_R00859_g08_H.png",
+   "page": 35,
+   "dpi": 600,
+   "calibration": {
+    "p0": 108.5,
+    "v0": 20,
+    "p1": 658,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 168.3,
+   "err_px": 146.5,
+   "mean": 17.82,
+   "dispersion_value": 0.79,
+   "dispersion_type": "SEM (assumed from legend)",
+   "px_per_errorbar": 21.80000000000001,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": true,
+   "note": "Light-grey error bar in blurred raster; cap blocks rows 142-151, centre 146.5 (grid line at 150); bar top from partial-coverage block 166-170. Uncertainty about +/-4 px (~0.15 units)."
+  },
+  {
+   "group_id": "R00859_g09",
+   "figure_id": "Fig 6B Veh",
+   "image": "data/raw/pdf_pages/fig_R00859_g09_H.png",
+   "page": 35,
+   "dpi": 600,
+   "calibration": {
+    "p0": 105.5,
+    "v0": 20,
+    "p1": 653,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 178.6,
+   "err_px": 150,
+   "mean": 17.33,
+   "dispersion_value": 1.04,
+   "dispersion_type": "SEM (assumed from legend)",
+   "px_per_errorbar": 28.599999999999994,
+   "confidence_0_to_1": 0.45,
+   "agrees_with_previous": true,
+   "note": "Light-grey error bar in blurred raster; cap block rows 148-152 centre 150 (coincides with a grid line, still visible), bar top from partial-coverage block 177-181. Previous dispersion 0.965; uncertainty about +/-4 px (~0.15 units)."
+  },
+  {
+   "group_id": "R00859_g10",
+   "figure_id": "Fig 6C Veh",
+   "image": "data/raw/pdf_pages/fig_R00859_g10_H.png",
+   "page": 35,
+   "dpi": 600,
+   "calibration": {
+    "p0": 67.5,
+    "v0": 22.5,
+    "p1": 615.5,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 231.2,
+   "err_px": 222.2,
+   "mean": 15.78,
+   "dispersion_value": 0.37,
+   "dispersion_type": "SEM (assumed from legend)",
+   "px_per_errorbar": 9,
+   "confidence_0_to_1": 0.35,
+   "agrees_with_previous": false,
+   "note": "Light-grey error bar in blurred raster; cap block rows 219-223 (centre 222.2), bar top from partial-coverage block 229-233. Dispersion 0.37 vs previous 0.51; mean 15.78 vs 15.65; both within resolution limit of ~5 px/block (~0.2 units)."
+  }
+ ]
+}

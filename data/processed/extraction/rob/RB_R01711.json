@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01711",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly distributed\" into groups; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male rats; \"similar body weights and muscle strengths pre-surgery\" (weight p=0.529)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding reported for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "25 of 117 excluded (deaths, neuroscore 0 or 4), reasons given but not by group."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods all have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear unit-of-analysis problem; infarct volume based on n=4."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Excluding severely affected animals (score 4) may narrow control-group infarct variability. Only housing temperature reported."
+}

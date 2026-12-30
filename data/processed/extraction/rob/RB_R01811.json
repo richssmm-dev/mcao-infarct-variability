@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01811",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided'; method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Adult male Sprague-Dawley rats, 250-280 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "'Double-blind' stated only for behaviour tests."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for behaviour tests, not TTC infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=4-5 and n=15 allocated, subsets analysed; no deaths or exclusions mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "CatWalk gait analysis mentioned in Methods (2.11); no result reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Edaravone group absent from design; group sizes inconsistent across assays."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Pentobarbital anaesthesia. Blinded assessment refers to behaviour only. Only room temperature reported."
+}

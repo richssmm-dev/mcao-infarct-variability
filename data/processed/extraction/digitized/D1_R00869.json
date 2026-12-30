@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00869",
+ "groups": [
+  {
+   "group_id": "R00869_g01",
+   "figure_id": "Fig 1A",
+   "panel": "A saline (dose 0) point",
+   "image": "data/raw/pdf_pages/fig_R00869_f1A_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 535,
+    "v0": 20,
+    "p1": 76,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 233,
+   "err_px": 181,
+   "mean": 52.9,
+   "dispersion_value": 5.66,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Dose-response line plot; saline = dose 0.0 marker; error bars symmetric."
+  },
+  {
+   "group_id": "R00869_g02",
+   "figure_id": "Fig 2A",
+   "panel": "A Saline bar",
+   "image": "data/raw/pdf_pages/fig_R00869_f2A_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 549,
+    "v0": 0,
+    "p1": 77,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 207,
+   "err_px": 187,
+   "mean": 57.97,
+   "dispersion_value": 3.39,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 15,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": ""
+  }
+ ]
+}

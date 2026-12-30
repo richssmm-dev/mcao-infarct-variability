@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00811",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Vehicle infarct (2 h and 30 min MCAO) shown only in Fig 2B with SEM bars; group n for infarct never stated (only 5-6 per group for immunohistochemistry).",
+ "ft_where": "Methods; Results infarct volume; Fig 2B",
+ "study": {
+  "doi": "10.3892/mmr.2014.2075",
+  "first_author": "Ding",
+  "year": 2014,
+  "country": "China",
+  "journal": "Molecular Medicine Reports",
+  "funding_source": "National Nature Science Foundation (81202817); Guangdong Province Medical Research Foundation (B2011123); Natural Science Foundation of Guangdong Province (S2012040007519); Guangdong outstanding youth innovation talent project (LYM11042; 2012LYM0045)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

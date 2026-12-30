@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01454",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Right/left tMCAO mice; infarct only shown as representative TTC images (Fig 2a), no quantified infarct volume or area with dispersion.",
+ "ft_where": "Results, Infarct Area and Neurologic Deficits; Fig 2a",
+ "study": {
+  "doi": "10.1007/s12975-021-00900-w",
+  "first_author": "Cai",
+  "year": 2021,
+  "country": "China",
+  "journal": "Translational Stroke Research",
+  "funding_source": "Natural Science Foundation of China (81870946, 81771286, 81701229)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

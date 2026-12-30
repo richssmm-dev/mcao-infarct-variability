@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01511",
+ "groups": [
+  {
+   "group_id": "R01511_g01",
+   "figure_id": "Fig 5E (PBS bar)",
+   "panel": "E",
+   "image": "data/raw/pdf_pages/fig_R01511_Fig5E_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 260.5,
+    "v0": 0,
+    "p1": 38.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 96.5,
+   "err_px": 73.5,
+   "mean": 36.94,
+   "dispersion_value": 5.18,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of whole brain (T2-MR high signal area)",
+   "confidence_0_to_1": 0.85,
+   "note": "Zero baseline; bar top taken at centre of black outline."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01518",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"120 rats were randomly divided into six groups\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Seven-week-old males, 240–280 g overall; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neurological scoring only, not infarct area."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "20 rats per group allocated, infarct n=10; no explanation or deaths reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results presented for all described outcome methods."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Two separate experiments; infarct reported as area percentage of 2 mm slices."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment refers to neurological score only. Legend suggests groups were split between brain and serum assays."
+}

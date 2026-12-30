@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01408",
+ "groups": [
+  {
+   "group_id": "R01408_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01408_Fig4B_D1.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 306,
+    "v0": 0,
+    "p1": 76,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 134,
+   "err_px": 110,
+   "mean": 59.83,
+   "dispersion_value": 8.34,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Vehicle column mean line; error bars are SD per batch spec (legend does not state); individual points not read."
+  }
+ ]
+}

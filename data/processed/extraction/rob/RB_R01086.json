@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01086",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into' groups; generation method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male mice 20-25 g, glucose checked; group values not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded investigator stated for mNSS only, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "145 mice; deaths and exclusions not reported; group sizes given as ranges (6-8)."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Exact group n not given, only ranges."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Streptozotocin diabetic mice, ketamine/xylazine. No mortality reported despite diabetes plus MCAO. Blinded assessment credited for mNSS only."
+}

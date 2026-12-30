@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01396",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Rat MCAO with saline/NC controls, but infarct size only shown for 5 model-validation rats in supplementary Fig S1A,B (not provided); no main-text infarct data.",
+ "ft_where": "Methods: TTC staining; Fig S1",
+ "study": {
+  "doi": "10.1111/jcmm.16153",
+  "first_author": "Fang",
+  "year": 2021,
+  "country": "China",
+  "journal": "Journal of Cellular and Molecular Medicine",
+  "funding_source": "National Natural Science Foundation of China (81960239, 82060244); Guizhou Province science and technology foundations; National Key R&D Program of China (2018YFC2001800)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

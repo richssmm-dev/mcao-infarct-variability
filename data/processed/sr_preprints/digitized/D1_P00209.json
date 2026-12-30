@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00209",
+ "groups": [
+  {
+   "group_id": "P00209_g01",
+   "figure_id": "Fig 2A (day 1)",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00209_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 870,
+    "v0": 0,
+    "p1": 630,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 687,
+   "err_px": 16,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% cerebral infarction volume",
+   "confidence_0_to_1": 0.75,
+   "note": "MCAO is the untreated model group; Inhibitor is a second treatment arm, not a vehicle. Panels A, B and C repeat the same four groups at days 1, 7 and 14; day 1 is taken. The caption writes the dispersion as x+/-s, the Chinese convention for mean +/- SD, with 8 rats per group. The panel prints at about 340 by 200 pixels on the page, so even at 14x the bar edges are soft; confidence reflects that."
+  }
+ ]
+}

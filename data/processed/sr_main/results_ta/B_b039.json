@@ -1,0 +1,257 @@
+{
+ "label": "B:b039@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01779",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, knockdown, infarct area"
+  },
+  {
+   "id": "R01780",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO SD rats, PIAS1 overexpression, TTC infarction"
+  },
+  {
+   "id": "R01781",
+   "d": "include",
+   "code": "INC",
+   "why": "Permanent MCAO rats, EA vs control, infarct volume measured"
+  },
+  {
+   "id": "R01782",
+   "d": "include",
+   "code": "INC",
+   "why": "dMCAO mice, miR agonist, infarct size"
+  },
+  {
+   "id": "R01783",
+   "d": "include",
+   "code": "INC",
+   "why": "1 h tMCAO rats, methylene blue, MRI and TTC infarction"
+  },
+  {
+   "id": "R01784",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, decoction doses, knockout validation"
+  },
+  {
+   "id": "R01785",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Author correction (erratum)"
+  },
+  {
+   "id": "R01786",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mainly OGD/R and human data; MCAO/R mice only for expression"
+  },
+  {
+   "id": "R01787",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, drug treatment, TTC infarct area"
+  },
+  {
+   "id": "R01788",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO animals, vehicle vs retinoic acid"
+  },
+  {
+   "id": "R01789",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, TDP-43 inhibition, infarct volume"
+  },
+  {
+   "id": "R01790",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, model vs treatment groups, TTC infarct volume"
+  },
+  {
+   "id": "R01791",
+   "d": "include",
+   "code": "INC",
+   "why": "Permanent MCAO mice, control vs engineered EV treatment"
+  },
+  {
+   "id": "R01792",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse experimental stroke, model not specified as MCAO"
+  },
+  {
+   "id": "R01793",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "MCAO model with infarction reported, rodent species not stated"
+  },
+  {
+   "id": "R01794",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice with mitochondria treatment"
+  },
+  {
+   "id": "R01795",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/reperfusion rats, brain injury evaluated"
+  },
+  {
+   "id": "R01796",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO in C3aR knockout and drug-treated mice, infarct volume"
+  },
+  {
+   "id": "R01797",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAo model, MRI-defined infarct severity"
+  },
+  {
+   "id": "R01798",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, model control vs moxibustion, infarct volume"
+  },
+  {
+   "id": "R01799",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO/R rats, forsythoside B, infarct volume"
+  },
+  {
+   "id": "R01800",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, TTC infarct volume, treatment"
+  },
+  {
+   "id": "R01801",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO reperfusion mice, Dp71 overexpression, brain edema"
+  },
+  {
+   "id": "R01802",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, liposome treatment, infarct size"
+  },
+  {
+   "id": "R01803",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, CIRI group vs Dex groups"
+  },
+  {
+   "id": "R01804",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, extract treatment, brain infarction"
+  },
+  {
+   "id": "R01805",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, ARL13B knockdown, TTC staining"
+  },
+  {
+   "id": "R01806",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R ICR mice, pill treatment, infarct rate"
+  },
+  {
+   "id": "R01807",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "MCAO with sham and model groups, truncated abstract, species unstated"
+  },
+  {
+   "id": "R01808",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO C57BL/6J mice, FtL expression and knockdown"
+  },
+  {
+   "id": "R01809",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, exercise preconditioning, infarct area"
+  },
+  {
+   "id": "R01810",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, sham, model and decoction groups, TTC infarct volume"
+  },
+  {
+   "id": "R01811",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO rats, AD16 treatment, infarct volume"
+  },
+  {
+   "id": "R01812",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, Nrf1 downregulation, infarct volume"
+  },
+  {
+   "id": "R01813",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, minocycline, TTC staining"
+  },
+  {
+   "id": "R01814",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R mice, PCSK9 knockdown, brain damage"
+  },
+  {
+   "id": "R01815",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, GPR30 activation, infarct size"
+  },
+  {
+   "id": "R01816",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, EA treatment, TTC staining"
+  },
+  {
+   "id": "R01817",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, IR group vs intervention, TTC infarct volume"
+  },
+  {
+   "id": "R01818",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Methods protocol for mouse MCAO filament; outcome data unclear"
+  },
+  {
+   "id": "R01819",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, sufentanil pretreatment vs model"
+  },
+  {
+   "id": "R01820",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, ShSPI treatment, intracerebral thrombosis"
+  }
+ ]
+}

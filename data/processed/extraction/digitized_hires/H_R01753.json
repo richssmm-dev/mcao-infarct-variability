@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01753",
+ "groups": [
+  {
+   "group_id": "R01753_g01",
+   "figure_id": "Fig 1C",
+   "image": "fig_R01753_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 742,
+    "v0": 0,
+    "p1": 56,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 139,
+   "err_px": 99,
+   "mean": 43.95,
+   "dispersion_value": 2.92,
+   "dispersion_type": "SD (upper cap, one-sided bar)",
+   "px_per_errorbar": 40,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Upward-only error bar; centre of cap line read. Mean from centre of bar-top outline."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01894",
+ "groups": [
+  {
+   "group_id": "R01894_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01894_fig2C_D1_x4.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 822,
+    "v0": 0,
+    "p1": 137,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 535,
+   "err_px": 412,
+   "mean": 20.95,
+   "dispersion_value": 8.98,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 19,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Veh group; individual points visible (~22 dots, n per legend 19). Error bars lower end 11.97 symmetric."
+  }
+ ]
+}

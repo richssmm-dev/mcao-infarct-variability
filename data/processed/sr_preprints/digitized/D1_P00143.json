@@ -1,0 +1,30 @@
+{
+ "screen_id": "P00143",
+ "groups": [
+  {
+   "group_id": "P00143_g01",
+   "figure_id": "Fig 1h",
+   "panel": "tMCAO",
+   "image": "data/raw/preprint_figures/P00143_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 2290.5,
+    "v0": 0,
+    "p1": 1876.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "points_px": [
+    1960,
+    1967,
+    2012
+   ],
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "tMCAO alone is the control; the other arms are a scrambled siRNA and an STIM1 knockdown. The caption gives n = 3 for this panel and mean +/- SD, and exactly three markers are drawn, so the mean and the sample SD come from them, as the converter's rule prefers. The panel does not agree with itself: the three markers sit at about 47.9, 46.9 and 40.3 and average 45.0, while the bar is drawn at 41.3 and its whisker spans about 5.3, neither of which follows from those three numbers. The queue also records twelve mice allocated per group against the caption's n = 3. Flagged for the second reading and for adjudication. Bar top, caps and markers all located by row profile, then checked against a 14x crop."
+  }
+ ]
+}

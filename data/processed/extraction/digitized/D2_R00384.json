@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00384",
+ "groups": [
+  {
+   "group_id": "R00384_g01",
+   "figure_id": "Fig 2",
+   "panel": "saline bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00384_p5_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 435,
+    "v0": 0,
+    "p1": 147,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 213,
+   "err_px": 190,
+   "mean": 46.25,
+   "dispersion_value": 4.79,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct (relative to contralateral hemisphere)",
+   "confidence_0_to_1": 0.8,
+   "note": "Legend: 6 to 10/dose; n from batch."
+  },
+  {
+   "group_id": "R00384_g02",
+   "figure_id": "Fig 3",
+   "panel": "saline bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00384_f3_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 390,
+    "v0": 0,
+    "p1": 28,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 92,
+   "err_px": 76,
+   "mean": 49.39,
+   "dispersion_value": 2.65,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% infarct (relative to contralateral hemisphere)",
+   "confidence_0_to_1": 0.8,
+   "note": "Pixels on crop f3 (box 0.08,0.43,0.3,0.63 of page 5)."
+  },
+  {
+   "group_id": "R00384_g03",
+   "figure_id": "Fig 5",
+   "panel": "saline bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00384_p6b_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 418,
+    "v0": 0,
+    "p1": 146,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 264,
+   "err_px": 251,
+   "mean": 28.31,
+   "dispersion_value": 2.39,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% infarct (relative to contralateral hemisphere)",
+   "confidence_0_to_1": 0.8,
+   "note": "TNF+/+ saline bar (grey, left); text gives 31.9+/-7.7 for TNF-/- saline, not this group."
+  }
+ ]
+}

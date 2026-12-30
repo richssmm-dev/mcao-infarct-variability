@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01984",
+ "groups": [
+  {
+   "group_id": "R01984_g01",
+   "figure_id": "Fig 2G (NS)",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01984_2G_D2b.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 336,
+    "v0": 0,
+    "p1": 61,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 126,
+   "err_px": 108.5,
+   "mean": 76.36,
+   "dispersion_value": 6.63,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Bar mean and error bar read; n not stated in text read (about 7 points visible); individual points not read. Error type assumed SD/SEM unclear from figure."
+  },
+  {
+   "group_id": "R01984_g02",
+   "figure_id": "Fig 2G (EPC-GFP)",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01984_2G_D2b.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 336,
+    "v0": 0,
+    "p1": 61,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 151.5,
+   "err_px": 126.5,
+   "mean": 67.09,
+   "dispersion_value": 8.91,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Bar and error bar end read; error cap partially overlapped by markers; n not read."
+  }
+ ]
+}

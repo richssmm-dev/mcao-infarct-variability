@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01629",
+ "groups": [
+  {
+   "group_id": "R01629_g01",
+   "figure_id": "Fig 8J",
+   "panel": "J",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01629_8jk_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 598,
+    "v0": 0,
+    "p1": 118,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 240,
+   "err_px": 169,
+   "mean": 22.38,
+   "dispersion_value": 4.43,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "cerebral infarction area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Model group bar. Source image upscaled 4x (3x) before gridding; pixel coords refer to the upscaled crop. Bar from 0, one-sided error bar."
+  },
+  {
+   "group_id": "R01629_g02",
+   "figure_id": "Fig 8K",
+   "panel": "K",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01629_8jk_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 608,
+    "v0": 0,
+    "p1": 118,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 233,
+   "err_px": 159,
+   "mean": 22.96,
+   "dispersion_value": 4.53,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "cerebral infarction area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Model group bar. Source image upscaled 4x (3x) before gridding; pixel coords refer to the upscaled crop. Bar from 0, one-sided error bar."
+  },
+  {
+   "group_id": "R01629_g03",
+   "figure_id": "Fig 8L",
+   "panel": "L",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01629_8l_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 606,
+    "v0": 0,
+    "p1": 114,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 211,
+   "err_px": 148,
+   "mean": 24.09,
+   "dispersion_value": 3.84,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "cerebral infarction area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Model group bar. Source image upscaled 4x (3x) before gridding; pixel coords refer to the upscaled crop. Bar from 0, one-sided error bar."
+  },
+  {
+   "group_id": "R01629_g04",
+   "figure_id": "Fig 10F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01629_10f_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 532,
+    "v0": 10,
+    "p1": 72,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 187,
+   "err_px": 169,
+   "mean": 25,
+   "dispersion_value": 0.78,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 12,
+   "unit": "cerebral infarction area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Model group bar; calibration ticks 10 and 30. Source image upscaled 4x (3x) before gridding; pixel coords refer to the upscaled crop. Bar from 0, one-sided error bar."
+  }
+ ]
+}

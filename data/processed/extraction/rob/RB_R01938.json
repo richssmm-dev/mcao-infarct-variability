@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01938",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animals were randomly allocated into six groups\"; method not detailed. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 6-8 weeks, 200±20 g; no between-group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only neurological scoring stated as blinded."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neurological score only, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "10 per group; infarct n=3, neuro n=8; exclusions (score 0 or 4) not counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes appear in results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Rats with score 4 (severe/mortality) excluded, trimming the extreme of the model group."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Anaesthetic not named. Infarct reported as percentage area, n=3 per group. Temperature given only for housing."
+}

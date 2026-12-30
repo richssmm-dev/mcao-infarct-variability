@@ -1,0 +1,130 @@
+{
+ "screen_id": "R01542",
+ "groups": [
+  {
+   "group_id": "R01542_g01",
+   "figure_id": "Fig 2b",
+   "panel": "tMCAO (air control) 3h occlusion",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_2b_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 643,
+    "v0": 0,
+    "p1": 88,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 261,
+   "err_px": 245,
+   "mean": 34.41,
+   "dispersion_value": 1.45,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Image is page render at 500 dpi crop; bar absent (scatter plot with mean line); values read at mean line and top of SEM cap. Control = tMCAO group. Figure legend gives n=6 to 23/group; about 19 points visible, so plotted n differs from batch n."
+  },
+  {
+   "group_id": "R01542_g02",
+   "figure_id": "Fig 3b",
+   "panel": "tMCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_3b_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 623,
+    "v0": 0,
+    "p1": 75,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 249,
+   "err_px": 237,
+   "mean": 34.12,
+   "dispersion_value": 1.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Image is page render at 500 dpi crop; bar absent (scatter plot with mean line); values read at mean line and top of SEM cap. Control = tMCAO group. Figure legend gives n=6 to 23/group; about 19 points visible, so plotted n differs from batch n. Same-looking control data as Fig 2b/4b (about 25 points visible here)."
+  },
+  {
+   "group_id": "R01542_g03",
+   "figure_id": "Fig 4b",
+   "panel": "tMCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_4b_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 685,
+    "v0": 0,
+    "p1": 145,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 315,
+   "err_px": 301,
+   "mean": 34.26,
+   "dispersion_value": 1.3,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Image is page render at 500 dpi crop; bar absent (scatter plot with mean line); values read at mean line and top of SEM cap. Control = tMCAO group. Figure legend gives n=6 to 23/group; about 19 points visible, so plotted n differs from batch n."
+  },
+  {
+   "group_id": "R01542_g04",
+   "figure_id": "Fig 5b",
+   "panel": "tMCAO, I/R 1.5h/24h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_5b_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 520,
+    "v0": 0,
+    "p1": 68,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 354,
+   "err_px": 340,
+   "mean": 18.36,
+   "dispersion_value": 1.55,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar chart with red points; about 9 points visible; legend n=5 to 23/group. Error bar red, symmetric."
+  },
+  {
+   "group_id": "R01542_g05",
+   "figure_id": "Fig 5b",
+   "panel": "tMCAO, I/R 3h/24h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_5b_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 520,
+    "v0": 0,
+    "p1": 68,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 213,
+   "err_px": 199,
+   "mean": 33.96,
+   "dispersion_value": 1.55,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar chart with red points; about 19 points visible; legend n=5 to 23/group. Error bar red, symmetric."
+  }
+ ]
+}

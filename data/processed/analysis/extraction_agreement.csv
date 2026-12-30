@@ -1,0 +1,68 @@
+field,type,n,statistic,value,median_abs_rel_error,raw_agreement
+range,categorical,454,Cohen's kappa,-0.001102535832414609,NA,0.9955947136563876
+ambiguity_note,categorical,454,Cohen's kappa,0.024925486529133307,NA,0.028634361233480177
+page_or_section,categorical,454,Cohen's kappa,0.08218199489733932,NA,0.08370044052863436
+experiment_label,categorical,454,Cohen's kappa,0.13173312622867267,NA,0.13215859030837004
+allocation_concealment,categorical,435,Cohen's kappa,0.21531897179727355,NA,0.8804597701149425
+exclusion_reasons,categorical,454,Cohen's kappa,0.2691815434957582,NA,0.7312775330396476
+funding_source,categorical,435,Cohen's kappa,0.3420230899246569,NA,0.3931034482758621
+unit_reported,categorical,454,Cohen's kappa,0.45020192374377827,NA,0.5
+blinded_surgery,categorical,435,Cohen's kappa,0.47288700393820055,NA,0.871264367816092
+animal_welfare_approval,categorical,435,Cohen's kappa,0.5021626807142736,NA,0.8436781609195402
+reperfusion_confirmed,categorical,454,Cohen's kappa,0.5408596240518853,NA,0.7973568281938326
+edema_correction,categorical,454,Cohen's kappa,0.5525797101449276,NA,0.7004405286343612
+comorbidity_model,categorical,454,Cohen's kappa,0.5596641711878281,NA,0.9295154185022027
+ambiguity_flag,categorical,454,Cohen's kappa,0.5618712152283528,NA,0.8237885462555066
+figure_id,categorical,454,Cohen's kappa,0.5684521515735389,NA,0.5925110132158591
+filament_type_coating,categorical,454,Cohen's kappa,0.5686190568175292,NA,0.5991189427312775
+anesthetic_agent,categorical,454,Cohen's kappa,0.5797335465241654,NA,0.6123348017621145
+neuro_score_scale,categorical,454,Cohen's kappa,0.6013004233936631,NA,0.6674008810572687
+table_or_figure_id,categorical,454,Cohen's kappa,0.6096418406072107,NA,0.6167400881057269
+blinded_outcome,categorical,435,Cohen's kappa,0.6100125309453224,NA,0.7977011494252874
+n_reported_how,categorical,454,Cohen's kappa,0.6231685312161674,NA,0.7466960352422908
+exclusion_criteria_prespecified,categorical,435,Cohen's kappa,0.6836100662912242,NA,0.8390804597701149
+supplier,categorical,454,Cohen's kappa,0.7005920063801724,NA,0.7158590308370044
+measure_role,categorical,454,Cohen's kappa,0.7052991856485311,NA,0.9757709251101322
+temperature_control,categorical,454,Cohen's kappa,0.7542709809478821,NA,0.8788546255506607
+conflict_of_interest_stated,categorical,435,Cohen's kappa,0.7674211370522188,NA,0.8758620689655172
+randomization,categorical,435,Cohen's kappa,0.7762153819771928,NA,0.8758620689655172
+surgeon_experience_reported,categorical,454,Cohen's kappa,0.7978628673196773,NA,0.9955947136563876
+journal,categorical,435,Cohen's kappa,0.821889607952413,NA,0.8344827586206897
+unit_category,categorical,454,Cohen's kappa,0.8224297351968759,NA,0.8590308370044053
+cbf_monitoring_laser_doppler,categorical,454,Cohen's kappa,0.8500343025570226,NA,0.9140969162995595
+strain,categorical,454,Cohen's kappa,0.8510070968535915,NA,0.8766519823788547
+doi,categorical,435,Cohen's kappa,0.8514760935042129,NA,0.871264367816092
+exclusions_reported,categorical,435,Cohen's kappa,0.8814886120091541,NA,0.9655172413793104
+country,categorical,435,Cohen's kappa,0.8971332436979331,NA,0.9195402298850575
+control_type,categorical,454,Cohen's kappa,0.9155224412898024,NA,0.947136563876652
+first_author,categorical,435,Cohen's kappa,0.920286327845383,NA,0.9264367816091954
+mortality_reported,categorical,435,Cohen's kappa,0.9284951097230212,NA,0.9724137931034482
+dispersion_type,categorical,454,Cohen's kappa,0.9362833319574012,NA,0.9625550660792952
+ft_decision,categorical,435,Cohen's kappa,0.944447991826831,NA,0.9770114942528736
+permanent_or_transient,categorical,454,Cohen's kappa,0.9451707375985023,NA,0.9823788546255506
+value_source,categorical,454,Cohen's kappa,0.9456562773352977,NA,0.9713656387665198
+sample_size_calculation_reported,categorical,435,Cohen's kappa,0.9499654934437546,NA,0.9954022988505747
+occlusion_method,categorical,454,Cohen's kappa,0.9505931004461857,NA,0.9889867841409692
+infarct_method,categorical,454,Cohen's kappa,0.9535915442566981,NA,0.9779735682819384
+arrive_compliance_statement,categorical,435,Cohen's kappa,0.9548051948051945,NA,0.9908045977011494
+sex,categorical,454,Cohen's kappa,0.9690250392304016,NA,0.9933920704845814
+species,categorical,454,Cohen's kappa,1,NA,1
+iqr,categorical,454,Cohen's kappa,NA,NA,1
+extractor_confidence_0_to_1,numeric,454,"ICC(2,1)",0.7710374415602441,0.06060606060606053,NA
+excluded_n,numeric,22,"ICC(2,1)",0.8274203247143714,0,NA
+mortality_n,numeric,60,"ICC(2,1)",0.9780716339664717,0,NA
+n_analyzed,numeric,430,"ICC(2,1)",0.9805212939153926,0,NA
+n_allocated,numeric,259,"ICC(2,1)",0.9884154919468289,0,NA
+dispersion_value,numeric,169,"ICC(2,1)",0.990129122122155,0,NA
+slice_thickness_mm,numeric,313,"ICC(2,1)",0.997182829007317,0,NA
+occlusion_duration_min,numeric,362,"ICC(2,1)",0.9981340278983949,0,NA
+assessment_timepoint_h,numeric,428,"ICC(2,1)",0.9993552517758033,0,NA
+year,numeric,317,"ICC(2,1)",0.9996983689203918,0,NA
+weight_g,numeric,273,"ICC(2,1)",0.9997249577904623,0,NA
+infarct_mean,numeric,184,"ICC(2,1)",0.999779576352871,0,NA
+age_weeks,numeric,193,"ICC(2,1)",0.9998763073290158,0,NA
+neuro_score_mean,numeric,52,"ICC(2,1)",1,0,NA
+anesthesia_duration,numeric,0,"ICC(2,1)",NA,NA,NA
+cbf_reduction_threshold,numeric,0,"ICC(2,1)",NA,NA,NA
+filament_diameter,numeric,1,"ICC(2,1)",NA,NA,NA
+neuro_score_dispersion,numeric,0,"ICC(2,1)",NA,NA,NA

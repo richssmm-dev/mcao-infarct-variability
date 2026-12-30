@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00150",
+ "groups": [
+  {
+   "group_id": "R00150_g03",
+   "figure_id": "Results text; Fig 1C",
+   "image": "fig_R00150_g03_V.png",
+   "calibration": {
+    "p0": 487,
+    "v0": 0,
+    "p1": 58,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 210,
+   "err_px": 177,
+   "mean": 64.6,
+   "dispersion_value": 7.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "group_label empty; assumed TRX 3 mg/kg (3rd group excluding saline/BSA controls). Other bars (mean/err-top): Control 80.4/93.5, Saline 83.4, BSA 80.9, TRX1 83.2, TRX10 60.4/70.9. Dispersion = upper whisker minus mean (SD or SEM unknown)."
+  }
+ ]
+}

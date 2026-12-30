@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01836",
+ "groups": [
+  {
+   "group_id": "R01836_g02",
+   "figure_id": "Fig 6B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01836_g02_D3u.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 887,
+    "v0": 0,
+    "p1": 172,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 480,
+   "err_px": 378,
+   "mean": 45.5,
+   "dispersion_value": 11.4,
+   "dispersion_type": "SD",
+   "n": 7,
+   "unit": "% atrophy (contralateral)",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D2 tick calibration approximate in low-res image",
+   "note": "Bar from zero; 5x upscaled crop of gr6.jpg; upper error end 56.95, 7 dots seen."
+  }
+ ]
+}

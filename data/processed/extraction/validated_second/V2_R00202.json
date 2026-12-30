@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00202",
+ "groups": [
+  {
+   "group_id": "R00202_g01",
+   "figure_id": "Fig 6C",
+   "image": "fig_R00202_g01_V.png",
+   "calibration": {
+    "p0": 822,
+    "v0": 0,
+    "p1": 441,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 671,
+   "err_px": 622,
+   "mean": 23.8,
+   "dispersion_value": 7.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "WT bar"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00945",
+ "groups": [
+  {
+   "group_id": "R00945_g03",
+   "figure_id": "Fig 6b (saline+saline bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00945_g03_H.png",
+   "page": 41,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1493,
+    "v0": 0,
+    "p1": 248,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 240,
+   "err_px": 150,
+   "mean": 40.26,
+   "dispersion_value": 2.89,
+   "dispersion_type": "not stated in figure (assumed SEM)",
+   "px_per_errorbar": 90,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Centre of cap line; dispersion 2.89 = 43.15-40.26."
+  }
+ ]
+}

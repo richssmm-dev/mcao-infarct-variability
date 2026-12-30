@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01438",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Rats were randomly divided into the groups\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 290-310 g; no explicit baseline comparison between groups in text."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of group assignment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "MCAO by \"investigator who was blinded to the experimental design\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for mNSS only, not for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Survival fell to 50%; infarct n=6-8, no allocated n or exclusions accounted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have reported results."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis, pooling or conflict problem apparent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Acute glucose-induced hyperglycaemia not counted as comorbidity; blinded assessment credit rests on neurological score."
+}

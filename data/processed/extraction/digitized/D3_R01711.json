@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01711",
+ "groups": [
+  {
+   "group_id": "R01711_g01",
+   "figure_id": "Fig. 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01711_3B_D3.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 1505,
+    "v0": 0,
+    "p1": 198,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 322,
+   "err_px": 155,
+   "mean": 27.15,
+   "dispersion_value": 4.4,
+   "dispersion_type": "range",
+   "n": 4,
+   "unit": "% infarct volume ratio",
+   "confidence_0_to_1": 0.55,
+   "closer_to": "neither",
+   "why_they_differed": "Median line vs box edge confusion; D1/D2 read it too low",
+   "note": "Box plot: value is median (n=4, points 23.6, 26.9, 27.5, 28.0). Whiskers min 23.6 to max 28.0 (range 4.4); Q1 24.7, Q3 27.9."
+  }
+ ]
+}

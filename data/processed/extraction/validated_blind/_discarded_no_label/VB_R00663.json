@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00663",
+ "groups": [
+  {
+   "group_id": "R00663_g01",
+   "figure_id": "Fig. 1B",
+   "image": "fig_R00663_g01_V.png",
+   "calibration": {
+    "p0": 545,
+    "v0": 0,
+    "p1": 60,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 137,
+   "err_px": 100,
+   "mean": 42.06,
+   "dispersion_value": 3.81,
+   "unit": "% of total brain section",
+   "confidence_0_to_1": 0.8,
+   "note": "group_label empty; measured Vehicle bar"
+  }
+ ]
+}

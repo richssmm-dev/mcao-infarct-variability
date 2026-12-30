@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01887",
+ "groups": [
+  {
+   "group_id": "R01887_g01",
+   "figure_id": "Figure 1e",
+   "panel": "e",
+   "image": "data/raw/pdf_pages/fig_R01887_1e_D2v.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 566,
+    "v0": 0,
+    "p1": 108,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 327,
+   "err_px": 278,
+   "mean": 52.18,
+   "dispersion_value": 10.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Figure on p4; CaMKIIa-hM4Di+Vehicle"
+  },
+  {
+   "group_id": "R01887_g02",
+   "figure_id": "Figure 1e",
+   "panel": "e",
+   "image": "data/raw/pdf_pages/fig_R01887_1e_D2v.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 566,
+    "v0": 0,
+    "p1": 108,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 324,
+   "err_px": 266,
+   "mean": 52.84,
+   "dispersion_value": 12.66,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Figure on p4; GAD67-hM4Di+Vehicle"
+  },
+  {
+   "group_id": "R01887_g03",
+   "figure_id": "Figure 7b",
+   "panel": "b",
+   "image": "data/raw/pdf_pages/fig_R01887_7b_D2v.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 492,
+    "v0": 0,
+    "p1": 55,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 196,
+   "err_px": 136,
+   "mean": 54.19,
+   "dispersion_value": 10.98,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Figure on p12; RVG-NC-EVs"
+  }
+ ]
+}

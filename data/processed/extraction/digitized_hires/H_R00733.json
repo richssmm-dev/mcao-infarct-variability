@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00733",
+ "groups": [
+  {
+   "group_id": "R00733_g01",
+   "figure_id": "Fig 6A (vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00733_g01_H.png",
+   "page": 9,
+   "dpi": 600,
+   "calibration": {
+    "p0": 336.5,
+    "v0": 20,
+    "p1": 544.5,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 420.5,
+   "err_px": 402.5,
+   "mean": 15.96,
+   "dispersion_value": 0.87,
+   "dispersion_type": "SEM (cap centre; mean line to cap line)",
+   "px_per_errorbar": 18,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": false,
+   "note": "Dispersion 0.87 vs previous 1.01 (14% lower). Cap line centre used; lower cap gives 0.86. Bar 18 px per side."
+  },
+  {
+   "group_id": "R00733_g02",
+   "figure_id": "Fig 6C (vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00733_g02_H.png",
+   "page": 9,
+   "dpi": 600,
+   "calibration": {
+    "p0": 172.5,
+    "v0": 20,
+    "p1": 370.5,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 250.5,
+   "err_px": 228.5,
+   "mean": 16.06,
+   "dispersion_value": 1.11,
+   "dispersion_type": "SEM (cap centre; mean line to cap line)",
+   "px_per_errorbar": 22,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Upper cap gives 1.11, lower cap 1.11. Cap line centre used."
+  }
+ ]
+}

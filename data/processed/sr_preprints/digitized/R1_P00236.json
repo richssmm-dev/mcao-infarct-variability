@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00236",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00236_g01",
+   "figure_id": "Fig 2B",
+   "panel": "24 h (model)",
+   "image": "data/raw/preprint_figures/P00236_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 935,
+    "v0": 0,
+    "p1": 431,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 481.0,
+   "err_px": 20.0,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "% infarct volume ratio",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker; the automatic pass found photographs before it found the chart. Bar x 2045 to 2131, width 87, top 481; cap rows 460 to 462 centred on 461, 44 pixels wide, over a six-pixel stem. Panel, control group and calibration unchanged from the first reading."
+  }
+ ]
+}

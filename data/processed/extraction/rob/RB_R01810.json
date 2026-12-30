@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01810",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"assigned randomly to 5 groups\"; no generation method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats, 235 ± 15 g; group comparison at baseline not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "SPF housing; cage arrangement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"brains of three rats in each group were randomly selected\" for TTC."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "75 rats in 5 groups, body weight n=13, TTC n=3; no deaths or exclusions reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Reduced neurological function scores claimed, but no scoring method or results shown."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Dendritic n=9 with unclear experimental unit."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Pentobarbital anaesthesia. Separate 9-rat proteomics experiment. Brains for TTC stored at -80 °C before slicing."
+}

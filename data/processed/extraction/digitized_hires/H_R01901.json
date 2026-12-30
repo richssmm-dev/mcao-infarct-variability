@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01901",
+ "groups": [
+  {
+   "group_id": "R01901_g01",
+   "figure_id": "Fig. 1B (T2WI infarct volume, tMCAO group)",
+   "image": "fig_R01901_g01_H2.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 156.6,
+    "v0": 0,
+    "p1": 39.25,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 66.8,
+   "err_px": null,
+   "mean": 114.8,
+   "dispersion_value": null,
+   "dispersion_type": "unknown (SD/SEM not stated in figure)",
+   "px_per_errorbar": null,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Source JPG only 739x807 px (native, no extra resolution at 600 dpi; upsampled 8-14x). Mean read at bar-top line centre in original pixels. Error bar is completely hidden by the overlapping individual dots above the bar top; dispersion unresolved. Mean agrees with previous (114.1)."
+  }
+ ]
+}

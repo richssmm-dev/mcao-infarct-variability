@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00951",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Genotype comparison of littermates; no random allocation method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Age-matched male littermates; no differences in body mass or composition."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Ventilated cages, 1-3 cage-mates; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"All experiments were performed blinded\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All experiments were performed blinded\" on knockout and wild-type littermates."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mortality <2% (anaesthesia); group n given as ranges (7-18), allocated n and rotarod exclusions unreported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported in Results or supplement."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct volume compared with one-tailed t test; wide unexplained range of group sizes."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Blinded induction credited from the blanket statement that all experiments were blinded. Anaesthesia: fentanyl/fluanisone plus diazepam."
+}

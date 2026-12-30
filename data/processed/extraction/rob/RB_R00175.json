@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00175",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'rats were divided among the following groups'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male rats, 275-390 g; only glycaemia reported by group."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of TTC quantification not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths and exclusions not mentioned; analysed n per assay not stated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Glycaemia, TTC area, mRNA and protein results reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Treatments run in a separate set of experiments; TTC area from one section at 3 h."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Chloral hydrate. Acute dextrose hyperglycaemia not counted as comorbidity. Outcome is area at risk, not infarct volume."
+}

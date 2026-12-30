@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01499",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"randomly assigned to each group using a random number generator in SPSS 25\""
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male mice, 8-10 weeks, 20-25 g; pre-surgery behaviour did not differ."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "\"Treatment allocation was blinded when\" tMCAO was induced. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "Allocation blinded during MCAO induction; later caregiver blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct n=3 of 9 per group; selection method not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for behavioural tests only, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths reported (2 MCAO, 1 sham) but not by group; SAH exclusions not counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "FISH analysed with \"n = 6 regions/group\" as units; infarct from NeuN loss, n=3."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Blinded assessment scored 0: behaviour only, not infarct. Temperature support is a post-operative heated pad."
+}

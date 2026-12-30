@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01513",
+ "groups": [
+  {
+   "group_id": "R01513_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "data/raw/pdf_pages/fig_R01513_Fig1_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 175.3,
+    "v0": 20,
+    "p1": 104.3,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 157.5,
+   "err_px": 137,
+   "mean": 30.03,
+   "dispersion_value": 20.28,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Box plot, first box (young vehicle). mean field = median (30.03); mean cross overlaps median (about 30). Q1 21.3, Q3 41.58 (err_px=Q3 px); IQR width given; whiskers 8.45-45.92."
+  },
+  {
+   "group_id": "R01513_g02",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "data/raw/pdf_pages/fig_R01513_Fig1_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 175.3,
+    "v0": 20,
+    "p1": 104.3,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 122,
+   "err_px": 106.3,
+   "mean": 50.03,
+   "dispersion_value": 30.25,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Box plot, third box (aged vehicle). mean field = median (50.03); mean cross at about 45.5 (px 130). Q1 28.62, Q3 58.87 (err_px=Q3 px); IQR width given; whiskers 21.75-61.18."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00477",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Mice were randomly assigned to one of four experimental groups\" (likewise Experiment 2). | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "\"no group differences in body mass on the day of surgery\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"analyzed by an individual unaware of experimental group assignments\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Survival 67% without group differences; deaths per group and replacements not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, activity, temperature and neurological score results all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Reported degrees of freedom do not match stated group sizes."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Only post hoc observed power reported, not a sample size calculation. High mortality (about one third) means infarcts come from survivors."
+}

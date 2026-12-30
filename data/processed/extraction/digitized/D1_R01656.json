@@ -1,0 +1,34 @@
+{
+ "screen_id": "R01656",
+ "groups": [
+  {
+   "group_id": "R01656_g01",
+   "figure_id": "Fig 5C",
+   "panel": "C",
+   "image": "data/raw/pdf_pages/fig_R01656_fig5c_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 463,
+    "v0": 0,
+    "p1": 83,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 162,
+   "err_px": 123,
+   "mean": 31.68,
+   "dispersion_value": 4.11,
+   "dispersion_type": "SD",
+   "points": [
+    35.37,
+    32.42,
+    27.16
+   ],
+   "n": 8,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Dot plot shows only 3 points for MCAO (legend n=3 for panel A; n for C unclear), not 8; mean line and SD bars read (upper 35.79, lower 27.37). Points are approximate."
+  }
+ ]
+}

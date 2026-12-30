@@ -1,0 +1,56 @@
+{
+ "T1": [
+  {
+   "screen_id": "R00782",
+   "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00782_PMC4092233.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/results/E1_R00782.json"
+  },
+  {
+   "screen_id": "R00773",
+   "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00773_PMC3820215.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/results/E1_R00773.json"
+  },
+  {
+   "screen_id": "R00510",
+   "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00510_PMC2815778.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/results/E1_R00510.json"
+  },
+  {
+   "screen_id": "R00534",
+   "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00534_PMC2920558.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/results/E1_R00534.json"
+  },
+  {
+   "screen_id": "R00701",
+   "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00701_PMC3498223.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/results/E1_R00701.json"
+  }
+ ],
+ "T2": [
+  {
+   "screen_id": "R00735",
+   "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00735_PMC3671984.txt",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/results/E1_R00735.json"
+  },
+  {
+   "screen_id": "R01312",
+   "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs_oa/R01312.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/results/E1_R01312.json"
+  },
+  {
+   "screen_id": "R01412",
+   "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01412.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/results/E1_R01412.json"
+  },
+  {
+   "screen_id": "R00676",
+   "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs_oa/R00676.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/results/E1_R00676.json"
+  },
+  {
+   "screen_id": "R01704",
+   "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01704.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/results/E1_R01704.json"
+  }
+ ]
+}

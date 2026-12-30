@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01873",
+ "groups": [
+  {
+   "group_id": "R01873_g01",
+   "figure_id": "Fig 1D",
+   "panel": "vehicle day (yellow)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01873_1_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 717.5,
+    "v0": 10,
+    "p1": 620,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 662,
+   "err_px": 651.5,
+   "mean": 18.54,
+   "dispersion_value": 1.61,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct volume (%IH)",
+   "confidence_0_to_1": 0.45,
+   "closer_to": "D2",
+   "why_they_differed": "D1 axis scale/calibration offset",
+   "note": "Error bar partly hidden behind points; low-res"
+  },
+  {
+   "group_id": "R01873_g02",
+   "figure_id": "Fig 1D",
+   "panel": "vehicle night (blue)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01873_1_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 717.5,
+    "v0": 10,
+    "p1": 620,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 698.7,
+   "err_px": 708.3,
+   "mean": 12.89,
+   "dispersion_value": 1.47,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct volume (%IH)",
+   "confidence_0_to_1": 0.45,
+   "closer_to": "neither",
+   "why_they_differed": "Low-res; error bars hidden by dots",
+   "note": "Error bar read from lower end only"
+  }
+ ]
+}

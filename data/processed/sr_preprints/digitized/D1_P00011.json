@@ -1,0 +1,33 @@
+{
+ "screen_id": "P00011",
+ "groups": [
+  {
+   "group_id": "P00011_g01",
+   "figure_id": "Fig 1C",
+   "panel": "Vehicle",
+   "image": "data/raw/preprint_figures/P00011_p12.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 1734,
+    "v0": 0,
+    "p1": 1385,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "points_px": [
+    1562,
+    1570,
+    1576,
+    1594,
+    1601,
+    1628
+   ],
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "mm2 (infarct area)",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar plus individual animals. The vehicle bar's error whisker is hidden behind the points, so the six points were read instead and the mean and sample SD computed from them; the derived mean reproduces the bar height. Text declares mean +/- SD."
+  }
+ ]
+}

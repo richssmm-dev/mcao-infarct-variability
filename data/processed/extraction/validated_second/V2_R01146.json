@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01146",
+ "groups": [
+  {
+   "group_id": "R01146_g01",
+   "figure_id": "Fig. 2A",
+   "image": "data/raw/pdf_pages/fig_R01146_g01_V.png",
+   "calibration": {
+    "p0": 563,
+    "v0": 0,
+    "p1": 44,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 243,
+   "err_px": 223,
+   "mean": 92.49,
+   "dispersion_value": 5.78,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Dispersion = upper whisker length above bar top."
+  }
+ ]
+}

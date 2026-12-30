@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01382",
+ "groups": [
+  {
+   "group_id": "R01382_g01",
+   "figure_id": "Fig 1c",
+   "panel": "MS infarct volume",
+   "image": "s10_1382z.png (6x upscale of crop)",
+   "page": null,
+   "calibration": {
+    "p0": 811,
+    "v0": 0,
+    "p1": 166,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean": 158.1,
+   "dispersion_value": 16.0,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "MS bar top ~159, cap ~176; mm3 absolute volume (rat); high value is unit difference, not misreading."
+  }
+ ]
+}

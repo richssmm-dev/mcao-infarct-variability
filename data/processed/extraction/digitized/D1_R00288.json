@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00288",
+ "groups": [
+  {
+   "group_id": "R00288_g01",
+   "figure_id": "Fig 2G",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00288_g_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 292,
+    "v0": 0,
+    "p1": 47,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 139,
+   "err_px": 103,
+   "mean": 0.1873,
+   "dispersion_value": 0.0441,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume/brain volume ratio",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; one-sided error bar (upward). Small crop, resolution limited."
+  }
+ ]
+}

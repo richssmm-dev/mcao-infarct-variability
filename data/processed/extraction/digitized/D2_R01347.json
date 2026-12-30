@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01347",
+ "groups": [
+  {
+   "group_id": "R01347_g01",
+   "figure_id": "Fig 1a right",
+   "panel": "Fig 1a right",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01347_Fig1a_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 138,
+    "v0": 0,
+    "p1": 15,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 46,
+   "err_px": 38,
+   "mean": 37.4,
+   "dispersion_value": 3.3,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% brain volume",
+   "confidence_0_to_1": 0.5,
+   "note": "MCAO (black) bar; low-resolution, calibration estimated from full-figure ticks"
+  }
+ ]
+}

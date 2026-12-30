@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00181",
+ "groups": [
+  {
+   "group_id": "P00181_g01",
+   "figure_id": "Fig 2d",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00181_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 1493,
+    "v0": 0,
+    "p1": 1285,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1354,
+   "err_px": 23,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% cerebral infarct size",
+   "confidence_0_to_1": 0.8,
+   "note": "Seven bars; MCAO is the untreated control and NBP and NXT are reference-drug arms. Caption gives n = 6 for the two infarct panels (n = 15 for the behavioural and water-content panels) and the methods say mean +/- standard deviation. The whisker's two caps gave 5.6 and 5.7 and were averaged. The panel is small on the page; read from a 12x crop."
+  }
+ ]
+}

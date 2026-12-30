@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01186",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly assigned\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Males, 230-280 g; baseline similarity between groups not stated."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for outcome assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Survival reported; infarct n=4 per group, selection from survivors not explained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described outcomes."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis or conflict problem evident."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "MCAO-group survival only 54%: strong survivor selection for infarct volume. Only room temperature controlled. Chloral hydrate anaesthesia."
+}

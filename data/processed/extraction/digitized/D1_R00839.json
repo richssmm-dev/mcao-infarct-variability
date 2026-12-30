@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00839",
+ "groups": [
+  {
+   "group_id": "R00839_g01",
+   "figure_id": "Fig 2d",
+   "panel": "D MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00839_f2d_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 394,
+    "v0": 0,
+    "p1": 34,
+    "v1": 45,
+    "scale": "linear"
+   },
+   "mean_px": 104,
+   "err_px": 67,
+   "mean": 36.25,
+   "dispersion_value": 4.63,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral side",
+   "confidence_0_to_1": 0.85,
+   "note": "Crop box 0.58,0.17,0.93,0.37 of page 4; bar from zero."
+  }
+ ]
+}

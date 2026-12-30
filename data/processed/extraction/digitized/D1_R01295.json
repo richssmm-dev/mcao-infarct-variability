@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01295",
+ "groups": [
+  {
+   "group_id": "R01295_g01",
+   "figure_id": "Fig 3",
+   "panel": "(b) cortex",
+   "image": "data/raw/pdf_pages/fig_R01295_f3d_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 830,
+    "v0": 0,
+    "p1": 91,
+    "v1": 90,
+    "scale": "linear"
+   },
+   "mean_px": 282,
+   "err_px": 203,
+   "mean": 66.74,
+   "dispersion_value": 9.62,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Fig 3b has three regions (cortex, striatum, hippocampus) for the HCHF+MCAO+vehicle bar; no combined total drawn. Cortex digitised only (striatum approx 37 mm3 and hippocampus approx 7 mm3 not digitised). Calibration on 4x upscaled image crop. Single bar; error bar upper end only."
+  }
+ ]
+}

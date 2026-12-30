@@ -1,0 +1,121 @@
+{
+ "articles": [
+  {
+   "id": "R00118",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "untreated embolic stroke (ES) model, 72 h H&E",
+     "species": "rat",
+     "occlusion": "embolic",
+     "transient_or_permanent": "permanent",
+     "occlusion_min": null,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "IQR",
+     "value_source": "table",
+     "n_reported_how": "exact",
+     "where": "Methods Experimental groups; Results Animal models; Table 3 (n = 6)"
+    },
+    {
+     "label": "untreated pMCAO (distal ligation + 180 min bilateral CCA occlusion) model, 72 h H&E",
+     "species": "rat",
+     "occlusion": "distal",
+     "transient_or_permanent": "permanent",
+     "occlusion_min": null,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "IQR",
+     "value_source": "table",
+     "n_reported_how": "exact",
+     "where": "Methods pMCAO; Table 3 (n = 6); Figure 2A legend"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "yes",
+   "note": "No drug treatment; both ES and pMCAO are untreated model groups, median (IQR) values. Counted as 2 controls; eligibility uncertain. ES n=10 with 4 deaths excluded, giving 6."
+  },
+  {
+   "id": "R00122",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "untreated MCAO, TTC day 15",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Methods TTC staining (N = 5 per group); Results last section (53.8 +/- 2.1%); Figure 8b legend"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct percentage expressed relative to contralateral hemisphere; behaviour n = 10 vs TTC n = 5."
+  },
+  {
+   "id": "R00141",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO/R vehicle (solvent) group, 24 h TTC",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods 2.7, 2.8, 2.11, 2.17; Figure 8E legend (n = 6)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct unit not stated (volume via ImageJ); no numeric value in text. Control is the MCAO/R group given solvent; Mdivi-1 only groups not counted."
+  },
+  {
+   "id": "R00144",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "placebo, 72 h toluidine blue, SH rats",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "mm3",
+     "dispersion_type": "SD",
+     "value_source": "text",
+     "n_reported_how": "range",
+     "where": "Methods Animals (placebo n = 19); Results Infarct volumes; Figure 1 legend (n = 15-16/group)"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "no",
+   "note": "Spontaneously hypertensive rats. Reported 20-million group value is identical to placebo (likely typo). n=19 allocated, 3 placebo died, so 15-16 analysed."
+  },
+  {
+   "id": "R00153",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "untreated MCAO, TTC infarct area (time not stated)",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "unclear",
+     "occlusion_min": null,
+     "unit_category": "area_slice",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "range",
+     "where": "Methods Experiments (10/group), MCAO surgery, TTC assay; Figure 2B legend (n = 4-5)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Nylon embolus inserted via ICA, no reperfusion or duration stated. Infarct is proportion of section area, not volume. Sacrifice timing unclear."
+  }
+ ]
+}

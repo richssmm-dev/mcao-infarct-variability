@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01625",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male rats 220-240 g; no group comparison at baseline reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "\"grouping of animals was conducted in a blinded manner\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Cage arrangement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"researchers did not know which group each of the animals was assigned to\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of animals for TTC not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neurological scoring, not for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Infarct n=3-5 versus neuroscore n=10; difference unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "PGC-1a and p-FOXO3A western blots described; results not reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "RAP and 3-MA doses conflict between Results and Methods; very small infarct groups."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Zoletil (tiletamine, ketamine-like NMDA antagonist) scored 0 on anaesthetic. Blinded assessment refers to neurological scores."
+}

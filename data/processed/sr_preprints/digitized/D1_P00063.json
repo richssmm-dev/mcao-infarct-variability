@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00063",
+ "groups": [
+  {
+   "group_id": "P00063_g01",
+   "figure_id": "Fig 1B",
+   "panel": "IR",
+   "image": "data/raw/preprint_figures/P00063_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 819,
+    "v0": 0,
+    "p1": 204,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 344,
+   "err_px": 25,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "% infarct volume of cerebral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "IR is the untreated ischaemia-reperfusion control. The methods say all data are mean +/- standard deviation, but the paper states a group size only once, in the Figure 7 legend (n = 3, the NSS test), so n is left empty here. The paper carries a second, separate TTC experiment: Figure 8 shows six groups from the miR-27a-3p arm whose IR control reads about 32 against the 38.6 read here. Its legend is the Figure 1 legend copied verbatim - it names Sham, IR and BV and calls them the three groups, which does not match its own six bars. Only Figure 1 is taken, so the study contributes one control group. Read from a 4x crop."
+  }
+ ]
+}

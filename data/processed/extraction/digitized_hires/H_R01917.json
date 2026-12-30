@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01917",
+ "groups": [
+  {
+   "group_id": "R01917_g01",
+   "figure_id": "Fig 4A",
+   "image": "fig_R01917_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 470,
+    "v0": 80,
+    "p1": 118,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 315,
+   "err_px": null,
+   "mean": 88.81,
+   "dispersion_value": null,
+   "dispersion_type": "unknown",
+   "px_per_errorbar": null,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Control bar. Source JPG 708x620 px native (16x upsample). Error bar hidden by triangle data points sitting on the bar-top outline; no cap visible; dispersion unresolved. Mean agrees with previous (89.05)."
+  }
+ ]
+}

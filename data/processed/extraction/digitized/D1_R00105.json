@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00105",
+ "groups": [
+  {
+   "group_id": "R00105_g01",
+   "figure_id": "Fig 2",
+   "panel": "Fig 2",
+   "image": "data/raw/pdf_pages/fig_R00105_f2_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 424,
+    "v0": 0,
+    "p1": 41,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 134,
+   "err_px": 96,
+   "mean": 53.0,
+   "dispersion_value": 7.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% hemisphere infarcted",
+   "confidence_0_to_1": 0.85,
+   "note": "Placebo bar; n in legend 5-7"
+  },
+  {
+   "group_id": "R00105_g02",
+   "figure_id": "Fig 5",
+   "panel": "Fig 5",
+   "image": "data/raw/pdf_pages/fig_R00105_f5_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 451,
+    "v0": 0,
+    "p1": 69,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 198,
+   "err_px": 164,
+   "mean": 53.0,
+   "dispersion_value": 7.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% hemisphere infarcted",
+   "confidence_0_to_1": 0.85,
+   "note": "Placebo bar; n in legend 4-7; panel from page 5 (Fig 5)"
+  }
+ ]
+}

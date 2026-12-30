@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00779",
+ "groups": [
+  {
+   "group_id": "R00779_g01",
+   "figure_id": "Fig 1c (left pair, Vehicle)",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00779_c_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 333,
+    "v0": 0,
+    "p1": 63,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 94,
+   "err_px": 78,
+   "mean": 44.26,
+   "dispersion_value": 2.96,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Low-resolution raster; error bar upward only."
+  },
+  {
+   "group_id": "R00779_g02",
+   "figure_id": "Fig 1c (right pair, Vehicle)",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00779_c_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 333,
+    "v0": 0,
+    "p1": 63,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 105,
+   "err_px": 94,
+   "mean": 42.22,
+   "dispersion_value": 2.04,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Low-resolution raster; error bar upward only."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01237",
+ "groups": [
+  {
+   "group_id": "R01237_g01",
+   "figure_id": "Fig 3f",
+   "panel": "WT infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01237_f3f_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 672,
+    "v0": 0,
+    "p1": 117,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 456,
+   "err_px": 392,
+   "mean": 31.14,
+   "dispersion_value": 9.22,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Mean line and SD caps (392/520) symmetric; individual points also shown; bar baseline 0."
+  },
+  {
+   "group_id": "R01237_g02",
+   "figure_id": "Fig 4j",
+   "panel": "WT MBP loss",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01237_f4j_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 799,
+    "v0": 0,
+    "p1": 92,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 552,
+   "err_px": 428,
+   "mean": 27.95,
+   "dispersion_value": 14.03,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 16,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Mean line and SD caps (428/677) symmetric; axis labelled MBP loss (mm3); baseline 0."
+  }
+ ]
+}

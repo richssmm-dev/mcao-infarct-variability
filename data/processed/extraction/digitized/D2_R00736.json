@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00736",
+ "groups": [
+  {
+   "group_id": "R00736_g01",
+   "figure_id": "Fig 7b (vehicle, total)",
+   "panel": "B total vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00736_B_D2.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 329,
+    "v0": 0,
+    "p1": 47,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 75,
+   "err_px": 68,
+   "mean": 270.2,
+   "dispersion_value": 7.5,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "figure is on PDF p11 (not p7); text reports 109.27 mm3 for another group"
+  }
+ ]
+}

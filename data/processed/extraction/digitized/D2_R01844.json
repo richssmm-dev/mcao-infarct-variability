@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01844",
+ "groups": [
+  {
+   "group_id": "R01844_g01",
+   "figure_id": "Fig. 1C-D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01844_D4_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 595,
+    "v0": 0,
+    "p1": 165,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 225,
+   "err_px": 202,
+   "mean": 43.02,
+   "dispersion_value": 2.68,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct (volume/contralateral hemisphere)",
+   "confidence_0_to_1": 0.7,
+   "note": "Vehicle bar; low-res, error bar caps blurry; bar from 0"
+  },
+  {
+   "group_id": "R01844_g02",
+   "figure_id": "Fig. 1C-D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01844_D4_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 595,
+    "v0": 0,
+    "p1": 165,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 209,
+   "err_px": 190,
+   "mean": 44.88,
+   "dispersion_value": 2.21,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct (volume/contralateral hemisphere)",
+   "confidence_0_to_1": 0.7,
+   "note": "MCAO/R untreated bar; low-res; bar from 0"
+  }
+ ]
+}

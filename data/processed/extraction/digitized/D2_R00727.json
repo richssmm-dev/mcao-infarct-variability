@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00727",
+ "groups": [
+  {
+   "group_id": "R00727_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00727_f2_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 729,
+    "v0": 0,
+    "p1": 412,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 530,
+   "err_px": 473,
+   "mean": 25.11,
+   "dispersion_value": 7.19,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% relative infarct volume (of contralateral hemisphere)",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle bar, error bar drawn upward; bar from zero baseline."
+  }
+ ]
+}

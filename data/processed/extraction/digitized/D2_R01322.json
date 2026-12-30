@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01322",
+ "groups": [
+  {
+   "group_id": "R01322_g01",
+   "figure_id": "Fig 8a",
+   "panel": "vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01322_f8a_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 293,
+    "v0": 0,
+    "p1": 18,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 202,
+   "err_px": 180,
+   "mean": 16.55,
+   "dispersion_value": 4.0,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 4,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Error bar symmetric about bar top; type not stated in legend read; zero baseline."
+  },
+  {
+   "group_id": "R01322_g02",
+   "figure_id": "Fig 8b",
+   "panel": "vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01322_f8b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 300,
+    "v0": 0,
+    "p1": 25,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 89,
+   "err_px": 69,
+   "mean": 38.36,
+   "dispersion_value": 3.64,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 4,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Error bar symmetric; zero baseline."
+  }
+ ]
+}

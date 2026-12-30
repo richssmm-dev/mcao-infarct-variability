@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01039",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Male Wistar rats \"randomly divided by body weight\" into groups (translated). | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Randomisation was by body weight; all male, 280-320 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Computer area measurement; blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Group n varies 7-10; allocated numbers, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, infarct area and necrosis density all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Left carotid surgery in Methods, right MCAO in abstract; infarct area from one slice."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Chinese article read from page images. Chloral hydrate anaesthesia. Only an animal facility licence number; no welfare or ethics statement."
+}

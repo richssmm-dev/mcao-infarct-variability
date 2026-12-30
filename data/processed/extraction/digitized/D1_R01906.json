@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01906",
+ "groups": [
+  {
+   "group_id": "R01906_g01",
+   "figure_id": "Fig 2H",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01906_F2H_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 620,
+    "v0": 0,
+    "p1": 75,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 330,
+   "err_px": 296,
+   "mean": 26.61,
+   "dispersion_value": 3.11,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.75,
+   "note": "vehicle bar; figure on PDF p.6; points overlap so not listed"
+  },
+  {
+   "group_id": "R01906_g02",
+   "figure_id": "Fig 2K",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01906_F2K_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 662,
+    "v0": 0,
+    "p1": 119,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 407,
+   "err_px": 361,
+   "mean": 23.48,
+   "dispersion_value": 4.24,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.75,
+   "note": "vehicle bar; figure on PDF p.6; points overlap so not listed"
+  }
+ ]
+}

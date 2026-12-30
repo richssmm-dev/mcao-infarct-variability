@@ -1,0 +1,33 @@
+{
+ "screen_id": "P00140",
+ "groups": [
+  {
+   "group_id": "P00140_g01",
+   "figure_id": "Fig 12S",
+   "panel": "Con",
+   "image": "data/raw/preprint_figures/P00140_p39.png",
+   "page": 39,
+   "calibration": {
+    "axis": "y",
+    "p0": 1763,
+    "v0": 0,
+    "p1": 1434,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "points_px": [
+    1533,
+    1544,
+    1555,
+    1566,
+    1567,
+    1573
+   ],
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct volume (infarct area over total ischaemic hemisphere area)",
+   "confidence_0_to_1": 0.85,
+   "note": "Con is the untreated MCAO/R control. The infarct quantification is panel S of Figure 12, near the end of a forty-one page paper; Figure 1, which the locator offered, is fibrotic-scar markers. All six animals are plotted and the SD is computed from them, agreeing with the drawn whisker. Methods state six rats per group killed at 7 days and that one researcher blinded to the design measured the infarct area in ImageJ - a blinded outcome assessment worth carrying into the risk-of-bias scoring. Read from a 7x crop."
+  }
+ ]
+}

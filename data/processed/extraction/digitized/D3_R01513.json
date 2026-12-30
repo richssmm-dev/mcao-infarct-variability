@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01513",
+ "groups": [
+  {
+   "group_id": "R01513_g02",
+   "figure_id": "Fig 1C",
+   "panel": "aged vehicle box (third box)",
+   "image": "data/raw/figures/R01513/str-53-e14-g001.jpg",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 211.5,
+    "v0": 0,
+    "p1": 68.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 129.5,
+   "err_px": 106.5,
+   "mean": 45.87,
+   "dispersion_value": 29.94,
+   "dispersion_type": "IQR",
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D2 used median line (50.35) as mean; D1 used the + mean marker",
+   "note": "Mean = + marker (px 129.5). Median 50.35 (px 121.5). Q3 58.74 (px 106.5), Q1 28.8 (px 160). Ticks 0/20/40/60/80 at 211.5/175.5/139.5/104.5/68.5."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01061",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse 45-min filament MCAO used only to show SOX9 upregulation in reactive astrocytes by immunostaining; no infarct volume or size reported.",
+ "ft_where": "Methods (MCAO); Results, Fig 6E",
+ "study": {
+  "doi": "10.1523/JNEUROSCI.3199-16.2017",
+  "first_author": "Sun",
+  "year": 2017,
+  "country": "United States",
+  "journal": "The Journal of Neuroscience",
+  "funding_source": "NIH and Adelson Medical Research Foundation (R01NS075177, HD076892); American Heart Association (12PRE12030048)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

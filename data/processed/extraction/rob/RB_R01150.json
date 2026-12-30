@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01150",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"108 rats survived after the MCAO modeling surgery) were randomly divided into six groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 250-300 g; group similarity not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Controlled environment; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct n=6 from larger groups; selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct volume calculated \"by an investigator who was blinded to the group assignment\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Surgical deaths given per experiment, not per group; n=6 of 12-18 unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes all have reported results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Injection timing contradictory: given after MCAO/R \"established for 72 h\", the outcome time."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Anaesthetic agent not named. Random allocation occurred after surgery, among survivors."
+}

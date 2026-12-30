@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00587",
+ "groups": [
+  {
+   "group_id": "R00587_g01",
+   "figure_id": "Fig 1B pre-treatment vehicle (panel B, left bar)",
+   "image": "data/raw/pdf_pages/fig_R00587_g01_H.png",
+   "page": 2,
+   "dpi": 600,
+   "calibration": {
+    "p0": 764,
+    "v0": 0,
+    "p1": 38,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 246,
+   "err_px": 212,
+   "mean": 14.27,
+   "dispersion_value": 0.94,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 34,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap outer edge used; upper whisker only. Matches previous."
+  },
+  {
+   "group_id": "R00587_g02",
+   "figure_id": "Fig 1B post-treatment vehicle (panel B, right bar)",
+   "image": "data/raw/pdf_pages/fig_R00587_g02_H.png",
+   "page": 2,
+   "dpi": 600,
+   "calibration": {
+    "p0": 764,
+    "v0": 0,
+    "p1": 38,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 265,
+   "err_px": 227,
+   "mean": 13.75,
+   "dispersion_value": 1.04,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 38,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Same y-frame as g01; cap outer edge."
+  }
+ ]
+}

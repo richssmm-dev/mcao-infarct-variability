@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01873",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Randomisation not mentioned in main text."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "'young male animals'; group weights and comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of MRI infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=6-8 per group; allocated numbers, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Cylinder test, infarct volume, haemorrhage and NET outcomes all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Data as mean±SEM; details of design only in supplement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 3,
+ "notes": "Research letter; Methods detail is in the supplement, not in the article file."
+}

@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00163",
+ "groups": [
+  {
+   "group_id": "R00163_g01",
+   "figure_id": "Fig 2",
+   "panel": "saline bar (yellow), dosing at 4 h",
+   "image": "data/raw/pdf_pages/fig_R00163_up_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 673,
+    "v0": 0,
+    "p1": 157,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 157,
+   "err_px": 125,
+   "mean": 50.0,
+   "dispersion_value": 3.1,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 31,
+   "unit": "% infarct size (proportion of ...)",
+   "confidence_0_to_1": 0.7,
+   "note": "Image upscaled 4x from JPG (crop x60-420,y100-280) before gridding; pixels refer to the upscaled image. Calibrated on gridlines 0 and 50. n read from the label above the bar. Legend does not state SD or SEM. Upper error bar only."
+  },
+  {
+   "group_id": "R00163_g02",
+   "figure_id": "Fig 2",
+   "panel": "saline bar (yellow), dosing at 5 h",
+   "image": "data/raw/pdf_pages/fig_R00163_up_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 673,
+    "v0": 0,
+    "p1": 157,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 189,
+   "err_px": 138,
+   "mean": 46.9,
+   "dispersion_value": 4.9,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 28,
+   "unit": "% infarct size (proportion of ...)",
+   "confidence_0_to_1": 0.7,
+   "note": "Image upscaled 4x from JPG (crop x60-420,y100-280) before gridding; pixels refer to the upscaled image. Calibrated on gridlines 0 and 50. n read from the label above the bar. Legend does not state SD or SEM. Upper error bar only."
+  },
+  {
+   "group_id": "R00163_g03",
+   "figure_id": "Fig 2",
+   "panel": "saline bar (yellow), dosing at 6 h",
+   "image": "data/raw/pdf_pages/fig_R00163_up_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 673,
+    "v0": 0,
+    "p1": 157,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 178,
+   "err_px": 127,
+   "mean": 48.0,
+   "dispersion_value": 4.9,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 19,
+   "unit": "% infarct size (proportion of ...)",
+   "confidence_0_to_1": 0.7,
+   "note": "Image upscaled 4x from JPG (crop x60-420,y100-280) before gridding; pixels refer to the upscaled image. Calibrated on gridlines 0 and 50. n read from the label above the bar. Legend does not state SD or SEM. Upper error bar only."
+  }
+ ]
+}

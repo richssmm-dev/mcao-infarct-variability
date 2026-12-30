@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00365",
+ "groups": [
+  {
+   "group_id": "R00365_g01",
+   "figure_id": "Fig 2",
+   "panel": "Total Lesion, Nonalcohol (ketamine)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00365_f2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 450,
+    "v0": 0,
+    "p1": 6,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 202,
+   "err_px": 178,
+   "mean": 55.86,
+   "dispersion_value": 5.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "Plotted bar is Total Lesion (infarct + intermediate staining); infarct lesion alone not plotted. Cortical infarct 11.49 (SEM 2.70), subcortical infarct 8.78 (SEM 2.03) read separately; calibration same."
+  },
+  {
+   "group_id": "R00365_g02",
+   "figure_id": "Fig 2",
+   "panel": "Total Lesion, Nonalcohol (isoflurane)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00365_f2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 450,
+    "v0": 0,
+    "p1": 6,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 187,
+   "err_px": 174,
+   "mean": 59.23,
+   "dispersion_value": 2.93,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "Plotted bar is Total Lesion; infarct lesion alone not plotted. Cortical infarct 0.68 (SEM 0.68), subcortical infarct 5.63 (SEM 1.58) read separately."
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00650",
+ "groups": [
+  {
+   "group_id": "R00650_g02",
+   "figure_id": "Fig 8",
+   "panel": "Day 1 point",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00650_g02_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 672,
+    "v0": 0,
+    "p1": 343,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.2,
+   "closer_to": "neither",
+   "why_they_differed": "Two curves (MD, MK) diverge at day 1; D1 averaged them, D2 refused.",
+   "note": "Day 1: MD 53.2 (err bar ~15.8 lower end), MK 83.6 (err top 114.6). No single group value; error type unstated. Excluded."
+  }
+ ]
+}

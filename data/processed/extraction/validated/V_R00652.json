@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00652",
+ "groups": [
+  {
+   "group_id": "R00652_g01",
+   "figure_id": "Fig. 1b",
+   "image": "fig_R00652_g01_V.png",
+   "calibration": {
+    "p0": 210,
+    "v0": 70,
+    "p1": 672,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 311,
+   "err_px": 299,
+   "mean": 56.88,
+   "dispersion_value": 1.56,
+   "unit": "% of hemispheric infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Printed value was incidentally visible in the page text next to the figure when locating it; measurement is from the figure. Black I/R saline bar; error bar upward only."
+  }
+ ]
+}

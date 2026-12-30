@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00194",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male adults, 300-360 g; no comparison of groups at baseline."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon and caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'In a double-blinded manner infarction volume was calculated'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "36 transient-MCAO rats, 29 in infarct analysis; blood-gas exclusions and deaths not counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, neurology and histology results reported; nitrotyrosine partly 'data not shown'."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Authors affiliated with Inotek, developer of the tested inhibitor INO-1001."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Pentobarbital. Vehicle is 5% dextrose, which may affect control infarct size."
+}

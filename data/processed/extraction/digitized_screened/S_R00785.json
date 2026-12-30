@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00785",
+ "groups": [
+  {
+   "group_id": "R00785_g02",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "fig_R00785_g02_S0.png",
+   "page": null,
+   "calibration": {
+    "p0": 864,
+    "v0": 0,
+    "p1": 522,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean": 133.7,
+   "dispersion_value": 8.0,
+   "dispersion_type": "SEM",
+   "unit": "Volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Saline bar of Total lesion volume (T2WI ex vivo MRI, 3 weeks); unit mm3 confirmed from axis."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01381",
+ "groups": [
+  {
+   "group_id": "R01381_g02",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01381_f2a_D1.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 229,
+    "v0": 0,
+    "p1": 21,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 77,
+   "err_px": 60,
+   "mean": 58.46,
+   "dispersion_value": 6.54,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% ipsilateral hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "vehicle = first group; mean line and SD cap read from scatter plot; low resolution"
+  },
+  {
+   "group_id": "R01381_g03",
+   "figure_id": "Fig 6C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01381_f6c_D1.png",
+   "page": 36,
+   "calibration": {
+    "axis": "y",
+    "p0": 190,
+    "v0": 0,
+    "p1": 22,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 61,
+   "err_px": 48,
+   "mean": 61.43,
+   "dispersion_value": 6.19,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% ipsilateral hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "tMCAO group (first); mean line and SD cap read from scatter plot; low resolution"
+  }
+ ]
+}

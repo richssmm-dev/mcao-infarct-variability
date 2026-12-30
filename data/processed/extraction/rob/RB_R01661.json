@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01661",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'included randomization'; no method in main text (supplement not available)."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult male, 8-10 weeks; two strains; weights and group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'Infarct volume was quantified by blinded observer'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "31 of 235 excluded with reasons (17 deaths), but not broken down by group."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in main-text methods are all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "CD1 and C57BL/6 both used; strain and n per experiment not given in main text."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Temperature reported only during MRI; MCAO anaesthetic not stated in main text (supplement not available)."
+}

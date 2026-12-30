@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00249",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00249_g01",
+   "figure_id": "Fig 1C",
+   "panel": "PBS (n=15)",
+   "image": "data/raw/preprint_figures/P00249_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 2445,
+    "v0": 0,
+    "p1": 2056,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 2193.0,
+   "err_px": 80.0,
+   "dispersion_type": "SD",
+   "n": 15,
+   "unit": "infarct volume, axis unlabelled; the methods quantify T2-weighted MRI in ImageJ and the scale runs 0 to 40, so most likely per cent of hemisphere",
+   "confidence_0_to_1": 0.9,
+   "note": "Hand re-reading of the whisker. Panel C is a scatter with a mean line and caps, not a bar chart. The PBS column holds exactly three horizontal runs, all centred on x 1428: the upper cap at rows 2113 to 2114, the mean line, the widest at 75 pixels, at 2191 to 2195 centred on 2193, and the lower cap at 2273 to 2275 centred on 2274. The caps are 79.5 and 81 pixels from the mean, so 80 was taken. The axis labels the group n = 15 while the caption says SEM with n = 3; that conflict was already flagged and still needs adjudication. This confirms the first reading rather than changing it. Calibration unchanged."
+  }
+ ]
+}

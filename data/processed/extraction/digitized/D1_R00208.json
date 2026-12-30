@@ -1,0 +1,130 @@
+{
+ "screen_id": "R00208",
+ "groups": [
+  {
+   "group_id": "R00208_g01",
+   "figure_id": "Fig 1B/1C (P bar)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00208_B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 279,
+    "v0": 0,
+    "p1": 29,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 118,
+   "err_px": 80,
+   "mean": 322,
+   "dispersion_value": 76,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution figure; bar and error-bar ends read at ~1-2 px precision. Error bar drawn upward only (mean+SD)."
+  },
+  {
+   "group_id": "R00208_g02",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00208_B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 279,
+    "v0": 0,
+    "p1": 29,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 236,
+   "err_px": 201,
+   "mean": 86,
+   "dispersion_value": 70,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Low-resolution figure; bar and error-bar ends read at ~1-2 px precision. Error bar drawn upward only (mean+SD). 1 h bar."
+  },
+  {
+   "group_id": "R00208_g03",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00208_B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 279,
+    "v0": 0,
+    "p1": 29,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 169,
+   "err_px": 112,
+   "mean": 220,
+   "dispersion_value": 114,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Low-resolution figure; bar and error-bar ends read at ~1-2 px precision. Error bar drawn upward only (mean+SD). 2 h bar."
+  },
+  {
+   "group_id": "R00208_g04",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00208_B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 279,
+    "v0": 0,
+    "p1": 29,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 175,
+   "err_px": 141,
+   "mean": 208,
+   "dispersion_value": 68,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Low-resolution figure; bar and error-bar ends read at ~1-2 px precision. Error bar drawn upward only (mean+SD). 3 h bar."
+  },
+  {
+   "group_id": "R00208_g05",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00208_B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 279,
+    "v0": 0,
+    "p1": 29,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 163,
+   "err_px": 134,
+   "mean": 232,
+   "dispersion_value": 58,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Low-resolution figure; bar and error-bar ends read at ~1-2 px precision. Error bar drawn upward only (mean+SD). 4 h bar."
+  }
+ ]
+}

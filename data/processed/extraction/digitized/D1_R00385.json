@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00385",
+ "groups": [
+  {
+   "group_id": "R00385_g04",
+   "figure_id": "Fig 2b",
+   "panel": "b (Total, Egr1+/+ bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00385_fig2b_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 380,
+    "v0": 0,
+    "p1": 41,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 75,
+   "err_px": 31,
+   "mean": 35.99,
+   "dispersion_value": 5.19,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Black bar = Egr1+/+, Total; upper error bar only"
+  }
+ ]
+}

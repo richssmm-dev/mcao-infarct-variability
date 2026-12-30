@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01402",
+ "groups": [
+  {
+   "group_id": "R01402_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01402_3B_D2b.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 330,
+    "v0": 0,
+    "p1": 29,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 67,
+   "err_px": 54,
+   "mean": 52.43,
+   "dispersion_value": 2.59,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution figure. Vehicle bar of ART paper (Biol Pharm Bull); label mentions PBS+DMSO/%HLV experiment 2, which does not match this figure's wording, so group identity uncertain. Bar from zero baseline."
+  }
+ ]
+}

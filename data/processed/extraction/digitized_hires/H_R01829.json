@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01829",
+ "groups": [
+  {
+   "group_id": "R01829_g01",
+   "figure_id": "Fig 6G",
+   "image": "fig_R01829_g01_H.png",
+   "page": 10,
+   "dpi": 600,
+   "calibration": {
+    "p0": 562,
+    "v0": 0,
+    "p1": 77,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 345,
+   "err_px": null,
+   "mean": 36.5,
+   "dispersion_value": null,
+   "dispersion_type": "none drawn (violin plot with median/quartile lines and individual points)",
+   "px_per_errorbar": null,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Panel is a violin plot, no error bar exists. Six triangle points read at 600 dpi (y px 268,328,352,340,368,387 -> 48.5,38.6,34.6,36.6,32.0,28.9): mean 36.5, SD ~6.8, SEM ~2.8 (equals previous 2.82, so the earlier value was probably also derived from points). Dispersion left null as not read from an error bar; points-derived SEM 2.8 offered for information. Median line ~36."
+  }
+ ]
+}

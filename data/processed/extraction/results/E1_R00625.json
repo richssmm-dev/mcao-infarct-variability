@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00625",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Filament MCAO rats with MCAO control group, but outcomes are microvessel density and Notch1-Dll4 expression; no infarct volume reported.",
+ "ft_where": "Abstract; Results; Tables 1-4",
+ "study": {
+  "doi": "",
+  "first_author": "Lin",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

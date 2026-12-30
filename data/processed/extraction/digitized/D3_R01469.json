@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01469",
+ "groups": [
+  {
+   "group_id": "R01469_g01",
+   "figure_id": "Fig 7D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01469_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 162,
+    "v0": 0,
+    "p1": 21.2,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 54.2,
+   "err_px": 49.2,
+   "mean": 30.62,
+   "dispersion_value": 1.43,
+   "dispersion_type": "SD/SEM unverified (upper error bar only)",
+   "n": 18,
+   "unit": "% infarcted area",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D1",
+   "why_they_differed": "D2 found no image (null); D1 read tiny panel with ~1px error",
+   "note": "Bar is MCAO+pc-NC (3rd bar). Pixels in original 709px jpg (g006), read on 6x zoom. n=18 as given by D1/D2, unverified."
+  },
+  {
+   "group_id": "R01469_g02",
+   "figure_id": "Fig 7D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01469_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 162,
+    "v0": 0,
+    "p1": 21.2,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 57.5,
+   "err_px": 52.5,
+   "mean": 29.69,
+   "dispersion_value": 1.42,
+   "dispersion_type": "SD/SEM unverified (upper error bar only)",
+   "n": 18,
+   "unit": "% infarcted area",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D1",
+   "why_they_differed": "D2 found no image (null); D1 read tiny panel with ~1px error",
+   "note": "Bar is MCAO+DMSO (2nd bar). Same panel, 1px = ~0.28 %."
+  }
+ ]
+}

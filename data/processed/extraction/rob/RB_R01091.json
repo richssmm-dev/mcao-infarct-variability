@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01091",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Animals were randomly assigned to groups'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Young adult male Sprague-Dawley rats; 'only 285 + 5 g' used."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "'randomly assigned to groups prior to group labeling'; concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "high",
+   "support": "Behavioural assays 'conducted by the same researcher who conducted MCAO surgeries'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'Analysis of infarct volumes was blind.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Deaths reported, but one outlier (infarct 77%) excluded post hoc, reason unclear."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume, Bederson and cylinder results reported for the experiments described."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Eleven animals from preliminary experiments pooled into randomised groups for infarct analysis."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Isoflurane scored 1 by CAMARADES convention, although this study shows duration-dependent neuroprotection (with or without N2O). Death counts across sections appear inconsistent."
+}

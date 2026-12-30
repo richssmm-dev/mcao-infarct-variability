@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00011",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00011_g01",
+   "figure_id": "Fig 1C",
+   "panel": "Vehicle",
+   "image": "data/raw/preprint_figures/P00011_p12.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 1739.5,
+    "v0": 0,
+    "p1": 1395.5,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 1595,
+   "err_px": 24.5,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "mm2 (infarct area)",
+   "confidence_0_to_1": 0.8,
+   "note": "Second reading. Vehicle by oral gavage against two S44819 doses in permanent distal MCAO; the paper reports no difference between arms. Six markers are plotted over the bar but their outlines run into the bar edge and the error cap, so the mean comes from the bar top at 1595 and the dispersion from the upper cap at 1570.5. The methods state mean plus or minus standard deviation. Ticks at 1395.5, 1481.5, 1567.5, 1653.5 and 1739.5, eighty-six pixels per fifty square millimetres."
+  }
+ ]
+}

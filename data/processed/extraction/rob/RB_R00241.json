@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00241",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 240-300 g; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Neurological evaluators blind; blinding of infarct measurement not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Methods n=6 for drug groups; infarct figure n=2-5, unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "unclear",
+   "support": "Vehicle group neurological score not shown; other described outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Control group sizes not specified; very small infarct groups."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "IEEE EMBS conference proceedings paper, not a journal article. Blinded assessment applies to neurological score only."
+}

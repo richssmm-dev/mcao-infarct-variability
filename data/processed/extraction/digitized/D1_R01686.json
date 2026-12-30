@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01686",
+ "groups": [
+  {
+   "group_id": "R01686_g02",
+   "figure_id": "Fig 5c (NM-Lipo)",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01686_5c_D1c.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 178,
+    "v0": 0,
+    "p1": 64.3,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 87.75,
+   "err_px": 80.75,
+   "mean": 47.63,
+   "dispersion_value": 3.69,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume %",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution JPG (gr5.jpg); pixels read on 4x upscaled crop and divided by 4. NM-Lipo = 3rd bar (blue). Text reports PBS 49.28%."
+  }
+ ]
+}

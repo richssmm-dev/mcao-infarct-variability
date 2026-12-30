@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00042",
+ "groups": [
+  {
+   "group_id": "R00042_g01",
+   "figure_id": "Fig 3A",
+   "panel": "0.5 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00042_3Ab_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 653,
+    "v0": 0,
+    "p1": 105,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 613,
+   "err_px": 573,
+   "mean": 5.84,
+   "dispersion_value": 5.84,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of ipsilateral cortical volume infarcted",
+   "confidence_0_to_1": 0.6,
+   "note": "Line plot, marker centre = mean; upper error cap read; 0 and 80% ticks; low-resolution scan, marker overlaps lower bar"
+  },
+  {
+   "group_id": "R00042_g02",
+   "figure_id": "Fig 3A",
+   "panel": "1 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00042_3Ab_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 653,
+    "v0": 0,
+    "p1": 105,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 540,
+   "err_px": 484,
+   "mean": 16.5,
+   "dispersion_value": 8.17,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of ipsilateral cortical volume infarcted",
+   "confidence_0_to_1": 0.7,
+   "note": "Line plot, marker centre = mean; upper error cap read; 0 and 80% ticks"
+  },
+  {
+   "group_id": "R00042_g03",
+   "figure_id": "Fig 3A",
+   "panel": "2 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00042_3Ab_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 653,
+    "v0": 0,
+    "p1": 105,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 330,
+   "err_px": 248,
+   "mean": 47.15,
+   "dispersion_value": 11.97,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% of ipsilateral cortical volume infarcted",
+   "confidence_0_to_1": 0.75,
+   "note": "Line plot, marker centre = mean; upper error cap read; 0 and 80% ticks"
+  },
+  {
+   "group_id": "R00042_g04",
+   "figure_id": "Fig 3A",
+   "panel": "14 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00042_3Ab_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 653,
+    "v0": 0,
+    "p1": 105,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 358,
+   "err_px": 316,
+   "mean": 43.07,
+   "dispersion_value": 6.13,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% of ipsilateral cortical volume infarcted",
+   "confidence_0_to_1": 0.75,
+   "note": "Line plot, marker centre = mean; upper error cap read; 0 and 80% ticks"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00788",
+ "groups": [
+  {
+   "group_id": "R00788_g01",
+   "figure_id": "Fig 1B",
+   "panel": "IC bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00788_1B5x_D1.png (5x upscaled crop of g001.jpg)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 434,
+    "v0": 0,
+    "p1": 92,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 188,
+   "err_px": 137,
+   "mean": 28.77,
+   "dispersion_value": 5.97,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-resolution source image (707x125 px) upscaled 5x; bar from zero baseline; Cont bar has no infarct."
+  }
+ ]
+}

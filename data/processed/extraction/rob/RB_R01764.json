@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01764",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "'random numbers generated using a computer-based random order generator'."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Adult males, about 8 weeks; '36 mice with similar weights'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "KM 'was the sole individual aware of the treatment group assignments'; surgery by others. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Cages numbered by location; random placement not stated."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "Only KM aware of assignments; anaesthesia and surgery done by other researchers."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No random selection for outcome assessment described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Separate researcher (GB) assessed infarct; only KM knew assignments."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "12 of 30 noncompliant, not broken down by group; counts conflict with 36 allocated."
+  },
+  "selective_reporting": {
+   "judgement": "unclear",
+   "support": "Body weight and intake monitoring described but results not reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Inconsistent design: 36 mice allocated (6+10+10+10) versus 30 randomised, 18 analysed."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Temperature is ambient 36 C during surgery. Sample size justified by replicates only. Randomisation timing statements (before versus after I/R) are confusing."
+}

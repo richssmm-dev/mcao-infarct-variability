@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00480",
+ "groups": [
+  {
+   "group_id": "R00480_g02",
+   "figure_id": "Fig 6",
+   "panel": "vehicle line",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00480_f6_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 333,
+    "v0": 0,
+    "p1": 84,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 95,
+   "err_px": 57,
+   "mean": 19.12,
+   "dispersion_value": 3.05,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct rate",
+   "confidence_0_to_1": 0.8,
+   "note": "Line chart, vehicle marker at 0.5/1/2/4 h; upper error end used. PDF page 5 = journal p.12."
+  },
+  {
+   "group_id": "R00480_g03",
+   "figure_id": "Fig 6",
+   "panel": "vehicle line",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00480_f6_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 333,
+    "v0": 0,
+    "p1": 84,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 93,
+   "err_px": 60,
+   "mean": 19.28,
+   "dispersion_value": 2.65,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct rate",
+   "confidence_0_to_1": 0.8,
+   "note": "Line chart, vehicle marker at 0.5/1/2/4 h; upper error end used. PDF page 5 = journal p.12."
+  },
+  {
+   "group_id": "R00480_g04",
+   "figure_id": "Fig 6",
+   "panel": "vehicle line",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00480_f6_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 333,
+    "v0": 0,
+    "p1": 84,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 85,
+   "err_px": 46,
+   "mean": 19.92,
+   "dispersion_value": 3.13,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct rate",
+   "confidence_0_to_1": 0.8,
+   "note": "Line chart, vehicle marker at 0.5/1/2/4 h; upper error end used. PDF page 5 = journal p.12."
+  },
+  {
+   "group_id": "R00480_g05",
+   "figure_id": "Fig 6",
+   "panel": "vehicle line",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00480_f6_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 333,
+    "v0": 0,
+    "p1": 84,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 96,
+   "err_px": 53,
+   "mean": 19.04,
+   "dispersion_value": 3.45,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct rate",
+   "confidence_0_to_1": 0.8,
+   "note": "Line chart, vehicle marker at 0.5/1/2/4 h; upper error end used. PDF page 5 = journal p.12."
+  }
+ ]
+}

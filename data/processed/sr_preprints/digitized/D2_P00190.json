@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00190",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00190_g01",
+   "figure_id": "Fig 1D (24 h)",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00190_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 901.5,
+    "v0": 0,
+    "p1": 681.5,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 743,
+   "err_px": 7.5,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "ratio of infarction volume to contralateral volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Second reading. Haemorrhagic transformation study: sham, plain MCAO, HT, and two rGAS6 doses; the plain MCAO arm is the comparator, as the queue note says. Panel D is drawn twice, at 24 and 72 hours; the 24-hour panel was read. Caption gives n = 5 to 7 per group for the TTC panels and says the bars are SD, so six was taken as the midpoint. Ticks every 73.5 pixels for 0.2 units. Bars are white with a red outline, so the red mask returns only the two side walls below the top: bar top is the full-width run at 743, the cap the 22-pixel run centred on 735.5, and the three-pixel stem between them at x 1453 to 1455. At 7.5 pixels the whisker is short enough that one pixel is twelve per cent of it, which is why the confidence is low."
+  }
+ ]
+}

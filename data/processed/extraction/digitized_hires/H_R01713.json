@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01713",
+ "groups": [
+  {
+   "group_id": "R01713_g01",
+   "figure_id": "Fig 1B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01713_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 621,
+    "v0": 0,
+    "p1": 47,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 203,
+   "err_px": 177,
+   "mean": 36.41,
+   "dispersion_value": 2.27,
+   "dispersion_type": "error bar as published (SD/SEM per paper)",
+   "px_per_errorbar": 26,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Model bar; source is a 677 px-wide raster (about 5 native px per error bar); upper cap edge read; type per paper (not re-checked). Previous 36.39/2.35."
+  }
+ ]
+}

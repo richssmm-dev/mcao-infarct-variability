@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01132",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"45 healthy male SD rats were randomly divided into 3 groups\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 270-310 g; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Planned numbers match analysed; deaths, exclusions or replacements never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, infarct volume and cytokines reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Garbled dosing schedule; infarct volume units implausible (0.319 %)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 2,
+ "notes": "Anaesthetic not reported. No ethics or welfare statement."
+}

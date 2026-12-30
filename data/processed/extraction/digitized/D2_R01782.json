@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01782",
+ "groups": [
+  {
+   "group_id": "R01782_g01",
+   "figure_id": "Fig 5F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01782_5F_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 303,
+    "v0": 0,
+    "p1": 90,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 133,
+   "err_px": 118,
+   "mean": 23.94,
+   "dispersion_value": 2.12,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Open-circle marker at bar top used as mean; WT Ago-NC (white bar); upper error bar."
+  }
+ ]
+}

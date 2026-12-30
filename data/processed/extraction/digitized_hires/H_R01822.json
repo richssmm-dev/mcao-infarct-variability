@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01822",
+ "groups": [
+  {
+   "group_id": "R01822_g01",
+   "figure_id": "Fig 7C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01822_g01_H.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 513.25,
+    "v0": 0,
+    "p1": 310.75,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 392.9,
+   "err_px": 388.9,
+   "mean": 29.72,
+   "dispersion_value": 0.98,
+   "dispersion_type": "SD (assumed)",
+   "px_per_errorbar": 4.0,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": true,
+   "note": "Source JPG native 644x539; 14x upscale of x300-370,y365-410, px are native image coordinates. Bar edge blurred (grey, JPEG); error bar ~4 native px, so dispersion is approximate (+/-0.3). Cap centre of I/R bar; SD assumed."
+  }
+ ]
+}

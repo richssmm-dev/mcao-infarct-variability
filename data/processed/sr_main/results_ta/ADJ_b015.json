@@ -1,0 +1,11 @@
+{
+ "label": "ADJ:b015@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00710",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Left common carotid artery occlusion, not MCA occlusion"
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "label": "A:b038@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01737",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01738",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01739",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Meta-analysis"
+  },
+  {
+   "id": "R01740",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01741",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01742",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01743",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01744",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In silico GEO dataset analysis only"
+  },
+  {
+   "id": "R01745",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01746",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01747",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01748",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01749",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01750",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01751",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01752",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01753",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01754",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01755",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01756",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01757",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01758",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01759",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01760",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01761",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01762",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01763",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01764",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01765",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01766",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01767",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01768",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01769",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01770",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In silico GEO dataset analysis only"
+  },
+  {
+   "id": "R01771",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01772",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01773",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01774",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01775",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01776",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01777",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  },
+  {
+   "id": "R01778",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO experimental study"
+  }
+ ]
+}

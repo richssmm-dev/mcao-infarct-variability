@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00856",
+ "groups": [
+  {
+   "group_id": "R00856_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B, NS 1d",
+   "image": "data/raw/pdf_pages/fig_R00856_Fig2B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 815,
+    "v0": 0,
+    "p1": 155,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 431,
+   "err_px": 280,
+   "mean": 29.09,
+   "dispersion_value": 11.44,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-res journal JPG (5x upscaled); white bar = NS (saline); error bar drawn upward only."
+  },
+  {
+   "group_id": "R00856_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B, NS 3d",
+   "image": "data/raw/pdf_pages/fig_R00856_Fig2B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 815,
+    "v0": 0,
+    "p1": 155,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 506,
+   "err_px": 436,
+   "mean": 23.41,
+   "dispersion_value": 5.3,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-res journal JPG (5x upscaled)."
+  }
+ ]
+}

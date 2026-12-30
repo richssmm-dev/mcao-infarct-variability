@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00141",
+ "groups": [
+  {
+   "group_id": "P00141_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00141_p13.png",
+   "page": 13,
+   "calibration": {
+    "axis": "y",
+    "p0": 590,
+    "v0": 0,
+    "p1": 292,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 388,
+   "err_px": 24,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "% infarct percentage (infarct sample over total cerebral tissue sample)",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO is the untreated control. The paper never states a group size - no n anywhere in the text or the caption - so n is left empty; the neighbouring scatter panel plots about six points per group but that is the neurological score, not the TTC subset. Dispersion is given only as 'Columns represent the mean SD', with the plus-minus missing. Read from an 8x crop; the panel is small and the reading is correspondingly less certain."
+  }
+ ]
+}

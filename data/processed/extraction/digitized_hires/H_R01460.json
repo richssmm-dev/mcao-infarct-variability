@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01460",
+ "groups": [
+  {
+   "group_id": "R01460_g01",
+   "figure_id": "Fig 3B (I/R bar)",
+   "image": "fig_R01460_3B_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 405,
+    "v0": 40,
+    "p1": 90,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 383,
+   "err_px": 337,
+   "mean": 41.4,
+   "dispersion_value": 2.92,
+   "dispersion_type": "error bar (SD/SEM as reported)",
+   "px_per_errorbar": 46,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Calibrated on ticks 40 and 60; cap centre line used; bar top = upper edge of solid bar."
+  },
+  {
+   "group_id": "R01460_g02",
+   "figure_id": "Fig 7A (siNC bar)",
+   "image": "fig_R01460_7A_H.png",
+   "page": 10,
+   "dpi": 600,
+   "calibration": {
+    "p0": 413,
+    "v0": 40,
+    "p1": 80,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 459,
+   "err_px": 426,
+   "mean": 37.24,
+   "dispersion_value": 1.98,
+   "dispersion_type": "error bar (SD/SEM as reported)",
+   "px_per_errorbar": 33,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Calibrated on ticks 40 and 60; cap centre line used."
+  }
+ ]
+}

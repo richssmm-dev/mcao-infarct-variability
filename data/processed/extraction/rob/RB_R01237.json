@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01237",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"randomly assigned to experimental groups using a lottery drawing box\"."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Age 8–12 weeks given; no weight or baseline comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Lottery box used; concealment from the assigner not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Pathogen-free facility; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"surgeries were performed by an investigator blinded to genotypes\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "MAP2 tissue loss \"measured by a blinded observer\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "35 of 154 excluded (33 deaths, 2 failed ischemia); mortality given per group."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported in Results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Differential mortality (15.9% WT vs 33.8% KO) may cause survivor selection."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Control group is wild-type mice; female arm ovariectomised."
+}

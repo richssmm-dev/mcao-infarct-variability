@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01472",
+ "groups": [
+  {
+   "group_id": "R01472_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01472_Fig1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 232,
+    "v0": 0,
+    "p1": 48,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 103,
+   "err_px": 91,
+   "mean": 175.3,
+   "dispersion_value": 16.3,
+   "dispersion_type": "range",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "box plot: median 175.3, Q1 129.1 (px137), Q3 183.4 (px97), whiskers 120.9-191.6 (px143/91); Model box used as MCAO+saline; dispersion_value is upper whisker minus median; unit mm3 though text says ratio"
+  }
+ ]
+}

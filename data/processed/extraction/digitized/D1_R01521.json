@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01521",
+ "groups": [
+  {
+   "group_id": "R01521_g01",
+   "figure_id": "Fig 3B",
+   "panel": "Fig 3B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01521_3Bz_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 349,
+    "v0": 0,
+    "p1": 30,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 77,
+   "err_px": 65,
+   "mean": 42.63,
+   "dispersion_value": 1.88,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.75,
+   "note": "I/R bar; bar from zero"
+  }
+ ]
+}

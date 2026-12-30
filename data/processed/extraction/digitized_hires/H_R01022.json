@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01022",
+ "groups": [
+  {
+   "group_id": "R01022_g01",
+   "figure_id": "Fig 1e (Vehicle CTX)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01022_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 581.5,
+    "v0": 0,
+    "p1": 63.5,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 231.5,
+   "err_px": 220.5,
+   "mean": 10.14,
+   "dispersion_value": 0.31,
+   "dispersion_type": "error bar as reported (SEM/SD per paper), upper arm",
+   "px_per_errorbar": 11,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Vector-quality render. Convention: centre of cap line (rows 219-222) vs centre of bar-top outline (230-233)."
+  }
+ ]
+}

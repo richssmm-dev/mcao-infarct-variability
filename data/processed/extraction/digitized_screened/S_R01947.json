@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01947",
+ "groups": [
+  {
+   "group_id": "R01947_g02",
+   "figure_id": "Fig 5F",
+   "panel": "F (Control bar, mean+-SEM, MRI T2 after treatment)",
+   "image": "data/raw/pdf_pages/fig_R01947_F.png",
+   "page": 7,
+   "calibration": {
+    "p0": 682,
+    "v0": 0,
+    "p1": 165,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 232.9,
+   "dispersion_value": 34.8,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar top 232.9, SEM cap 267.7 (SEM 34.8); matches previous 234/34. Panel F is a different measure from E (MRI, mean+-SEM); the >5x gap vs g03 is a genuine difference between panels as printed, both axes read mm3."
+  },
+  {
+   "group_id": "R01947_g03",
+   "figure_id": "Fig 5E",
+   "panel": "E (Control box plot, median and IQR)",
+   "image": "data/raw/pdf_pages/fig_R01947_E.png",
+   "page": 7,
+   "calibration": {
+    "p0": 679,
+    "v0": 0,
+    "p1": 160,
+    "v1": 4,
+    "scale": "linear"
+   },
+   "mean": 3.26,
+   "dispersion_value": 1.17,
+   "dispersion_type": "IQR (Q3-Q1; mean is median)",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Median coincides with Q3 (3.26); Q1 2.09. Caption: E is median with IQR (Kruskal-Wallis, TTC staining per Results). Axis printed 'Infarct volume, mm3' but magnitude ~3 vs ~233 in F suggests the E axis unit label is probably wrong (different quantity/unit than F); no number in text to substitute, so kept as printed; flag unit for review."
+  }
+ ]
+}

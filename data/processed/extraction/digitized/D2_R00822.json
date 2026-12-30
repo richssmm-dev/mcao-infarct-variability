@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00822",
+ "groups": [
+  {
+   "group_id": "R00822_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C (MCAO bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00822_f1c_D2.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 314,
+    "v0": 0,
+    "p1": 48,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 131,
+   "err_px": 119,
+   "mean": 55.04,
+   "dispersion_value": 3.61,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline."
+  },
+  {
+   "group_id": "R00822_g02",
+   "figure_id": "Fig 5 (infarct panel, labelled B)",
+   "panel": "Veh(A)+MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00822_f5_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 36,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 137,
+   "err_px": 124,
+   "mean": 49.51,
+   "dispersion_value": 3.92,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero baseline; 5th bar Veh(A)+MCAO."
+  }
+ ]
+}

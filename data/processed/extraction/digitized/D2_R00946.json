@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00946",
+ "groups": [
+  {
+   "group_id": "R00946_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00946_p4_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 972,
+    "v0": 0,
+    "p1": 671,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 746,
+   "err_px": 732,
+   "mean": 45.1,
+   "dispersion_value": 2.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 12,
+   "unit": "% infarct (of contralateral hemisphere)",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO bar; page pixel coordinates"
+  }
+ ]
+}

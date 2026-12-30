@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01336",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly assigned to 4 groups\"; method not stated"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 6-8 weeks, 20 ± 2 g overall; no between-group comparison"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"All in vivo and imaging studies were performed in a blinded manner\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only physiological recording used randomly selected mice"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All in vivo and imaging studies were performed in a blinded manner\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Allocated numbers, deaths and exclusions not reported; TTC n=9"
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Heart rate, blood gases and blood pressure recorded; results absent from main text"
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Knockout and wild type from different suppliers"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Anaesthetic not reported. TTC at 1 week. Supplementary material not checked."
+}

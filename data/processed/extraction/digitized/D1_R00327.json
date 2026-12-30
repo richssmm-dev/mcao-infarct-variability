@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00327",
+ "groups": [
+  {
+   "group_id": "R00327_g01",
+   "figure_id": "Fig 2B (T2WI lesion volume, 24 h)",
+   "panel": "T2 lesion 24 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00327_f2B_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 927,
+    "v0": 0,
+    "p1": 46,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 763,
+   "err_px": 629,
+   "mean": 37.2,
+   "dispersion_value": 30.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; upper error bar only."
+  },
+  {
+   "group_id": "R00327_g02",
+   "figure_id": "Fig 2B (TTC lesion volume, 168 h)",
+   "panel": "TTC 168 h (black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00327_f2B_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 927,
+    "v0": 0,
+    "p1": 46,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 813,
+   "err_px": 762,
+   "mean": 25.9,
+   "dispersion_value": 11.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; upper error bar only."
+  }
+ ]
+}

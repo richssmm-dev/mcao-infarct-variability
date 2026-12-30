@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00520",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Permanent MCAO, vehicle controls, Nissl infarct volume analysed, but values appear only in Table 1, which is absent from the supplied text; mean, dispersion and n unavailable.",
+ "ft_where": "Results 2.1 (Table 1 referenced, missing)",
+ "study": {
+  "doi": "",
+  "first_author": "Papadopoulos",
+  "year": null,
+  "country": "",
+  "journal": "",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

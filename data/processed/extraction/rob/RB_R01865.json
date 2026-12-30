@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01865",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly divided into 5 experimental groups\"; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 12 weeks, 250–280 g overall; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only assessors described as blinded."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "\"6 rats per group underwent\" infarct assessment; random selection not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"researchers conducting the assessments were blinded to the group assignments\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "12 per group split into two sets of 6; deaths and exclusions never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods all appear in Results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Text gives infarct 46% with GMC1 versus 28% IR while claiming reduction."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Ketamine/xylazine. Power analysis claimed without details. TTC applied to 20 µm sections after PFA fixation, which is implausible."
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01469",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Rats 'were assigned' to four groups; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Only overall age and weight ranges given; no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described for animals; only images 'captured randomly'."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Figures give N = 18 per group; deaths and exclusions never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described in vivo outcomes all have results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "N = 18 claimed for mutually exclusive tissue assays (wet/dry, TTC, HE) and time points."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Welfare item based on hospital ethics committee permission (2018-642)."
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00048",
+ "groups": [
+  {
+   "group_id": "P00048_g01",
+   "figure_id": "Fig 3A",
+   "panel": "MCAO (no AGmex)",
+   "image": "data/raw/preprint_figures/P00048_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 1141,
+    "v0": 0,
+    "p1": 626,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 766,
+   "err_px": 69,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Ten bars; the solid black one is MCAO with no AGmex treatment, the untreated control. The locator kept offering page 15, which is the experimental-schedule figure, and page 14, the HPLC chromatogram. Caption gives mean +/- SD, n = 3. Read from a 4x crop that includes the y-axis, after a first crop cut the tick labels off."
+  }
+ ]
+}

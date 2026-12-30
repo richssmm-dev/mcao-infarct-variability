@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01779",
+ "groups": [
+  {
+   "group_id": "R01779_g01",
+   "figure_id": "Fig 2B",
+   "image": "data/raw/figures/R01779/CNS-30-e14707-g006.jpg",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 184.38,
+    "v0": 20,
+    "p1": 33.64,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 100.6,
+   "err_px": 92.33,
+   "mean": 36.67,
+   "dispersion_value": 1.43,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 7.2,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": false,
+   "note": "Vehicle bar (first, black dots); axis starts at 20. Native 709x252 raster (figure file g006 = Fig 2), no extra resolution from rendering; sub-pixel centroids on native pixels. Bar top line (mean) 100.6 sits ~1 px below the midpoint of the two caps (92.33 top, 106.67 bottom = 99.5), so top cap minus bar top gives 1.65 but half the cap-to-cap span gives 1.43; I report the half-span (independent of the offset), px_per_errorbar is the half-span in px. Previous 1.63 is the top-minus-bar-top reading."
+  },
+  {
+   "group_id": "R01779_g02",
+   "figure_id": "Fig 2B",
+   "image": "data/raw/figures/R01779/CNS-30-e14707-g006.jpg",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 184.38,
+    "v0": 20,
+    "p1": 33.64,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 102.0,
+   "err_px": 94.0,
+   "mean": 36.4,
+   "dispersion_value": 1.39,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 7.0,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": false,
+   "note": "Scramble bar (second, red squares); axis starts at 20. Native raster, same method. Bar top 102.0 is ~1 px below cap midpoint (top cap 94.0, bottom cap 108.0 = 101.0): top minus bar top gives 1.59, half cap-to-cap span gives 1.39 (reported). px_per_errorbar is the half-span in px. Previous 1.565 was top-minus-bar-top."
+  }
+ ]
+}

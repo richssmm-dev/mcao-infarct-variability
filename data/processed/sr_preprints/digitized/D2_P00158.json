@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00158",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00158_g01",
+   "figure_id": "Fig 5C",
+   "panel": "DMSO",
+   "image": "data/raw/preprint_figures/P00158_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 1466,
+    "v0": 0,
+    "p1": 1040.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1356.5,
+   "err_px": 28,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Second reading. All three arms in this panel sit under a tMCAO plus ICT bracket, so none of them is a plain untreated model; the DMSO arm is the solvent control within that design and is the one read, which is why the extraction set its control type to vehicle with co-treatment. Caption states mean plus or minus SD. Ticks at 1040.5, 1126, 1211, 1296, 1381 and 1466, 85.1 pixels per ten per cent. Blue cap at 1328.5 and bar top at 1356.5."
+  }
+ ]
+}

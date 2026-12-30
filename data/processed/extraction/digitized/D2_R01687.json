@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01687",
+ "groups": [
+  {
+   "group_id": "R01687_g01",
+   "figure_id": "Fig 3A",
+   "panel": "bar chart",
+   "image": null,
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": null,
+    "v0": null,
+    "p1": null,
+    "v1": null,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 15,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0,
+   "note": "Fig 3A has no untreated MCAO/R group (groups: Sham+AAV8-control-GFP, MCAO/R+AAV8-control-GFP, MCAO/R+AAV8-PGK1-GFP, MCAO/R+CBR-470-1); unreadable."
+  },
+  {
+   "group_id": "R01687_g02",
+   "figure_id": "Fig 3A",
+   "panel": "MCAO/R+AAV8-control-GFP (orange)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01687_3Az_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 699,
+    "v0": 0,
+    "p1": 100,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 465,
+   "err_px": 416,
+   "mean": 23.44,
+   "dispersion_value": 4.91,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 15,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar with overlaid individual points and error bar (type not stated in legend, likely SD); upper cap read, lower cap 508px -> 19.13 (symmetric)."
+  }
+ ]
+}

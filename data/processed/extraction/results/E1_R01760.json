@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01760",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Infarct volume of MCAO vehicle group shown only in Fig 1A (TTC); no n per group stated anywhere; no numeric values in text.",
+ "ft_where": "Methods; Results; Fig 1A legend",
+ "study": {
+  "doi": "",
+  "first_author": "Ji",
+  "year": 2024,
+  "country": "China",
+  "journal": "Aging",
+  "funding_source": "Education Science Planning Project of Henan Province (JKGHYB-0431)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

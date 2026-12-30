@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00119",
+ "groups": [
+  {
+   "group_id": "R00119_g03",
+   "figure_id": "Fig. 2f",
+   "panel": "2h/3h normothermia",
+   "image": "data/raw/pdf_pages/fig_R00119_f2f_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 646,
+    "v0": 0,
+    "p1": 71,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 442,
+   "err_px": 387,
+   "mean": 124.2,
+   "dispersion_value": 33.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R00119_g04",
+   "figure_id": "Fig. 2f",
+   "panel": "2h/8h normothermia",
+   "image": "data/raw/pdf_pages/fig_R00119_f2f_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 646,
+    "v0": 0,
+    "p1": 71,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 234,
+   "err_px": 155,
+   "mean": 250.8,
+   "dispersion_value": 48.1,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "screen_id": "R01908",
+ "groups": [
+  {
+   "group_id": "R01908_g01",
+   "figure_id": "Fig 1D",
+   "panel": "Infarct area, I/R group",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01908_1D_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 865,
+    "v0": 0,
+    "p1": 118,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 370,
+   "err_px": 312,
+   "mean": 26.51,
+   "dispersion_value": 3.1,
+   "dispersion_type": "individual_points",
+   "points": [
+    31.43,
+    29.61,
+    28.43,
+    25.54,
+    26.24,
+    24.31,
+    24.47,
+    21.69
+   ],
+   "n": 8,
+   "unit": "infarct area (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Mean line at 370 px; error bars drawn (upper cap 312 px, lower 430 px, about 3.1-3.2, presumably SD; legend does not state type). Eight individual points read."
+  }
+ ]
+}

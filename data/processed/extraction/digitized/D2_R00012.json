@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00012",
+ "groups": [
+  {
+   "group_id": "R00012_g01",
+   "figure_id": "Fig 2A",
+   "panel": "SHR untreated",
+   "image": "data/raw/pdf_pages/fig_R00012_f2A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 30,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean_px": 147,
+   "err_px": 120,
+   "mean": 341.0,
+   "dispersion_value": 59.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar 3 = SHR untreated (Blood Embolus MCAO). Low-res crop."
+  },
+  {
+   "group_id": "R00012_g02",
+   "figure_id": "Fig 2A",
+   "panel": "WKY untreated",
+   "image": "data/raw/pdf_pages/fig_R00012_f2A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 30,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean_px": 165,
+   "err_px": 139,
+   "mean": 301.1,
+   "dispersion_value": 57.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar 1 = WKY untreated (Blood Embolus MCAO). Low-res crop."
+  },
+  {
+   "group_id": "R00012_g03",
+   "figure_id": "Fig 2A",
+   "panel": "SHR filament RP",
+   "image": "data/raw/pdf_pages/fig_R00012_f2A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 30,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean_px": 125,
+   "err_px": 102,
+   "mean": 389.7,
+   "dispersion_value": 50.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar 5 (RP, SHR filament MCAO), hatched bar."
+  }
+ ]
+}

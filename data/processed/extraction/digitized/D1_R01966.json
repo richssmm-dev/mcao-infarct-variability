@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01966",
+ "groups": [
+  {
+   "group_id": "R01966_g01",
+   "figure_id": "Fig 1B",
+   "panel": "1B MCAO/R",
+   "image": "data/raw/pdf_pages/fig_R01966_1B_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 210,
+    "v0": 0,
+    "p1": 49,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 80,
+   "mean": 44.7,
+   "dispersion_value": 3.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Small crop; error bar end estimated. Zero baseline."
+  }
+ ]
+}

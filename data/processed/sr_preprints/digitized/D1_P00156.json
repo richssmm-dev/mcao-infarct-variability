@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00156",
+ "groups": [
+  {
+   "group_id": "P00156_g01",
+   "figure_id": "Fig 7e",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00156_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 1484.5,
+    "v0": 0,
+    "p1": 1319.5,
+    "v1": 4.0,
+    "scale": "linear"
+   },
+   "mean_px": 1375,
+   "err_px": 24.5,
+   "dispersion_type": "SD",
+   "n": 4,
+   "unit": "axis reads Infarct Volume/% on a 0 to 4.0 scale; the methods define cerebral infarct area (%) as infarct area x 100 / total area, so the drawn numbers are about a tenth of what that formula gives and the units do not reconcile",
+   "confidence_0_to_1": 0.7,
+   "note": "MCAO/R alone is the control; the other arms are an empty lentivirus and NAF-1 overexpression, and the sham bar is marked N/A. The caption gives n = 4 for the TTC panel and mean +/- SD. The extraction had pointed this group at a 12, 24, 48 and 72 hour time course and asked for the 24 hour reading, but that time course is the NAF-1 expression experiment in Figure 1; the only infarct panel in the paper is this one, so the group was re-sited. The axis magnitude does not match the paper's own formula, which would put an untreated MCAO arm near 27 rather than 2.7; the ratio is what this review uses, so the reading stands, but the scale is flagged. Bars and cap located by colour threshold and row profile."
+  }
+ ]
+}

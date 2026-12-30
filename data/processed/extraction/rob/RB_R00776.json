@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00776",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Four groups\" used; no allocation method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Female OVX rats 250-300 g; no group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Four per cage; no random placement described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding of surgeons or caregivers described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct areas \"were measured by a blinded observer\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Infarct n = 5, behaviour n = 10 per group; no explanation; deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods appear in Results."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No evident unit-of-analysis, pooling or conflict problem."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Infarct measured about five weeks after MCAO. Ovariectomised females not counted as comorbidity."
+}

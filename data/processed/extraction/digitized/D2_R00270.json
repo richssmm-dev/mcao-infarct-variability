@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00270",
+ "groups": [
+  {
+   "group_id": "R00270_g01",
+   "figure_id": "Fig 1B",
+   "panel": "model group bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00270_fig1B_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 351,
+    "v0": 0,
+    "p1": 58,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 121,
+   "err_px": 91,
+   "mean": 27.47,
+   "dispersion_value": 3.59,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% total ipsilateral hemisphere (figure axis)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; upper error bar only. Axis labelled % total ipsilateral hemisphere (methods describe weight-based %)."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "label": "FTA:R00008@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00008",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO untreated control (n=10); TTC infarct ratio shown as boxplot with IQR and percentiles.",
+   "where": "Fig. 1 legend; Materials and Methods, Ischemia/reperfusion and infarction areas"
+  }
+ ]
+}

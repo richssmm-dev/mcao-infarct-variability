@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00022",
+ "groups": [
+  {
+   "group_id": "P00022_g01",
+   "figure_id": "Fig 7a",
+   "panel": "BL6",
+   "image": "data/raw/preprint_figures/P00022_p60.png",
+   "page": 60,
+   "calibration": {
+    "axis": "y",
+    "p0": 780.5,
+    "v0": 0,
+    "p1": 433.5,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 550.5,
+   "err_px": 33.5,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "% infarct volume by cresyl violet, 24 h after MCAO",
+   "confidence_0_to_1": 0.7,
+   "note": "BL6 wild type with no treatment is the control; the other arms are PLX5622, a microglial BDNF knockout and a gephyrin mutant. The queue flagged the dispersion as ambiguous because the paper says SD in one place and SEM elsewhere, and the figure legends are not in the extracted text, so I settled both the type and the group size from the panel's own arithmetic. Three markers read cleanly at 21.33, 19.88 and 11.10, and a fourth sits at 14.19; those four average 16.63 against a drawn mean line at 16.57, and their SEM is 2.40 against drawn caps at 2.42. Five points, treating the low marker as two, would give a mean of 16.12 and an SEM of 1.92, which fits neither. SD bars fit neither count. One caveat for the second reading: that low marker is 21 pixels wide where the others are 15, which looks like two markers jittered to the same value, and the lower error cap crosses it. Read by thresholding the column and profiling every row rather than by eye."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00040",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Transient filament MCAO in SOD1 Tg and wild-type mice, but no infarct volume measured; study examined AP-1 expression and binding at 1-4 h only.",
+ "ft_where": "Methods; Results; Figs 1-5",
+ "study": {
+  "doi": "",
+  "first_author": "Huang",
+  "year": 2001,
+  "country": "USA",
+  "journal": "Stroke",
+  "funding_source": "National Institutes of Health grants",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "yes",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01219",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Permanent intraluminal MCAO rats with saline model group, but no infarct volume or size reported; only neurological score, hippocampal NeuN, ELISA, WB, qPCR.",
+ "ft_where": "Results; Figs 1-4; Supplementary Figs S1-S2",
+ "study": {
+  "doi": "",
+  "first_author": "Wang",
+  "year": 2018,
+  "country": "China",
+  "journal": "",
+  "funding_source": "Beijing Municipal Natural Science Foundation (7174299); Beijing Key Laboratory Opening Project (TMCD201601)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

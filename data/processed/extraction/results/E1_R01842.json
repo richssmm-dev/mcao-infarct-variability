@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01842",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Permanent distal MCAO mice with PBS control, but outcomes are behavior, immunostaining and cell culture; no infarct volume or size quantified.",
+ "ft_where": "Results; Methods 4.3-4.4",
+ "study": {
+  "doi": "10.3390/ijms252212065",
+  "first_author": "Tanada",
+  "year": 2024,
+  "country": "Japan",
+  "journal": "International Journal of Molecular Sciences",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

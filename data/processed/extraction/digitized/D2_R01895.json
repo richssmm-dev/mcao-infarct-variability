@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01895",
+ "groups": [
+  {
+   "group_id": "R01895_g01",
+   "figure_id": "Fig 2b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01895_fig2b_mcao_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 535,
+    "v0": 20,
+    "p1": 246,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 388,
+   "err_px": null,
+   "mean": 25.09,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 12,
+   "unit": "infarction area (axis units unlabelled, likely %)",
+   "confidence_0_to_1": 0.4,
+   "note": "MCAO column: mean tick at ~388 px; error bar hidden behind overlapping points so dispersion not readable; left null. Individual points overlap."
+  }
+ ]
+}

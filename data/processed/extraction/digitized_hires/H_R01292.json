@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01292",
+ "groups": [
+  {
+   "group_id": "R01292_g01",
+   "figure_id": "Fig 1C",
+   "image": "fig_R01292_g01_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 168,
+    "v0": 0.2,
+    "p1": 37,
+    "v1": 0.25,
+    "scale": "linear"
+   },
+   "mean_px": 144,
+   "err_px": 109,
+   "mean": 0.2092,
+   "dispersion_value": 0.0133,
+   "dispersion_type": "error bar (SD or SEM not resolved from figure)",
+   "px_per_errorbar": 35,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Saline bar (open). Bar top and cap read at centre of the black line. Mean 0.209 vs previous 0.199 (about 5% higher); dispersion consistent."
+  }
+ ]
+}

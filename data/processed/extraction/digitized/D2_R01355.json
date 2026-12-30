@@ -1,0 +1,40 @@
+{
+ "screen_id": "R01355",
+ "groups": [
+  {
+   "group_id": "R01355_g01",
+   "figure_id": "Fig 1 (group A)",
+   "panel": "scatter, control A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01355_f1c_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 843,
+    "v0": 0,
+    "p1": 28,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 673,
+   "err_px": 657,
+   "mean": 12.5,
+   "dispersion_value": 1.2,
+   "dispersion_type": "SEM",
+   "points": [
+    19.4,
+    15.5,
+    16.1,
+    12.6,
+    11.8,
+    10.5,
+    9.8,
+    8.5,
+    8.5
+   ],
+   "n": 9,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Dot plot with mean line and error bars (caps at 13.7 and 11.3, symmetric ~1.2); type of error bar not stated in legend, likely SEM given 9 points spanning 8.5-19.4 (point SD ~3.6). 9 points counted. Low resolution."
+  }
+ ]
+}

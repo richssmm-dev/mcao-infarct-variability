@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00240",
+ "groups": [
+  {
+   "group_id": "R00240_g01",
+   "figure_id": "Fig. 2",
+   "panel": "infarct volume Control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00240_fig2_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 351,
+    "v0": 0,
+    "p1": 28,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 203,
+   "err_px": 190,
+   "mean": 54.98,
+   "dispersion_value": 4.83,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; upper error bar only."
+  }
+ ]
+}

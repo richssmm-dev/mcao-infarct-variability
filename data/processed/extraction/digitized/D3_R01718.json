@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01718",
+ "groups": [
+  {
+   "group_id": "R01718_g01",
+   "figure_id": "Fig 4d",
+   "panel": "d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01718_g01_D3b.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 556,
+    "v0": 0,
+    "p1": 48,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 147,
+   "err_px": 130,
+   "mean": 48.31,
+   "dispersion_value": 2.0,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D2",
+   "why_they_differed": "low-res upscale; error cap position",
+   "note": "Vehicle+MCAO bar; 5x enlargement; zero baseline; upward error bar only."
+  }
+ ]
+}

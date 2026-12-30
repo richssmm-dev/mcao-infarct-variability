@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01462",
+ "groups": [
+  {
+   "group_id": "R01462_g02",
+   "figure_id": "Fig 7L",
+   "panel": "beta-cyclodextrin (black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01462_g02_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1098,
+    "v0": 0,
+    "p1": 963,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 986.5,
+   "err_px": 981.4,
+   "mean": 24.8,
+   "dispersion_value": 1.13,
+   "dispersion_type": "SEM",
+   "n": 9,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D2",
+   "why_they_differed": "Low-resolution jpg; 1 px error in bar top and cap.",
+   "note": "native-pixel measurement of axis ticks; significance line not mistaken for cap"
+  }
+ ]
+}

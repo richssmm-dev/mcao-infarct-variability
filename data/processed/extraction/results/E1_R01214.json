@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01214",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Mouse 1 h MCAO, LV-Vector control; infarct area only in Fig 1D bars (SEM stated generally) but n per group is never reported.",
+ "ft_where": "Methods; Results; Figure 1D",
+ "study": {
+  "doi": "",
+  "first_author": "Xiong",
+  "year": 2018,
+  "country": "China",
+  "journal": "European Review for Medical and Pharmacological Sciences",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

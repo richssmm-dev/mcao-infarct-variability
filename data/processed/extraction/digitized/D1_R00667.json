@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00667",
+ "groups": [
+  {
+   "group_id": "R00667_g02",
+   "figure_id": "Fig. 2a (72 h I/R bar)",
+   "panel": "a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00667_2a_D1b.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 341,
+    "v0": 0,
+    "p1": 37,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 79,
+   "err_px": 62,
+   "mean": 258.6,
+   "dispersion_value": 16.7,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Open (I/R) bar at 72 h; zero baseline; upper error bar only."
+  }
+ ]
+}

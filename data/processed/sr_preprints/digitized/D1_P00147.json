@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00147",
+ "groups": [
+  {
+   "group_id": "P00147_g01",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO/R (untreated)",
+   "image": "data/raw/preprint_figures/P00147_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 1510,
+    "v0": 0,
+    "p1": 1151,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1212,
+   "err_px": 16,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "% infarct volume (axis title printed as 'Infact volume')",
+   "confidence_0_to_1": 0.85,
+   "note": "The untreated MCAO/R arm is labelled only with a dash under the MCAO/R bracket; agomir-NC is the scrambled-oligo control and is kept separate. Caption gives means +/- SEM, n = 5 per group. Read from a 6x crop."
+  }
+ ]
+}

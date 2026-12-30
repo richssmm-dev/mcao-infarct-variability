@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01260",
+ "groups": [
+  {
+   "group_id": "R01260_g01",
+   "figure_id": "Fig 3B",
+   "panel": "right, MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01260_3B_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 290,
+    "v0": 0,
+    "p1": 28,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": 99,
+   "mean": 40.08,
+   "dispersion_value": 3.66,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Legend does not state error-bar type; SD taken from batch metadata."
+  }
+ ]
+}

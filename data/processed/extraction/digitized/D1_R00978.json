@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00978",
+ "groups": [
+  {
+   "group_id": "R00978_g01",
+   "figure_id": "Fig 2A",
+   "panel": "Control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00978_2Az_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 343,
+    "v0": 0,
+    "p1": 18,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 201,
+   "err_px": 164,
+   "mean": 65.54,
+   "dispersion_value": 17.08,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; error bar symmetric (upper 164px, lower 238px)."
+  },
+  {
+   "group_id": "R00978_g02",
+   "figure_id": "Fig 2A",
+   "panel": "Solutol (vehicle) bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00978_2A_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 343,
+    "v0": 0,
+    "p1": 18,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 169,
+   "err_px": 113,
+   "mean": 80.31,
+   "dispersion_value": 25.89,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; error bar symmetric (upper ~113px, lower ~225px)."
+  }
+ ]
+}

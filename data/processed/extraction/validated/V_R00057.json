@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00057",
+ "groups": [
+  {
+   "group_id": "R00057_g01",
+   "figure_id": "Fig 1A vehicle 0 min",
+   "image": "data/raw/pdf_pages/fig_R00057_V.png",
+   "calibration": {
+    "p0": 940,
+    "v0": 0,
+    "p1": 180,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 433,
+   "err_px": 366,
+   "mean": 166.8,
+   "dispersion_value": 22.0,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Dispersion = SD; zero baseline extrapolated from tick spacing; Table 3/caption text visible in render"
+  },
+  {
+   "group_id": "R00057_g02",
+   "figure_id": "Fig 1A vehicle 30 min",
+   "image": "data/raw/pdf_pages/fig_R00057_V.png",
+   "calibration": {
+    "p0": 940,
+    "v0": 0,
+    "p1": 180,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 410,
+   "err_px": 311,
+   "mean": 174.3,
+   "dispersion_value": 32.6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Dispersion = SD; zero baseline extrapolated"
+  }
+ ]
+}

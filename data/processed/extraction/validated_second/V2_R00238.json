@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00238",
+ "groups": [
+  {
+   "group_id": "R00238_g01",
+   "figure_id": "Infarct volume panel B (page 8)",
+   "image": "fig_R00238_g01_V.png",
+   "calibration": {
+    "p0": 427,
+    "v0": 0,
+    "p1": 162,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 298,
+   "err_px": 283,
+   "mean": 38.94,
+   "dispersion_value": 43.47,
+   "unit": "% volume of contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Panel with Wt vs Tg infarct volume on PDF page 8; labelled B in that figure (figure number masked). Wt bar. dispersion_value is error-bar end (mean+err)."
+  }
+ ]
+}

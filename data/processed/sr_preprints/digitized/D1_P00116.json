@@ -1,0 +1,35 @@
+{
+ "screen_id": "P00116",
+ "groups": [
+  {
+   "group_id": "P00116_g01",
+   "figure_id": "Fig 6B",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00116_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 1200,
+    "v0": 0,
+    "p1": 655,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "points_px": [
+    914,
+    936,
+    954,
+    963,
+    978,
+    1009,
+    1021,
+    1027
+   ],
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "fraction of ipsilateral hemisphere (infarct volume)",
+   "confidence_0_to_1": 0.75,
+   "note": "Scatter with a mean line and short whiskers. Eight points are drawn for this group although the caption says n = 9 mice per group, so the drawn n is used. The whisker is too short to be the SD of the visible spread and too long to be its SEM, so the points were read instead and the sample SD computed from them."
+  }
+ ]
+}

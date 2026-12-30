@@ -1,0 +1,39 @@
+{
+ "screen_id": "R01357",
+ "groups": [
+  {
+   "group_id": "R01357_g01",
+   "figure_id": "Figure 5B",
+   "panel": "B WT bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01357_f5b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 405,
+    "v0": 0,
+    "p1": 103,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 216,
+   "err_px": null,
+   "mean": 37.6,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [
+    60.6,
+    51.3,
+    45.3,
+    39.3,
+    39.3,
+    32.6,
+    22.9,
+    15.5
+   ],
+   "n": 9,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "WT bar top read; no error bar visible in the figure (bar outline is thin grey). Only 8 of 9 points distinguishable (one overlapped); mean of 8 read points 38.3."
+  }
+ ]
+}

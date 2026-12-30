@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01883",
+ "groups": [
+  {
+   "group_id": "R01883_g02",
+   "figure_id": "Fig 3B",
+   "image": "data/raw/pdf_pages/fig_R01883_up.png",
+   "page": null,
+   "dpi": "native 779x509 jpg, 5x upscaled",
+   "calibration": {
+    "p0": 245.4,
+    "v0": 0,
+    "p1": 49.4,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 124.6,
+   "err_px": 117.6,
+   "mean": 24.65,
+   "dispersion_value": 1.43,
+   "dispersion_type": "SEM (assumed)",
+   "px_per_errorbar": 7.0,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source jpg is low resolution (779 px wide), no higher resolution exists. Bar identified as 90 min + reperfusion control because its error bar (1.43) matches previous (1.38); the 1 h control bar would give 24.29 / 2.69. Cap centre convention."
+  },
+  {
+   "group_id": "R01883_g03",
+   "figure_id": "Fig 3B",
+   "image": "data/raw/pdf_pages/fig_R01883_up.png",
+   "page": null,
+   "dpi": "native 779x509 jpg, 5x upscaled",
+   "calibration": {
+    "p0": 245.4,
+    "v0": 0,
+    "p1": 49.4,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 96.0,
+   "err_px": 89.8,
+   "mean": 30.49,
+   "dispersion_value": 1.27,
+   "dispersion_type": "SEM (assumed)",
+   "px_per_errorbar": 6.2,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "2 h + reperfusion control bar. Low-resolution source jpg; cap centre convention."
+  }
+ ]
+}

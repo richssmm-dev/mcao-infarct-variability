@@ -1,0 +1,257 @@
+{
+ "label": "B:b038@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01737",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, vesicle treatment, ischemic tissue rescue"
+  },
+  {
+   "id": "R01738",
+   "d": "include",
+   "code": "INC",
+   "why": "Transient MCAO rats, plant extract treatment"
+  },
+  {
+   "id": "R01739",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Meta-analysis of preclinical studies"
+  },
+  {
+   "id": "R01740",
+   "d": "include",
+   "code": "INC",
+   "why": "Focal cerebral ischemia in transgenic mice, post-ischemic lesion analysis"
+  },
+  {
+   "id": "R01741",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model, penumbral microvascular flow characterisation"
+  },
+  {
+   "id": "R01742",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, sham, model and treatment groups"
+  },
+  {
+   "id": "R01743",
+   "d": "include",
+   "code": "INC",
+   "why": "30 min filament MCAO rats, saline control, TTC damage volume"
+  },
+  {
+   "id": "R01744",
+   "d": "exclude",
+   "code": "E2",
+   "why": "GEO database bioinformatics only, in silico"
+  },
+  {
+   "id": "R01745",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rodents, TEAS treatment, TTC infarct volume"
+  },
+  {
+   "id": "R01746",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, model group vs treatments, infarct volume"
+  },
+  {
+   "id": "R01747",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, I/R group vs EA groups, TTC infarct volume"
+  },
+  {
+   "id": "R01748",
+   "d": "exclude",
+   "code": "E6",
+   "why": "MCAO diabetic mice; only cardiac outcomes assessed, no brain tissue"
+  },
+  {
+   "id": "R01749",
+   "d": "include",
+   "code": "INC",
+   "why": "90 min MCAO rats, control ischemic group, infarct volume"
+  },
+  {
+   "id": "R01750",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R Wistar rats, MCAO/R group vs treated groups"
+  },
+  {
+   "id": "R01751",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO rats, vehicle vs cell therapy, infarct size"
+  },
+  {
+   "id": "R01752",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO animals, ALKBH5 knockdown, TTC infarct size"
+  },
+  {
+   "id": "R01753",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, dexmedetomidine treatment, infarct volume"
+  },
+  {
+   "id": "R01754",
+   "d": "include",
+   "code": "INC",
+   "why": "60 min tMCAo mice, control fluids, infarct volume"
+  },
+  {
+   "id": "R01755",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, DEX treatment, brain injury measures"
+  },
+  {
+   "id": "R01756",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, melatonin doses, ischemic brain area"
+  },
+  {
+   "id": "R01757",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO model, wogonin treatment, infarct size"
+  },
+  {
+   "id": "R01758",
+   "d": "include",
+   "code": "INC",
+   "why": "Single vs recurrent MCAO mice, infarction size compared"
+  },
+  {
+   "id": "R01759",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, glycoside treatment, infarction volume"
+  },
+  {
+   "id": "R01760",
+   "d": "include",
+   "code": "INC",
+   "why": "Thread MCAO mice, melatonin doses, ischemic extent"
+  },
+  {
+   "id": "R01761",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, EA treatment, neurological deficits"
+  },
+  {
+   "id": "R01762",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAo mice with choroid plexus ablation vs controls"
+  },
+  {
+   "id": "R01763",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, rhubarb extract, TTC infarct volume"
+  },
+  {
+   "id": "R01764",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, exosome treatment, infarct ratio"
+  },
+  {
+   "id": "R01765",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO/R mice, PI3Kdelta inhibitor, brain injury"
+  },
+  {
+   "id": "R01766",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, NETs degradation or CIRP inhibition"
+  },
+  {
+   "id": "R01767",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, granule treatment, TTC infarction volume"
+  },
+  {
+   "id": "R01768",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, PBS vs chlorogenic acid"
+  },
+  {
+   "id": "R01769",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with treatment groups, neurological scores"
+  },
+  {
+   "id": "R01770",
+   "d": "exclude",
+   "code": "E2",
+   "why": "GEO dataset analysis only, in silico"
+  },
+  {
+   "id": "R01771",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model, triptolide treatment vs model group"
+  },
+  {
+   "id": "R01772",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, vaspin treatment, cerebral infarction"
+  },
+  {
+   "id": "R01773",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, catalpol treatment"
+  },
+  {
+   "id": "R01774",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, vehicle vs retinoic acid"
+  },
+  {
+   "id": "R01775",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO in neonatal and adult mice, lesion repair compared"
+  },
+  {
+   "id": "R01776",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO rats, chrysin treatment, CIRI"
+  },
+  {
+   "id": "R01777",
+   "d": "include",
+   "code": "INC",
+   "why": "2 h MCAO rats, glycoside treatment, TTC infarct area"
+  },
+  {
+   "id": "R01778",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R in vivo, baicalin, infarct area"
+  }
+ ]
+}

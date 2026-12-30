@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01515",
+ "groups": [
+  {
+   "group_id": "R01515_g01",
+   "figure_id": "Fig 2b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01515_Fig2b_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 397,
+    "v0": 10,
+    "p1": 155,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 176,
+   "err_px": 144,
+   "mean": 46.53,
+   "dispersion_value": 5.29,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "infarction size, % of bilateral cortex",
+   "confidence_0_to_1": 0.75,
+   "note": "p53+/+ + MCAO bar; image upscaled 3x from figure JPG; y axis starts at -10 with bar baseline at -10 (sham bar sits at 0) so bar top values are read against the axis labels."
+  },
+  {
+   "group_id": "R01515_g02",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01515_Fig1b_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 604,
+    "v0": 0,
+    "p1": 245,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 398,
+   "err_px": 380,
+   "mean": 57.38,
+   "dispersion_value": 5.02,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "infarction size, % of contralateral cortex",
+   "confidence_0_to_1": 0.75,
+   "note": "GFP bar (white); upscaled 3x; n not in figure."
+  },
+  {
+   "group_id": "R01515_g03",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01515_Fig1b_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 604,
+    "v0": 0,
+    "p1": 245,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 407,
+   "err_px": 386,
+   "mean": 54.87,
+   "dispersion_value": 5.85,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "infarction size, % of contralateral cortex",
+   "confidence_0_to_1": 0.75,
+   "note": "Scramble shRNA bar; upscaled 3x; n not in figure."
+  }
+ ]
+}

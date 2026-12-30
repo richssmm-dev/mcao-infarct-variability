@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01345",
+ "groups": [
+  {
+   "group_id": "R01345_g01",
+   "figure_id": "Fig 1B",
+   "panel": "Fig 1B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01345_Fig1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 305,
+    "v0": 0,
+    "p1": 48,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 133,
+   "err_px": 128,
+   "mean": 40.2,
+   "dispersion_value": 1.2,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "Control (white) bar from zero"
+  }
+ ]
+}

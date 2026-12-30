@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00990",
+ "groups": [
+  {
+   "group_id": "R00990_g01",
+   "figure_id": "Fig 1 (control bar, 0 h)",
+   "panel": "Control 0 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00990_1_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 40,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 107,
+   "err_px": 70,
+   "mean": 74.33,
+   "dispersion_value": 14.18,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Error-bar type not stated in legend; SD per extraction."
+  },
+  {
+   "group_id": "R00990_g02",
+   "figure_id": "Fig 1 (control bar, 3 h)",
+   "panel": "Control 3 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00990_1_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 40,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 97,
+   "err_px": 83,
+   "mean": 78.16,
+   "dispersion_value": 5.36,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Error-bar type not stated in legend; SD per extraction."
+  },
+  {
+   "group_id": "R00990_g03",
+   "figure_id": "Fig 1 (control bar, 6 h)",
+   "panel": "Control 6 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00990_1_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 40,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 119,
+   "err_px": 85,
+   "mean": 69.73,
+   "dispersion_value": 13.03,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Error-bar type not stated in legend; SD per extraction."
+  },
+  {
+   "group_id": "R00990_g04",
+   "figure_id": "Fig 1 (control bar, 9 h)",
+   "panel": "Control 9 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00990_1_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 40,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 100,
+   "err_px": 58,
+   "mean": 77.01,
+   "dispersion_value": 16.09,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Error-bar type not stated in legend; SD per extraction."
+  }
+ ]
+}

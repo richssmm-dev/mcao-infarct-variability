@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00951",
+ "groups": [
+  {
+   "group_id": "R00951_g02",
+   "figure_id": "Fig 2c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00951_g02_V.png",
+   "calibration": {
+    "p0": 874,
+    "v0": 0,
+    "p1": 231,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 406,
+   "err_px": 336,
+   "mean": 14.56,
+   "dispersion_value": 2.17,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Fig 2c 5 days, black bar = mTNF wt/wt (per legend); volume in mm3 (figure only)."
+  }
+ ]
+}

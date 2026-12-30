@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00155",
+ "groups": [
+  {
+   "group_id": "P00155_g01",
+   "figure_id": "Fig 2b",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00155_p12.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 893,
+    "v0": 0,
+    "p1": 293,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 414,
+   "err_px": 26,
+   "dispersion_type": "SEM",
+   "n": 9,
+   "unit": "infarction volume, unit not stated on the axis or in the text (the axis title carries no unit and runs 0 to 30; from the method it is most likely a percentage)",
+   "confidence_0_to_1": 0.75,
+   "note": "I/R is the untreated control; ISO-1 alone is a drug-only arm without ischaemia. The methods say all data are mean +/- standard mean error (SEM). No per-group n is given, but thirty-six rats were randomised into four groups, so nine per group; recorded as a derivation rather than a stated value. The axis gives no unit at all, which is why confidence is held down. Read from a 5x crop."
+  }
+ ]
+}

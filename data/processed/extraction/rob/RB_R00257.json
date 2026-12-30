@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00257",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Three groups of n=10; allocation method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 250-300 g; 'groups did not differ' in preischemic blood pressure or gases."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Planimetric infarct measurement; blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "35 used, 5 excluded for SAH (three replaced); 10 per group."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "LDF, ECG, physiology and infarct volumes all reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis, pooling or conflict problem apparent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Group membership of excluded animals and 7-day mortality not stated. Halothane/N2O anaesthesia."
+}

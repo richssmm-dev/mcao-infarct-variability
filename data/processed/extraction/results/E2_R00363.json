@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00363",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mainly in vitro astrocyte microarray; three mice with 60-min filament MCAO used for gene expression and GFAP staining, no infarct volume reported.",
+ "ft_where": "Results (p2), Fig 2",
+ "study": {
+  "doi": "10.1016/j.expneurol.2007.10.016",
+  "first_author": "Daginakatte",
+  "year": 2008,
+  "country": "United States",
+  "journal": "Experimental Neurology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

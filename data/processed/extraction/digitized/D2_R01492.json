@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01492",
+ "groups": [
+  {
+   "group_id": "R01492_g01",
+   "figure_id": "Fig 1A",
+   "panel": "infarct volume 48h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01492_1A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 170,
+    "v0": 30,
+    "p1": 37,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 100,
+   "err_px": 89,
+   "mean": 51.05,
+   "dispersion_value": 3.31,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "infarction percentage (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "I/R bar; y axis starts at 30 (non-zero baseline); small figure"
+  }
+ ]
+}

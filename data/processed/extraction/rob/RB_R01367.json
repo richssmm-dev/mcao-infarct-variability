@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01367",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Randomisation not mentioned."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Overall mouse weight and age ranges only; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described for mouse infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "50 mice bought; n=6 and n=10 per group; no deaths or exclusions reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Arterial blood pressure and heart rate measurements described but not reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear additional source identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Anaesthetic agent not named ('After anesthesia')."
+}

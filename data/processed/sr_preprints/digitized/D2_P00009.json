@@ -1,0 +1,72 @@
+{
+ "screen_id": "P00009",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00009_g04",
+   "figure_id": "Fig 1D",
+   "panel": "NOD/ShiLtJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1948.5,
+    "v0": 0,
+    "p1": 1528,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1818,
+   "err_px": 18,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "mm3 (infarct volume)",
+   "confidence_0_to_1": 0.9,
+   "note": "Second reading. Eight founder strains after pMCAO, no treatment arm, so each strain is its own control group. Axis ticks, bar tops and caps all located by threshold and row profile rather than by eye: ticks at 1528, 1633, 1738, 1843.5 and the baseline at 1948.5, a spacing of 105 pixels per ten units. The paper says results are mean plus or minus SEM and gives no group size."
+  },
+  {
+   "group_id": "P00009_g05",
+   "figure_id": "Fig 1D",
+   "panel": "NZO/HILtJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1948.5,
+    "v0": 0,
+    "p1": 1528,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1876,
+   "err_px": 15,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "mm3 (infarct volume)",
+   "confidence_0_to_1": 0.9,
+   "note": "Second reading, same panel and calibration as the other two strains drawn for D2."
+  },
+  {
+   "group_id": "P00009_g08",
+   "figure_id": "Fig 1D",
+   "panel": "CAST/EiJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1948.5,
+    "v0": 0,
+    "p1": 1528,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1920,
+   "err_px": 3,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "mm3 (infarct volume)",
+   "confidence_0_to_1": 0.75,
+   "note": "Second reading. The most resistant strain and much the hardest of the three to read: the bar stands only 28 pixels above the baseline and its cap sits three pixels above the bar top with no visible stem, so the whisker is about a third of a millimetre cubed. A one-pixel slip moves the dispersion by a third of its value, which is the weakest point of this reading."
+  }
+ ]
+}

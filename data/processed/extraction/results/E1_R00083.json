@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00083",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Filament MCAO rats with sham controls; TTC used only to confirm damage, no infarct volume or size quantified for any group.",
+ "ft_where": "Methods p2; Results p3 'MCA Occlusion'",
+ "study": {
+  "doi": "10.1161/01.STR.0000028183.04277.32",
+  "first_author": "Stenman",
+  "year": 2002,
+  "country": "Sweden",
+  "journal": "Stroke",
+  "funding_source": "Swedish Research Council (grant 5958)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

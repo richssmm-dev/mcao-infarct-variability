@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00807",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Sex and weight ranges given; group similarity at baseline not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Vectors coded, but how animals were assigned is not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"All viral vectors were coded, thus the surgeons ... were blinded\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All assessments were by blinded observers.\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths and exclusions not reported; allocated numbers not given (n=9-10/group)."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Main described outcomes reported; some only in supplement."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Littermate controls not stated; vector-study infarct measured only in needle-track sections."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Isoflurane anaesthesia. Blinding of surgeons applies to vector experiments; knockout versus wild-type blinding is only stated for assessment."
+}

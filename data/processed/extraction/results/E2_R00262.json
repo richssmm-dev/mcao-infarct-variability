@@ -1,0 +1,27 @@
+{
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Strain/complication-rate study of filament MCAO in Fischer rats; infarct volumes not measured or reported (only one Fischer rat occluded).",
+ "ft_where": "Discussion p4; Tables 1-2",
+ "study": {
+  "doi": "10.1016/j.jneumeth.2006.02.003",
+  "first_author": "Dittmar",
+  "year": 2006,
+  "country": "Germany",
+  "journal": "Journal of Neuroscience Methods",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": [],
+ "screen_id": "R00262"
+}

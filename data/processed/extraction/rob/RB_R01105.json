@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01105",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"We randomly assigned mice to four groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "All male, 25–30 g, 12–14 weeks; group comparability not reported"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons and caregivers not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random microscope fields stated; random selection of animals not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Sections \"quantified... by investigators blinded to the treatments and groups\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Deaths reported, but analysis subsets do not account for all surviving animals"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in methods are reported"
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No clear other source identified"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "MCAO anaesthetic and body temperature control not reported. File is accepted manuscript without a conflict statement."
+}

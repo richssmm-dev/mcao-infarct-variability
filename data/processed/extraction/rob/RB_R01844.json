@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01844",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "'computer-generated block randomization list... mice were randomly allocated'"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8-10 weeks, 25-30 g; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of the randomisation list not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded observer stated for microglia counts only, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=8 per group; no allocated numbers, deaths or exclusions reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Inconsistent timing: assessment on day 10 versus TTC 3 days after MCAO/R."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Anaesthetic not stated. Blinded assessment credited for immunofluorescence only."
+}

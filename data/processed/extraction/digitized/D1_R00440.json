@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00440",
+ "groups": [
+  {
+   "group_id": "R00440_g01",
+   "figure_id": "Fig 4 bar graph",
+   "panel": "B/C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00440_4B_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 332,
+    "v0": 0,
+    "p1": 27,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 96,
+   "err_px": 82,
+   "mean": 77.4,
+   "dispersion_value": 4.6,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

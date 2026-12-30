@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01586",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'rats were split into 5 groups'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Ten-week-old Wistar, 125±15 g overall; sex not stated, no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding reported for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "12 per group allocated; infarct data are 'triplicate values'; difference unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported in Results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Internal inconsistencies: 24 h versus 48 h reperfusion; post-MCAO dosing called pre-treatment."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Ketamine/xylazine anaesthesia. Declarations say ethics approval 'Not applicable', contradicting the Methods' Institutional Animal Ethical Committee permission."
+}

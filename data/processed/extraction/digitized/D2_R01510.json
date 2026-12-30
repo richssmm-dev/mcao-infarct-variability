@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01510",
+ "groups": [
+  {
+   "group_id": "R01510_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "data/raw/pdf_pages/fig_R01510_Fig1C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 220,
+    "v0": 0,
+    "p1": 154.4,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 174.4,
+   "err_px": 169.6,
+   "mean": 41.71,
+   "dispersion_value": 4.39,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Very low-resolution image (chart ~60 px tall); MCAO bar (middle), zero baseline."
+  },
+  {
+   "group_id": "R01510_g02",
+   "figure_id": "Fig 2A (image file JAH3-10-e022791-g003.jpg)",
+   "panel": "A",
+   "image": "data/raw/pdf_pages/fig_R01510_Fig2A_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 119.4,
+    "v0": 20,
+    "p1": 43.1,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 78.1,
+   "err_px": 70.4,
+   "mean": 41.65,
+   "dispersion_value": 4.04,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Infarct chart of WT MCAO is in file g003 (labelled Figure 2A in text), not g002; zero baseline."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01325",
+ "groups": [
+  {
+   "group_id": "R01325_g01",
+   "figure_id": "Fig 2a",
+   "panel": "Infarct volume, S+P",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01325_f2a_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 224,
+    "v0": 0,
+    "p1": 12,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 73,
+   "err_px": 33,
+   "mean": 28.49,
+   "dispersion_value": 7.55,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean line at 28.5; upper whisker 36.0, lower 20.6 (about 7.7 average SD); individual points not read."
+  }
+ ]
+}

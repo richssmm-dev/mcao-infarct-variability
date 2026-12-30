@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01809",
+ "groups": [
+  {
+   "group_id": "R01809_g02",
+   "figure_id": "Fig 3D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/up_R01809_3D_D3.png (10x upscale of NRR-20-1445-g004.jpg)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1161,
+    "v0": 0,
+    "p1": 120,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 802,
+   "err_px": 705,
+   "mean": 17.24,
+   "dispersion_value": 4.8,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "% infarct area of total",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D2 read cap/axis slightly off; points SD/sqrt5 = 4.81",
+   "note": "Error bar 705-905 px symmetrical; MCAO (vehicle) bar, first bar."
+  }
+ ]
+}

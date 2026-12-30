@@ -1,0 +1,48 @@
+{
+ "screen_id": "R00899",
+ "groups": [
+  {
+   "group_id": "R00899_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00899_f4b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 153,
+    "v0": 0,
+    "p1": 18,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 54,
+   "err_px": 51,
+   "mean": 29.33,
+   "dispersion_value": 0.89,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.55,
+   "note": "Low-res image; M/R+veh bar from zero."
+  },
+  {
+   "group_id": "R00899_g02",
+   "figure_id": "S3 Fig B",
+   "panel": "B",
+   "image": "",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "",
+   "confidence_0_to_1": 0,
+   "note": "S3 Fig not in figure folder (only main figs g001-g008); unreadable."
+  }
+ ]
+}

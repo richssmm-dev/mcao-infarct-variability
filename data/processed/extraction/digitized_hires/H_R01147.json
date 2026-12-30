@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01147",
+ "groups": [
+  {
+   "group_id": "R01147_g01",
+   "figure_id": "Fig 5b (Model bar)",
+   "image": "fig_R01147_g01_H.png",
+   "page": 9,
+   "dpi": 600,
+   "calibration": {
+    "p0": 75,
+    "v0": 50,
+    "p1": 409,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 178,
+   "err_px": 135,
+   "mean": 43.83,
+   "dispersion_value": 2.58,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 43,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Cap centre line; previous 2.725 within reading tolerance."
+  },
+  {
+   "group_id": "R01147_g02",
+   "figure_id": "Fig 5e (Model bar)",
+   "image": "fig_R01147_g02_H.png",
+   "page": 9,
+   "dpi": 600,
+   "calibration": {
+    "p0": 243,
+    "v0": 50,
+    "p1": 585,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 342,
+   "err_px": 323,
+   "mean": 44.21,
+   "dispersion_value": 1.11,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 19,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": false,
+   "note": "Cap centre line; dispersion 1.11 vs previous 1.42 (reread differs ~22%)."
+  }
+ ]
+}

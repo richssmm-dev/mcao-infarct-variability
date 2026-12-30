@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01290",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"animals were randomly assigned to receive ICA ... transplants\"; method not specified. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Sprague-Dawley, 8 weeks; groups not compared at baseline."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Two per cage; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"All studies were performed by personnel blinded to the treatment condition.\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Sections sampled at random; selection of animals not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All studies were performed by personnel blinded to the treatment condition.\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Group n given (3-10); deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for described outcomes."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Authors declare patents, stock and consultancy linked to the cell product."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Entry required >=80% CBF drop and >75% swing bias. Includes permanent MCAO arms."
+}

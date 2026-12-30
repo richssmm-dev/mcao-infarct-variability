@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00023",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "17O-water MRI method study in rat intraluminal MCAO; lesions shown only on diffusion/perfusion maps, no infarct volume quantified.",
+ "ft_where": "Results, In Vivo Experiments; Fig. 4",
+ "study": {
+  "doi": "10.1002/1522-2594(200006)43:6<876::AID-MRM13>3.0.CO;2-X",
+  "first_author": "de Crespigny",
+  "year": 2000,
+  "country": "USA",
+  "journal": "Magnetic Resonance in Medicine",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "yes",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

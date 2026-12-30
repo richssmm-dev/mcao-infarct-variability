@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00123",
+ "groups": [
+  {
+   "group_id": "R00123_g06",
+   "figure_id": "Fig 1",
+   "panel": "Total (black bar), killed 2 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00123_g06_D3.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 1070,
+    "v0": 0,
+    "p1": 88,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 1014,
+   "err_px": 992,
+   "mean": 11.4,
+   "dispersion_value": 4.5,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "neither",
+   "why_they_differed": "Tiny bar, low-res figure; pixel-level uncertainty dominates.",
+   "note": "Bar from zero, upper error only; +/-1 px = ~0.2 mm3."
+  }
+ ]
+}

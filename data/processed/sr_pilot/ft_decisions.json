@@ -1,0 +1,1262 @@
+{
+ "R00002": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO; AAV9-Control group infarct volume (T2-MRI) reported as mean ± SD, n = 9/group.",
+   "where": "Results, Figure 4 legend; Methods, Focal ischemia and infarct assessment"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO; AAV9-Control MCAO group; T2-MRI infarct volume, mean ± SD, n = 9/group in Fig 4D legend.",
+   "where": "Results, Figure 4 legend (C, D); Methods, Focal ischemia and infarct assessment"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO; AAV9-Control group infarct volume (T2-MRI) reported as mean ± SD, n = 9/group.",
+   "where": "Results, Figure 4 legend; Methods, Focal ischemia and infarct assessment",
+   "by": "A+B"
+  }
+ },
+ "R00007": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO; vehicle group infarct volume (MRI n=9, TTC n=13) shown with mean ± SEM and scatter plots.",
+   "where": "Results, Figure 4 legend (C, E); Methods, tMCAO and Drug administration"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO vehicle group; MRI infarct volume (n=9) and TTC (n=13), mean ± SEM, in Figure 4 legend.",
+   "where": "Results, Figure 4C/E and legend; Methods, Drug administration and tMCAO"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO; vehicle group infarct volume (MRI n=9, TTC n=13) shown with mean ± SEM and scatter plots.",
+   "where": "Results, Figure 4 legend (C, E); Methods, tMCAO and Drug administration",
+   "by": "A+B"
+  }
+ },
+ "R00008": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO untreated control (n=10); TTC infarct ratio shown as boxplot with IQR and percentiles.",
+   "where": "Fig. 1 legend; Materials and Methods, Ischemia/reperfusion and infarction areas"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO untreated control (n=10); TTC infarct ratio shown as boxplot with IQR in Fig 1.",
+   "where": "Methods, Ischemia/reperfusion and infarct measurement; Results, Fig. 1 legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO untreated control (n=10); TTC infarct ratio shown as boxplot with IQR and percentiles.",
+   "where": "Fig. 1 legend; Materials and Methods, Ischemia/reperfusion and infarction areas",
+   "by": "A+B"
+  }
+ },
+ "R00010": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO, untreated ECA-ligation group; TTC lesion volume 24.0 ± 14.7% (SD), n=23.",
+   "where": "Results, lesion volume section and Figure 6A legend; Methods, Mouse model of MCAO"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO, untreated ECA-ligation group; TTC lesion volume 24.0 ± 14.7% (SD), n=23.",
+   "where": "Results, lesion volume section and Figure 6A; Methods, Mouse model of MCAO"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO, untreated ECA-ligation group; TTC lesion volume 24.0 ± 14.7% (SD), n=23.",
+   "where": "Results, lesion volume section and Figure 6A legend; Methods, Mouse model of MCAO",
+   "by": "A+B"
+  }
+ },
+ "R00014": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse FeCl3 distal MCAo and tMCAo; vehicle groups lesion volume as mean ± SD, n=7 (Fig 2C) and n=8-10 (Fig 5B).",
+   "where": "Results, Figure 2F and Figure 5D legends; Methods, MCAo models"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse FeCl3 distal MCAo vehicle group; cresyl violet lesion volume, mean ± SD, n=7 per group (Fig 2C/F legends).",
+   "where": "Results, Figure 2 legend (C, F); Methods, Distal FeCl3 MCAo model"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse FeCl3 distal MCAo and tMCAo; vehicle groups lesion volume as mean ± SD, n=7 (Fig 2C) and n=8-10 (Fig 5B).",
+   "where": "Results, Figure 2F and Figure 5D legends; Methods, MCAo models",
+   "by": "A+B"
+  }
+ },
+ "R00025": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 60-min MCAO model group (vehicle); TTC infarct volume mean ± SEM, n=6 per group.",
+   "where": "Results, Figure 2 legend (C); Methods, MCAO Models and Measurement of Infarct Volume"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO model group (vehicle); TTC infarct volume, mean ± SEM, n=6 per group in Fig 2 legend.",
+   "where": "Results, Figure 2B-C legend; Methods, MCAO models and Measurement of Infarct Volume"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 60-min MCAO model group (vehicle); TTC infarct volume mean ± SEM, n=6 per group.",
+   "where": "Results, Figure 2 legend (C); Methods, MCAO Models and Measurement of Infarct Volume",
+   "by": "A+B"
+  }
+ },
+ "R00026": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 60-min MCAO; vehicle-treated MCAO group; TTC infarct volume in Fig 1C; n=5; mean ± SD stated.",
+   "where": "Methods (MCAO, TTC, Statistical analysis); Results PPI reduces infarct volume; Fig. 1B-C legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 60-min filament MCAO, vehicle group TTC infarct volume in Fig 1C, n=5, mean ± SD stated.",
+   "where": "Methods (MCAO, TTC, Statistical analysis); Results 1, Fig 1C legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 60-min MCAO; vehicle-treated MCAO group; TTC infarct volume in Fig 1C; n=5; mean ± SD stated.",
+   "where": "Methods (MCAO, TTC, Statistical analysis); Results PPI reduces infarct volume; Fig. 1B-C legend",
+   "by": "A+B"
+  }
+ },
+ "R00027": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2-h intraluminal MCAO; untreated model group; TTC infarct ratio in Fig 2B, mean ± SEM, n=5 per analysis.",
+   "where": "Results Quantitative analysis; Fig. 2B legend; Methods TTC staining, Statistical analysis"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2-h suture MCAO untreated model group; TTC infarct ratio in Fig 2B, mean ± SEM, n=5 per analysis.",
+   "where": "Results 'Quantitative analysis' and Fig 2 legend; Methods TTC; Statistical analysis"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2-h intraluminal MCAO; untreated model group; TTC infarct ratio in Fig 2B, mean ± SEM, n=5 per analysis.",
+   "where": "Results Quantitative analysis; Fig. 2B legend; Methods TTC staining, Statistical analysis",
+   "by": "A+B"
+  }
+ },
+ "R00028": {
+  "A": {
+   "d": "exclude",
+   "code": "E6",
+   "why": "Mouse MCAO with untreated MCAO group and TTC infarct (mean ± SD), but no animal n stated for in vivo groups.",
+   "where": "Results Se Treatment Alleviates Cerebral I/R Injury; Fig. 1 and Fig. 5 legends (n=3 only for cell figures)"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E6",
+   "why": "Mouse MCAO group infarct shown (SD stated) but no in vivo animal number reported anywhere; n=3 applies only to cell experiments.",
+   "where": "Results Fig 1F/5B legends; Methods Animals; n=3 only in Figs 2-4 (N2a cells)"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E6",
+   "why": "Mouse MCAO with untreated MCAO group and TTC infarct (mean ± SD), but no animal n stated for in vivo groups.",
+   "where": "Results Se Treatment Alleviates Cerebral I/R Injury; Fig. 1 and Fig. 5 legends (n=3 only for cell figures)",
+   "by": "A+B"
+  }
+ },
+ "R00032": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90-min MCAO/R; PBS-treated MCAO/R control; TTC infarct % in Fig 2b; mean ± SD general; n derivable (>=15 per group).",
+   "where": "Methods 2.1, 2.5, 2.10; Results 3.2; Fig. 2b legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90-min suture MCAO/R + PBS control; TTC infarct % in Fig 2b, mean ± SD; group n only approximate (>=15 survivors).",
+   "where": "Methods 2.1, 2.3, 2.5, 2.10; Results 3.2 Fig 2b"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90-min MCAO/R; PBS-treated MCAO/R control; TTC infarct % in Fig 2b; mean ± SD general; n derivable (>=15 per group).",
+   "where": "Methods 2.1, 2.5, 2.10; Results 3.2; Fig. 2b legend",
+   "by": "A+B"
+  }
+ },
+ "R00033": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 120-min intraluminal MCAO; sedentary MCAO control; TTC infarct 175.9 ± 13.5 mm3 (SD), n=12/group.",
+   "where": "Results 2.3, Fig. 2; Methods 3.2 and 3.3"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 120-min suture MCAO without exercise (untreated); TTC infarct 175.9 ± 13.5 mm3 mean ± SD, n=12/group.",
+   "where": "Results 2.3 Fig 2; Methods 3.2, 3.3, 3.6, 3.8"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 120-min intraluminal MCAO; sedentary MCAO control; TTC infarct 175.9 ± 13.5 mm3 (SD), n=12/group.",
+   "where": "Results 2.3, Fig. 2; Methods 3.2 and 3.3",
+   "by": "A+B"
+  }
+ },
+ "R00034": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 1-h filament MCAO/R; untreated IS/R group; TTC infarct volume in Fig 1B, n=6, mean ± SD.",
+   "where": "Methods MCAO model, TTC; Results Fig. 1A-B legend; Fig. 2C-D"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 1-h filament MCAO; IS/R and IS/R+shRNA-NEG control groups with TTC infarct %, n=6, mean ± SD.",
+   "where": "Results Fig 1A-B and Fig 2C-D legends; Methods MCAO, TTC"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 1-h filament MCAO/R; untreated IS/R group; TTC infarct volume in Fig 1B, n=6, mean ± SD.",
+   "where": "Methods MCAO model, TTC; Results Fig. 1A-B legend; Fig. 2C-D",
+   "by": "A+B"
+  }
+ },
+ "R00036": {
+  "A": {
+   "d": "exclude",
+   "code": "E3",
+   "why": "Methods describe Rose Bengal photothrombosis of cortical microvessels, not MCA occlusion, despite 'dMCAo' label.",
+   "where": "Methods, Photothrombotic Stroke Model"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E3",
+   "why": "Methods state Rose Bengal photothrombosis, not MCA occlusion, despite 'dMCAo' label in abstract.",
+   "where": "Materials and Methods, Photothrombotic Stroke Model"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E3",
+   "why": "Methods describe Rose Bengal photothrombosis of cortical microvessels, not MCA occlusion, despite 'dMCAo' label.",
+   "where": "Methods, Photothrombotic Stroke Model",
+   "by": "A+B"
+  }
+ },
+ "R00038": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO, untreated model group, TTC infarct ratio bar chart, n=5, mean±SD stated.",
+   "where": "Methods, Model establishment and Statistical analysis; Results Fig. 2C"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO model group; TTC infarct ratio bar chart (Fig 2C), mean ± SD stated, n = 5.",
+   "where": "Methods, Model establishment and Statistical analysis; Results, Fig. 2 legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO, untreated model group, TTC infarct ratio bar chart, n=5, mean±SD stated.",
+   "where": "Methods, Model establishment and Statistical analysis; Results Fig. 2C",
+   "by": "A+B"
+  }
+ },
+ "R00046": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse thrombin-in-MCA model; untreated MCAO group infarct volume 38.4 mm3, mean±SEM, n=5-9 in Fig. 3 legend.",
+   "where": "Results, Effect of rt-PA on Infarct Volume; Fig. 3 legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse thrombin-embolic MCAO control group; infarct 38.4±7.5 mm3, s.e.m. stated, n = 5-9 (Fig 3).",
+   "where": "Results, Effect of rt-PA on Infarct Volume, Fig. 3 legend; Methods, Statistics"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse thrombin-in-MCA model; untreated MCAO group infarct volume 38.4 mm3, mean±SEM, n=5-9 in Fig. 3 legend.",
+   "where": "Results, Effect of rt-PA on Infarct Volume; Fig. 3 legend",
+   "by": "A+B"
+  }
+ },
+ "R00065": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat clot-embolic MCAO; untreated control TTC infarct 42.41% ± 7.59%, n=8 per group.",
+   "where": "Results, paragraph 1 and Fig. 1 legend; Methods, Animals"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat clot-embolic MCAO untreated control; TTC infarct 42.41% ± 7.59%, n = 8 per group.",
+   "where": "Results, paragraph 1 and Fig. 1 legend; Methods, Animals"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat clot-embolic MCAO; untreated control TTC infarct 42.41% ± 7.59%, n=8 per group.",
+   "where": "Results, paragraph 1 and Fig. 1 legend; Methods, Animals",
+   "by": "A+B"
+  }
+ },
+ "R00070": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO/R untreated group; T2 MRI infarct 12.70 ± 3.51% (SD), n=6.",
+   "where": "Results 3.2 and Fig. 4 legend; Methods 2.1"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO/R untreated group; MRI infarct 12.70 ± 3.51% (SD), n = 6.",
+   "where": "Results 3.2 and Fig. 4 legend; Methods 2.1-2.2"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO/R untreated group; T2 MRI infarct 12.70 ± 3.51% (SD), n=6.",
+   "where": "Results 3.2 and Fig. 4 legend; Methods 2.1",
+   "by": "A+B"
+  }
+ },
+ "R00074": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse suture MCAO; untreated Model group TTC infarct quantified (Fig 4B), mean±SD stated, n=6 derivable (24 mice, 4 groups).",
+   "where": "Methods, Animal experiments and Statistical analysis; Results Fig. 4B"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse suture MCAO Model group; quantified TTC infarct (Fig 4B), mean ± SD stated, n derivable (24 mice, 4 groups).",
+   "where": "Methods, Animal experiments and Statistical analysis; Results, Fig. 4 legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse suture MCAO; untreated Model group TTC infarct quantified (Fig 4B), mean±SD stated, n=6 derivable (24 mice, 4 groups).",
+   "where": "Methods, Animal experiments and Statistical analysis; Results Fig. 4B",
+   "by": "A+B"
+  }
+ },
+ "R00076": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO; PBS-treated MCAO control; TTC infarct volume mean±SEM, n=6 per group in Figure 1b.",
+   "where": "Methods (groups, MCAO, PBS); Results Figure 1b legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO, PBS-treated MCAO group, TTC infarct volume, mean±SEM, n=6 per group in Figure 1b legend.",
+   "where": "Methods; Results, Figure 1b legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO; PBS-treated MCAO control; TTC infarct volume mean±SEM, n=6 per group in Figure 1b.",
+   "where": "Methods (groups, MCAO, PBS); Results Figure 1b legend",
+   "by": "A+B"
+  }
+ },
+ "R00077": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO; untreated MCAO 7d and scrambled-siRNA controls; TTC infarct volume mean±SEM, n=5.",
+   "where": "Results, Fig 3 legend (g); Methods, intraluminal MCAO"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO; untreated MCAO 7d and control siRNA groups; TTC infarct volume mean±SEM, n=5 (Fig 3g).",
+   "where": "Results, Fig. 3f-g legend; Methods, TTC staining"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO; untreated MCAO 7d and scrambled-siRNA controls; TTC infarct volume mean±SEM, n=5.",
+   "where": "Results, Fig 3 legend (g); Methods, intraluminal MCAO",
+   "by": "A+B"
+  }
+ },
+ "R00082": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2 h MCAo, PBS-treated control (diabetic and non-diabetic); H&E lesion volume, mean±SE, n=6-8 per group.",
+   "where": "Methods, Animal model; Results Figure 1B legend; Statistical analysis"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2h MCAo, PBS control (n=7, diabetic; n=5 non-DM), H&E lesion volume, mean±SE (Fig 1B, 14 d).",
+   "where": "Methods, Animal model; Results, Fig. 1B legend; Statistical analysis"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2 h MCAo, PBS-treated control (diabetic and non-diabetic); H&E lesion volume, mean±SE, n=6-8 per group.",
+   "where": "Methods, Animal model; Results Figure 1B legend; Statistical analysis",
+   "by": "A+B"
+  }
+ },
+ "R00091": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 60-min filament MCAO; DMSO vehicle control; TTC infarct volume mean±SEM, n=7 in Figures 2-3.",
+   "where": "Methods, Animals and group assignment; Results Figure 2/3 legends"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 60-min filament MCAO, DMSO vehicle control, TTC infarct volume mean±SEM, n=7 (Figs 2-3 legends).",
+   "where": "Methods, Animals/IV assessment; Results, Figs 2-3 legends"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 60-min filament MCAO; DMSO vehicle control; TTC infarct volume mean±SEM, n=7 in Figures 2-3.",
+   "where": "Methods, Animals and group assignment; Results Figure 2/3 legends",
+   "by": "A+B"
+  }
+ },
+ "R00092": {
+  "A": {
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Vehicle/IgG control infarct area in Fig 3D has no n stated; numerical data only in Supplementary Table S3, not provided.",
+   "where": "Results 3.3; Figure 3D legend; Statistical analysis"
+  },
+  "B": {
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat MCAO vehicle/IgG infarct shown in Fig 3D, but n per group not stated; data only in Supplementary Table S3.",
+   "where": "Results 3.3; Figure 3D legend; Methods 2.7"
+  },
+  "final": {
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Vehicle/IgG control infarct area in Fig 3D has no n stated; numerical data only in Supplementary Table S3, not provided.",
+   "where": "Results 3.3; Figure 3D legend; Statistical analysis",
+   "by": "A+B"
+  }
+ },
+ "R00096": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 1.5 h filament tMCAO, PBS vehicle control; MAP2 infarct area %, mean±SEM, N=5-6/group.",
+   "where": "Methods, Mice; Results, Figure 5B legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 1.5 h filament tMCAO, vehicle group, MAP2-based infarct area %, mean±SEM, N=5-6 (Fig 5B).",
+   "where": "Methods, Mice/tMCAO; Results, NA-1 Reduces Infarction Volume; Fig. 5B legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 1.5 h filament tMCAO, PBS vehicle control; MAP2 infarct area %, mean±SEM, N=5-6/group.",
+   "where": "Methods, Mice; Results, Figure 5B legend",
+   "by": "A+B"
+  }
+ },
+ "R00097": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R untreated group; TTC infarct quantified (Fig 2d); mean ± SD stated; n = 25/group.",
+   "where": "Methods 2.1, 2.5, 2.10; Results 3.1, Figure 2(c,d)"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Untreated MCAO/R rat group; TTC infarct quantified (Fig 2d), mean ± SD stated, n=25/group.",
+   "where": "Methods 2.1, 2.3, 2.5, 2.10; Results 3.1, Figure 2(c,d)"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R untreated group; TTC infarct quantified (Fig 2d); mean ± SD stated; n = 25/group.",
+   "where": "Methods 2.1, 2.5, 2.10; Results 3.1, Figure 2(c,d)",
+   "by": "A+B"
+  }
+ },
+ "R00098": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse distal MCA cautery; vehicle-treated WT control; TTC infarct volume in mm3, mean ± SEM, n = 6/group.",
+   "where": "Methods, Infarct volume quantification; Results, Figure 1b legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse distal MCA cauterization; DMSO vehicle control TTC infarct volume in Fig 1b, mean ± SEM, n=6/group.",
+   "where": "Methods, MCAO and Infarct volume quantification; Fig 1b legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse distal MCA cautery; vehicle-treated WT control; TTC infarct volume in mm3, mean ± SEM, n = 6/group.",
+   "where": "Methods, Infarct volume quantification; Results, Figure 1b legend",
+   "by": "A+B"
+  }
+ },
+ "R00106": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Untreated male/female rats, 2-h MCAO; TTC infarct % reported as mean ± SEM, n = 6 per sex.",
+   "where": "Results, first subsection; Figure 2B legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Untreated male/female rats, 2-h MCAO; TTC infarct % reported as mean±SEM, n=6 per sex (Fig 2B).",
+   "where": "Methods; Results, Infarct volume section; Figure 2B legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Untreated male/female rats, 2-h MCAO; TTC infarct % reported as mean ± SEM, n = 6 per sex.",
+   "where": "Results, first subsection; Figure 2B legend",
+   "by": "A+B"
+  }
+ },
+ "R00110": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAo; untreated SPF AB(-/-) control; MRI infarct volume shown as box plot with min-max, n=18.",
+   "where": "Results, first subsection; Figure 1B legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Untreated SPF AB(-/-) MCAo mice; MRI infarct volume box plot with min-max whiskers, n=18.",
+   "where": "Results, first section; Figure 1B legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAo; untreated SPF AB(-/-) control; MRI infarct volume shown as box plot with min-max, n=18.",
+   "where": "Results, first subsection; Figure 1B legend",
+   "by": "A+B"
+  }
+ },
+ "R00118": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic and distal pMCAO groups, untreated; H&E infarct % median (IQR), n = 6 per model.",
+   "where": "Methods, Experimental groups; Results, Table 3"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Untreated rat embolic and distal pMCAO groups; H&E infarct volume median (IQR), n=6 per model.",
+   "where": "Methods, Experimental groups; Results Animal models, Table 3"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic and distal pMCAO groups, untreated; H&E infarct % median (IQR), n = 6 per model.",
+   "where": "Methods, Experimental groups; Results, Table 3",
+   "by": "A+B"
+  }
+ },
+ "R00122": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO, untreated MCAO group; TTC infarct 53.8 ± 2.1% (SEM), N = 5 per group.",
+   "where": "Methods, TTC staining; Results last subsection; Figure 8b legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Untreated filament-MCAO rats; TTC infarct 53.8 ± 2.1% (SEM stated), n=5 per group.",
+   "where": "Methods, TTC staining and Statistical analysis; Results, last section; Fig 8b"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO, untreated MCAO group; TTC infarct 53.8 ± 2.1% (SEM), N = 5 per group.",
+   "where": "Methods, TTC staining; Results last subsection; Figure 8b legend",
+   "by": "A+B"
+  }
+ },
+ "R00141": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO/R group (solvent) with TTC infarct volume quantified, n=6, results mean ± SD.",
+   "where": "Methods 2.7, 2.8, 2.17; Results 3.6, Figure 8E legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO, untreated/solvent MCAO/R group, TTC infarct quantified in Fig 8E, n=6, mean ± SD stated.",
+   "where": "Methods 2.11, 2.17; Results 3.6, Figure 8E legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO/R group (solvent) with TTC infarct volume quantified, n=6, results mean ± SD.",
+   "where": "Methods 2.7, 2.8, 2.17; Results 3.6, Figure 8E legend",
+   "by": "A+B"
+  }
+ },
+ "R00144": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "SH rat tMCAO placebo group; infarct 150.55 ± 23.11 mm3 (SD), n=19 allocated, n=15-16 analysed.",
+   "where": "Results, Infarct volumes; Figure 1 legend; Statistical analysis"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "SH rats tMCAO, placebo group infarct 150.55 ± 23.11 mm3 (mean ± SD), n=19 placebo, n=15-16 analysed.",
+   "where": "Methods Animals, Statistical analysis; Results Infarct volumes, Figure 1"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "SH rat tMCAO placebo group; infarct 150.55 ± 23.11 mm3 (SD), n=19 allocated, n=15-16 analysed.",
+   "where": "Results, Infarct volumes; Figure 1 legend; Statistical analysis",
+   "by": "A+B"
+  }
+ },
+ "R00152": {
+  "A": {
+   "d": "exclude",
+   "code": "E2",
+   "why": "Bioinformatic re-analysis of public scRNA-seq datasets (GSE208222, GSE61616); no in vivo experiments or infarct data reported.",
+   "where": "Methods, scRNA-seq analysis; Results"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E1",
+   "why": "Bioinformatic re-analysis of public scRNA-seq datasets (GSE208222, GSE61616); no original animal experiments, no infarct volume reported.",
+   "where": "Methods, scRNA-seq analysis; Results, Figures 1-5"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E1",
+   "why": "Bioinformatic re-analysis of public scRNA-seq datasets (GSE208222, GSE61616); no original animal experiments, no infarct volume reported.",
+   "where": "Methods, scRNA-seq analysis; Results, Figures 1-5",
+   "by": "A+B"
+  }
+ },
+ "R00153": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO untreated group; TTC infarct area quantified (Fig 2B), n=4-5, mean ± SD.",
+   "where": "Results, Tissue damage; Figure 2B legend; Methods, TTC staining"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO (nylon filament), untreated MCAO group, TTC infarct area in Fig 2B, n=4-5, mean ± SD.",
+   "where": "Methods, MCAO surgery and TTC assay; Results, Figure 2B legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO untreated group; TTC infarct area quantified (Fig 2B), n=4-5, mean ± SD.",
+   "where": "Results, Tissue damage; Figure 2B legend; Methods, TTC staining",
+   "by": "A+B"
+  }
+ },
+ "R00154": {
+  "A": {
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse tMCAO; TTC infarct only as mean 25% in text, dispersion and n sit in supplementary Fig S1, not received.",
+   "where": "Results, NG2 expressed after tMCAO; Additional file 1 Fig S1a-c"
+  },
+  "B": {
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse tMCAO; TTC infarct only as 25% of section area, quantification in supplementary Fig S1 not provided; dispersion and n unknown.",
+   "where": "Results, NG2 expressed in subset of microglia after tMCAO; Supplementary Fig S1"
+  },
+  "final": {
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse tMCAO; TTC infarct only as mean 25% in text, dispersion and n sit in supplementary Fig S1, not received.",
+   "where": "Results, NG2 expressed after tMCAO; Additional file 1 Fig S1a-c",
+   "by": "A+B"
+  }
+ },
+ "R00162": {
+  "A": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat MCAO saline CI/R group exists, but only H&E/Nissl images, brain water, neuro scores, TUNEL reported; no infarct volume.",
+   "where": "Results, Figure 4 and Figure 5 legends; Methods, Histology"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat MCAO with saline CI/R control, but no infarct volume measured; only H&E/Nissl, edema, neurological score, ELISA.",
+   "where": "Methods, Histology and Measurements of brain edema; Results, Figure 4"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat MCAO saline CI/R group exists, but only H&E/Nissl images, brain water, neuro scores, TUNEL reported; no infarct volume.",
+   "where": "Results, Figure 4 and Figure 5 legends; Methods, Histology",
+   "by": "A+B"
+  }
+ },
+ "R00164": {
+  "A": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "MCAO vehicle group present, but only Evans Blue leakage and hemorrhage reported; no infarct volume.",
+   "where": "Results, NRL-1049 preserves BBB after ischemic stroke; Figure 5"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "MCAO vehicle group exists, but only Evans Blue leakage and hemorrhage reported; no infarct volume measured.",
+   "where": "Results, NRL-1049 preserves the BBB after ischemic stroke; Figure 5"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "MCAO vehicle group present, but only Evans Blue leakage and hemorrhage reported; no infarct volume.",
+   "where": "Results, NRL-1049 preserves BBB after ischemic stroke; Figure 5",
+   "by": "A+B"
+  }
+ },
+ "R00166": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO saline group; TTC infarct quantified (Fig 2C), n=10 per group, mean±SD stated.",
+   "where": "Methods 2.3, 2.5, 2.16; Results 3.2, Figure 2C"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO saline group, TTC infarct quantified in Fig 2C, n=10 per group, data mean ± SD.",
+   "where": "Methods 2.3, 2.5, 2.16; Results 3.2, Figure 2C"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO saline group; TTC infarct quantified (Fig 2C), n=10 per group, mean±SD stated.",
+   "where": "Methods 2.3, 2.5, 2.16; Results 3.2, Figure 2C",
+   "by": "A+B"
+  }
+ },
+ "R00175": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 20-min MCAO, saline vehicle group; infarct volume quantified (Fig 2B), n=6/group, mean±SD.",
+   "where": "Methods, Experimental Procedures; Results, Figure 2B legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 20-min MCAO, saline vehicle group, cresyl violet infarct volume quantified, mean ± SD, n=6/group.",
+   "where": "Methods, Experimental Procedures; Results, Figure 2B legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 20-min MCAO, saline vehicle group; infarct volume quantified (Fig 2B), n=6/group, mean±SD.",
+   "where": "Methods, Experimental Procedures; Results, Figure 2B legend",
+   "by": "A+B"
+  }
+ },
+ "R00177": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90-min MCAO/R group given PBS; TTC infarct volume quantified (Fig 1H), n=3, mean±SD.",
+   "where": "Methods 2.4, 2.6; Results 3.3; Figure 1H legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R group injected PBS; TTC infarct volume quantified (Fig 1H), mean ± SD, n=3.",
+   "where": "Methods 2.4, 2.6; Results 3.3, Figure 1H legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90-min MCAO/R group given PBS; TTC infarct volume quantified (Fig 1H), n=3, mean±SD.",
+   "where": "Methods 2.4, 2.6; Results 3.3; Figure 1H legend",
+   "by": "A+B"
+  }
+ },
+ "R00178": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO vehicle group; infarct 3.38±1.22 mm3 at day 14 (SD stated in Methods); n 6-8/group in same cohort.",
+   "where": "Results, first section (infarct volume text); Methods Statistical analysis; Fig 2 legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO vehicle group; infarct volume 3.38 ± 1.22 mm3 (SD stated in Methods), n per group 4-9 in legends.",
+   "where": "Results, first section (infarct values); Methods, Infarct volumetry and Statistical analysis; Fig 1 legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO vehicle group; infarct 3.38±1.22 mm3 at day 14 (SD stated in Methods); n 6-8/group in same cohort.",
+   "where": "Results, first section (infarct volume text); Methods Statistical analysis; Fig 2 legend",
+   "by": "A+B"
+  }
+ },
+ "R00179": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO group given vehicle; TTC infarct 39.89±2.43%, n=8 per group, dispersion reported.",
+   "where": "Methods, Cerebral Ischemia-Reperfusion Model; Results, QNDP Neuroprotective In Vivo; Figure 1B"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO vehicle group; TTC infarct 39.89% ± 2.43%, mean ± SEM, n=8 per group.",
+   "where": "Methods, Cerebral Ischemia-Reperfusion Model; Results, QNDP Was Neuroprotective In Vivo; Figure 1 legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO group given vehicle; TTC infarct 39.89±2.43%, n=8 per group, dispersion reported.",
+   "where": "Methods, Cerebral Ischemia-Reperfusion Model; Results, QNDP Neuroprotective In Vivo; Figure 1B",
+   "by": "A+B"
+  }
+ },
+ "R00182": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, saline MCAO control; TTC infarct area calculated (Fig 1b, n=5); data mean ± SD stated.",
+   "where": "Methods, Brain TTC Staining and Statistical Analysis; Results Fig 1b legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO group got saline; TTC infarct area (Fig 1b, n=5), data mean ± SD.",
+   "where": "Methods (Model Preparation, Brain TTC, Statistical Analysis); Results Fig 1b legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, saline MCAO control; TTC infarct area calculated (Fig 1b, n=5); data mean ± SD stated.",
+   "where": "Methods, Brain TTC Staining and Statistical Analysis; Results Fig 1b legend",
+   "by": "A+B"
+  }
+ },
+ "R00186": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO and AAV-Empty control groups; MRI infarct volume in Fig 2K, n=10, mean ± SEM stated.",
+   "where": "Methods, MRI and Statistical analysis; Results Fig 2J-K legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO and AAV-Empty control groups; MRI infarct volume quantified, n=10, mean ± SEM.",
+   "where": "Results, Fig 2J-K legend; Methods MRI; Statistical analysis"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO and AAV-Empty control groups; MRI infarct volume in Fig 2K, n=10, mean ± SEM stated.",
+   "where": "Methods, MRI and Statistical analysis; Results Fig 2J-K legend",
+   "by": "A+B"
+  }
+ },
+ "R00190": {
+  "A": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Infarct shown only as representative TTC images (n=3); no infarct quantification, outcomes are BBB tracers, albumin, edema.",
+   "where": "Results, Craniectomy causes BBB disruption without neuronal injury; Fig 3B legend"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Infarct shown only as representative TTC images (n=3/group) without quantification; outcomes are BBB permeability and edema.",
+   "where": "Results, Craniectomy causes BBB disruption without neuronal injury; Fig 3B legend"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Infarct shown only as representative TTC images (n=3); no infarct quantification, outcomes are BBB tracers, albumin, edema.",
+   "where": "Results, Craniectomy causes BBB disruption without neuronal injury; Fig 3B legend",
+   "by": "A+B"
+  }
+ },
+ "R00201": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R non-stimulated control; MRI infarct size in Fig 3c, mean ± SEM, n=4 per group.",
+   "where": "Results, Effects of Hybrid Stimulation on Ischemic Brain Damage; Fig 3 legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO/R untreated group; MRI infarct size (mm2) quantified, mean ± SEM, n=4 per group.",
+   "where": "Results, Fig 3c legend; Methods, Ischemic Stroke"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R non-stimulated control; MRI infarct size in Fig 3c, mean ± SEM, n=4 per group.",
+   "where": "Results, Effects of Hybrid Stimulation on Ischemic Brain Damage; Fig 3 legend",
+   "by": "A+B"
+  }
+ },
+ "R00202": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 30-min MCAO vehicle group; Fluoro-Jade infarct volume 39.6 ± 2.9% (SEM), n=6.",
+   "where": "Results, Zolpidem reduces infarct volume; Fig 1C legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 30-min filament MCAO, vehicle group; infarct 39.6% ± 2.9% (SEM), n=6.",
+   "where": "Results, first section; Fig 1C legend; Methods Transient focal ischemia"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 30-min MCAO vehicle group; Fluoro-Jade infarct volume 39.6 ± 2.9% (SEM), n=6.",
+   "where": "Results, Zolpidem reduces infarct volume; Fig 1C legend",
+   "by": "A+B"
+  }
+ },
+ "R00205": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R group untreated vs DEX; TTC infarct volume quantified, Fig 7A, n=5, mean ± SD.",
+   "where": "Results, DEX alleviated cerebral I/R injury; Fig 7A legend; Methods, Infarct volume measurement"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO group (untreated); TTC infarct volume quantified in Fig 7A, n=5, mean ± SD.",
+   "where": "Methods Infarct volume measurement; Fig 7A legend; Statistical analyses"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R group untreated vs DEX; TTC infarct volume quantified, Fig 7A, n=5, mean ± SD.",
+   "where": "Results, DEX alleviated cerebral I/R injury; Fig 7A legend; Methods, Infarct volume measurement",
+   "by": "A+B"
+  }
+ },
+ "R00207": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse dMCAO, vehicle control; TTC infarct quantified in Fig 2D, n=6, mean ± SEM stated.",
+   "where": "Methods Statistical analysis; Results first section; Fig. 2D legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse dMCAO electrocoagulation, vehicle group, TTC infarct quantified in Fig 2D, n=6, mean ± SEM stated.",
+   "where": "Methods (dMCAO, Experimental design, Statistical analysis); Results Fig. 2D legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse dMCAO, vehicle control; TTC infarct quantified in Fig 2D, n=6, mean ± SEM stated.",
+   "where": "Methods Statistical analysis; Results first section; Fig. 2D legend",
+   "by": "A+B"
+  }
+ },
+ "R00213": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO with vehicle and control IgG groups; TTC infarct summarised in Fig 6b, n=8, mean ± s.e.m.",
+   "where": "Methods Animal model, Statistical analysis; Results Effect of M4M in stroke; Fig. 6b legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO with vehicle and IgG control groups; TTC infarct area quantified (Fig 6b), n=8, mean ± s.e.m.",
+   "where": "Methods (Animal model, Statistical analysis); Results 'Effect of M4M in stroke', Fig. 6b legend"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO with vehicle and control IgG groups; TTC infarct summarised in Fig 6b, n=8, mean ± s.e.m.",
+   "where": "Methods Animal model, Statistical analysis; Results Effect of M4M in stroke; Fig. 6b legend",
+   "by": "A+B"
+  }
+ },
+ "R00216": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament tMCAO/pMCAO, untreated stroke group; TTC infarct in Fig 1A-B (49.84%), group n=6, mean±SD/SE stated.",
+   "where": "Methods Subjects, Statistical Analysis; Results Reduced Neurological Deficits, Infarct Volume; Fig. 1A-B"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament tMCAO/pMCAO untreated stroke group; TTC infarct quantified (~49.84%), n=6 per group, mean±SD/SE stated.",
+   "where": "Methods (Subjects, Statistical Analysis); Results 'Reduced Neurological Deficits, Infarct Volume', Fig. 1A-B"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament tMCAO/pMCAO, untreated stroke group; TTC infarct in Fig 1A-B (49.84%), group n=6, mean±SD/SE stated.",
+   "where": "Methods Subjects, Statistical Analysis; Results Reduced Neurological Deficits, Infarct Volume; Fig. 1A-B",
+   "by": "A+B"
+  }
+ },
+ "R00218": {
+  "A": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat pMCAO with untreated model group, but outcomes are Longa score, Nissl cells, 5-HT, Western blot; no infarct volume.",
+   "where": "Methods Neurological Deficit/Nissl/ELISA/Western; Results Figs. 1-4"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat pMCAO with model group, but no infarct volume measured; only Longa score, hypothalamic Nissl counts, 5-HT, Western blots.",
+   "where": "Methods (Neurological Deficit, Nissl, ELISA, Western); Results Figs. 1-4"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat pMCAO with untreated model group, but outcomes are Longa score, Nissl cells, 5-HT, Western blot; no infarct volume.",
+   "where": "Methods Neurological Deficit/Nissl/ELISA/Western; Results Figs. 1-4",
+   "by": "A+B"
+  }
+ },
+ "R00219": {
+  "A": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Mouse DH-MCAO proteomics time course; no infarct volume measured or reported, only proteome and cytokine data.",
+   "where": "Experimental Procedures Study Design; Results and Discussion, Figs. 1-6"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Mouse distal MCAO cortex proteomics; no infarct volume or size reported, only protein, cytokine and albumin data.",
+   "where": "Experimental Procedures, Study Design; Results and Discussion (whole text)"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Mouse DH-MCAO proteomics time course; no infarct volume measured or reported, only proteome and cytokine data.",
+   "where": "Experimental Procedures Study Design; Results and Discussion, Figs. 1-6",
+   "by": "A+B"
+  }
+ },
+ "R00223": {
+  "A": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat MCAO/R with model group, but outcomes are Longa score, open field, HE and sequencing; no infarct volume reported.",
+   "where": "Methods 2.4-2.8; Results 3.1; Fig. 2"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat MCAO/R model group present, but no infarct volume measured; only Longa score, open field, HE staining, RNA sequencing.",
+   "where": "Methods 2.4-2.6; Results 3.1, Fig. 2"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat MCAO/R with model group, but outcomes are Longa score, open field, HE and sequencing; no infarct volume reported.",
+   "where": "Methods 2.4-2.8; Results 3.1; Fig. 2",
+   "by": "A+B"
+  }
+ },
+ "R00228": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAo; fl/fl oil and fl/+ controls; TTC infarct boxplots with n=10-11 and 8-13 stated.",
+   "where": "Results, Fig 3F and Fig 5F legends; Methods, MCAo and Brain lesion measurements"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAo; fl/fl oil-vehicle and littermate controls; TTC infarct boxplots with individual points, n=10-11 per group.",
+   "where": "Results, Figure 3F and Figure 5F legends; Methods, MCAo and Brain lesion measurements"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAo; fl/fl oil and fl/+ controls; TTC infarct boxplots with n=10-11 and 8-13 stated.",
+   "where": "Results, Fig 3F and Fig 5F legends; Methods, MCAo and Brain lesion measurements",
+   "by": "A+B"
+  }
+ },
+ "R00229": {
+  "A": {
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic rat permanent suture MCAO, saline-treated DMCI group; TTC infarct mean±SD in Fig 4B; 30 rats per group.",
+   "where": "Methods, Grouping and Treatment; Results, Fig 4 legend"
+  },
+  "B": {
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent suture MCAO; diabetic saline-treated DMCI control; TTC infarct mean±SD in Figure 4B; 30 rats per group stated.",
+   "where": "Methods, Grouping and Treatment; Results, Figure 4 legend (infarct volume, mean ± SD)"
+  },
+  "final": {
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic rat permanent suture MCAO, saline-treated DMCI group; TTC infarct mean±SD in Fig 4B; 30 rats per group.",
+   "where": "Methods, Grouping and Treatment; Results, Fig 4 legend",
+   "by": "A+B"
+  }
+ },
+ "R00236": {
+  "A": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat MCAO with shNC control, but outcomes were neuro score, H&E, MPO, cytokines, LDH, blots; no infarct volume.",
+   "where": "Results, Silencing PGK1 in rats with MCAO, Fig 6"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat suture MCAO with shNC control, but no infarct volume reported; only neuroscore, H&E, MPO, cytokines, glycolysis markers.",
+   "where": "Results, Figure 6 legend; Methods, Construction of an Ischemia/Reperfusion Model"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat MCAO with shNC control, but outcomes were neuro score, H&E, MPO, cytokines, LDH, blots; no infarct volume.",
+   "where": "Results, Silencing PGK1 in rats with MCAO, Fig 6",
+   "by": "A+B"
+  }
+ },
+ "R00239": {
+  "A": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rater-agreement study; infarct volume only as pooled mice/rats scatter vs neuroscore (n=15), mixed occlusion durations, no group infarct volume.",
+   "where": "Results, Fig 2(e) legend; Methods, Measurement of the ischemic volume"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Inter-rater neuroscore study; infarct volume only in pooled mixed-duration neuroscore correlation (n=15), no control-group infarct volume or dispersion.",
+   "where": "Results, Figure 2(e) legend; Methods, Measurement of the ischemic volume"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rater-agreement study; infarct volume only as pooled mice/rats scatter vs neuroscore (n=15), mixed occlusion durations, no group infarct volume.",
+   "where": "Results, Fig 2(e) legend; Methods, Measurement of the ischemic volume",
+   "by": "A+B"
+  }
+ },
+ "R00246": {
+  "A": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat MCAO/r standard-cage control exists, but outcomes were Rogers score, CD31/VEGF/eNOS, CD34 staining; no infarct volume measured.",
+   "where": "Results 3.1-3.4, Figs 1-8; Methods 2.4-2.5"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat suture MCAO with standard-cage control, but no infarct volume measured; only Rogers score, Western blots, CD34/VEGF/eNOS immunostaining.",
+   "where": "Results 3.1-3.4 and Figures 1-8 legends; Methods 2.2-2.6"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Rat MCAO/r standard-cage control exists, but outcomes were Rogers score, CD31/VEGF/eNOS, CD34 staining; no infarct volume measured.",
+   "where": "Results 3.1-3.4, Figs 1-8; Methods 2.4-2.5",
+   "by": "A+B"
+  }
+ },
+ "R00247": {
+  "A": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Mouse MCAO with WT controls, but infarct shown only as representative TTC sections; outcomes were zymography and PTZ EEG.",
+   "where": "Results 2.1, Fig 1C legend"
+  },
+  "B": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Mouse filament MCAO with WT controls, but infarct shown only as representative TTC sections; outcomes are MMP-9 zymography and PTZ EEG.",
+   "where": "Results 2.1, Figure 1C legend; Methods 4.2-4.5"
+  },
+  "final": {
+   "d": "exclude",
+   "code": "E5",
+   "why": "Mouse MCAO with WT controls, but infarct shown only as representative TTC sections; outcomes were zymography and PTZ EEG.",
+   "where": "Results 2.1, Fig 1C legend",
+   "by": "A+B"
+  }
+ }
+}

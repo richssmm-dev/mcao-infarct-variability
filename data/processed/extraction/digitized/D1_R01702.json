@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01702",
+ "groups": [
+  {
+   "group_id": "R01702_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01702_gr2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 233,
+    "v0": 0,
+    "p1": 71,
+    "v1": 1,
+    "scale": "linear"
+   },
+   "mean_px": 111,
+   "err_px": 100,
+   "mean": 0.753,
+   "dispersion_value": 0.068,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "fraction of hemisphere (axis 0-1.0, labelled Infarction Volume (%))",
+   "confidence_0_to_1": 0.6,
+   "note": "MCAO 1d bar, low-res image; about 6 points visible."
+  },
+  {
+   "group_id": "R01702_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01702_gr2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 233,
+    "v0": 0,
+    "p1": 71,
+    "v1": 1,
+    "scale": "linear"
+   },
+   "mean_px": 116,
+   "err_px": 94,
+   "mean": 0.722,
+   "dispersion_value": 0.136,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "fraction of hemisphere",
+   "confidence_0_to_1": 0.55,
+   "note": "MCAO 3d bar, low-res image."
+  },
+  {
+   "group_id": "R01702_g03",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01702_gr2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 233,
+    "v0": 0,
+    "p1": 71,
+    "v1": 1,
+    "scale": "linear"
+   },
+   "mean_px": 122,
+   "err_px": 103,
+   "mean": 0.685,
+   "dispersion_value": 0.117,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "fraction of hemisphere",
+   "confidence_0_to_1": 0.55,
+   "note": "MCAO 7d bar, low-res image."
+  },
+  {
+   "group_id": "R01702_g04",
+   "figure_id": "Fig 4E",
+   "panel": "E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01702_4E_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 185,
+    "v0": 0,
+    "p1": 25,
+    "v1": 1,
+    "scale": "linear"
+   },
+   "mean_px": 61,
+   "err_px": 47,
+   "mean": 0.775,
+   "dispersion_value": 0.0875,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "fraction of hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "MCAO bar; low-res image."
+  }
+ ]
+}

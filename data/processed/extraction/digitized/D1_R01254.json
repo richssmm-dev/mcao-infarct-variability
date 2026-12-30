@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01254",
+ "groups": [
+  {
+   "group_id": "R01254_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01254_Fig2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1100,
+    "v0": 0,
+    "p1": 811,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 862,
+   "err_px": 850,
+   "mean": 411.8,
+   "dispersion_value": 20.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Read from full-figure crop; MCAo bar, panel C (infarcted volume); legend n/SD per batch"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01137",
+ "groups": [
+  {
+   "group_id": "R01137_g01",
+   "figure_id": "Fig 4D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01137_4D_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 243,
+    "v0": 0,
+    "p1": 65,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 89,
+   "err_px": 77,
+   "mean": 17.3,
+   "dispersion_value": 1.35,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% cerebral ischemic",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO bar (normal saline control); axis from zero."
+  }
+ ]
+}

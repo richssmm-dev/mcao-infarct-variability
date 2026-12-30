@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01876",
+ "groups": [
+  {
+   "group_id": "R01876_g01",
+   "figure_id": "Figure 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01876_1B_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 93,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 157,
+   "err_px": 146,
+   "mean": 27.69,
+   "dispersion_value": 2.12,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of non-ischemic hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "low-resolution crop"
+  }
+ ]
+}

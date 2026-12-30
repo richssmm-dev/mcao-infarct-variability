@@ -1,0 +1,19 @@
+{
+ "screen_id": "P00055",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00055_g01",
+   "figure_id": "NA",
+   "panel": "MCAO",
+   "mean_value": 23.3,
+   "dispersion_value": 4.1,
+   "dispersion_type": "unclear",
+   "n": 5,
+   "unit": "% (denominator not stated)",
+   "value_source": "text",
+   "confidence_0_to_1": 0.85,
+   "note": "D3 adjudication, from the text reading. The text gives the MCAO group as 23.30 plus or minus 4.10 with no unit beside it. Per cent, with no denominator. Figure 2C's y axis, rendered from the PDF, reads Brain infarction Volume(%), and 23.3 cubic millimetres would be far too small for a rat. The paper never says what the percentage is of, so the group goes to the protocol's own category for percentages without a stated denominator. The paper also never says whether the 4.10 is SD or SEM, so the type stays unclear and the two scenarios carry it."
+  }
+ ]
+}

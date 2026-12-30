@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00046",
+ "groups": [
+  {
+   "group_id": "P00046_g01",
+   "figure_id": "Fig 2C",
+   "panel": "WT, MCAO",
+   "image": "data/raw/preprint_figures/P00046_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 1469,
+    "v0": 0,
+    "p1": 1190,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 1323,
+   "err_px": 18,
+   "dispersion_type": "SD",
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.65,
+   "note": "Scatter with a mean line and error bars, WT vs FGF21 KO; caption gives n = 7 for panel C. Panel is small on the page, so the reading is coarse. Dispersion type is not stated for this panel; the paper's statistics section declares mean +/- SD."
+  }
+ ]
+}

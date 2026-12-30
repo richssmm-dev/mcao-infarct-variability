@@ -1,0 +1,38 @@
+{
+ "screen_id": "R01540",
+ "groups": [
+  {
+   "group_id": "R01540_g01",
+   "figure_id": "Fig 2B",
+   "panel": "brain atrophy bar+points",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01540_f2B_D2c.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 92,
+    "v0": 15,
+    "p1": 520,
+    "v1": 5,
+    "scale": "linear"
+   },
+   "mean_px": 258,
+   "err_px": 177,
+   "mean": 11.12,
+   "dispersion_value": 1.89,
+   "dispersion_type": "SEM",
+   "points": [
+    13.06,
+    12.94,
+    11.89,
+    12.13,
+    9.91,
+    9.95,
+    8.27
+   ],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Source image upscaled 4x; PBS bar, from zero baseline; 7 points read (mean of points 11.16)."
+  }
+ ]
+}

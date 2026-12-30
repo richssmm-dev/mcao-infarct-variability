@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00059",
+ "groups": [
+  {
+   "group_id": "P00059_g01",
+   "figure_id": "Fig 1B",
+   "panel": "tMCAO + Vehicle",
+   "image": "data/raw/preprint_figures/P00059_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 2092,
+    "v0": 0,
+    "p1": 1772,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 1834,
+   "err_px": 24,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% brain infarction",
+   "confidence_0_to_1": 0.85,
+   "note": "Figure 1B is the primary infarct experiment; Figure 4B shows the same outcome in the separate alpha-BTX cohort and was what the locator offered first, so only Figure 1 is taken to avoid counting the study twice. Control is tMCAO + vehicle. The panel prints n = 6 inside the axes and the methods say data were presented with mean +/- standard deviation. Read from a 5x crop."
+  }
+ ]
+}

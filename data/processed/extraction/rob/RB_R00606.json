@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00606",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Assigned 'in tandem (2 rats to the same group/experimental day)'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male SHR; body weight and physiological variables reported per group, within normal range."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed individually; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'The infarct volume and Bleeding Score were determined in a blinded fashion'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Vehicle group (n = 5, among 42 assigned) disappears from results without explanation."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Vehicle group listed in Table 1 has no reported results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Industry funded, authors employed/paid by sponsor; early euthanasia shortened infarct maturation in high-dose groups."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "14 of 56 operated rats excluded with reasons, not by group. Neurological score assessed unblinded."
+}

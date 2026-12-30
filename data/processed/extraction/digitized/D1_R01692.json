@@ -1,0 +1,35 @@
+{
+ "screen_id": "R01692",
+ "groups": [
+  {
+   "group_id": "R01692_g01",
+   "figure_id": "Fig 6i",
+   "panel": "Infarct volume dMCAO",
+   "image": "data/raw/pdf_pages/fig_R01692_6i_D1.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 440,
+    "v0": 0,
+    "p1": 125,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 288,
+   "err_px": 240,
+   "mean": 7.24,
+   "dispersion_value": 2.29,
+   "dispersion_type": "SD",
+   "points": [
+    9.43,
+    8.67,
+    5.81,
+    4.19
+   ],
+   "n": 4,
+   "unit": "um3 (axis label)",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero. Control = dMCAO (no hypoxia) bar. 4 pink points read (9.43, 8.67, 5.81, 4.19); legend says N=4-5. Error bar = mean+SD cap."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00261",
+ "groups": [
+  {
+   "group_id": "R00261_g01",
+   "figure_id": "Fig. 2A",
+   "image": "fig_R00261_g01_V.png",
+   "calibration": {
+    "p0": 519,
+    "v0": 0,
+    "p1": 71,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 125,
+   "err_px": 64,
+   "mean": 307.8,
+   "dispersion_value": 47.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "vehicle bar, error bar upward"
+  }
+ ]
+}

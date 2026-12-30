@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00016",
+ "groups": [
+  {
+   "group_id": "R00016_g01",
+   "figure_id": "Fig 4A",
+   "panel": "DNMT +/+",
+   "image": "data/raw/pdf_pages/fig_R00016_img4_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 185,
+    "v0": 0,
+    "p1": 50,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 67,
+   "err_px": 58,
+   "mean": 26.22,
+   "dispersion_value": 2.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 14,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": ""
+  },
+  {
+   "group_id": "R00016_g03",
+   "figure_id": "Fig 5",
+   "panel": "129/SV vehicle (black bar)",
+   "image": "data/raw/pdf_pages/fig_R00016_img5_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 397,
+    "v0": 0,
+    "p1": 74,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 57,
+   "err_px": 35,
+   "mean": 31.58,
+   "dispersion_value": 2.04,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": ""
+  }
+ ]
+}

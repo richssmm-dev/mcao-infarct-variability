@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00380",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Transient MCAO rats (time course, one untreated control); outcomes are nestin/BrdU/Tie2 immunostaining and Western blots; no infarct volume reported.",
+ "ft_where": "Methods; Results; Figs",
+ "study": {
+  "doi": "10.1002/jnr.21494",
+  "first_author": "Shin",
+  "year": 2008,
+  "country": "Korea",
+  "journal": "Journal of Neuroscience Research",
+  "funding_source": "Korean Ministry of Health and Welfare",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

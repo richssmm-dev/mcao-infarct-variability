@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01816",
+ "groups": [
+  {
+   "group_id": "R01816_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01816_Fig2C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 504,
+    "v0": 0,
+    "p1": 62,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 180,
+   "err_px": 163,
+   "mean": 29.32,
+   "dispersion_value": 1.54,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Image 3x upscaled for gridding. Model bar; cap partly overlapped by significance symbol so error end slightly uncertain."
+  }
+ ]
+}

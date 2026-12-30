@@ -1,0 +1,12 @@
+{
+ "label": "FTA:R00164@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00164",
+   "d": "exclude",
+   "code": "E5",
+   "why": "MCAO vehicle group present, but only Evans Blue leakage and hemorrhage reported; no infarct volume.",
+   "where": "Results, NRL-1049 preserves BBB after ischemic stroke; Figure 5"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00150",
+ "groups": [
+  {
+   "group_id": "P00150_g01",
+   "figure_id": "Fig 1D",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00150_p24.png",
+   "page": 24,
+   "calibration": {
+    "axis": "y",
+    "p0": 2257.5,
+    "v0": 0,
+    "p1": 1637.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1897,
+   "err_px": 68,
+   "dispersion_type": "SD",
+   "n": 4,
+   "unit": "% infarct volume at 24 h",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO on the standard twelve-hour light cycle is the control; MCAO-ECD is the same surgery after six weeks of environmental circadian disruption, which is the exposure under test. The caption gives n greater than or equal to 4, so the 4 the extraction recorded is a floor rather than a count. Bar top and cap located by threshold and row profile."
+  }
+ ]
+}

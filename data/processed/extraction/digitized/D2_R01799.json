@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01799",
+ "groups": [
+  {
+   "group_id": "R01799_g01",
+   "figure_id": "Fig 1D",
+   "panel": "D MCAO/R",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01799_Fig1_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 698,
+    "v0": 0,
+    "p1": 518,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 561,
+   "err_px": 541.5,
+   "mean": 38.06,
+   "dispersion_value": 5.41,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.9,
+   "note": "Ticks detected by pixel analysis; bar from zero; upper error bar only. Source image pone.0305541.g001.jpg."
+  },
+  {
+   "group_id": "R01799_g02",
+   "figure_id": "Fig 6B",
+   "panel": "B AAV-Cont",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01799_Fig6_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 138,
+    "v0": 0,
+    "p1": 14,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 45,
+   "err_px": 34,
+   "mean": 37.5,
+   "dispersion_value": 4.44,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.9,
+   "note": "Ticks detected by pixel analysis; bar from zero. Source image pone.0305541.g006.jpg."
+  }
+ ]
+}

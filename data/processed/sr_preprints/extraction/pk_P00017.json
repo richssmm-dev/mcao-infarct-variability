@@ -1,0 +1,167 @@
+{
+ "batch": "pk_P00017",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00017",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Infarct volume is reported only for the 186 human patients (median 22 mL, IQR 11-32). The mouse arm reports no infarct volume for any group."
+  },
+  {
+   "screen_id": "P00018",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "sex": "female",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "filament_type_coating": "poly-L-lysine",
+   "anesthetic_agent": "chloral hydrate",
+   "groups": [
+    {
+     "group_label": "MCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "infarct_mean": 22.46,
+     "dispersion_value": 1.9,
+     "dispersion_type": "SD",
+     "unit_reported": "mm3",
+     "value_source": "text",
+     "page_or_section": "Results, first paragraph"
+    },
+    {
+     "group_label": "M&OVA (ovariectomised before MCAO)",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "infarct_mean": 25.33,
+     "dispersion_value": 1.81,
+     "dispersion_type": "SD",
+     "unit_reported": "mm3",
+     "value_source": "text",
+     "page_or_section": "Results, first paragraph"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00019",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "C57BL/6",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 60,
+   "anesthetic_agent": "sevoflurane (study drug) / NA for control",
+   "groups": [
+    {
+     "group_label": "I/R",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 8,
+     "infarct_mean": 43.1,
+     "dispersion_value": 3.1,
+     "dispersion_type": "SD",
+     "unit_reported": "% (infarct volume)",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 3C",
+     "table_or_figure_id": "Fig 3C",
+     "note": "text states neurological data as median (IQR) and 'the other values' as mean +/- S.D."
+    }
+   ]
+  },
+  {
+   "screen_id": "P00020",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal monofilament",
+   "anesthetic_agent": "pentobarbital sodium",
+   "groups": [
+    {
+     "group_label": "IR",
+     "control_type": "untreated MCAO",
+     "unit_reported": "% (infarct volume / whole brain volume)",
+     "value_source": "figure",
+     "figure_id": "Fig 7d",
+     "dispersion_type": "SEM",
+     "note": "Fig 7 caption gives mean +/- SEM, n = 5 per group and the ratio used. The plates themselves are missing from the retrieved PDF, so no value can be read - recorded in digitize_unreadable.csv",
+     "n_analyzed": 5
+    }
+   ]
+  },
+  {
+   "screen_id": "P00021",
+   "eligible": false,
+   "why": "Myocardial infarction model in nude mice, not MCAO; no cerebral outcome"
+  },
+  {
+   "screen_id": "P00026",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Transient MCAO mice but the text never reports infarct volume, size or area; outcome is lung ACE2 expression"
+  },
+  {
+   "screen_id": "P00027",
+   "eligible": false,
+   "why": "Gut microbiota and short-chain fatty acids after stroke; no infarct outcome reported"
+  },
+  {
+   "screen_id": "P00028",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "TTC used as the ground-truth label for a PET classifier, shown as one example image; no group mean infarct volume reported"
+  },
+  {
+   "screen_id": "P00029",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "chloral hydrate / urethane",
+   "groups": [
+    {
+     "group_label": "model group",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 6,
+     "unit_reported": "% of whole area",
+     "value_source": "figure",
+     "figure_id": "Fig 2B",
+     "dispersion_type": "SEM",
+     "note": "caption: quantitative analysis of percentage of infarct volume versus whole area, mean +/- SEM, n = 6. Queue for digitisation"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00030",
+   "eligible": false,
+   "why": "Vascular dementia model (bilateral carotid occlusion), not MCAO; outcome is learning and memory"
+  },
+  {
+   "screen_id": "P00031",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "MCAO mice but infarct volume appears only in a reference title; no infarct outcome reported"
+  },
+  {
+   "screen_id": "P00032",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "C57BL/6J",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "occlusion_duration_min": 60,
+   "groups": [
+    {
+     "group_label": "normal saline control",
+     "control_type": "vehicle",
+     "n_analyzed": 6,
+     "unit_reported": "% (infarcted/total brain volume)",
+     "value_source": "figure",
+     "figure_id": "Fig 4B",
+     "dispersion_type": "SD",
+     "note": "text declares mean +/- SD. Queue for digitisation"
+    }
+   ]
+  }
+ ]
+}

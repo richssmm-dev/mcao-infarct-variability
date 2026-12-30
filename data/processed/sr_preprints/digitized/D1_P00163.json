@@ -1,0 +1,33 @@
+{
+ "screen_id": "P00163",
+ "groups": [
+  {
+   "group_id": "P00163_g01",
+   "figure_id": "Fig 1B",
+   "panel": "Model",
+   "image": "data/raw/preprint_figures/P00163_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 464,
+    "v0": 0,
+    "p1": 224,
+    "v1": 3,
+    "scale": "linear"
+   },
+   "points_px": [
+    248,
+    286,
+    292,
+    300,
+    329,
+    343
+   ],
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "cm2 (area of cerebral infarction, summed across slices)",
+   "confidence_0_to_1": 0.85,
+   "note": "Model is the untreated MCAO control. All six animals are plotted, so the SD comes from the points; the drawn whisker is narrower (about 0.17) and matches the SEM those points imply, so the figure's bars are SEM even though the SD is what is recorded here. The caption spells the model MACO in two places. Read from a 9x crop."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01575",
+ "groups": [
+  {
+   "group_id": "R01575_g01",
+   "figure_id": "Fig 3A",
+   "panel": "Prdx1+/+ infarction area",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01575_3A_up_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 650,
+    "v0": 0,
+    "p1": 196,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 445,
+   "err_px": null,
+   "mean": 22.58,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 18,
+   "unit": "% infarction area",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar plus individual points; no error bar visible. Figure label prints 22.749% +/-6.768 (type not stated in panel; task metadata says SEM, spread of points suggests SD). Mean from bar top pixel (upscaled 4x crop)."
+  }
+ ]
+}

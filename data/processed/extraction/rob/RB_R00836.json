@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00836",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Mice were randomly assigned to three groups\"; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All male, 8-9 weeks; \"no significant difference in arterial pressure or blood gas among the three groups\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described how the n=6 per group for TTC were chosen."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "16 vehicle mice survived but only 6 analysed for infarct, unexplained; CBF-based exclusions not counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes (mortality, hemorrhage, deficits, infarct, edema, MMP-9, collagen IV, BBB) reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Drug supplier TMS Co. is a co-author's affiliation; unequal group sizes (20, 15, 30)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Accepted-manuscript version; tables and figures not inspected. Infarct volume measured only in 24 h survivors."
+}

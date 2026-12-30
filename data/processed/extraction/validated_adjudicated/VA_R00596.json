@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00596",
+ "groups": [
+  {
+   "group_id": "R00596_g01",
+   "figure_id": "Fig 1C",
+   "image": "fig_R00596_g01_V.png",
+   "calibration": {
+    "p0": 368,
+    "v0": 0,
+    "p1": 41,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 102,
+   "err_px": 85,
+   "mean": 203.4,
+   "dispersion_value": 13.0,
+   "unit": "mm3 (relative difference in infarct volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "blind masked render; no printed value seen"
+  }
+ ]
+}

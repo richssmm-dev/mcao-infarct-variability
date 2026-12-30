@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01683",
+ "groups": [
+  {
+   "group_id": "R01683_g01",
+   "figure_id": "Fig 1C (I/R)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01683_1C_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 747,
+    "v0": 0,
+    "p1": 68,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 292,
+   "err_px": 335,
+   "mean": 26.8,
+   "dispersion_value": 2.53,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total section volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean line 292 px (26.8); lower SD cap 335 px (24.27); upper cap hidden by points. dispersion = lower end - mean."
+  },
+  {
+   "group_id": "R01683_g02",
+   "figure_id": "Fig 1C (I/R+LV-oe-NC)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01683_1C_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 747,
+    "v0": 0,
+    "p1": 68,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 285,
+   "err_px": 244,
+   "mean": 27.22,
+   "dispersion_value": 2.41,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total section volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean line 285 px (27.22); upper cap 244 px (29.63), lower 325 px (24.86)."
+  },
+  {
+   "group_id": "R01683_g03",
+   "figure_id": "Fig 1C (I/R+LV-sh-NC)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01683_1C_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 747,
+    "v0": 0,
+    "p1": 68,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total section volume",
+   "confidence_0_to_1": 0.0,
+   "note": "Not digitised: could not reliably separate this group's mean/error lines; left null."
+  }
+ ]
+}

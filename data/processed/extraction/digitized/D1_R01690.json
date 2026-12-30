@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01690",
+ "groups": [
+  {
+   "group_id": "R01690_g01",
+   "figure_id": "Fig 3B",
+   "panel": "Infarction volume MCAO/R-12h",
+   "image": "data/raw/pdf_pages/fig_R01690_f3b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 708,
+    "v0": 0,
+    "p1": 216,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 460,
+   "err_px": 412,
+   "mean": 25.2,
+   "dispersion_value": 4.88,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.8,
+   "note": "Image file gr3.jpg (upscaled 4x for reading). Error bar upper side only; legend does not state SD/SEM. Bar from zero baseline."
+  },
+  {
+   "group_id": "R01690_g02",
+   "figure_id": "Fig 3B",
+   "panel": "Infarction volume MCAO/R-24h",
+   "image": "data/raw/pdf_pages/fig_R01690_f3b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 708,
+    "v0": 0,
+    "p1": 216,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 339,
+   "err_px": 283,
+   "mean": 37.5,
+   "dispersion_value": 5.69,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.8,
+   "note": "Image file gr3.jpg (upscaled 4x). Upper error bar only; type not stated."
+  },
+  {
+   "group_id": "R01690_g03",
+   "figure_id": "Fig 5D",
+   "panel": "Infarction volume DMSO",
+   "image": "data/raw/pdf_pages/fig_R01690_f5d_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 578,
+    "v0": 0,
+    "p1": 115,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 237,
+   "err_px": 178,
+   "mean": 36.83,
+   "dispersion_value": 6.37,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.8,
+   "note": "Image file gr5.jpg (upscaled 4x). Upper error bar only; type not stated."
+  }
+ ]
+}

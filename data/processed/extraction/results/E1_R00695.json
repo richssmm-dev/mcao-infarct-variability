@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00695",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat transient MCAO with PBS model group, but TTC/HE used only qualitatively in 2 rats; no infarct volume or size quantified.",
+ "ft_where": "Methods 1.6; Results 2.2; Fig. 4-5",
+ "study": {
+  "doi": "10.1007/s11596-012-1025-3",
+  "first_author": "Lai",
+  "year": 2012,
+  "country": "China",
+  "journal": "J Huazhong Univ Sci Technol Med Sci",
+  "funding_source": "Open fund of Key Laboratory of Molecular Imaging of Hubei Province",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

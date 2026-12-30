@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01569",
+ "groups": [
+  {
+   "group_id": "R01569_g01",
+   "figure_id": "Fig 2",
+   "panel": "bar chart, model group",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01569_fig2_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 391,
+    "v0": 0,
+    "p1": 59,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 184,
+   "err_px": 134,
+   "mean": 24.94,
+   "dispersion_value": 6.02,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Model (MCAO) bar, Chinese-language paper; mean+/-SD upper error bar only"
+  }
+ ]
+}

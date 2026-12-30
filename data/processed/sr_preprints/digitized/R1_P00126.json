@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00126",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00126_g01",
+   "figure_id": "Fig 3B",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00126_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 1524,
+    "v0": 0,
+    "p1": 1148,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1321.0,
+   "err_px": 40.0,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "cm2 as printed (infarct area; the unit is almost certainly mm2 - a whole rat coronal section is about 1 cm2, so 21.4 cm2 is impossible)",
+   "confidence_0_to_1": 0.85,
+   "note": "Programmatic re-reading of the whisker. The first reading of this group was made by eye on an enlarged crop and the D1/D2 comparison showed that method runs long, because the bar's own top outline gets read as part of the whisker. The panel, the control group and the calibration are unchanged from the first reading; only the whisker was measured again, by analysis/93_reread_dispersion.py. Bar x 1964 to 2044, width 81; bar top 1321; cap centred on 1281.0, 42 px wide over a 7 px stem. Whisker 40.0 px against the 41.0 px of the first reading, 4.255 against 4.362 in the panel's own units."
+  }
+ ]
+}

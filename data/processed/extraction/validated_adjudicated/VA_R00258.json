@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00258",
+ "groups": [
+  {
+   "group_id": "R00258_g01",
+   "figure_id": "Fig. 1",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00258_g01_V.png",
+   "calibration": {
+    "p0": 525,
+    "v0": 0,
+    "p1": 52,
+    "v1": 180,
+    "scale": "linear"
+   },
+   "mean_px": 263,
+   "err_px": 249,
+   "mean": 99.7,
+   "dispersion_value": 5.3,
+   "unit": "% of control (axis: Infarct volume, % of control)",
+   "confidence_0_to_1": 0.85,
+   "note": "Panel axis is % of control, not mm3; control bar reads ~100. Error bar upper cap read as +5.3 (direction: upward only drawn)."
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "screen_id": "R01809",
+ "groups": [
+  {
+   "group_id": "R01809_g01",
+   "figure_id": "Fig 1C",
+   "panel": "TTC infarct area",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01809_Fig1C_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 826,
+    "v0": 0,
+    "p1": 243,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 533,
+   "err_px": 465,
+   "mean": 25.13,
+   "dispersion_value": 5.83,
+   "dispersion_type": "SEM",
+   "points": [
+    34.13,
+    26.5,
+    14.58
+   ],
+   "n": 3,
+   "unit": "% infarct area of total",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO sedentary bar; image upscaled 6x from NRR-20-1445-g002.jpg; points read individually"
+  },
+  {
+   "group_id": "R01809_g02",
+   "figure_id": "Fig 3D",
+   "panel": "TTC infarct area",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01809_Fig3D_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 727,
+    "v0": 0,
+    "p1": 101,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 511,
+   "err_px": 452,
+   "mean": 17.25,
+   "dispersion_value": 4.71,
+   "dispersion_type": "SEM",
+   "points": [
+    32.91,
+    21.96,
+    15.97,
+    10.94,
+    4.95
+   ],
+   "n": 5,
+   "unit": "% infarct area of total",
+   "confidence_0_to_1": 0.75,
+   "note": "MCAO bar in AdipoRon experiment; image upscaled 6x from NRR-20-1445-g004.jpg; lower cap at ~572 px consistent; points read individually"
+  }
+ ]
+}

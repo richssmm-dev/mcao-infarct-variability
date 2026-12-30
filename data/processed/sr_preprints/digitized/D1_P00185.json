@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00185",
+ "groups": [
+  {
+   "group_id": "P00185_g01",
+   "figure_id": "Fig 3B",
+   "panel": "Ctr",
+   "image": "data/raw/preprint_figures/P00185_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 1184,
+    "v0": 0,
+    "p1": 223,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 473,
+   "err_px": 38,
+   "dispersion_type": "unclear",
+   "n": 5,
+   "unit": "% total infarct area over total brain area",
+   "confidence_0_to_1": 0.8,
+   "note": "Ctr is the untreated tMCAO control. The paper never says what the whiskers are: its statistics paragraph names only the software, t-tests and ANOVA, so the dispersion is recorded as unclear and the dual as_reported / sem_assumed scenarios carry it. The caption also says n = 5 mice while the same caption, the title and the methods all say Sprague-Dawley rats; the methods settle the species as rats."
+  }
+ ]
+}

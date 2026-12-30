@@ -1,0 +1,20 @@
+label_prefix,role,model,note
+A:b007,A,claude-haiku-5-5,remaining batch after rate-limit interruption; PI token-economy instruction 2026-11-22
+A:b024,A,claude-haiku-5-5,remaining batch after rate-limit interruption; PI token-economy instruction 2026-11-22
+ADJ:b003,ADJ,claude-sonnet-5-5,
+ADJ:b005,ADJ,claude-sonnet-5-5,
+ADJ:b009,ADJ,claude-sonnet-5-5,
+ADJ:b013,ADJ,claude-sonnet-5-5,
+ADJ:b017,ADJ,claude-sonnet-5-5,
+ADJ:b021,ADJ,claude-sonnet-5-5,
+ADJ:b022,ADJ,claude-sonnet-5-5,
+ADJ:b033,ADJ,claude-sonnet-5-5,
+ADJ:b035,ADJ,claude-sonnet-5-5,
+ADJ:b038,ADJ,claude-sonnet-5-5,
+ADJ:b024,ADJ,claude-sonnet-5-5,
+QC:q001,QC,claude-sonnet-5-5,senior recheck of joint exclusions + near-miss
+QC:q002,QC,claude-sonnet-5-5,senior recheck of joint exclusions + near-miss
+QC:q003,QC,claude-sonnet-5-5,senior recheck of joint exclusions + near-miss
+QC:q004,QC,claude-sonnet-5-5,senior recheck of joint exclusions + near-miss
+QC:q005,QC,claude-sonnet-5-5,senior recheck of joint exclusions + near-miss
+QC:q006,QC,claude-sonnet-5-5,second recheck round

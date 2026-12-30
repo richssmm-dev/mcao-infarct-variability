@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01516",
+ "groups": [
+  {
+   "group_id": "R01516_g01",
+   "figure_id": "Fig 5d",
+   "panel": "d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01516_Fig5d_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 609,
+    "v0": 0,
+    "p1": 61,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 211,
+   "err_px": 135,
+   "mean": 29.05,
+   "dispersion_value": 5.55,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% (lesion/brain volume)",
+   "confidence_0_to_1": 0.65,
+   "note": "I/R line (plain line, no marker) at 1 d; upper whisker read, upscaled 3x; line plot not bar. Error bar type SD per extraction, legend does not state it."
+  },
+  {
+   "group_id": "R01516_g02",
+   "figure_id": "Fig 5d",
+   "panel": "d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01516_Fig5d_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 609,
+    "v0": 0,
+    "p1": 61,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 386,
+   "err_px": 358,
+   "mean": 16.28,
+   "dispersion_value": 2.04,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% (lesion/brain volume)",
+   "confidence_0_to_1": 0.65,
+   "note": "I/R line (plain line, no marker) at 3 d; upper whisker read, upscaled 3x; line plot not bar. Error bar type SD per extraction, legend does not state it."
+  },
+  {
+   "group_id": "R01516_g03",
+   "figure_id": "Fig 5d",
+   "panel": "d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01516_Fig5d_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 609,
+    "v0": 0,
+    "p1": 61,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 440,
+   "err_px": 417,
+   "mean": 12.34,
+   "dispersion_value": 1.67,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% (lesion/brain volume)",
+   "confidence_0_to_1": 0.65,
+   "note": "I/R line (plain line, no marker) at 7 d; upper whisker read, upscaled 3x; line plot not bar. Error bar type SD per extraction, legend does not state it."
+  }
+ ]
+}

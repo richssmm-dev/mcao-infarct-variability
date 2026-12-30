@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01492",
+ "groups": [
+  {
+   "group_id": "R01492_g01",
+   "figure_id": "Fig 1A",
+   "image": "fig_R01492_g01_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 409.5,
+    "v0": 30,
+    "p1": 10.5,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 199.5,
+   "err_px": 28,
+   "mean": 51.05,
+   "dispersion_value": 2.8,
+   "dispersion_type": "SE",
+   "px_per_errorbar": 28,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap-centre convention; upper whisker 30 px (+3.01), lower 26 px (-2.60), average 28 px = 2.8. Asymmetry between the two whiskers suggests +-0.2 uncertainty."
+  }
+ ]
+}

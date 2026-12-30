@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01509",
+ "groups": [
+  {
+   "group_id": "R01509_g01",
+   "figure_id": "Fig 1C (I/R bar)",
+   "panel": "C",
+   "image": "data/raw/pdf_pages/fig_R01509_Fig1C_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 222.5,
+    "v0": 0,
+    "p1": 32,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 136.5,
+   "err_px": 127,
+   "mean": 36.12,
+   "dispersion_value": 3.98,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline; upper error bar read; low-resolution page render, ticks located by pixel scan."
+  }
+ ]
+}

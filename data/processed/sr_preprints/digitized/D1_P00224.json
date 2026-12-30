@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00224",
+ "groups": [
+  {
+   "group_id": "P00224_g01",
+   "figure_id": "Fig 8B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00224_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 1766,
+    "v0": 0,
+    "p1": 1414,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1477,
+   "err_px": 18,
+   "dispersion_type": "unclear",
+   "n": 9,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "The paper never says what the whiskers are: it has no statistics paragraph and no mean +/- statement anywhere, so the dual as_reported / sem_assumed scenarios carry this one. Thirty-six rats split at random into four groups of nine. Beware the text's 'SD rats', which is the Sprague-Dawley strain, not a dispersion. Read from a 3x crop."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01855",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 2 h filament MCAO with PBS and MCAO controls, but no infarct volume or size measured (Bederson score, water content, Nissl, H&E, TUNEL, ELISA only).",
+ "ft_where": "Methods, Results Fig 1",
+ "study": {
+  "doi": "10.1007/s10735-024-10347-6",
+  "first_author": "Liu",
+  "year": 2025,
+  "country": "China",
+  "journal": "Journal of Molecular Histology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

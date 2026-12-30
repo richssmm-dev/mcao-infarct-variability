@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01931",
+ "groups": [
+  {
+   "group_id": "R01931_g01",
+   "figure_id": "Fig 3C",
+   "panel": "Infarction volume, Control MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01931_fig3C_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 791,
+    "v0": 0,
+    "p1": 72,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 357,
+   "err_px": 306,
+   "mean": 24.14,
+   "dispersion_value": 2.84,
+   "dispersion_type": "SD",
+   "points": [
+    25.59,
+    26.98,
+    24.81,
+    23.42,
+    19.97,
+    25.98
+   ],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; upper error cap only. Six individual points read."
+  }
+ ]
+}

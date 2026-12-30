@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01986",
+ "groups": [
+  {
+   "group_id": "R01986_g02",
+   "figure_id": "Figure 1c'",
+   "image": "fig_R01986_g02_V.png",
+   "calibration": {
+    "p0": 485,
+    "v0": 0,
+    "p1": 70,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 298,
+   "err_px": 255,
+   "mean": 6.76,
+   "dispersion_value": 1.55,
+   "unit": "% (infarct/(contra+ipsi+infarct))",
+   "confidence_0_to_1": 0.8,
+   "note": "Box plot: central line (median, no mean marker) at 6.76; box 5.35-7.8; whiskers 5.0-8.3; dispersion_value = whisker top minus central line."
+  }
+ ]
+}

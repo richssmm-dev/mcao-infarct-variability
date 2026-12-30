@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00475",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse 2 h filament MCAo with saline control, but lesion volume explicitly not measured in this study; only immunostaining and western blot outcomes.",
+ "ft_where": "Methods, Histological and Immunohistochemical Assessment",
+ "study": {
+  "doi": "10.1038/jcbfm.2009.187",
+  "first_author": "Chen",
+  "year": 2010,
+  "country": "USA",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "NIA RO1 AG031811, NINDS RO1 NS047682, PO1 NS23393",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01734",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"mice were randomized to a sham-operated group (n = 7) or an fMCAo group\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All 12-week-old male C57BL/6NCrl mice, 24–27 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Cages and racks described; random placement not mentioned."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgeons and caregivers not stated blind; post-operative cages divided by group."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Sections randomly selected, but selection of animals (e.g. three for infarct) not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for staining and optical density/cell counts; not for infarct area measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Two SAH deaths and no-deficit exclusions mentioned; counts do not reconcile with 10% mortality."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes (infarct, atrophy, immunofluorescence, rCBF, heart rate) reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Infarct from only three animals; multiple regions/hemispheres analysed as independent; atrophy called infarct estimate."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Isoflurane anaesthesia. Methods state n=3 for cresyl violet sections; infarct at 24 h from three sacrificed animals."
+}

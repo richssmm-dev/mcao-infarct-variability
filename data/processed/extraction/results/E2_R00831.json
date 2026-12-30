@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00831",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Infarct volume of vehicle control not reported; results only say previously described in Deguchi 2012, no values given.",
+ "ft_where": "Results: Cerebral Infarct Volume With or Without Edaravone and tPA",
+ "study": {
+  "doi": "",
+  "first_author": "Deguchi",
+  "year": 2014,
+  "country": "Japan",
+  "journal": "Journal of Neuroscience Research",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

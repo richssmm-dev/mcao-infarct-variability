@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01186",
+ "groups": [
+  {
+   "group_id": "R01186_g01",
+   "figure_id": "Fig 3a'",
+   "panel": "Fig 3a'",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01186_3a_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 342,
+    "v0": 0,
+    "p1": 65,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 106,
+   "err_px": 89,
+   "mean": 51.12,
+   "dispersion_value": 3.68,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "infarct volume/contralateral %",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO (vehicle) bar"
+  }
+ ]
+}

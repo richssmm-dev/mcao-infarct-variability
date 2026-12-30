@@ -1,0 +1,62 @@
+{
+ "screen_id": "R01723",
+ "groups": [
+  {
+   "group_id": "R01723_g01",
+   "figure_id": "Fig 2a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01723_g_V.png",
+   "calibration": {
+    "p0": 606,
+    "v0": 0,
+    "p1": 300,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 413,
+   "err_px": 402,
+   "mean": 25.23,
+   "dispersion_value": 1.44,
+   "unit": "%",
+   "confidence_0_to_1": 0.8,
+   "note": "PBS-FL black bar, day 3"
+  },
+  {
+   "group_id": "R01723_g02",
+   "figure_id": "Fig 2a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01723_g_V.png",
+   "calibration": {
+    "p0": 606,
+    "v0": 0,
+    "p1": 300,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 449,
+   "err_px": 441,
+   "mean": 20.52,
+   "dispersion_value": 1.05,
+   "unit": "%",
+   "confidence_0_to_1": 0.8,
+   "note": "day 6"
+  },
+  {
+   "group_id": "R01723_g03",
+   "figure_id": "Fig 2a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01723_g_V.png",
+   "calibration": {
+    "p0": 606,
+    "v0": 0,
+    "p1": 300,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 497,
+   "err_px": 481,
+   "mean": 14.25,
+   "dispersion_value": 2.09,
+   "unit": "%",
+   "confidence_0_to_1": 0.75,
+   "note": "day 14"
+  }
+ ]
+}

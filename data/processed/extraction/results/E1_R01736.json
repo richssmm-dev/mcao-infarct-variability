@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01736",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO/R with vehicle control, but infarct shown only as representative TTC images (Fig 8) with no quantification.",
+ "ft_where": "Results; Fig 8 (p12)",
+ "study": {
+  "doi": "10.1016/j.phymed.2023.155312",
+  "first_author": "Li",
+  "year": 2024,
+  "country": "China",
+  "journal": "Phytomedicine",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

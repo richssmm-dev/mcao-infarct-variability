@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00688",
+ "groups": [
+  {
+   "group_id": "R00688_g02",
+   "figure_id": "Fig 2A (bottom)",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00688_f2a_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 481,
+    "v0": 0,
+    "p1": 103,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 237,
+   "err_px": 223,
+   "mean": 129.1,
+   "dispersion_value": 7.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Upscaled 2x crop; bar from zero baseline. Bar read by position among 12 bars."
+  },
+  {
+   "group_id": "R00688_g03",
+   "figure_id": "Fig 2A (bottom)",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00688_f2a_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 481,
+    "v0": 0,
+    "p1": 103,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 255,
+   "err_px": 251,
+   "mean": 119.6,
+   "dispersion_value": 2.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Upscaled 2x crop; bar from zero baseline. Bar read by position among 12 bars."
+  },
+  {
+   "group_id": "R00688_g04",
+   "figure_id": "Fig 2A (bottom)",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00688_f2a_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 481,
+    "v0": 0,
+    "p1": 103,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 259,
+   "err_px": 246,
+   "mean": 117.5,
+   "dispersion_value": 6.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Upscaled 2x crop; bar from zero baseline. Bar read by position among 12 bars."
+  },
+  {
+   "group_id": "R00688_g05",
+   "figure_id": "Fig 2A (bottom)",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00688_f2a_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 481,
+    "v0": 0,
+    "p1": 103,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 226,
+   "err_px": 218,
+   "mean": 134.9,
+   "dispersion_value": 4.3,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Upscaled 2x crop; bar from zero baseline. Bar read by position among 12 bars."
+  }
+ ]
+}

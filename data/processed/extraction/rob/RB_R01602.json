@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01602",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomized to receive' metoprolol or vehicle; method not stated in article text."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Young male Wistar, 200-250 g; area at risk 'did not differ between groups'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described in main text."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Exclusions for IS >40% inferable (n=19/23 vs 16/18); deaths and 7-day attrition unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes (MRI infarct, oedema, histology, neurology) all reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Infarcts >40% excluded, truncating control distribution; one author is a Philips employee."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Methods detail is in Supporting Information, not in the file; anaesthetic, temperature and blinding not stated in available text."
+}

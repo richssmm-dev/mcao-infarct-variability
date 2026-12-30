@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01977",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Rat filament MCAO with vehicle/placebo group, infarct volume only as single-value bar graph (Fig 11), no SD/SEM or individual points; per-group n not given for analysis.",
+ "ft_where": "Pharmacodynamic study, Fig 11 (PDF p15); Table 4",
+ "study": {
+  "doi": "10.5599/admet.2967",
+  "first_author": "Mahajan",
+  "year": 2025,
+  "country": "India",
+  "journal": "ADMET & DMPK",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

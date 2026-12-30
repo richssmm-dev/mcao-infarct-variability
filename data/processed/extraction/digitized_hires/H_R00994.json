@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00994",
+ "groups": [
+  {
+   "group_id": "R00994_g01",
+   "figure_id": "Fig 3B (Vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00994_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 453,
+    "v0": 10,
+    "p1": 361.5,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 393,
+   "err_px": 385.5,
+   "mean": 23.11,
+   "dispersion_value": 1.64,
+   "dispersion_type": "unspecified (error bar)",
+   "px_per_errorbar": 7.5,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Raster journal figure at native resolution (no extra detail at 600 dpi); pixels read from the source image. Convention: centre of bar-top outline vs centre of cap line."
+  }
+ ]
+}

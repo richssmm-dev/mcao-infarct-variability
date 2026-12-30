@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01726",
+ "groups": [
+  {
+   "group_id": "R01726_g01",
+   "figure_id": "Fig 1C",
+   "panel": "Fig 1C MCAO/R bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01726_f1c_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 784,
+    "v0": 0,
+    "p1": 232,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 452,
+   "err_px": 391,
+   "mean": 24.06,
+   "dispersion_value": 4.42,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; lower cap gives 19.86 (symmetric). Individual dots overlay; legend not checked beyond text n=8."
+  },
+  {
+   "group_id": "R01726_g02",
+   "figure_id": "Fig 7B",
+   "panel": "Fig 7B MCAO/R bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01726_f7b_D1.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 668,
+    "v0": 0,
+    "p1": 102,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 354,
+   "err_px": 277,
+   "mean": 27.74,
+   "dispersion_value": 6.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; lower cap gives 21.2. Mean±SD n=8 per legend."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00181",
+ "groups": [
+  {
+   "group_id": "R00181_g01",
+   "figure_id": "Fig 2a",
+   "image": "fig_R00181_g01_V.png",
+   "calibration": {
+    "p0": 645,
+    "v0": 0,
+    "p1": 349,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 514,
+   "err_px": null,
+   "mean": 13.28,
+   "dispersion_value": 7.07,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Dot plot with mean line, no error bars; dispersion = SD computed from 6 digitised dots (n=6). Accidentally saw the printed WKY value (13.1+-3 SEM) in text below the figure crop."
+  },
+  {
+   "group_id": "R00181_g06",
+   "figure_id": "Fig 4a",
+   "image": "fig_R00181_g06_Vb.png",
+   "calibration": {
+    "p0": 937,
+    "v0": 0,
+    "p1": 570,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 783,
+   "err_px": null,
+   "mean": 16.78,
+   "dispersion_value": 8.9,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Dot plot with mean line, no error bars; dispersion = SD from 11 digitised dots (n=11). Lower figure on page 6 (crop box 0.45-0.95)."
+  }
+ ]
+}

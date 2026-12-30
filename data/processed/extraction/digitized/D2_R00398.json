@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00398",
+ "groups": [
+  {
+   "group_id": "R00398_g01",
+   "figure_id": "Fig 3 total infarct, vehicle",
+   "panel": "Total infarct, vehicle (black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00398_f3_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 326,
+    "v0": 0,
+    "p1": 57,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 98,
+   "err_px": 83,
+   "mean": 339,
+   "dispersion_value": 22.3,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 12,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bar is mean±SEM per legend; n=12-24/group in legend, 12 taken from extraction."
+  },
+  {
+   "group_id": "R00398_g02",
+   "figure_id": "Fig 6 cortical infarct, vehicle",
+   "panel": "vehicle (black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00398_f6_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 269,
+    "v0": 0,
+    "p1": 43,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 51,
+   "err_px": 28,
+   "mean": 96.46,
+   "dispersion_value": 10.14,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

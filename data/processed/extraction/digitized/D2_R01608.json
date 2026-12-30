@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01608",
+ "groups": [
+  {
+   "group_id": "R01608_g01",
+   "figure_id": "Fig 1B",
+   "panel": "cerebral infarct volume, Model bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01608_1B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 660,
+    "v0": 0,
+    "p1": 110,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 216,
+   "err_px": 172,
+   "mean": 32.29,
+   "dispersion_value": 3.2,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% cerebral infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; legend: mean+-SD, n>=5"
+  }
+ ]
+}

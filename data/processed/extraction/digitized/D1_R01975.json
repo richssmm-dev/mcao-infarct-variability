@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01975",
+ "groups": [
+  {
+   "group_id": "R01975_g01",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01975_Fig2Ab_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 781,
+    "v0": 0,
+    "p1": 254,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 294,
+   "err_px": 243,
+   "mean": 18.48,
+   "dispersion_value": 1.94,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Mild 48 h; error bar type not stated in legend (looks like SEM); bar from zero."
+  },
+  {
+   "group_id": "R01975_g02",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01975_Fig2Ab_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 781,
+    "v0": 0,
+    "p1": 254,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 240,
+   "err_px": 187,
+   "mean": 20.53,
+   "dispersion_value": 2.01,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Moderate 48 h; error bar type not stated; bar from zero."
+  },
+  {
+   "group_id": "R01975_g03",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01975_Fig2Ab_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 781,
+    "v0": 0,
+    "p1": 254,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 531,
+   "err_px": 513,
+   "mean": 9.49,
+   "dispersion_value": 0.68,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": null,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Mild 15 d; 5 points visible, overlap with error bar; n not stated."
+  },
+  {
+   "group_id": "R01975_g04",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01975_Fig2Ab_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 781,
+    "v0": 0,
+    "p1": 254,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 655,
+   "err_px": 638,
+   "mean": 4.78,
+   "dispersion_value": 0.65,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": null,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Moderate 15 d; error bar partly hidden by markers; n not stated (about 3 points visible)."
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "screen_id": "R00578",
+ "groups": [
+  {
+   "group_id": "R00578_g02",
+   "figure_id": "Fig 2B",
+   "panel": "control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00578_F2B_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 237,
+    "v0": 20,
+    "p1": 40,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 100,
+   "err_px": null,
+   "mean": 47.82,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [
+    53.3,
+    52.49,
+    50.05,
+    49.44,
+    49.04,
+    48.63,
+    48.22,
+    46.6,
+    45.38,
+    41.32
+   ],
+   "n": 10,
+   "unit": "%",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-resolution image; value is the horizontal median bar (not mean). Points approximate; ~10 dots, some overlap."
+  },
+  {
+   "group_id": "R00578_g03",
+   "figure_id": "Fig 3B",
+   "panel": "control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00578_F3B_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 287,
+    "v0": 20,
+    "p1": 20,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 93,
+   "err_px": null,
+   "mean": 49.06,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [
+    53.56,
+    53.11,
+    49.66,
+    49.36,
+    49.21,
+    48.91,
+    48.76,
+    48.46,
+    48.01,
+    39.48
+   ],
+   "n": 10,
+   "unit": "%",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-resolution image; value is median bar. Points approximate, clustered."
+  },
+  {
+   "group_id": "R00578_g04",
+   "figure_id": "Fig 3B",
+   "panel": "vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00578_F3B_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 287,
+    "v0": 20,
+    "p1": 20,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": null,
+   "mean": 45.77,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [
+    50.71,
+    50.11,
+    49.21,
+    48.46,
+    46.82,
+    44.87,
+    43.97,
+    40.97,
+    39.78,
+    34.53
+   ],
+   "n": 10,
+   "unit": "%",
+   "confidence_0_to_1": 0.45,
+   "note": "Median bar; points approximate."
+  }
+ ]
+}

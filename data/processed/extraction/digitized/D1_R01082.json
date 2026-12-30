@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01082",
+ "groups": [
+  {
+   "group_id": "R01082_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01082_f2b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 138,
+    "v0": 0,
+    "p1": 43,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 63,
+   "err_px": 57,
+   "mean": 23.7,
+   "dispersion_value": 1.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "Saline (red) bar, from zero baseline; small low-res image"
+  }
+ ]
+}

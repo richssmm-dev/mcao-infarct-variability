@@ -1,0 +1,83 @@
+{
+ "screen_id": "R00339",
+ "groups": [
+  {
+   "group_id": "R00339_g01",
+   "figure_id": "Fig 4B",
+   "panel": "infarct volume vs time, F/F (open circle), 96 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00339_g01b_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 166.9,
+    "v0": 0,
+    "p1": 81.9,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 116.3,
+   "err_px": 3.95,
+   "mean": 35.72,
+   "dispersion_value": 3.95,
+   "dispersion_type": "SD (assumed; legend silent)",
+   "n": null,
+   "unit": "infarct volume (mm3 on axis)",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D2",
+   "why_they_differed": "D1 judged error bars unresolvable in 640x339 source; they are faintly visible",
+   "note": "Source image 640x339; read on 10x upscale with custom grid, pixel coords refer to original image. Error bar read both ends (39.8/31.9)."
+  },
+  {
+   "group_id": "R00339_g03",
+   "figure_id": "Fig 9 F/F",
+   "panel": "F/F panel, N series, 4 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00339_f9_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 214.5,
+    "v0": 0,
+    "p1": 25.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 115.1,
+   "err_px": 4.5,
+   "mean": 31.56,
+   "dispersion_value": 4.5,
+   "dispersion_type": "SD (assumed)",
+   "n": null,
+   "unit": "infarct volume (mm3 on axis)",
+   "confidence_0_to_1": 0.65,
+   "closer_to": "D2",
+   "why_they_differed": "small SD cap reading differences on low-res image",
+   "note": "Read on 7x upscale, original-image pixel coords; error bar both ends 35.9/26.9."
+  },
+  {
+   "group_id": "R00339_g04",
+   "figure_id": "Fig 9 WT",
+   "panel": "WT panel, N series, 4 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00339_f9_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 211.2,
+    "v0": 0,
+    "p1": 24,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 110,
+   "err_px": 4.35,
+   "mean": 32.44,
+   "dispersion_value": 4.35,
+   "dispersion_type": "SD (assumed)",
+   "n": null,
+   "unit": "infarct volume (mm3 on axis)",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D1",
+   "why_they_differed": "SD cap reading differences on low-res image",
+   "note": "Read on 7x upscale, original-image pixel coords; error bar both ends 36.6/27.9; mean ~2.5% below both prior readings (axis tick calibration)."
+  }
+ ]
+}

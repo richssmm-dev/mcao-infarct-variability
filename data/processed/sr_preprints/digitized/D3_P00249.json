@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00249",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00249_g01",
+   "figure_id": "Fig 1C",
+   "panel": "PBS (n=15)",
+   "image": "data/raw/preprint_figures/P00249_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 2445,
+    "v0": 0,
+    "p1": 2056,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 2193.0,
+   "err_px": 80.0,
+   "dispersion_type": "SD",
+   "n": 15,
+   "unit": "infarct volume, axis unlabelled; the methods quantify T2-weighted MRI in ImageJ and the scale runs 0 to 40, so most likely per cent of hemisphere",
+   "confidence_0_to_1": 0.9,
+   "note": "D3 adjudication, from the R1 reading. The caption of Figure 1 says mean plus or minus SEM with n = 3, while panel C's own axis labels the group PBS (n=15) and the panel draws that many points. Fifteen, and the whisker is SD. Counting the markers in the PBS column with the mean line and caps masked gives sixteen blobs at a single-marker area of 107 pixels, so fifteen points with one pair merged. Those points have an SD near 6.4 and an SEM near 1.6 in the panel's units, against a drawn whisker of 8.2: the whisker is the SD, and the caption's SEM with n = 3 is carried over from the immunofluorescence figures, whose panels really do use three."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "screen_id": "R01680",
+ "groups": [
+  {
+   "group_id": "R01680_g01",
+   "figure_id": "Figure 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01680_3B_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 477,
+    "v0": 0,
+    "p1": 77,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": 37.44,
+   "dispersion_value": 1.97,
+   "dispersion_type": "SD",
+   "points": [
+    40.25,
+    37.44,
+    38.38,
+    36.38,
+    35.06
+   ],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.5,
+   "note": "Zoom crop at 1200 dpi: calibration 0@757, 50@-43 in zoom pixels. Mean line at 158 px (37.44). Error-bar caps hidden behind markers, so dispersion = SD of the 5 read points (1.97), not read from caps."
+  },
+  {
+   "group_id": "R01680_g02",
+   "figure_id": "Figure 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01680_3B_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 477,
+    "v0": 0,
+    "p1": 77,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": 38.06,
+   "dispersion_value": 2.55,
+   "dispersion_type": "SD",
+   "points": [
+    41.06,
+    40.25,
+    39.31,
+    37.0,
+    34.81
+   ],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.4,
+   "note": "rAd-NC (yellow inverted triangles). Mean line 148 px (38.06) in zoom coords (0@757, 50@-43). Caps hidden; dispersion = SD of 5 approximate point centres (2.55). Point centres uncertain (inverted triangles overlap)."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01520",
+ "groups": [
+  {
+   "group_id": "R01520_g01",
+   "figure_id": "Fig 4J",
+   "panel": "Fig 4J",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01520_4Jz_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 196,
+    "v0": 0,
+    "p1": 38,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 78,
+   "err_px": 68,
+   "mean": 37.34,
+   "dispersion_value": 3.17,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.6,
+   "note": "Group read is MCAO bar (legend: MCAO); text calls control MCAO/R solvent"
+  }
+ ]
+}

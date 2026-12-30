@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01478",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into two groups'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Age 6-13 weeks, about 20 g; no group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding of surgeons or caregivers described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals not described; only image fields chosen randomly."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded investigator for immunohistochemistry only; TTC infarct blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=6 per group in legends; deaths and exclusions not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes appear in results and figures."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "'each experiment was separately repeated three times' with n=6; unit of analysis unclear."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "MCAO anaesthetic not stated; pentobarbital mentioned only for miRNA injection. Blinding stated only for immunohistochemistry."
+}

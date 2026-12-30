@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01051",
+ "groups": [
+  {
+   "group_id": "R01051_g02",
+   "figure_id": "Fig 6I",
+   "image": "fig_R01051_g02_V.png",
+   "calibration": {
+    "p0": 399,
+    "v0": 0,
+    "p1": 62,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 202,
+   "err_px": 139,
+   "mean": 0.468,
+   "dispersion_value": 0.15,
+   "unit": "hemisphere infarct volume (fraction, 0-0.8 axis)",
+   "confidence_0_to_1": 0.3,
+   "note": "group_label empty: reported I/R bar (error bar upper end, SD/SEM unknown). Others: sevo+I/R 0.280 (err 0.081), I/R+vehicle ~0.48, I/R+siRNA ~0.29, I/R+siRNAc ~0.44."
+  }
+ ]
+}

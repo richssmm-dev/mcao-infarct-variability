@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00471",
+ "groups": [
+  {
+   "group_id": "R00471_g01",
+   "figure_id": "Fig 2A",
+   "image": "data/raw/pdf_pages/fig_R00471_g01_V.png",
+   "calibration": {
+    "p0": 610,
+    "v0": 0,
+    "p1": 71,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 256,
+   "err_px": 116,
+   "mean": 105.1,
+   "dispersion_value": 41.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Control (filled) bar, direct lesion, total lesion panel."
+  }
+ ]
+}

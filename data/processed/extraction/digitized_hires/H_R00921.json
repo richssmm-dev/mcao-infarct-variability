@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00921",
+ "groups": [
+  {
+   "group_id": "R00921_g02",
+   "figure_id": "Fig 5A (control bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00921_g02_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 735,
+    "v0": 0,
+    "p1": 55,
+    "v1": 75,
+    "scale": "linear"
+   },
+   "mean_px": 266,
+   "err_px": 230,
+   "mean": 51.73,
+   "dispersion_value": 3.97,
+   "dispersion_type": "SEM (per caption)",
+   "px_per_errorbar": 36,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Centre of bar-top line and centre of cap line."
+  }
+ ]
+}

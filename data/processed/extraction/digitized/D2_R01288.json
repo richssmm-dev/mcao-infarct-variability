@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01288",
+ "groups": [
+  {
+   "group_id": "R01288_g02",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01288_1B_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 257,
+    "v0": 0,
+    "p1": 20,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 133,
+   "err_px": 118,
+   "mean": 62.78,
+   "dispersion_value": 7.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Control = WT IR bar; low-resolution figure, upward error bar read."
+  },
+  {
+   "group_id": "R01288_g03",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01288_3B_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 257,
+    "v0": 0,
+    "p1": 12,
+    "v1": 90,
+    "scale": "linear"
+   },
+   "mean_px": 117,
+   "err_px": 95,
+   "mean": 51.43,
+   "dispersion_value": 8.08,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Control = IR bar (50% DMSO/saline); blurry image."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01777",
+ "groups": [
+  {
+   "group_id": "R01777_g01",
+   "figure_id": "Fig 2",
+   "image": "data/raw/pdf_pages/fig_R01777_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1650.8,
+    "v0": 0,
+    "p1": 134.8,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 374.5,
+   "err_px": 279.35,
+   "mean": 16.84,
+   "dispersion_value": 1.25,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 95.2,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "MCAO bar. Pixels are in the native 600 dpi render of the same crop box (2133x1853 px; the saved PNG is a 0.75x downscale of it), measured on grey levels. Convention: centre of the bar border stroke (15 px thick) and centre of the cap stroke (8 px thick), both vs tick centres 0 and 20. Edge-to-edge would give 16.94 / 1.21."
+  }
+ ]
+}

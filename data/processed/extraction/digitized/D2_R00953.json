@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00953",
+ "groups": [
+  {
+   "group_id": "R00953_g01",
+   "figure_id": "Fig 4C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00953_4C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 252,
+    "v0": 0,
+    "p1": 30,
+    "v1": 240,
+    "scale": "linear"
+   },
+   "mean_px": 110,
+   "err_px": 97,
+   "mean": 153.5,
+   "dispersion_value": 14.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Scatter with mean line and SEM bars; low-resolution image; mean line and SEM end read approximately (individual points not read). Unit mm3 from axis label."
+  }
+ ]
+}

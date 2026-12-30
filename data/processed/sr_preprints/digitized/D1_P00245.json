@@ -1,0 +1,47 @@
+{
+ "screen_id": "P00245",
+ "groups": [
+  {
+   "group_id": "P00245_g01",
+   "figure_id": "Fig 4f",
+   "panel": "Untreated",
+   "image": "data/raw/preprint_figures/P00245_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "x",
+    "p0": 1825,
+    "v0": 0,
+    "p1": 2161,
+    "v1": 60000,
+    "scale": "linear"
+   },
+   "mean_px": 2117,
+   "dispersion_type": "none_reported",
+   "n": 1,
+   "unit": "px2 (infarcted area on one section)",
+   "confidence_0_to_1": 0.85,
+   "note": "No error bars anywhere in the panel, and the caption says only one representative section per group was analysed, so n = 1 and there is no dispersion to read. The value cannot enter the CV synthesis but the group belongs in the denominator for how many groups report dispersion at all. The unit is pixels of the photograph, uncalibrated to area or volume. Untreated is the arm that had the stroke and nothing else. Bar end and gridlines relocated by colour threshold after the first reading, which had placed the 60000 gridline about thirteen pixels too far right; the value moved by about two per cent."
+  },
+  {
+   "group_id": "P00245_g02",
+   "figure_id": "Fig 4f",
+   "panel": "Sham",
+   "image": "data/raw/preprint_figures/P00245_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "x",
+    "p0": 1825,
+    "v0": 0,
+    "p1": 2161,
+    "v1": 60000,
+    "scale": "linear"
+   },
+   "mean_px": 2100,
+   "dispersion_type": "none_reported",
+   "n": 1,
+   "unit": "px2 (infarcted area on one section)",
+   "confidence_0_to_1": 0.85,
+   "note": "The sham-stimulated arm: the stroke plus the electrode without current, which is the second control group of the panel and the one the first reading left unrecorded. Same panel and the same single representative section, so again n = 1 and no dispersion. It sits a little below the untreated bar, 49100 against 52100 pixels squared."
+  }
+ ]
+}

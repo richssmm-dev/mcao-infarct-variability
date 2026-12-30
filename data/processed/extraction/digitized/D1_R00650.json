@@ -1,0 +1,61 @@
+{
+ "screen_id": "R00650",
+ "groups": [
+  {
+   "group_id": "R00650_g01",
+   "figure_id": "Fig 4",
+   "panel": "24 h point (day 1)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00650_4_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 675,
+    "v0": 0,
+    "p1": 347,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 200,
+   "err_px": 101,
+   "mean": 144.8,
+   "dispersion_value": 30.2,
+   "dispersion_type": "unclear",
+   "points": [
+    143.9,
+    146.0
+   ],
+   "n": 3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Line plot; MD (143.9) and MK (146.0) markers overlap, mean_px is their average; error bar end at 175 (top), bottom ~118; bar type not identified."
+  },
+  {
+   "group_id": "R00650_g02",
+   "figure_id": "Fig 8",
+   "panel": "24 h point (day 1)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00650_8_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 670,
+    "v0": 0,
+    "p1": 343,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 447.5,
+   "err_px": 335.5,
+   "mean": 68.04,
+   "dispersion_value": 34.3,
+   "dispersion_type": "unclear",
+   "points": [
+    52.6,
+    83.49
+   ],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "MD (52.6) and MK (83.5) differ markedly; mean is their average, error is mean of both error half-lengths (~102 px MK upper, 122 px MD lower converted); which method corresponds to the reported value is unclear."
+  }
+ ]
+}

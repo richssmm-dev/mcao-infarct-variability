@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01779",
+ "groups": [
+  {
+   "group_id": "R01779_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01779_6_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 553,
+    "v0": 20,
+    "p1": 103,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 302,
+   "err_px": 278,
+   "mean": 36.73,
+   "dispersion_value": 1.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct size relative to contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Read on 3x upscaled image of g006 (Fig 2B in text; file g006); y-axis starts at 20 (bar baseline 20, not zero); upper error bar used."
+  },
+  {
+   "group_id": "R01779_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01779_6_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 553,
+    "v0": 20,
+    "p1": 103,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 306,
+   "err_px": 283,
+   "mean": 36.47,
+   "dispersion_value": 1.53,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct size relative to contralateral hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Read on 3x upscaled image of g006 (Fig 2B in text; file g006); y-axis starts at 20 (bar baseline 20, not zero); upper error bar used."
+  }
+ ]
+}

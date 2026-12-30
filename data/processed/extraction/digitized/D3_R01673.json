@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01673",
+ "groups": [
+  {
+   "group_id": "R01673_g01",
+   "figure_id": "Figure 6b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01673_6b_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 697,
+    "v0": 0,
+    "p1": 158,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 441,
+   "err_px": 241,
+   "mean": 14.25,
+   "dispersion_value": 11.13,
+   "dispersion_type": "IQR",
+   "n": null,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D2",
+   "why_they_differed": "Low-res tick reading; D1 calibration coarser",
+   "note": "Median line; whisker asymmetric (25.38 / 5.12) so quartile-type; dispersion = upper whisker - median; n ~15 dots"
+  },
+  {
+   "group_id": "R01673_g02",
+   "figure_id": "Figure 6c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01673_6c_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 487,
+    "v0": 50,
+    "p1": 103,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 458,
+   "err_px": 371,
+   "mean": 57.55,
+   "dispersion_value": 22.9,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D2",
+   "why_they_differed": "D1 overestimated SD whisker end on blurry image",
+   "note": "Mean+/-SD symmetric (upper 80.2, lower 34.4); n ~14 dots"
+  }
+ ]
+}

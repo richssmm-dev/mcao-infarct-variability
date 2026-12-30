@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00412",
+ "groups": [
+  {
+   "group_id": "R00412_g01",
+   "figure_id": "Fig 3A (bar MCAO)",
+   "panel": "A, MCAO",
+   "image": "fig_R00412_g01_S.png",
+   "page": 4,
+   "calibration": {
+    "p0": 750,
+    "v0": 100,
+    "p1": 50,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean": 178.4,
+   "dispersion_value": 6.0,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Rat MCAO (Fig 3, 48 h). Large difference vs g04 is species: Fig 7 is mouse. Genuine."
+  },
+  {
+   "group_id": "R00412_g02",
+   "figure_id": "Fig 3A (bar MCAO+Vehicle)",
+   "panel": "A, MCAO+Vehicle",
+   "image": "fig_R00412_g01_S.png",
+   "page": 4,
+   "calibration": {
+    "p0": 750,
+    "v0": 100,
+    "p1": 50,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean": 180.43,
+   "dispersion_value": 7.67,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "text",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Text gives 180.43+/-7.67 mm3 for MCAO plus vehicle (figure read 180.4+/-7.3); text used. Rat; differs from g04 because Fig 7 is mouse."
+  },
+  {
+   "group_id": "R00412_g04",
+   "figure_id": "Fig 7 (MCAO wild type)",
+   "panel": "Fig 7 infarct volume, MCAO wild-type",
+   "image": "fig_R00412_g04_S.png",
+   "page": 7,
+   "calibration": {
+    "p0": 705,
+    "v0": 0,
+    "p1": 99,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean": 20.79,
+   "dispersion_value": 1.06,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Mouse (C57BL6-Sv129 wild-type) pMCAO, hence ~9x smaller than rat Fig 3; genuine."
+  }
+ ]
+}

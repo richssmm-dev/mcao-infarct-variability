@@ -1,0 +1,12 @@
+{
+ "label": "FTA:R00010@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00010",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO, untreated ECA-ligation group; TTC lesion volume 24.0 ± 14.7% (SD), n=23.",
+   "where": "Results, lesion volume section and Figure 6A legend; Methods, Mouse model of MCAO"
+  }
+ ]
+}

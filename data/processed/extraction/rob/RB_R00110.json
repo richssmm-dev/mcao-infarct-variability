@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00110",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'rats were divided into three groups'; no randomisation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male 300-330 g; physiological variables similar except blood glucose (Table 1)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Threshold segmentation software; blinding not mentioned."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Survival percentages imply more animals than group n; 77.8% control mortality; per-timepoint n missing."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "PVI no-flow zone estimation described in methods; no quantitative result reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "24-h hyperglycaemic control data: two rats in figures, one in Table 2."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Acute glucose-infusion hyperglycaemia, not counted as comorbidity. Saline hyperglycaemic and normoglycaemic control groups."
+}

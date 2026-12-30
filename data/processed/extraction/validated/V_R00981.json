@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00981",
+ "groups": [
+  {
+   "group_id": "R00981_g02",
+   "figure_id": "Fig 2",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00981_g02_V.png",
+   "calibration": {
+    "p0": 863,
+    "v0": 0,
+    "p1": 113,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 330,
+   "err_px": 254,
+   "mean": 42.64,
+   "dispersion_value": 6.08,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Third bar (I/R+sham aVNS)."
+  }
+ ]
+}

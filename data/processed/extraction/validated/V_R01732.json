@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01732",
+ "groups": [
+  {
+   "group_id": "R01732_g01",
+   "figure_id": "Fig 3",
+   "image": "data/raw/pdf_pages/fig_R01732_V.png",
+   "calibration": {
+    "p0": 91,
+    "v0": 30,
+    "p1": 354,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 112,
+   "err_px": 103,
+   "mean": 28.4,
+   "dispersion_value": 0.69,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Printed value was visible on the page text adjacent to the figure (Results section 3.5) before measuring; measured from figure regardless. Error bar type unstated; dispersion = upper whisker minus mean."
+  }
+ ]
+}

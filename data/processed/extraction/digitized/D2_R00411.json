@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00411",
+ "groups": [
+  {
+   "group_id": "R00411_g01",
+   "figure_id": "Fig 4F",
+   "panel": "total infarct volume",
+   "image": "data/raw/pdf_pages/fig_R00411_f4_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 538,
+    "v0": 0,
+    "p1": 425,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 454,
+   "err_px": 429,
+   "mean": 74.3,
+   "dispersion_value": 22.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-res jpg (800px); error bar is upper side only; unit mm3 inferred from panel D axis"
+  },
+  {
+   "group_id": "R00411_g02",
+   "figure_id": "Fig 6",
+   "panel": "% infarction",
+   "image": "data/raw/pdf_pages/fig_R00411_f6_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 372,
+    "v0": 0,
+    "p1": 16,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 80,
+   "err_px": 51,
+   "mean": 24.6,
+   "dispersion_value": 2.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarction",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle = black bar"
+  }
+ ]
+}

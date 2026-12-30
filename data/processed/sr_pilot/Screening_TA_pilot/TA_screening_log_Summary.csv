@@ -1,0 +1,24 @@
+"﻿""sr-screener 1.0.0 - title/abstract screening log""",
+IDENTIFICATION,
+Records from PubMed,250
+Total records identified,250
+Duplicate records removed,0
+SCREENING (title/abstract),
+Records screened,250
+Records with a final decision,250
+Records excluded,5
+"   E1 Publication type (review, meta-analysis, editorial, comment, letter, erratum, protocol, conference abstract, book chapter)",1
+"   E3 Model not MCAO focal ischaemia (global, photothrombotic, endothelin-1, neonatal hypoxia-ischaemia, haemorrhage, TBI, other organ)",4
+Records advanced to full-text assessment,245
+   include (eligible on title/abstract),239
+   unclear (needs the full text),6
+"   of which language outside English (flag, not excluded)",13
+REVIEWER AGREEMENT,
+Records decided by both reviewers,250
+Observed agreement,1.0
+Cohen's kappa,1.0
+PABAK (prevalence-adjusted),1.0
+Conflicts,0
+Final decisions made by A+B,250
+,
+AI decisions are decision support. The review team must verify them before reporting (see the methods file for the reporting text).,

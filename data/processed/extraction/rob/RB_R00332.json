@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00332",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into two groups'; method of randomisation not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult males 300-350 g; weights per group not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Room conditions only; order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Manual tracing of infarct; no blinding reported."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Neurological tables list all 15 rats per group through 72 h."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct area, neurological score and histology all reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Implausible cerebellum and brainstem infarcts after MCAO; no temperature monitoring of animals."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Ketamine anaesthesia. Statistics mention three groups and ANOVA although only two groups exist."
+}

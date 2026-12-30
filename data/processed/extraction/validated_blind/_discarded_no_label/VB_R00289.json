@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00289",
+ "groups": [
+  {
+   "group_id": "R00289_g02",
+   "figure_id": "Fig 2D",
+   "image": "fig_V289_D.png",
+   "calibration": {
+    "p0": 543,
+    "v0": 0,
+    "p1": 60,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 348,
+   "err_px": 325,
+   "mean": 161.5,
+   "dispersion_value": 19.0,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "group_label empty; two bars (MCAO, MCAO+G-CSF); measured the second bar (MCAO+G-CSF, white) as g02. Error bar upper end used. Control bar would be ~319 +/-14."
+  }
+ ]
+}

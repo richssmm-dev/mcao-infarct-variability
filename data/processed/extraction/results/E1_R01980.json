@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01980",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Imaging-method study in MCAO mice (n = 8); TTC only used to verify model, example images in supplement, no infarct volume reported.",
+ "ft_where": "Section 2.3; Methods (MCAO Models); Fig 5 legend",
+ "study": {
+  "doi": "10.1002/lpor.202401193",
+  "first_author": "Wu",
+  "year": 2025,
+  "country": "China",
+  "journal": "Laser & Photonics Reviews",
+  "funding_source": "National Key R&D Program of China (2023YFF0715400); NSFC (62271023); Beijing Natural Science Foundation (7242269); Fundamental Research Funds for Central Universities",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

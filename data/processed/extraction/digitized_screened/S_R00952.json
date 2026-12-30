@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00952",
+ "groups": [
+  {
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "value_source": "figure",
+   "group_id": "R00952_g01",
+   "figure_id": "Fig 3b",
+   "panel": "b, scramble miRNA MCAO bar",
+   "image": "10.1177_0271678X15610786-fig3.jpg",
+   "page": 1,
+   "calibration": {
+    "p0": 890,
+    "v0": 0,
+    "p1": 641,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean": 147.0,
+   "dispersion_value": 9.7,
+   "dispersion_type": "not stated (assumed SEM)",
+   "unit": "Volume (mm3)",
+   "confidence_0_to_1": 0.85,
+   "note": "Panel and bar correct; axis printed in mm3 (earlier unit was unstated)."
+  }
+ ]
+}

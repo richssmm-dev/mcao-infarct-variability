@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00043",
+ "groups": [
+  {
+   "group_id": "P00043_g01",
+   "figure_id": "Fig 5B",
+   "panel": "MCAO + Vehicle",
+   "image": "data/raw/preprint_figures/P00043_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 831,
+    "v0": 0,
+    "p1": 456,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 639,
+   "err_px": 23,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "mm3 (infarct lesion, MRI)",
+   "confidence_0_to_1": 0.85,
+   "note": "Fig 5 is the MCAO arm; Figs 4 and 7 belong to the ICH arm and were read first by mistake. Caption gives n = 6 for the behavioural panel A but n = 4 for the infarct panel B, so n = 4 applies here - the extraction had recorded 6. Mean +/- SEM."
+  }
+ ]
+}

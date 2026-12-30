@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01835",
+ "groups": [
+  {
+   "group_id": "R01835_g01",
+   "figure_id": "Fig 2b",
+   "panel": "Fig 2b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01835_2bz_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 256,
+    "v0": 0,
+    "p1": 72,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 104,
+   "err_px": 88,
+   "mean": 33.04,
+   "dispersion_value": 3.48,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Model bar."
+  }
+ ]
+}

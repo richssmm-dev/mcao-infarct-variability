@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00873",
+ "groups": [
+  {
+   "group_id": "R00873_g01",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "fig_R00873_S1.png",
+   "page": 5,
+   "calibration": {
+    "p0": 453,
+    "v0": 0,
+    "p1": 35,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean": 11.4,
+   "dispersion_value": 3.35,
+   "dispersion_type": "SEM",
+   "unit": "Infarct Volume (%) of contralateral hemisphere",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "1h MCAO PSD1 bar; true shorter-occlusion group, article says infarct significantly less than 2h."
+  },
+  {
+   "group_id": "R00873_g02",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "fig_R00873_S0.png",
+   "page": 5,
+   "calibration": {
+    "p0": 1134,
+    "v0": 0,
+    "p1": 798,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean": 64.3,
+   "dispersion_value": 8.3,
+   "dispersion_type": "SEM",
+   "unit": "Infarct Volume (%) of contralateral hemisphere",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "2h MCAO PSD1 bar."
+  },
+  {
+   "group_id": "R00873_g03",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "fig_R00873_S0.png",
+   "page": 5,
+   "calibration": {
+    "p0": 1134,
+    "v0": 0,
+    "p1": 798,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean": 59.7,
+   "dispersion_value": 8.0,
+   "dispersion_type": "SEM",
+   "unit": "Infarct Volume (%) of contralateral hemisphere",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "2h MCAO PSD7 bar."
+  }
+ ]
+}

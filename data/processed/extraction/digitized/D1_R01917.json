@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01917",
+ "groups": [
+  {
+   "group_id": "R01917_g01",
+   "figure_id": "Fig 4A",
+   "panel": "A",
+   "image": "data/raw/figures/R01917/fncel-19-1600725-g004.jpg (native pixels)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 173.5,
+    "v0": 0,
+    "p1": 62,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 74.5,
+   "err_px": null,
+   "mean": 88.79,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% of hemisphere volume",
+   "confidence_0_to_1": 0.5,
+   "note": "Control (first) bar top read; error bar hidden behind overlapping triangle data points, dispersion not readable; low resolution"
+  }
+ ]
+}

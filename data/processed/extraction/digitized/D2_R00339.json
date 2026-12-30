@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00339",
+ "groups": [
+  {
+   "group_id": "R00339_g01",
+   "figure_id": "Fig 4B",
+   "panel": "infarct volume vs time, F/F, 96 h point (4 d)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00339_f4c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 400,
+    "v0": 0,
+    "p1": 60,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 198,
+   "err_px": 172,
+   "mean": 35.65,
+   "dispersion_value": 4.59,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Pixels read on 4x-upscaled copy of fig_R00339_f4c_D2.png (source image low resolution). F/F = lower grey open-circle line at 96 h. Legend does not state n (>=23 mice/genotype for scores); dispersion type not stated in Fig 4 legend, SD assumed per extraction."
+  },
+  {
+   "group_id": "R00339_g02",
+   "figure_id": "Fig 8C",
+   "panel": "pre-treatment, V bar, HIF-1aF/F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00339_f8c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 180,
+    "v0": 0,
+    "p1": 13,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 84,
+   "err_px": 70,
+   "mean": 34.49,
+   "dispersion_value": 5.03,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Pre-treatment panel black V bar; low-resolution source."
+  },
+  {
+   "group_id": "R00339_g03",
+   "figure_id": "Fig 9",
+   "panel": "F/F panel, N series, 4 h point",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00339_f9ff_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 184,
+    "v0": 10,
+    "p1": 25,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": 102,
+   "mean": 31.7,
+   "dispersion_value": 4.08,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Normoxia 4 h (last) point used as control; error bar one side drawn; n not stated."
+  },
+  {
+   "group_id": "R00339_g04",
+   "figure_id": "Fig 9",
+   "panel": "WT panel, N series, 4 h point",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00339_f9wtb_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 183,
+    "v0": 10,
+    "p1": 27,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 110,
+   "err_px": 98,
+   "mean": 33.4,
+   "dispersion_value": 3.84,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Normoxia 4 h (last) point used as control; calibration from 60 and 10 ticks; n not stated."
+  }
+ ]
+}

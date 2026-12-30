@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01745",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"divided into five groups at random\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats 250–280 g; no group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Standard room described; random placement not mentioned."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "n=5/group used for TTC from 25 per group; selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Neurological scores \"rated blindly\"; blinding of TTC infarct measurement not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "25 rats per group at start; no deaths or exclusions reported; TTC n=5."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes (neurological score, infarct, H&E, WB) all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct measured only at 72 h; pentobarbital used during TEAS; MCAO anaesthetic not stated."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Only room temperature reported, not body temperature. Anaesthetic for MCAO not stated; pentobarbital for stimulation only."
+}

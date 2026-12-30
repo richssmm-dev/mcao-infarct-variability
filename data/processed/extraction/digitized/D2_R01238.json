@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01238",
+ "groups": [
+  {
+   "group_id": "R01238_g01",
+   "figure_id": "Fig 3b (MCAO bar)",
+   "panel": "MCAO infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01238_f3b_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 1318,
+    "v0": 0,
+    "p1": 138,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 412,
+   "err_px": 291,
+   "mean": 38.39,
+   "dispersion_value": 5.13,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral brain tissue volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar drawn from 0; upper error bar only; bar top read at centre of outline. Bar is MCAO (no PBS label in figure)."
+  }
+ ]
+}

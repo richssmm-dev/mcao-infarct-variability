@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00012",
+ "groups": [
+  {
+   "group_id": "R00012_g01",
+   "figure_id": "Fig 2A",
+   "panel": "SHR untreated (3rd bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00012_f2a_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 30,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean_px": 147,
+   "err_px": 120,
+   "mean": 341,
+   "dispersion_value": 59.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "error bar one-sided; baseline 0"
+  },
+  {
+   "group_id": "R00012_g02",
+   "figure_id": "Fig 2A",
+   "panel": "WKY untreated (1st bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00012_f2a_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 30,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean_px": 164,
+   "err_px": 139,
+   "mean": 303.3,
+   "dispersion_value": 55.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "error bar one-sided; baseline 0"
+  },
+  {
+   "group_id": "R00012_g03",
+   "figure_id": "Fig 2A",
+   "panel": "SHR filament RP (5th bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00012_f2a_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 301,
+    "v0": 0,
+    "p1": 30,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean_px": 125,
+   "err_px": 102,
+   "mean": 389.7,
+   "dispersion_value": 50.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "error bar one-sided; baseline 0"
+  }
+ ]
+}

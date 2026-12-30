@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01701",
+ "groups": [
+  {
+   "group_id": "R01701_g01",
+   "figure_id": "Fig 3C",
+   "panel": "C, MCAO + oe-NC (2nd bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01701_fig3C_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 268,
+    "v0": 0,
+    "p1": 43,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 88,
+   "err_px": 49,
+   "mean": 32.0,
+   "dispersion_value": 6.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution crop; error bar upper end 38.9, lower 25.2 (symmetric ~6.8-6.9); points not resolved individually; legend does not state error type, SD per batch metadata"
+  }
+ ]
+}

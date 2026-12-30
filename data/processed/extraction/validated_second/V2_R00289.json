@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00289",
+ "groups": [
+  {
+   "group_id": "R00289_g02",
+   "figure_id": "Fig 2D",
+   "image": "fig_V2_R00289_a.png",
+   "calibration": {
+    "p0": 946,
+    "v0": 0,
+    "p1": 738,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 779,
+   "err_px": 770,
+   "mean": 321,
+   "dispersion_value": 17,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Black MCAO bar of 72h panel; error bar upper whisker only, dispersion = whisker - mean (SD/SEM not stated in figure)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "screen_id": "P00057",
+ "pass": "D2",
+ "blind": false,
+ "groups": [
+  {
+   "group_id": "P00057_g01",
+   "figure_id": "Fig 4d",
+   "panel": "rDb-Con",
+   "image": "data/raw/preprint_figures/P00057_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 1373.5,
+    "v0": 0,
+    "p1": 827.5,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 1012.5,
+   "err_px": 43.75,
+   "dispersion_type": "SD",
+   "n": 11,
+   "unit": "fraction of cerebral infarction (axis reads % but runs 0.0 to 0.4)",
+   "confidence_0_to_1": 0.8,
+   "note": "Second reading, not blind: this study's D1 was read in the same session. Re-measured from the image. Ticks at 827.5, 965, 1100.5, 1236.5 and 1373.5. The three black lines of the rDb-Con column are the upper cap at 969, the mean at 1012.5 and the lower cap at 1056.5, so the half-width is 43.75. Every arm is a faecal-transplant recipient and rDb-Con, the one given microbiota from NaCl-treated diabetic donors, is the untreated comparator."
+  }
+ ]
+}

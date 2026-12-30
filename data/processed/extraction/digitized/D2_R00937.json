@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00937",
+ "groups": [
+  {
+   "group_id": "R00937_g01",
+   "figure_id": "Fig 4B",
+   "panel": "PBS",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00937_f4B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 295,
+    "v0": 0,
+    "p1": 27,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 55,
+   "mean": 0.3825,
+   "dispersion_value": 0.07,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "cm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

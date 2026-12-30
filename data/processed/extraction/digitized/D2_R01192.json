@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01192",
+ "groups": [
+  {
+   "group_id": "R01192_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01192_2Cz_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 305,
+    "v0": 0.0,
+    "p1": 40,
+    "v1": 1.0,
+    "scale": "linear"
+   },
+   "mean_px": 157,
+   "err_px": 135,
+   "mean": 0.5585,
+   "dispersion_value": 0.083,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "fraction (axis labelled 'Infarct volumes (%)', 0-1.0; likely fraction of ipsilateral hemisphere, i.e. ~55.9%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Vehicle bar (MCAO+Vehicle, grey). Axis 0-1.0 labelled % but values are fractions; low resolution crop. Bar from zero baseline; upper error bar only."
+  }
+ ]
+}

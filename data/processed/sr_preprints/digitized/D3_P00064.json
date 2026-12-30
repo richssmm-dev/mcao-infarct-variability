@@ -1,0 +1,19 @@
+{
+ "screen_id": "P00064",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00064_g01",
+   "figure_id": "NA",
+   "panel": "group D (intracerebroventricular DMSO)",
+   "mean_value": 31.3,
+   "dispersion_value": 4.9,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% of ipsilateral hemisphere",
+   "value_source": "text",
+   "confidence_0_to_1": 0.9,
+   "note": "D3 adjudication, from the text reading. The abstract calls 31.3 per cent a median while the results report it as 31.3 plus or minus 4.9 per cent. It is a mean with an SEM. The figure legend says in so many words that the error bars are the standard error of the mean, and the methods define the quantity as ipsilateral infarct volume over ipsilateral hemisphere volume times 100. The abstract's median is loose wording for a paper that tested with the Mann-Whitney U test; a median does not come with a plus or minus."
+  }
+ ]
+}

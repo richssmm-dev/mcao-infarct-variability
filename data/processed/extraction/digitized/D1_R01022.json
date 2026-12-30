@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01022",
+ "groups": [
+  {
+   "group_id": "R01022_g01",
+   "figure_id": "Fig 1e",
+   "panel": "e, CTX Vehicle (grey bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01022_e_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 203,
+    "v0": 0,
+    "p1": 30,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 89,
+   "err_px": 84,
+   "mean": 9.88,
+   "dispersion_value": 0.44,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Cortex (CTX) value given. Striatum (STR) vehicle: mean_px 120 -> 7.20 mm3, err_px 117 -> SEM 0.26."
+  }
+ ]
+}

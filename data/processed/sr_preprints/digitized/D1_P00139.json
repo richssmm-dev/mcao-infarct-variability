@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00139",
+ "groups": [
+  {
+   "group_id": "P00139_g01",
+   "figure_id": "Fig 2a",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00139_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 793,
+    "v0": 0,
+    "p1": 233,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 589,
+   "err_px": 151,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "fraction, cerebral infarction rate (axis reads % but is scaled 0 to 0.6, so multiply by 100 for a percentage)",
+   "confidence_0_to_1": 0.85,
+   "note": "I/R is the untreated control. Third study in this stratum whose axis says % while running from 0 to a fraction: 0.219 means 21.9%. Bars are one-sided, drawn as mean + SD, and the caption gives n = 5 for this panel. The dispersion is wide - SD 0.162 on a mean of 0.219, a CV near 0.74, the largest read so far in this stratum - but it is what the whisker shows, reaching from 0.22 up to 0.38. Read from a 5x crop."
+  }
+ ]
+}

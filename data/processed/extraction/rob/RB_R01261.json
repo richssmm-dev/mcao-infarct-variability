@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01261",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"Animals were randomly assigned by drawing lots.\""
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All male; baseline body weights similar between tMCAO groups (p = 0.12)."
+  },
+  "allocation_concealment": {
+   "judgement": "low",
+   "support": "Animals sequentially numbered; \"assignments were enclosed in sealed envelopes\"."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "Assignments \"not accessible to the researchers who were responsible for animal care\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Assignments not accessible to researchers responsible for \"behavioral and histological assessments\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "\"All animals survived\"; all 21 animals analysed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described outcomes."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis problem or conflict identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Text version has no ethics or competing-interest declarations; check PDF. Authors report mild hypercapnia in both groups."
+}

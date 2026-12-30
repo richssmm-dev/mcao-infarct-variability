@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01244",
+ "ft_decision": "exclude",
+ "ft_code": "E4",
+ "ft_why": "Mouse filament MCAO, but all ischaemic mice received NSC grafts (WT or Ubc9); no vehicle or untreated ischaemic control. Lesion volume only in Fig 4C.",
+ "ft_where": "Methods; Results; Fig 4C",
+ "study": {
+  "doi": "10.1016/j.ebiom.2019.03.035",
+  "first_author": "Bernstock",
+  "year": 2019,
+  "country": "United Kingdom",
+  "journal": "EBioMedicine",
+  "funding_source": "Intramural Research Program NINDS/NIH; AISM; Bascule Charitable Trust; NIH-IRTA-OxCam; Wellcome Trust; FISM",
+  "conflict_of_interest_stated": "declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

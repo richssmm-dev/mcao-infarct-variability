@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00043",
+ "groups": [
+  {
+   "group_id": "R00043_g03",
+   "figure_id": "Results text; Fig 2",
+   "image": "fig_R00043_g03_V.png",
+   "calibration": {
+    "p0": 649,
+    "v0": 0,
+    "p1": 76,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 255,
+   "err_px": 184,
+   "mean": 206.3,
+   "dispersion_value": 37.2,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "second DMSO bar (24 h before MCAO); error bar upward = SD/SEM unspecified"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00331",
+ "groups": [
+  {
+   "group_id": "R00331_g01",
+   "figure_id": "Fig 5B (7d)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00331_f5b_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 777,
+    "v0": 25,
+    "p1": 108,
+    "v1": 225,
+    "scale": "linear"
+   },
+   "mean_px": 279,
+   "err_px": 163,
+   "mean": 173.9,
+   "dispersion_value": 34.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Line plot, square marker PFI alone; upper error bar only; n not in legend"
+  },
+  {
+   "group_id": "R00331_g02",
+   "figure_id": "Fig 5B (14d)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00331_f5b_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 777,
+    "v0": 25,
+    "p1": 108,
+    "v1": 225,
+    "scale": "linear"
+   },
+   "mean_px": 364,
+   "err_px": 309,
+   "mean": 148.5,
+   "dispersion_value": 16.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Square marker PFI alone; upper error bar"
+  },
+  {
+   "group_id": "R00331_g03",
+   "figure_id": "Fig 5B (28d)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00331_f5b_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 777,
+    "v0": 25,
+    "p1": 108,
+    "v1": 225,
+    "scale": "linear"
+   },
+   "mean_px": 379,
+   "err_px": 292,
+   "mean": 144.0,
+   "dispersion_value": 26.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Square marker PFI alone; upper error bar"
+  }
+ ]
+}

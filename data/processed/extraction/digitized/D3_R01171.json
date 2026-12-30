@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01171",
+ "groups": [
+  {
+   "group_id": "R01171_g01",
+   "figure_id": "Fig 1d",
+   "panel": "d hemisphere",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01171_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 481.7,
+    "v0": 0,
+    "p1": 314.7,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 393.8,
+   "err_px": 389.2,
+   "mean": 52.63,
+   "dispersion_value": 2.76,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% infarct area (hemisphere)",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D2",
+   "why_they_differed": "Small error cap on low-resolution bar; differing cap pixel estimates",
+   "note": "WT = left bar of Hemisphere cluster"
+  }
+ ]
+}

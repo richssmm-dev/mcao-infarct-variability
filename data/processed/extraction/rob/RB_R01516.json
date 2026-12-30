@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01516",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Randomly divided into 3 groups\"; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 250-280 g; no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only neuroscore and histology assessors stated blind."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "\"3 rats from each group\" for TTC; random selection not stated for infarct."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neuroscore, Nissl, TUNEL; not for TTC infarct."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Dead rats and scores 0/4 removed; numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct n=3 per time point; no oedema correction."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Pentobarbital counted as acceptable anaesthetic; \"operating table at constant temperature\" not counted as temperature control."
+}

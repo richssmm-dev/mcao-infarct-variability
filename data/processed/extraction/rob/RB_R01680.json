@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01680",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation reported."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult male rats, 6-8 weeks; weight and group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'Researchers who knew nothing about our experimental settings were invited to measure outcomes.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Longa score <1 or >3 excluded; numbers of exclusions and deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other clear problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Anaesthetic not stated. Group numbers predetermined from previous or published work, not a sample size calculation."
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01868",
+ "groups": [
+  {
+   "group_id": "R01868_g01",
+   "figure_id": "Fig 2C",
+   "panel": "MCAO (red bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01868_2C_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 159,
+    "v0": 0,
+    "p1": 29,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 44,
+   "err_px": 34,
+   "mean": 35.38,
+   "dispersion_value": 3.08,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.8,
+   "note": "Figure image JIR-18-133-g0002.jpg; ticks located by pixel scan; bar from zero baseline."
+  }
+ ]
+}

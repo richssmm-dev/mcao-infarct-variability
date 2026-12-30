@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00016",
+ "groups": [
+  {
+   "group_id": "R00016_g01",
+   "figure_id": "Fig 4A",
+   "panel": "Dnmt+/+ (black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00016_a_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 185,
+    "v0": 0,
+    "p1": 50,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 67,
+   "err_px": 57,
+   "mean": 26.22,
+   "dispersion_value": 2.22,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 14,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "image file ns0904132004.jpg; one-sided error bar"
+  },
+  {
+   "group_id": "R00016_g03",
+   "figure_id": "Fig 5",
+   "panel": "129/SV vehicle (black bar, 0/0)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00016_b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 397,
+    "v0": 0,
+    "p1": 73,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 55,
+   "err_px": 35,
+   "mean": 31.67,
+   "dispersion_value": 1.85,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "image file ns0904132005.jpg; one-sided error bar; bar top above 30 tick"
+  }
+ ]
+}

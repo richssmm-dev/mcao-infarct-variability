@@ -1,0 +1,23 @@
+{
+ "screen_id": "R00448",
+ "groups": [
+  {
+   "group_id": "R00448_g01",
+   "figure_id": "Fig 1b (table)",
+   "panel": "table",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00448_p4_D1.png",
+   "page": 4,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": 51.4,
+   "dispersion_value": 14.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 17,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.95,
+   "note": "Values read directly from table image: WILD (n=17) 51.4 +/- 14.7 mm3; no pixel calibration needed."
+  }
+ ]
+}

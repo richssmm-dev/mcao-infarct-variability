@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00211",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Permanent MCAO (electrocoagulation) in SHR rats; outcomes are perineuronal net counts per mm2; no infarct volume or size quantified.",
+ "ft_where": "Methods, Results",
+ "study": {
+  "doi": "10.1002/jnr.20459",
+  "first_author": "Hobohm",
+  "year": 2005,
+  "country": "Germany",
+  "journal": "Journal of Neuroscience Research",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

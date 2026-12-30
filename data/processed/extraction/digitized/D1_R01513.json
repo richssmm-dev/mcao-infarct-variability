@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01513",
+ "groups": [
+  {
+   "group_id": "R01513_g01",
+   "figure_id": "Fig 1C",
+   "panel": "young vehicle box",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01513_fig1c_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 482,
+    "v0": 20,
+    "p1": 57,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 409,
+   "err_px": null,
+   "mean": 30.31,
+   "dispersion_value": 20.19,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Box plot, upscaled 4x crop. Value in mean = median (30.3; + mean marker coincides ~30.3). Q1=21.55, Q3=41.74 (dispersion_value = Q3-Q1); whiskers 8.4-46.1."
+  },
+  {
+   "group_id": "R01513_g02",
+   "figure_id": "Fig 1C",
+   "panel": "aged vehicle box",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01513_fig1c_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 482,
+    "v0": 20,
+    "p1": 57,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 267,
+   "err_px": null,
+   "mean": 45.84,
+   "dispersion_value": 30.64,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Box plot. median 50.35 (px 267); mean from + marker 45.84 (px 299); Q1=28.47, Q3=59.11 (dispersion_value = Q3-Q1); whiskers 21.98-61.51."
+  }
+ ]
+}

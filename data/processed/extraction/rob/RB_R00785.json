@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00785",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described; unequal groups (DHA n=12, saline n=8)."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Males, 290-330 g; 'no significant differences in ... body weight' between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'An investigator blinded to the experimental groups then outlined' the infarction."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "3 saline rats died, yet saline n=8 in MRI; pre-training and low-deficit exclusions not counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes have reported results."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No further issue identified; authors declare no conflict of interest."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Only rats with neuroscore 10 or more included. Histology infarct n per group not stated. Author manuscript version."
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01441",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Excel RAND() only for ARG/vehicle schedule; WT control is a genotype group, not randomised."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "WT male, 250-280 g; KO weights and baseline comparison not given; baseline MABP and CBF differed."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Third person prepared ARG schedule to maintain blinding; nothing for WT/KO or surgery."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding mentioned only for ARG/vehicle schedule; surgeons' blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct n=5 versus n=15 for other outcomes; subset selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of TTC measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No allocated totals, deaths or exclusions reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in methods, including CBF, MABP, TTC and NSS, are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Informal interim assessment to reduce animal use; anaesthetic volume stated inconsistently."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Random allocation applies only to L-arginine versus vehicle supplementation, not to the WT control group."
+}

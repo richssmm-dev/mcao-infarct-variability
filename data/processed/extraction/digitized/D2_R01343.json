@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01343",
+ "groups": [
+  {
+   "group_id": "R01343_g01",
+   "figure_id": "Fig 3J",
+   "panel": "J (WT bar)",
+   "image": "data/raw/pdf_pages/fig_R01343_F3J_D2.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 730,
+    "v0": 0,
+    "p1": 122,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 425,
+   "err_px": 346,
+   "mean": 50.16,
+   "dispersion_value": 13.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "% of injured hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Source image 4x upscaled before gridding. Error bar span 13 is large for ~14 dots (looks like SD although legend says SEM); about 14 WT dots, not counted exactly. Bar from zero baseline."
+  }
+ ]
+}

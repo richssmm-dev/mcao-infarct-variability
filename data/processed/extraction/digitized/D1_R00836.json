@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00836",
+ "groups": [
+  {
+   "group_id": "R00836_g01",
+   "figure_id": "Fig 3A",
+   "panel": "A vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00836_fig3_D1.png",
+   "page": 46,
+   "calibration": {
+    "axis": "y",
+    "p0": 918,
+    "v0": 0,
+    "p1": 353,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 516,
+   "err_px": 429,
+   "mean": 71.15,
+   "dispersion_value": 15.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Figure rotated 90 degrees; value axis is horizontal, so pixel values are x positions. Bars from zero baseline."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00123",
+ "groups": [
+  {
+   "group_id": "R00123_g05",
+   "figure_id": "Fig 4a total lesion volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00123_g05_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 955,
+    "v0": 0,
+    "p1": 73,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 325,
+   "err_px": 292,
+   "mean": 214.3,
+   "dispersion_value": 11.2,
+   "dispersion_type": "not stated (SEM or SD)",
+   "px_per_errorbar": 33,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Vehicle bar, 3 h; cap centre used."
+  }
+ ]
+}

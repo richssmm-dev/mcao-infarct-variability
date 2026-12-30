@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00261",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomized into four groups'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Males; 'no significant difference in weight among groups'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment procedure not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'All experiments were performed in a blinded and randomized manner.'"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct volumes determined 'by an investigator blinded to the treatment'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Deaths tabulated per group; animals dying at 16-24 h included in analysis."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume, proteasome activity, mortality and physiology reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Author employed by drug manufacturer, which partly funded the study."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Two experiments with separate vehicle controls (WKY suture; SD embolic). Methods say percentage volume, results give mm3."
+}

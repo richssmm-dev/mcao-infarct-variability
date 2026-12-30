@@ -1,0 +1,247 @@
+{
+ "batch": "pk_P00033",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00033",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "groups": [
+    {
+     "group_label": "MCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 6,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "figure_id": "Fig 7",
+     "dispersion_type": "SD",
+     "note": "Fig 7: TSPN reduce infarction in MCAO rats; n = 6 vs MCAO group, mean +/- SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00034",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal monofilament",
+   "occlusion_duration_min": 120,
+   "anesthetic_agent": "sodium pentobarbital",
+   "groups": [
+    {
+     "group_label": "MCAO-R model",
+     "control_type": "untreated MCAO",
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "n = 10 per the Fig 2B caption; dispersion stated there as SD",
+     "n_analyzed": 10
+    }
+   ]
+  },
+  {
+   "screen_id": "P00035",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "chloral hydrate",
+   "groups": [
+    {
+     "group_label": "M (model) group",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarction area",
+     "value_source": "figure",
+     "figure_id": "Fig 2a",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00036",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 60,
+   "anesthetic_agent": "chloral hydrate",
+   "groups": [
+    {
+     "group_label": "MCAO model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": "6-9",
+     "unit_reported": "total infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "SEM",
+     "note": "infarct volume measured 72 h after reperfusion; caption gives n = 6-9 per group, mean +/- SEM"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00037",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "silicone-coated monofilament",
+   "anesthetic_agent": "pentobarbital sodium",
+   "groups": [
+    {
+     "group_label": "tMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "TTC performed; figure and dispersion to be confirmed at digitisation"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00038",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "groups": [
+    {
+     "group_label": "MCAO vehicle",
+     "control_type": "vehicle",
+     "n_analyzed": 8,
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "figure_id": "Fig (C) quantitative analysis of infarct volume",
+     "dispersion_type": "unclear",
+     "note": "text declares mean +/- SEM in one place and mean +/- SD in two others; flag ambiguous dispersion. Paper also has an ICH arm, which is out of scope"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00039",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal monofilament",
+   "occlusion_duration_min": 90,
+   "groups": [
+    {
+     "group_label": "I/R + DMSO",
+     "control_type": "vehicle",
+     "n_analyzed": 8,
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "DMSO given to sham and I/R rats; mean +/- SD, n = 8"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00040",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "isoflurane",
+   "groups": [
+    {
+     "group_label": "normal chow, tMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "SEM",
+     "note": "high-salt diet is the exposure; normal-chow tMCAO is the control"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00041",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "sex": "male",
+   "weight_g": "250-280",
+   "permanence": "permanent",
+   "occlusion_method": "distal/intraluminal, ECA ligated",
+   "anesthetic_agent": "chloral hydrate",
+   "groups": [
+    {
+     "group_label": "saline-treated",
+     "control_type": "vehicle",
+     "infarct_mean": 27.06,
+     "dispersion_value": 1.72,
+     "dispersion_type": "SEM",
+     "unit_reported": "mm3",
+     "value_source": "text",
+     "page_or_section": "Results, duel effect section; Fig 3A",
+     "table_or_figure_id": "Fig 3A",
+     "note": "n not stated beside the value; read it from the Fig 3A caption at digitisation"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00042",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "sex": "male",
+   "weight_g": "200-300",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "groups": [
+    {
+     "group_label": "I/R",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarction volume",
+     "value_source": "figure",
+     "figure_id": "Fig 3B/3C",
+     "dispersion_type": "unclear",
+     "note": "27 male rats in total across groups; per-group n to be read at digitisation"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00043",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 60,
+   "anesthetic_agent": "chloral hydrate / isoflurane",
+   "groups": [
+    {
+     "group_label": "MCAO + vehicle",
+     "control_type": "vehicle",
+     "n_analyzed": 4,
+     "unit_reported": "lesion volume (MRI)",
+     "value_source": "figure",
+     "dispersion_type": "SEM",
+     "note": "n = 4 for the infarct panel per the Fig 5 caption; the n = 6 in the text applies to the behavioural panel. The ICH arm is out of scope",
+     "figure_id": "Fig 5B"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00044",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "C57BL/6",
+   "sex": "male",
+   "permanence": "transient",
+   "occlusion_method": "coated suture, filament 6-0",
+   "occlusion_duration_min": 45,
+   "groups": [
+    {
+     "group_label": "tMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "estimated infarct",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "infarct volume followed from day 1 to 6 months; take the earliest standard timepoint. Flag the repeated-measures design"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01575",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Genotype-defined groups; \"randomized into different assays\", method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 8-9 weeks; no significant weight or age difference between genotypes."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"investigators were blinded to animal groups\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Randomized into assays; random selection for outcome assessment not explicitly described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"investigators were blinded to animal groups\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No deaths during surgery; unequal n (18 vs 22), allocated numbers and exclusions unreported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have results, some in supplement."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct formula description internally inconsistent; different n across outcomes."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Control group is Prdx1+/+ mice. Kaplan-Meier survival shows deaths within 72 h in separate cohort."
+}

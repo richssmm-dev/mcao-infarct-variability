@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01326",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Sex, age and weight ranges given; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Standard cages, controlled conditions; no random placement described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Exclusions uncounted; infarct n=8 and 12 in text, n=10 per group in legend."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Longa scores measured at seven time points; no results reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Text assigns 43.75% infarct to leptin and 21.7% to vehicle, contradicting claimed reduction."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "db/db mice used only for Western blot substudy, not presented as comorbidity model; not scored."
+}

@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00807",
+ "groups": [
+  {
+   "group_id": "R00807_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C (GFP bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00807_F2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 607,
+    "v0": 0,
+    "p1": 427.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 459,
+   "err_px": 455,
+   "mean": 65.96,
+   "dispersion_value": 1.78,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "% of contralateral cortex",
+   "confidence_0_to_1": 0.85,
+   "note": "Pixels read from original jpg f2 (full-image coordinates); n not stated in batch."
+  },
+  {
+   "group_id": "R00807_g02",
+   "figure_id": "Fig 4B",
+   "panel": "B (WT bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00807_F4_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 169,
+    "v0": 0,
+    "p1": 26,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 68,
+   "err_px": 64,
+   "mean": 35.31,
+   "dispersion_value": 1.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Low-resolution panel; tick labels read from pixels (ticks 0-50 step 10)."
+  },
+  {
+   "group_id": "R00807_g03",
+   "figure_id": "Fig 6",
+   "panel": "WT Vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00807_F6_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 526,
+    "v0": 0,
+    "p1": 89,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 228,
+   "err_px": 212,
+   "mean": 34.1,
+   "dispersion_value": 1.83,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "WT Vehicle (lenti-GFP) bar taken as control."
+  }
+ ]
+}

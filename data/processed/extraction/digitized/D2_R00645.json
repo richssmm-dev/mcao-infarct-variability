@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00645",
+ "groups": [
+  {
+   "group_id": "R00645_g02",
+   "figure_id": "Fig. 2B",
+   "panel": "B, NS",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00645_f2b_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 985,
+    "v0": 0,
+    "p1": 37,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 190,
+   "err_px": 135,
+   "mean": 50.32,
+   "dispersion_value": 3.48,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% of infarct volume (legend)",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero baseline; matches text solvent 50.6 only approximately (NS bar read, not solvent)."
+  }
+ ]
+}

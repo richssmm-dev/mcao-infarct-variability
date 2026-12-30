@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00161",
+ "groups": [
+  {
+   "group_id": "R00161_g01",
+   "figure_id": "Fig 2 (C)",
+   "image": "fig_R00161_g01_V.png",
+   "calibration": {
+    "p0": 535,
+    "v0": 0,
+    "p1": 332,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 281,
+   "err_px": 239,
+   "mean": 250.2,
+   "dispersion_value": 41.4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Control (C) non-transplanted bar; error bar read as upward whisker (SD/SEM unspecified)"
+  }
+ ]
+}

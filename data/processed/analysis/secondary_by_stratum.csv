@@ -1,0 +1,45 @@
+outcome,stratum,groups_reporting,groups_total,pct_reporting,pooled_pct,ci_lo,ci_hi,animals,note
+mortality,ALL,141,804,17.53731343283582,21.6431564152954,18.271627267593544,25.443133713805892,2025,fewer than half the groups in this stratum report this
+exclusions,ALL,63,804,7.835820895522388,18.688989923498333,14.867142601477187,23.225277272422595,1035,fewer than half the groups in this stratum report this
+mortality,species=mouse,53,303,17.49174917491749,21.655273198658453,15.773364350492056,28.97598134283328,679,fewer than half the groups in this stratum report this
+exclusions,species=mouse,17,303,5.6105610561056105,13.691622680922238,7.518779651533411,23.637031684958703,229,fewer than half the groups in this stratum report this
+mortality,species=rat,88,501,17.564870259481037,21.63689162224421,17.602304007287493,26.301058688817,1346,fewer than half the groups in this stratum report this
+exclusions,species=rat,46,501,9.181636726546905,20.312892641056337,15.889364254287539,25.59319356096546,806,fewer than half the groups in this stratum report this
+mortality,unit_category=area_slice,1,23,4.3478260869565215,NA,NA,NA,3,below the reporting threshold (10 groups / 5 studies)
+exclusions,unit_category=area_slice,0,23,0,NA,NA,NA,0,below the reporting threshold (10 groups / 5 studies)
+mortality,unit_category=mm3,65,315,20.634920634920636,19.040844540409342,15.048118583523593,23.796212153407698,908,fewer than half the groups in this stratum report this
+exclusions,unit_category=mm3,27,315,8.571428571428571,19.1670646409076,15.14580236223815,23.954582641232612,473,fewer than half the groups in this stratum report this
+mortality,unit_category=other,6,56,10.714285714285714,NA,NA,NA,63,below the reporting threshold (10 groups / 5 studies)
+exclusions,unit_category=other,4,56,7.142857142857143,NA,NA,NA,33,below the reporting threshold (10 groups / 5 studies)
+mortality,unit_category=pct_brain,8,62,12.903225806451612,NA,NA,NA,91,below the reporting threshold (10 groups / 5 studies)
+exclusions,unit_category=pct_brain,6,62,9.67741935483871,NA,NA,NA,68,below the reporting threshold (10 groups / 5 studies)
+mortality,unit_category=pct_hemisphere_contra,37,175,21.142857142857142,24.088642935016612,17.59947376455987,32.04011648238776,555,fewer than half the groups in this stratum report this
+exclusions,unit_category=pct_hemisphere_contra,14,175,8,15.846151041733435,7.442312702680706,30.60206545888197,225,fewer than half the groups in this stratum report this
+mortality,unit_category=pct_hemisphere_ipsi,12,55,21.818181818181817,25.165089169577815,14.855617609302996,39.32471417548318,236,fewer than half the groups in this stratum report this
+exclusions,unit_category=pct_hemisphere_ipsi,9,55,16.363636363636363,NA,NA,NA,189,below the reporting threshold (10 groups / 5 studies)
+mortality,unit_category=pct_unspecified,11,117,9.401709401709402,18.730407661434697,5.393360157748113,48.23352977956012,162,fewer than half the groups in this stratum report this
+exclusions,unit_category=pct_unspecified,2,117,1.7094017094017093,NA,NA,NA,40,below the reporting threshold (10 groups / 5 studies)
+mortality,duration_band=<=45 min,17,99,17.171717171717173,21.422459922934088,15.192000776581601,29.324592474522586,233,fewer than half the groups in this stratum report this
+exclusions,duration_band=<=45 min,5,99,5.05050505050505,NA,NA,NA,77,below the reporting threshold (10 groups / 5 studies)
+mortality,duration_band=>90 min,26,174,14.942528735632184,18.880860812492802,11.459173700041008,29.50738887586524,408,fewer than half the groups in this stratum report this
+exclusions,duration_band=>90 min,16,174,9.195402298850574,20.431018809356146,13.550518664753882,29.608631472454356,227,fewer than half the groups in this stratum report this
+mortality,duration_band=60 min,38,198,19.19191919191919,20.472966548983994,14.873964130087563,27.498759647372385,727,fewer than half the groups in this stratum report this
+exclusions,duration_band=60 min,18,198,9.090909090909092,16.957607286872182,10.842341718792484,25.534182703657006,411,fewer than half the groups in this stratum report this
+mortality,duration_band=90 min,23,158,14.556962025316455,22.205398188646893,12.587984774266115,36.133298933770746,254,fewer than half the groups in this stratum report this
+exclusions,duration_band=90 min,16,158,10.126582278481013,17.099049714634674,10.431903781075375,26.754446387674484,177,fewer than half the groups in this stratum report this
+mortality,duration_band=not reported,37,175,21.142857142857142,24.642910864790014,17.72814216708875,33.1674403632996,403,fewer than half the groups in this stratum report this
+exclusions,duration_band=not reported,8,175,4.571428571428571,NA,NA,NA,143,below the reporting threshold (10 groups / 5 studies)
+mortality,occlusion_method=distal_clip,0,6,0,NA,NA,NA,0,below the reporting threshold (10 groups / 5 studies)
+exclusions,occlusion_method=distal_clip,0,6,0,NA,NA,NA,0,below the reporting threshold (10 groups / 5 studies)
+mortality,occlusion_method=distal_electrocoagulation,12,97,12.371134020618557,NA,NA,NA,76,below the reporting threshold (10 groups / 5 studies)
+exclusions,occlusion_method=distal_electrocoagulation,1,97,1.0309278350515463,NA,NA,NA,10,below the reporting threshold (10 groups / 5 studies)
+mortality,occlusion_method=distal_ligation,3,12,25,NA,NA,NA,21,below the reporting threshold (10 groups / 5 studies)
+exclusions,occlusion_method=distal_ligation,0,12,0,NA,NA,NA,0,below the reporting threshold (10 groups / 5 studies)
+mortality,occlusion_method=embolic_clot,7,12,58.333333333333336,NA,NA,NA,107,below the reporting threshold (10 groups / 5 studies)
+exclusions,occlusion_method=embolic_clot,3,12,25,NA,NA,NA,73,below the reporting threshold (10 groups / 5 studies)
+mortality,occlusion_method=embolic_thrombin,1,1,100,NA,NA,NA,10,below the reporting threshold (10 groups / 5 studies)
+exclusions,occlusion_method=embolic_thrombin,0,1,0,NA,NA,NA,0,below the reporting threshold (10 groups / 5 studies)
+mortality,occlusion_method=filament,118,665,17.74436090225564,21.17693911685224,17.71478248658804,25.109259589915524,1811,fewer than half the groups in this stratum report this
+exclusions,occlusion_method=filament,59,665,8.87218045112782,17.916876460935992,14.193612289357144,22.3622889070514,952,fewer than half the groups in this stratum report this
+mortality,occlusion_method=other,0,11,0,NA,NA,NA,0,below the reporting threshold (10 groups / 5 studies)
+exclusions,occlusion_method=other,0,11,0,NA,NA,NA,0,below the reporting threshold (10 groups / 5 studies)

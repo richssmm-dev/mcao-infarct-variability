@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00550",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"then randomly divided into a control group and a treatment group\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Female Wistar rats 230-250 g; no between-group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; position not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for scoring and infarct calculation."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Five rats per group per assay; random selection for assay not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"infarction volumes were calculated in a blinded manner\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "15 unsuccessful models removed before randomisation; deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "SE versus SD ambiguous; Table 5 group labels scrambled; infarct measured at one chiasm section."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Surgical anaesthetic not stated; chloral hydrate mentioned only before perfusion."
+}

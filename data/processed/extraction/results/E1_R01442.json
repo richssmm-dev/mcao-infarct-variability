@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01442",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "3T NODDI MRI study in MCAO rats; reports ODI and Vic metrics in lesion vs mirror tissue, no infarct volume or size reported.",
+ "ft_where": "Results; Figs 2-5",
+ "study": {
+  "doi": "10.1007/s11596-021-2332-3",
+  "first_author": "Wang",
+  "year": 2021,
+  "country": "China",
+  "journal": "Curr Med Sci",
+  "funding_source": "National Natural Science Foundation of China",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00051",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00051_g01",
+   "figure_id": "Fig 3B",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00051_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 548,
+    "v0": 0,
+    "p1": 196,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 306.0,
+   "err_px": 36.5,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% infarct rate",
+   "confidence_0_to_1": 0.85,
+   "note": "Programmatic re-reading of the whisker. The first reading of this group was made by eye on an enlarged crop and the D1/D2 comparison showed that method runs long, because the bar's own top outline gets read as part of the whisker. The panel, the control group and the calibration are unchanged from the first reading; only the whisker was measured again, by analysis/93_reread_dispersion.py. Bar x 1290 to 1394, width 105; bar top 306; cap centred on 269.5, 53 px wide over a 4 px stem. Whisker 36.5 px against the 56.0 px of the first reading, 4.148 against 6.364 in the panel's own units."
+  }
+ ]
+}

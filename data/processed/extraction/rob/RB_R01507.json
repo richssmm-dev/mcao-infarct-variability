@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01507",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"246 rats were randomly divided into six groups\"; no generation method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All male Sprague-Dawley rats, 240-270 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"investigators were blinded to the treatment status of the animals during all surgical procedures\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only sections and fields randomly selected; animal selection for assays not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded observer stated for histology cell counts only, not TTC infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths reported per group; CBF-criterion exclusions and allocation to assay subsets not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Group size given ambiguously as \"n = 5 or 3\", including for TTC figure."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "MCAO mortality 13.5% (7/52), DMSO vehicle 11.9% (5/42). Only post-surgery ambient temperature (25 C) controlled, not body temperature."
+}

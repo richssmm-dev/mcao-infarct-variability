@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01493",
+ "groups": [
+  {
+   "group_id": "R01493_g01",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01493_1c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 295,
+    "v0": 0,
+    "p1": 56,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 138,
+   "err_px": 118,
+   "mean": 52.55,
+   "dispersion_value": 6.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 15,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar labelled pMCAO (no vehicle bar shown separately; assumed to be the vehicle control group)"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01156",
+ "groups": [
+  {
+   "group_id": "R01156_g01",
+   "figure_id": "Fig 4B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01156_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 593.5,
+    "v0": 1.0,
+    "p1": 815.5,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 715,
+   "err_px": null,
+   "mean": 0.781,
+   "dispersion_value": 0.0414,
+   "dispersion_type": "IQR (box Q1-Q3 width)",
+   "px_per_errorbar": 23,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Box plot, vehicle group; mean_px is median line. Source raster JPG, native resolution only (600 dpi adds no detail). Dispersion = box Q1-Q3 width (698-721 px) = 0.0414; whiskers 0.760-0.851 (range 0.092). Not an error bar."
+  }
+ ]
+}

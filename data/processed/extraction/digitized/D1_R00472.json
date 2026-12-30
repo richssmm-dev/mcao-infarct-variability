@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00472",
+ "groups": [
+  {
+   "group_id": "R00472_g01",
+   "figure_id": "Fig 1",
+   "panel": "B, MCAO 0% iso (box-like bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00472_f1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 157,
+    "v0": 0,
+    "p1": 14,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 63,
+   "err_px": 21,
+   "mean": 32.87,
+   "dispersion_value": 14.68,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Image nihms138741f1.jpg; bar with upward error bar."
+  },
+  {
+   "group_id": "R00472_g02",
+   "figure_id": "Fig 3",
+   "panel": "B, Total, MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00472_f3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 259,
+    "v0": 0,
+    "p1": 30,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 165,
+   "err_px": 78,
+   "mean": 16.42,
+   "dispersion_value": 15.2,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 22,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Image nihms138741f3.jpg; Total infarct bar."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01113",
+ "groups": [
+  {
+   "group_id": "R01113_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B day 2",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01113_p4b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 263,
+    "v0": 0,
+    "p1": 29,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 104,
+   "err_px": 72,
+   "mean": 203.8,
+   "dispersion_value": 41.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Line-plot marker centre; error bar upper end."
+  },
+  {
+   "group_id": "R01113_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B day 8",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01113_p4b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 263,
+    "v0": 0,
+    "p1": 29,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 174,
+   "err_px": 153,
+   "mean": 114.1,
+   "dispersion_value": 26.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Line-plot marker centre; error bar upper end."
+  },
+  {
+   "group_id": "R01113_g03",
+   "figure_id": "Fig 2B",
+   "panel": "B day 14",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01113_p4b_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 263,
+    "v0": 0,
+    "p1": 29,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 194,
+   "err_px": 173,
+   "mean": 88.5,
+   "dispersion_value": 26.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Line-plot marker centre; error bar upper end."
+  }
+ ]
+}

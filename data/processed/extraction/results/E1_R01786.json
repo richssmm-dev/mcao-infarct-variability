@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01786",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse filament MCAO/R (1 h, 24 h) vs sham only; TTC shown as representative image (Fig 2A) with no quantified infarct volume.",
+ "ft_where": "Results 3.2, Fig. 2A legend",
+ "study": {
+  "doi": "10.1016/j.intimp.2024.112182",
+  "first_author": "Guo",
+  "year": 2024,
+  "country": "China",
+  "journal": "International Immunopharmacology",
+  "funding_source": "National Natural Science Foundation of China (82160225, 82060232); Guizhou Department of Education; Guizhou Science and Technology Plan Project",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

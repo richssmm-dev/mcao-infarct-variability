@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00893",
+ "groups": [
+  {
+   "group_id": "R00893_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00893_f4_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 458,
+    "v0": 0,
+    "p1": 170,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 256,
+   "err_px": 246,
+   "mean": 7.01,
+   "dispersion_value": 0.35,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 13,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "WT bar (black), baseline 0; error bar drawn upward only; dispersion type per extraction (SEM)."
+  }
+ ]
+}

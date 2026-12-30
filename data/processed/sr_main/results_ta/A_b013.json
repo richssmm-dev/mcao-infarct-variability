@@ -1,0 +1,300 @@
+{
+ "label": "A:b013@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00584",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse distal MCAO methods protocol; unclear original data and groups"
+  },
+  {
+   "id": "R00585",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO stroke, Iduna protection"
+  },
+  {
+   "id": "R00586",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, vehicle vs melatonin"
+  },
+  {
+   "id": "R00587",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO, vehicle vs treated, infarct volume"
+  },
+  {
+   "id": "R00588",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, baicalin, neuronal damage"
+  },
+  {
+   "id": "R00589",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, AAV-NT-1 vs control"
+  },
+  {
+   "id": "R00590",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2-h MCAO, cells vs saline, infarct volume"
+  },
+  {
+   "id": "R00591",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, adrenalectomy and dexamethasone, infarct volume"
+  },
+  {
+   "id": "R00592",
+   "d": "include",
+   "code": "INC",
+   "why": "Knockout vs wild-type mice, transient MCAO, injury"
+  },
+  {
+   "id": "R00593",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, vehicle vs melatonin"
+  },
+  {
+   "id": "R00594",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, model vs ADSC group"
+  },
+  {
+   "id": "R00595",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mostly in vitro; MCAO in vivo species and comparison unclear"
+  },
+  {
+   "id": "R00596",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal I/R, rosiglitazone, infarct volume"
+  },
+  {
+   "id": "R00597",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO, CO vs air, infarct volume"
+  },
+  {
+   "id": "R00598",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Rat MCAO but only lung injury outcomes, no brain assessment"
+  },
+  {
+   "id": "R00599",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, EGFR blockade, infarct volumes"
+  },
+  {
+   "id": "R00600",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat distal MCAO, ischemia with vs without sleep disturbance"
+  },
+  {
+   "id": "R00601",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, intermittent hypoxia vs sham IH"
+  },
+  {
+   "id": "R00602",
+   "d": "include",
+   "code": "INC",
+   "where": "",
+   "why": "IRAP knockout vs wild-type mice, MCAo infarct volume"
+  },
+  {
+   "id": "R00603",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAo/r, prodigiosin, infarction"
+  },
+  {
+   "id": "R00604",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, IRAK inhibition, infarct volume"
+  },
+  {
+   "id": "R00605",
+   "d": "include",
+   "code": "INC",
+   "why": "SHR MCAO, cells vs saline, MRI lesion volume"
+  },
+  {
+   "id": "R00606",
+   "d": "include",
+   "code": "INC",
+   "why": "SHR MCAo, IA saline vs rt-PA, infarct volume"
+  },
+  {
+   "id": "R00607",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO durations, infarction and serum markers"
+  },
+  {
+   "id": "R00608",
+   "d": "include",
+   "code": "INC",
+   "why": "Ceruloplasmin-deficient vs wild-type mice, MCAO brain damage"
+  },
+  {
+   "id": "R00609",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 60-min MCAO, vehicle vs mast cell agents, wild-type"
+  },
+  {
+   "id": "R00610",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, FK506 vs vehicle, infarct volume"
+  },
+  {
+   "id": "R00611",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Narrative review of behavioural tests"
+  },
+  {
+   "id": "R00612",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, ethanol, infarct volume"
+  },
+  {
+   "id": "R00613",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, EGCG, infarct volume"
+  },
+  {
+   "id": "R00614",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO, cells vs vehicle, infarct size"
+  },
+  {
+   "id": "R00615",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAo with systemic inflammation, infarct size"
+  },
+  {
+   "id": "R00616",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, saline vs edaravone, infarct size"
+  },
+  {
+   "id": "R00617",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO infarct size with compound, plus in vitro"
+  },
+  {
+   "id": "R00618",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO, MRI and TTC infarct size variability"
+  },
+  {
+   "id": "R00619",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 60-min MCAO, C19, infarct size"
+  },
+  {
+   "id": "R00620",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO, inhaled NO, ischemic damage"
+  },
+  {
+   "id": "R00621",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, control siRNA vs TMEM166 siRNA"
+  },
+  {
+   "id": "R00622",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAO, saline control vs rt-PA, infarct volume"
+  },
+  {
+   "id": "R00623",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with ulinastatin; MCAO comparison implied"
+  },
+  {
+   "id": "R00624",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO, model vs treatment groups"
+  },
+  {
+   "id": "R00625",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, MCAO vs ADSC groups"
+  },
+  {
+   "id": "R00626",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, hBMSC transplantation, MRI"
+  },
+  {
+   "id": "R00627",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO control vs HBO-PC, infarction volume"
+  },
+  {
+   "id": "R00628",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, control vs BMP-7, infarct volume"
+  },
+  {
+   "id": "R00629",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO model procedures compared, infarct volume"
+  },
+  {
+   "id": "R00630",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse cerebral ischemia drugs reduced infarct area"
+  },
+  {
+   "id": "R00631",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, time course of expression"
+  },
+  {
+   "id": "R00632",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO, treated vs MCAO groups"
+  }
+ ]
+}

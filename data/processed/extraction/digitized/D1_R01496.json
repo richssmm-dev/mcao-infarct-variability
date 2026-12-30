@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01496",
+ "groups": [
+  {
+   "group_id": "R01496_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B, MCAO bar",
+   "image": "data/raw/pdf_pages/fig_R01496_fig2B_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 956,
+    "v0": 0,
+    "p1": 242,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 381,
+   "err_px": 357,
+   "mean": 40.27,
+   "dispersion_value": 1.68,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 2,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Legend says n = 2 for Fig 2 (batch says 6, text n=6 for gavage); error-bar type not stated in legend (batch says SD). Zero baseline, upward cap."
+  }
+ ]
+}

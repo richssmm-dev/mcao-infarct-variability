@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00159",
+ "groups": [
+  {
+   "group_id": "P00159_g01",
+   "figure_id": "Fig 2B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00159_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 990,
+    "v0": 0,
+    "p1": 464,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 721,
+   "err_px": 34,
+   "dispersion_type": "SD",
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "No treatment arm: the study compares MCAO against sham, so the MCAO animals are the control group. Caption gives n = 7. The paper contradicts itself on the dispersion - the methods say all data are mean +/- standard deviation while the preceding figure's caption says the error bars are the standard error of the mean - and this figure's own caption says neither. The methods statement is taken. Read from a 7x crop."
+  }
+ ]
+}

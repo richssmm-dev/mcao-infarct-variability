@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01722",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Animals \"initially allocated\"; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male 6-8-week mice; group weights not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"The operators were blinded to the treatment groups.\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described; FACS used a \"predefined subgroup\"."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of MRI lesion tracing not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Deaths and exclusions reported by group; 30 vehicle reduce to 20 as explained."
+  },
+  "selective_reporting": {
+   "judgement": "unclear",
+   "support": "MRI on days 1 and 7, but oedema reported for day 1 only."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Survivor-only analysis: 9/30 vehicle mice euthanised before day-7 MRI excluded, including day-1 data."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "No conflict-of-interest statement in the text version. Also excluded mice without visible infarct on MRI."
+}

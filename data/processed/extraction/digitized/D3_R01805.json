@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01805",
+ "groups": [
+  {
+   "group_id": "R01805_g02",
+   "figure_id": "Fig 3D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01805_g02_D3.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 665,
+    "v0": 0,
+    "p1": 63,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 431,
+   "err_px": 390,
+   "mean": 0.311,
+   "dispersion_value": 0.0544,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "axis 'Infarct Volume (%)', 0-0.8 (fraction of intact hemisphere)",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "neither",
+   "why_they_differed": "Error cap read ~1 px differently; low resolution",
+   "note": "LV-NC is third bar (second in MCAO/R group); upper error bar only."
+  }
+ ]
+}

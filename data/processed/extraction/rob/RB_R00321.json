@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00321",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Allocation method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 275-325 g; baseline glucose, blood gases and pH similar between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described for surgery or care."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Volumes measured 'by an investigator blind to the treatments (M.K.)'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mortality 27% in controls; handling or replacement of dead animals in infarct analysis not described."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Dispersion inconsistent: Evans blue 'plus-minus' 13.1 in abstract, 32.1 in text (SEM/SD mix)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Acute glucose-induced hyperglycemia not counted as comorbidity. 81 rats used; Table lists 37 control and 31 HBO."
+}

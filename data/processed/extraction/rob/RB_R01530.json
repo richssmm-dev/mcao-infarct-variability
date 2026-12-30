@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01530",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"rats were randomly divided into 6 groups\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 12 weeks, 230-260 g; baseline blood pressure did not differ."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of two survivors mentioned only for unspecified \"future experiments\"."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Survivors 4-8 per group of 12, yet infarct table states n=12."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Blood pressure, deficit, water content, infarct volume and cytokines reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Reported n=12 contradicts survival counts; analysed sample sizes are unknowable."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "SHRSP rats, chloral hydrate. Model group survival 4 of 12."
+}

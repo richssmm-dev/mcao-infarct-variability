@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00188",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00188_g01",
+   "figure_id": "Fig 5B",
+   "panel": "PBS",
+   "image": "data/raw/preprint_figures/P00188_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 840,
+    "v0": 0,
+    "p1": 487,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 522.5,
+   "err_px": 8.0,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct volume (axis title printed as 'Infarcvt volume')",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker; the automatic pass found the TTC photographs of panel A first. Panel B, the PBS bar, is white with a blue outline: walls at x 1035 to 1038 and 1091 to 1094, top line rows 520 to 525, so the value sits on 522.5. Cap rows 514 to 515 centred on 514.5, 28 pixels wide and on the bar's centre at x 1064.5, over a four-pixel stem. This confirms the first reading exactly. Calibration unchanged."
+  }
+ ]
+}

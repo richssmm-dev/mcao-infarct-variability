@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00386",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Animals were randomly assigned to the following groups' | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male SD 200 g; physiological parameters 'not significantly different between the groups'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'analyzed by 2 blinded investigators'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Post-randomisation deaths (6 and 11) replaced; rCBF exclusions not counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volumes and clinical scores reported at 24 h and 7 days."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No other clear issue; group-wise deaths not given."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Control group breathed room air. Overall mortality 19.5%."
+}

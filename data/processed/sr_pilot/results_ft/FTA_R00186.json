@@ -1,0 +1,12 @@
+{
+ "label": "FTA:R00186@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00186",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO and AAV-Empty control groups; MRI infarct volume in Fig 2K, n=10, mean ± SEM stated.",
+   "where": "Methods, MRI and Statistical analysis; Results Fig 2J-K legend"
+  }
+ ]
+}

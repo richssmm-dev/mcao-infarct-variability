@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00055",
+ "groups": [
+  {
+   "group_id": "R00055_g01",
+   "figure_id": "Fig 1A control",
+   "image": "data/raw/pdf_pages/fig_R00055_g01_V.png",
+   "calibration": {
+    "p0": 714,
+    "v0": 0,
+    "p1": 127,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 516,
+   "err_px": 458,
+   "mean": 134.9,
+   "dispersion_value": 39.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Dispersion = SEM"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00028",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Mouse 1-h MCAO with untreated MCAO group and TTC infarct (Fig 1F, 5B), but no animal numbers per group stated anywhere in text or legends.",
+ "ft_where": "Methods; Results; Figure 1 and 5 legends",
+ "study": {
+  "doi": "",
+  "first_author": "Shi",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "Jiangsu Commission of Health; Sixth Peak Outstanding People Foundation; Yancheng Medical and Scientific Development Program",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

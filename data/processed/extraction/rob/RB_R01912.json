@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01912",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "PAGln experiment \"randomly divided\", no method; FMT allocation not described"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 180–230 g overall; rat groups not compared"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "SPF conditions only; random placement not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for Garcia score only, not infarct volume"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "FMT groups n=5 versus n=8 unexplained; allocated n and deaths not reported"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported"
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "FMT recipients received one pooled five-donor sample per group; donor-level replication absent"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment applies to neurological score. Diabetes was in human stool donors, not in the rats."
+}

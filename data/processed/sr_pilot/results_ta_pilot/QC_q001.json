@@ -1,0 +1,35 @@
+{
+ "label": "QC:q001@71e8c97f9e9574febcc8d1a48a36894e587258a9bc300563c5180fb38864b76d",
+ "decisions": [
+  {
+   "id": "R00057",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia, excluded by protocol"
+  },
+  {
+   "id": "R00075",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombotic mouse model, not MCAO"
+  },
+  {
+   "id": "R00094",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia, excluded by protocol"
+  },
+  {
+   "id": "R00160",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Retraction notice"
+  },
+  {
+   "id": "R00167",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photochemically induced (rose bengal) ischaemia, not MCAO"
+  }
+ ]
+}

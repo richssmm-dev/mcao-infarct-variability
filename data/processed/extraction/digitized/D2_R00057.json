@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00057",
+ "groups": [
+  {
+   "group_id": "R00057_g03",
+   "figure_id": "Fig 1A (60 min vehicle bar)",
+   "panel": "A hemisphere",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00057_fig1A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 850,
+    "v0": 0,
+    "p1": 96,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 350,
+   "err_px": 245,
+   "mean": 165.8,
+   "dispersion_value": 34.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Third open bar (60 min), from zero; upper error bar only."
+  }
+ ]
+}

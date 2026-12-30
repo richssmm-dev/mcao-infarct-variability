@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01551",
+ "groups": [
+  {
+   "group_id": "R01551_g01",
+   "figure_id": "Figure 1f",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01551_f1f_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 213,
+    "v0": 30,
+    "p1": 28,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 131,
+   "err_px": 114,
+   "mean": 43.3,
+   "dispersion_value": 2.75,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.7,
+   "note": "Y axis starts at 30 (bar drawn from baseline 30, axis truncated); mean is axis value at bar top."
+  }
+ ]
+}

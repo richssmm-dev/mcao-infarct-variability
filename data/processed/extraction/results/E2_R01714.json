@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01714",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO with saline control, but outcomes are behaviour, ELISA, qualitative HE staining and Western blot; no infarct volume or size quantified.",
+ "ft_where": "Results; Figures 1-6; HE staining Fig 5 qualitative",
+ "study": {
+  "doi": "10.14715/cmb/2023.69.9.18",
+  "first_author": "Xu",
+  "year": 2023,
+  "country": "China",
+  "journal": "Cellular and Molecular Biology",
+  "funding_source": "Wenzhou Basic Scientific Research Project (2020Y0673)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

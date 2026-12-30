@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00359",
+ "groups": [
+  {
+   "group_id": "R00359_g02",
+   "figure_id": "Fig 1g",
+   "panel": "I/R bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00359_g_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 213,
+    "v0": 0,
+    "p1": 13,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 66,
+   "err_px": 50,
+   "mean": 294,
+   "dispersion_value": 32,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 13,
+   "unit": "arbitrary units (y-axis 'Hyper intense lesion area', no unit; not %)",
+   "confidence_0_to_1": 0.6,
+   "note": "Axis has no unit label and is not a percentage; values up to 400, so not % hemisphere lesion area as stated in batch. Bar from zero baseline."
+  }
+ ]
+}

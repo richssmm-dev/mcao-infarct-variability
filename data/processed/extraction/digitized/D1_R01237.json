@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01237",
+ "groups": [
+  {
+   "group_id": "R01237_g01",
+   "figure_id": "Fig 3f",
+   "panel": "f WT",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01237_3f_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 600,
+    "v0": 0,
+    "p1": 167,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 432,
+   "err_px": 383,
+   "mean": 31.04,
+   "dispersion_value": 9.05,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean line and SD cap read on low-res raster; individual points not read."
+  },
+  {
+   "group_id": "R01237_g02",
+   "figure_id": "Fig 4j",
+   "panel": "j WT tMCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01237_4j_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 775,
+    "v0": 0,
+    "p1": 362,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 584,
+   "err_px": 488,
+   "mean": 27.75,
+   "dispersion_value": 13.94,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 16,
+   "unit": "mm3 (MBP loss)",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean line and SD cap read on low-res raster."
+  }
+ ]
+}

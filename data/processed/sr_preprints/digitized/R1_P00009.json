@@ -1,0 +1,116 @@
+{
+ "screen_id": "P00009",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00009_g01",
+   "figure_id": "Fig 1D",
+   "panel": "A/J",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1948.5,
+    "v0": 0.0,
+    "p1": 1528.0,
+    "v1": 40.0,
+    "scale": "linear"
+   },
+   "mean_px": 1594.0,
+   "err_px": 9.5,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker. The page PNG was re-rendered after the first pass, so that pass's pixel coordinates no longer land on this figure: its baseline of 1891 is now 1948.5 and its 40 tick of 1516 is now 1528, a linear map that carries all eight of its strain means onto the eight bar tops in the current file to within a pixel. Calibration re-measured here on the current image, where the axis is the 424-pixel column at x 434 and the baseline the 946-pixel row at 1948.5. Figure 1D's bars are the right-hand cluster, x 1076 to 1507, in strain order left to right. Bar x 1076 to 1112, top 1594; cap rows 1582 to 1587 centred on 1584.5, twelve to fifteen pixels wide over a six-pixel stem."
+  },
+  {
+   "group_id": "P00009_g02",
+   "figure_id": "Fig 1D",
+   "panel": "C57BL/6J",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1948.5,
+    "v0": 0.0,
+    "p1": 1528.0,
+    "v1": 40.0,
+    "scale": "linear"
+   },
+   "mean_px": 1855.0,
+   "err_px": 9.5,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker. The page PNG was re-rendered after the first pass, so that pass's pixel coordinates no longer land on this figure: its baseline of 1891 is now 1948.5 and its 40 tick of 1516 is now 1528, a linear map that carries all eight of its strain means onto the eight bar tops in the current file to within a pixel. Calibration re-measured here on the current image, where the axis is the 424-pixel column at x 434 and the baseline the 946-pixel row at 1948.5. Figure 1D's bars are the right-hand cluster, x 1076 to 1507, in strain order left to right. Bar x 1135 to 1169, top 1855; cap rows 1843 to 1848 centred on 1845.5 over a six-pixel stem."
+  },
+  {
+   "group_id": "P00009_g03",
+   "figure_id": "Fig 1D",
+   "panel": "PWK/PhJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1948.5,
+    "v0": 0.0,
+    "p1": 1528.0,
+    "v1": 40.0,
+    "scale": "linear"
+   },
+   "mean_px": 1854.0,
+   "err_px": 8.5,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker. The page PNG was re-rendered after the first pass, so that pass's pixel coordinates no longer land on this figure: its baseline of 1891 is now 1948.5 and its 40 tick of 1516 is now 1528, a linear map that carries all eight of its strain means onto the eight bar tops in the current file to within a pixel. Calibration re-measured here on the current image, where the axis is the 424-pixel column at x 434 and the baseline the 946-pixel row at 1948.5. Figure 1D's bars are the right-hand cluster, x 1076 to 1507, in strain order left to right. Bar x 1191 to 1225, top 1854; cap rows 1843 to 1848 centred on 1845.5 over a six-pixel stem."
+  },
+  {
+   "group_id": "P00009_g06",
+   "figure_id": "Fig 1D",
+   "panel": "129S1/SvImJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1948.5,
+    "v0": 0.0,
+    "p1": 1528.0,
+    "v1": 40.0,
+    "scale": "linear"
+   },
+   "mean_px": 1852.0,
+   "err_px": 8.5,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker. The page PNG was re-rendered after the first pass, so that pass's pixel coordinates no longer land on this figure: its baseline of 1891 is now 1948.5 and its 40 tick of 1516 is now 1528, a linear map that carries all eight of its strain means onto the eight bar tops in the current file to within a pixel. Calibration re-measured here on the current image, where the axis is the 424-pixel column at x 434 and the baseline the 946-pixel row at 1948.5. Figure 1D's bars are the right-hand cluster, x 1076 to 1507, in strain order left to right. Bar x 1360 to 1394, top 1852; cap rows 1841 to 1846 centred on 1843.5 over a five-pixel stem."
+  },
+  {
+   "group_id": "P00009_g07",
+   "figure_id": "Fig 1D",
+   "panel": "WSB/EiJ",
+   "image": "data/raw/preprint_figures/P00009_p32.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 1948.5,
+    "v0": 0.0,
+    "p1": 1528.0,
+    "v1": 40.0,
+    "scale": "linear"
+   },
+   "mean_px": 1708.0,
+   "err_px": 13.0,
+   "dispersion_type": "unclear",
+   "n": "",
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker. The page PNG was re-rendered after the first pass, so that pass's pixel coordinates no longer land on this figure: its baseline of 1891 is now 1948.5 and its 40 tick of 1516 is now 1528, a linear map that carries all eight of its strain means onto the eight bar tops in the current file to within a pixel. Calibration re-measured here on the current image, where the axis is the 424-pixel column at x 434 and the baseline the 946-pixel row at 1948.5. Figure 1D's bars are the right-hand cluster, x 1076 to 1507, in strain order left to right. Bar x 1417 to 1451, top 1708; cap rows 1693 to 1697 centred on 1695 over a six-pixel stem."
+  }
+ ]
+}

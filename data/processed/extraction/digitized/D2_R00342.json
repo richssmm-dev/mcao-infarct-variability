@@ -1,0 +1,98 @@
+{
+ "screen_id": "R00342",
+ "groups": [
+  {
+   "group_id": "R00342_g03",
+   "figure_id": "Fig 1",
+   "panel": "forest plot",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00342_f1_D2.png",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.0,
+   "note": "Not digitised: Fig 1 is a forest plot whose control mean +/- SD (n) are printed as text in the figure, not plotted (exp1(a) 146+/-37 (7); exp2 118+/-45 (9); exp3 130+/-44 (16); exp4 296+/-73 (6); exp5 243+/-34 (7), as read from the image); five separate groups under one id, so no single value."
+  },
+  {
+   "group_id": "R00342_g05",
+   "figure_id": "Fig 2B",
+   "panel": "B (2h)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00342_f2B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 833,
+    "v0": 0,
+    "p1": 75,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 571,
+   "err_px": 507,
+   "mean": 138.3,
+   "dispersion_value": 33.7,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Open (white) bar taken as vehicle (legend does not state fill; reparixin assumed black as it is the lower/significant group). Bar from zero; upper error bar; SD/SEM not stated in legend. Source image is low resolution (upscaled 4x for reading)."
+  },
+  {
+   "group_id": "R00342_g04",
+   "figure_id": "Fig 2B",
+   "panel": "B (24h)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00342_f2B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 833,
+    "v0": 0,
+    "p1": 75,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 387,
+   "err_px": 330,
+   "mean": 235.4,
+   "dispersion_value": 30.0,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Open (white) bar taken as vehicle (legend does not state fill; reparixin assumed black as it is the lower/significant group). Bar from zero; upper error bar; SD/SEM not stated in legend. Source image is low resolution (upscaled 4x for reading)."
+  },
+  {
+   "group_id": "R00342_g06",
+   "figure_id": "Fig 2B",
+   "panel": "B (48h)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00342_f2B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 833,
+    "v0": 0,
+    "p1": 75,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 290,
+   "err_px": 181,
+   "mean": 286.5,
+   "dispersion_value": 57.6,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Open (white) bar taken as vehicle (legend does not state fill; reparixin assumed black as it is the lower/significant group). Bar from zero; upper error bar; SD/SEM not stated in legend. Source image is low resolution (upscaled 4x for reading)."
+  }
+ ]
+}

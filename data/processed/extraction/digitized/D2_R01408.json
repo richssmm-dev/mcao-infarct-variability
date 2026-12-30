@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01408",
+ "groups": [
+  {
+   "group_id": "R01408_g01",
+   "figure_id": "Fig. 4B vehicle column",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01408_4B_D2b.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 306,
+    "v0": 0,
+    "p1": 76,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 133,
+   "err_px": 110,
+   "mean": 60.17,
+   "dispersion_value": 8.0,
+   "dispersion_type": "SD",
+   "points": [
+    70.26,
+    64.7,
+    61.91,
+    57.04,
+    52.52,
+    44.52
+   ],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean line with SD caps (upper 110 px, lower 157 px); only 6 of 7 points separable, one overlaps."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00504",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"rats were separated into three groups\"; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats, 250–300 g; group baseline comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding of surgeons or caregivers described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"histology and lesion quantification were performed in a blinded fashion\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Group n given (10, 12, 11); deaths, exclusions and initial allocation not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described outcome methods."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Unlabeled-cell group (n=9) outside the three stated groups."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "MCAO details and anaesthetic only by reference to earlier study; not stated here."
+}

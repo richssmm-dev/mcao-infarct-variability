@@ -1,0 +1,65 @@
+{
+ "label": "B:b044@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01991",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice with model group, TTC infarct"
+  },
+  {
+   "id": "R01992",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats with NaCl control, TTC infarct"
+  },
+  {
+   "id": "R01993",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice in vivo with comparison groups; preprint original study"
+  },
+  {
+   "id": "R01994",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R mice, TTC infarct, treatment versus model"
+  },
+  {
+   "id": "R01995",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO female rats with untreated stroke group"
+  },
+  {
+   "id": "R01996",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Erratum"
+  },
+  {
+   "id": "R01997",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats with model group, TTC infarct"
+  },
+  {
+   "id": "R01998",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats with model group comparison"
+  },
+  {
+   "id": "R01999",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, TTC infarct volume, EA versus control"
+  },
+  {
+   "id": "R02000",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human randomized trial"
+  }
+ ]
+}

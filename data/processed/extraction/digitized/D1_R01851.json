@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01851",
+ "groups": [
+  {
+   "group_id": "R01851_g01",
+   "figure_id": "Fig 6B",
+   "panel": "Fig 6B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01851_6Bz_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 171,
+    "v0": 0,
+    "p1": 22,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 55,
+   "err_px": 47,
+   "mean": 38.93,
+   "dispersion_value": 2.68,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.4,
+   "note": "Points with mean line and error bars; mean line and upper SD cap read approximately; individual points not read."
+  }
+ ]
+}

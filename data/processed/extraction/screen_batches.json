@@ -1,0 +1,1231 @@
+{
+ "S_001": [
+  {
+   "screen_id": "R00012",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00012.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00012.json",
+   "groups": [
+    {
+     "group_id": "R00012_g01",
+     "figure_id": "Fig 2A (SHR blood embolus, untreated)",
+     "unit_reported": "mm3",
+     "previous_mean": "341.0",
+     "previous_dispersion": "59.7",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.2; mediana 94.9)"
+    },
+    {
+     "group_id": "R00012_g03",
+     "figure_id": "Fig 2A (SHR filament MCAO, RP)",
+     "unit_reported": "mm3",
+     "previous_mean": "389.7",
+     "previous_dispersion": "50.9",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.8; mediana 94.9)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00018",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00018.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00018.json",
+   "groups": [
+    {
+     "group_id": "R00018_g01",
+     "figure_id": "Fig. 4",
+     "unit_reported": "cortical infarct area (units not stated in text)",
+     "previous_mean": "21.03",
+     "previous_dispersion": "1.23",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (135-135)"
+    },
+    {
+     "group_id": "R00018_g02",
+     "figure_id": "Fig. 5",
+     "unit_reported": "infarct volume (units not stated in text)",
+     "previous_mean": "135.3",
+     "previous_dispersion": "6.2",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.6; mediana 32.8); difere >5x de outro grupo do mesmo artigo (21-21)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00042",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00042.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00042.json",
+   "groups": [
+    {
+     "group_id": "R00042_g01",
+     "figure_id": "Fig 3A (0.5 d)",
+     "unit_reported": "% of ipsilateral cortical volume infarcted",
+     "previous_mean": "5.975",
+     "previous_dispersion": "5.83",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (16.6-47.2)"
+    },
+    {
+     "group_id": "R00042_g03",
+     "figure_id": "Fig 3A (2 d)",
+     "unit_reported": "% of ipsilateral cortical volume infarcted",
+     "previous_mean": "47.21",
+     "previous_dispersion": "11.95",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (5.97-43.2)"
+    },
+    {
+     "group_id": "R00042_g04",
+     "figure_id": "Fig 3A (14 d)",
+     "unit_reported": "% of ipsilateral cortical volume infarcted",
+     "previous_mean": "43.21",
+     "previous_dispersion": "6.045",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (5.97-47.2)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00110",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00110.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00110.json",
+   "groups": [
+    {
+     "group_id": "R00110_g02",
+     "figure_id": "Fig 2 (HR, 24 h)",
+     "unit_reported": "mm3 (DWI lesion volume)",
+     "previous_mean": "407.6",
+     "previous_dispersion": "112.2",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.0; mediana 94.9)"
+    }
+   ]
+  }
+ ],
+ "S_002": [
+  {
+   "screen_id": "R00123",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00123.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00123.json",
+   "groups": [
+    {
+     "group_id": "R00123_g03",
+     "figure_id": "Fig 4a total lesion volume",
+     "unit_reported": "mm3 (corrected lesion volume)",
+     "previous_mean": "153.5",
+     "previous_dispersion": "21.5",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (11.4-214)"
+    },
+    {
+     "group_id": "R00123_g04",
+     "figure_id": "Fig 4a total lesion volume",
+     "unit_reported": "mm3 (corrected lesion volume)",
+     "previous_mean": "206.5",
+     "previous_dispersion": "23.0",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (11.4-214)"
+    },
+    {
+     "group_id": "R00123_g05",
+     "figure_id": "Fig 4a total lesion volume",
+     "unit_reported": "mm3 (corrected lesion volume)",
+     "previous_mean": "214.3",
+     "previous_dispersion": "11.2",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (11.4-206)"
+    },
+    {
+     "group_id": "R00123_g06",
+     "figure_id": "Fig 1 total",
+     "unit_reported": "mm3 (corrected lesion volume)",
+     "previous_mean": "11.4",
+     "previous_dispersion": "4.5",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (27.2-214)"
+    },
+    {
+     "group_id": "R00123_g07",
+     "figure_id": "Fig 1 total",
+     "unit_reported": "mm3 (corrected lesion volume)",
+     "previous_mean": "27.195",
+     "previous_dispersion": "5.815",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (11.4-214)"
+    },
+    {
+     "group_id": "R00123_g08",
+     "figure_id": "Fig 1 total",
+     "unit_reported": "mm3 (corrected lesion volume)",
+     "previous_mean": "60.87",
+     "previous_dispersion": "9.755",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (11.4-214)"
+    },
+    {
+     "group_id": "R00123_g09",
+     "figure_id": "Fig 1 total",
+     "unit_reported": "mm3 (corrected lesion volume)",
+     "previous_mean": "70.02",
+     "previous_dispersion": "7.635",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (11.4-214)"
+    },
+    {
+     "group_id": "R00123_g10",
+     "figure_id": "Fig 1 total",
+     "unit_reported": "mm3 (corrected lesion volume)",
+     "previous_mean": "100.6",
+     "previous_dispersion": "12.25",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (11.4-214)"
+    },
+    {
+     "group_id": "R00123_g11",
+     "figure_id": "Fig 1 total",
+     "unit_reported": "mm3 (corrected lesion volume)",
+     "previous_mean": "120.5",
+     "previous_dispersion": "22.6",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (11.4-214)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00165",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00165.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00165.json",
+   "groups": [
+    {
+     "group_id": "R00165_g01",
+     "figure_id": "Fig 1B",
+     "unit_reported": "percentage of infarcted tissue vs ipsilateral hemisphere (Swanson indirect)",
+     "previous_mean": "138.3",
+     "previous_dispersion": "24.3",
+     "what_looks_wrong": "percentual > 100; fora da distribuicao da unidade (z robusto 6.6; mediana 34.1)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00223",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00223.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00223.json",
+   "groups": [
+    {
+     "group_id": "R00223_g01",
+     "figure_id": "Fig 1",
+     "unit_reported": "mm2 (cumulative infarct area of three slices)",
+     "previous_mean": "107.8",
+     "previous_dispersion": "14.65",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.3; mediana 32.8)"
+    },
+    {
+     "group_id": "R00223_g02",
+     "figure_id": "Fig 1",
+     "unit_reported": "mm2 (cumulative infarct area of three slices)",
+     "previous_mean": "132.0",
+     "previous_dispersion": "15.45",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.4; mediana 32.8)"
+    },
+    {
+     "group_id": "R00223_g03",
+     "figure_id": "Fig 1",
+     "unit_reported": "mm2 (cumulative infarct area of three slices)",
+     "previous_mean": "132.15",
+     "previous_dispersion": "14.65",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.4; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00256",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00256.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00256.json",
+   "groups": [
+    {
+     "group_id": "R00256_g02",
+     "figure_id": "Fig. 2D (Vehicle bar)",
+     "unit_reported": "percent of control",
+     "previous_mean": "100.1",
+     "previous_dispersion": "15.8",
+     "what_looks_wrong": "percentual > 100; fora da distribuicao da unidade (z robusto 4.2; mediana 34.1)"
+    }
+   ]
+  }
+ ],
+ "S_003": [
+  {
+   "screen_id": "R00282",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00282.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00282.json",
+   "groups": [
+    {
+     "group_id": "R00282_g01",
+     "figure_id": "Fig 2D (DWI, 1 day, control bar)",
+     "unit_reported": "mm3",
+     "previous_mean": "380.5",
+     "previous_dispersion": "10.2",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.7; mediana 94.9)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00286",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00286.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00286.json",
+   "groups": [
+    {
+     "group_id": "R00286_g03",
+     "figure_id": "Fig 3 (180 min vehicle bar)",
+     "unit_reported": "mm3",
+     "previous_mean": "67.965",
+     "previous_dispersion": "5.96",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (79.1-400)"
+    },
+    {
+     "group_id": "R00286_g04",
+     "figure_id": "Fig 3 (240 min vehicle bar)",
+     "unit_reported": "mm3",
+     "previous_mean": "79.06",
+     "previous_dispersion": "6.93",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (68-400)"
+    },
+    {
+     "group_id": "R00286_g07",
+     "figure_id": "Fig 4 (240 min vehicle bars, core and total)",
+     "unit_reported": "mm3",
+     "previous_mean": "399.8",
+     "previous_dispersion": "23.9",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.9; mediana 94.9); difere >5x de outro grupo do mesmo artigo (68-79.1)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00295",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00295.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00295.json",
+   "groups": [
+    {
+     "group_id": "R00295_g05",
+     "figure_id": "Fig 5B (24 h bar)",
+     "unit_reported": "mm3 (also %)",
+     "previous_mean": "369.1",
+     "previous_dispersion": "21.8",
+     "what_looks_wrong": "percentual > 100; fora da distribuicao da unidade (z robusto 21.1; mediana 34.1)"
+    },
+    {
+     "group_id": "R00295_g06",
+     "figure_id": "Fig 5B (14 d bar)",
+     "unit_reported": "mm3 (also %)",
+     "previous_mean": "161.1",
+     "previous_dispersion": "7.5",
+     "what_looks_wrong": "percentual > 100; fora da distribuicao da unidade (z robusto 8.0; mediana 34.1)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00342",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R00342",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00342.json",
+   "groups": [
+    {
+     "group_id": "R00342_g04",
+     "figure_id": "Fig 2B",
+     "unit_reported": "",
+     "previous_mean": "235.85",
+     "previous_dispersion": "30.55",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 9.0; mediana 32.8)"
+    },
+    {
+     "group_id": "R00342_g05",
+     "figure_id": "Fig 2B",
+     "unit_reported": "",
+     "previous_mean": "139.6",
+     "previous_dispersion": "33.45",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.7; mediana 32.8)"
+    },
+    {
+     "group_id": "R00342_g06",
+     "figure_id": "Fig 2B",
+     "unit_reported": "",
+     "previous_mean": "286.25",
+     "previous_dispersion": "58.85",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 11.3; mediana 32.8)"
+    }
+   ]
+  }
+ ],
+ "S_004": [
+  {
+   "screen_id": "R00359",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00359.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00359.json",
+   "groups": [
+    {
+     "group_id": "R00359_g02",
+     "figure_id": "Fig 1g",
+     "unit_reported": "% hemisphere lesion area",
+     "previous_mean": "293.0",
+     "previous_dispersion": "33.0",
+     "what_looks_wrong": "percentual > 100; fora da distribuicao da unidade (z robusto 16.3; mediana 34.1)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00398",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00398.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00398.json",
+   "groups": [
+    {
+     "group_id": "R00398_g01",
+     "figure_id": "Fig 3 total infarct, vehicle",
+     "unit_reported": "mm3",
+     "previous_mean": "338.9",
+     "previous_dispersion": "22.3",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.1; mediana 94.9)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00406",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00406.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00406.json",
+   "groups": [
+    {
+     "group_id": "R00406_g01",
+     "figure_id": "Fig 3C",
+     "unit_reported": "cortical area of the infarct site as a fraction of the area of the contralateral hemisphere (%)",
+     "previous_mean": "83.94",
+     "previous_dispersion": "3.02",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.1; mediana 34.1)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00412",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00412.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00412.json",
+   "groups": [
+    {
+     "group_id": "R00412_g01",
+     "figure_id": "Fig 3A (bar MCAO)",
+     "unit_reported": "mm3",
+     "previous_mean": "178.5",
+     "previous_dispersion": "6.0",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (20.9-181)"
+    },
+    {
+     "group_id": "R00412_g02",
+     "figure_id": "Fig 3A (bar MCAO+Vehicle)",
+     "unit_reported": "mm3",
+     "previous_mean": "180.6",
+     "previous_dispersion": "7.5",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (20.9-178)"
+    },
+    {
+     "group_id": "R00412_g04",
+     "figure_id": "Fig 7 (MCAO wild type)",
+     "unit_reported": "mm3",
+     "previous_mean": "20.88",
+     "previous_dispersion": "1.01",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (178-181)"
+    }
+   ]
+  }
+ ],
+ "S_005": [
+  {
+   "screen_id": "R00467",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00467.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00467.json",
+   "groups": [
+    {
+     "group_id": "R00467_g01",
+     "figure_id": "Fig 1B (also Fig 2 pooled vehicle)",
+     "unit_reported": "mm3",
+     "previous_mean": "469.0",
+     "previous_dispersion": "23.1",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.8; mediana 94.9)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00640",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00640.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00640.json",
+   "groups": [
+    {
+     "group_id": "R00640_g04",
+     "figure_id": "Fig 6 upper graph, DMSO group (first group)",
+     "unit_reported": "mm3",
+     "previous_mean": "448.1",
+     "previous_dispersion": "",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.6; mediana 94.9)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00785",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R00785",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00785.json",
+   "groups": [
+    {
+     "group_id": "R00785_g02",
+     "figure_id": "Fig 3B",
+     "unit_reported": "",
+     "previous_mean": "133.7",
+     "previous_dispersion": "8.0",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.5; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00873",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00873.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00873.json",
+   "groups": [
+    {
+     "group_id": "R00873_g01",
+     "figure_id": "Fig 1b",
+     "unit_reported": "% of contralateral hemisphere",
+     "previous_mean": "11.375",
+     "previous_dispersion": "3.35",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (59.7-64.3)"
+    },
+    {
+     "group_id": "R00873_g02",
+     "figure_id": "Fig 1b",
+     "unit_reported": "% of contralateral hemisphere",
+     "previous_mean": "64.315",
+     "previous_dispersion": "8.315",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (11.4-59.7)"
+    },
+    {
+     "group_id": "R00873_g03",
+     "figure_id": "Fig 1b",
+     "unit_reported": "% of contralateral hemisphere",
+     "previous_mean": "59.69",
+     "previous_dispersion": "7.985",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (11.4-64.3)"
+    }
+   ]
+  }
+ ],
+ "S_006": [
+  {
+   "screen_id": "R00928",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R00928",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00928.json",
+   "groups": [
+    {
+     "group_id": "R00928_g01",
+     "figure_id": "Fig 1d",
+     "unit_reported": "",
+     "previous_mean": "211.55",
+     "previous_dispersion": "21.4",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 7.9; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00936",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00936.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00936.json",
+   "groups": [
+    {
+     "group_id": "R00936_g01",
+     "figure_id": "Fig 2C",
+     "unit_reported": "mm3",
+     "previous_mean": "890.4",
+     "previous_dispersion": "165.1",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 10.3; mediana 94.9)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00952",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R00952",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00952.json",
+   "groups": [
+    {
+     "group_id": "R00952_g01",
+     "figure_id": "Fig 3b",
+     "unit_reported": "infarction volume (unit not stated in text)",
+     "previous_mean": "147.0",
+     "previous_dispersion": "9.7",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 5.1; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00953",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R00953",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00953.json",
+   "groups": [
+    {
+     "group_id": "R00953_g01",
+     "figure_id": "Fig 4C",
+     "unit_reported": "not stated in text (volume)",
+     "previous_mean": "153.5",
+     "previous_dispersion": "13.55",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 5.4; mediana 32.8)"
+    }
+   ]
+  }
+ ],
+ "S_007": [
+  {
+   "screen_id": "R00962",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00962.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00962.json",
+   "groups": [
+    {
+     "group_id": "R00962_g01",
+     "figure_id": "Fig 1B",
+     "unit_reported": "not stated (figure axis not read)",
+     "previous_mean": "189.7",
+     "previous_dispersion": "24.05",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 7.0; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00993",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00993.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R00993.json",
+   "groups": [
+    {
+     "group_id": "R00993_g01",
+     "figure_id": "Fig 1E (D1, Vehicle)",
+     "unit_reported": "mm3",
+     "previous_mean": "413.9",
+     "previous_dispersion": "11.6",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.1; mediana 94.9)"
+    },
+    {
+     "group_id": "R00993_g02",
+     "figure_id": "Fig 1E (D14, Vehicle)",
+     "unit_reported": "mm3",
+     "previous_mean": "336.5",
+     "previous_dispersion": "11.0",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.1; mediana 94.9)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01027",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01027",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01027.json",
+   "groups": [
+    {
+     "group_id": "R01027_g01",
+     "figure_id": "Fig 1A-b",
+     "unit_reported": "",
+     "previous_mean": "105.0",
+     "previous_dispersion": "8.1",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.2; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01076",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01076",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01076.json",
+   "groups": [
+    {
+     "group_id": "R01076_g01",
+     "figure_id": "Fig. 1C",
+     "unit_reported": "",
+     "previous_mean": "263.95",
+     "previous_dispersion": "41.7",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 10.3; mediana 32.8)"
+    },
+    {
+     "group_id": "R01076_g02",
+     "figure_id": "Fig. 1C",
+     "unit_reported": "",
+     "previous_mean": "129.3",
+     "previous_dispersion": "27.7",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.3; mediana 32.8)"
+    }
+   ]
+  }
+ ],
+ "S_008": [
+  {
+   "screen_id": "R01168",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01168.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01168.json",
+   "groups": [
+    {
+     "group_id": "R01168_g01",
+     "figure_id": "Fig 1C (total volume); Fig 1B (area ratio)",
+     "unit_reported": "total infarct volume (unit in figure; also ratio of infarct area to contralateral hemisphere area)",
+     "previous_mean": "160.7",
+     "previous_dispersion": "4.8",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 5.7; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01182",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01182",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01182.json",
+   "groups": [
+    {
+     "group_id": "R01182_g01",
+     "figure_id": "Fig 3D",
+     "unit_reported": "infarct volume (unit not stated)",
+     "previous_mean": "408.9",
+     "previous_dispersion": "49.75",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 16.7; mediana 32.8)"
+    },
+    {
+     "group_id": "R01182_g02",
+     "figure_id": "Fig 3F",
+     "unit_reported": "infarct volume (unit not stated)",
+     "previous_mean": "290.3",
+     "previous_dispersion": "27.7",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 11.4; mediana 32.8)"
+    },
+    {
+     "group_id": "R01182_g03",
+     "figure_id": "Fig 1F",
+     "unit_reported": "infarct volume (unit not stated)",
+     "previous_mean": "333.0",
+     "previous_dispersion": "56.3",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 13.3; mediana 32.8)"
+    },
+    {
+     "group_id": "R01182_g04",
+     "figure_id": "Fig 1H",
+     "unit_reported": "brain tissue loss (unit not stated)",
+     "previous_mean": "298.1",
+     "previous_dispersion": "12.2",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 11.8; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01193",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01193",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01193.json",
+   "groups": [
+    {
+     "group_id": "R01193_g01",
+     "figure_id": "Fig 1c",
+     "unit_reported": "damage volume (unit not stated in text)",
+     "previous_mean": "9.52",
+     "previous_dispersion": "1.17",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (27.2-48.3)"
+    },
+    {
+     "group_id": "R01193_g03",
+     "figure_id": "Fig 1c",
+     "unit_reported": "damage volume (unit not stated in text)",
+     "previous_mean": "48.32",
+     "previous_dispersion": "3.52",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (9.52-27.2)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01240",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01240.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01240.json",
+   "groups": [
+    {
+     "group_id": "R01240_g02",
+     "figure_id": "Fig 5A (I/R24h bar)",
+     "unit_reported": "infarct size (%)",
+     "previous_mean": "26.315",
+     "previous_dispersion": "5.63",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (4.43-20.8)"
+    },
+    {
+     "group_id": "R01240_g05",
+     "figure_id": "Fig 5A (I/R0h bar)",
+     "unit_reported": "infarct size (%)",
+     "previous_mean": "4.4335",
+     "previous_dispersion": "1.845",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (10.3-26.3)"
+    }
+   ]
+  }
+ ],
+ "S_009": [
+  {
+   "screen_id": "R01254",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01254",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01254.json",
+   "groups": [
+    {
+     "group_id": "R01254_g01",
+     "figure_id": "Fig 2B,C",
+     "unit_reported": "",
+     "previous_mean": "420.6",
+     "previous_dispersion": "21.2",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 17.2; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01279",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01279",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01279.json",
+   "groups": [
+    {
+     "group_id": "R01279_g01",
+     "figure_id": "Fig 2B",
+     "unit_reported": "",
+     "previous_mean": "101.7",
+     "previous_dispersion": "10.05",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.1; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01337",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01337",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01337.json",
+   "groups": [
+    {
+     "group_id": "R01337_g03",
+     "figure_id": "Fig 1C lower panel",
+     "unit_reported": "infarct volume (%) of contralateral hemisphere",
+     "previous_mean": "0.0",
+     "previous_dispersion": "0.0",
+     "what_looks_wrong": "valor <= 0"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01352",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01352",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01352.json",
+   "groups": [
+    {
+     "group_id": "R01352_g01",
+     "figure_id": "Figure 1E",
+     "unit_reported": "not stated (stroke volume)",
+     "previous_mean": "0.0",
+     "previous_dispersion": "",
+     "what_looks_wrong": "valor <= 0"
+    }
+   ]
+  }
+ ],
+ "S_010": [
+  {
+   "screen_id": "R01362",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01362",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01362.json",
+   "groups": [
+    {
+     "group_id": "R01362_g01",
+     "figure_id": "Fig 4C",
+     "unit_reported": "",
+     "previous_mean": "177.9",
+     "previous_dispersion": "278.6",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 6.5; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01371",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01371.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01371.json",
+   "groups": [
+    {
+     "group_id": "R01371_g01",
+     "figure_id": "Fig. 3C",
+     "unit_reported": "Infarct volume (%)",
+     "previous_mean": "23.2",
+     "previous_dispersion": "1.48",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (0.265-34)"
+    },
+    {
+     "group_id": "R01371_g02",
+     "figure_id": "Fig. 6E",
+     "unit_reported": "Infarct volume (%)",
+     "previous_mean": "0.2646",
+     "previous_dispersion": "0.0158",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (23.2-34)"
+    },
+    {
+     "group_id": "R01371_g03",
+     "figure_id": "Fig. 6M",
+     "unit_reported": "Infarct volume (%)",
+     "previous_mean": "33.95",
+     "previous_dispersion": "2.27",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (0.265-23.2)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01382",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01382",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01382.json",
+   "groups": [
+    {
+     "group_id": "R01382_g01",
+     "figure_id": "Fig 1c",
+     "unit_reported": "",
+     "previous_mean": "158.1",
+     "previous_dispersion": "16.0",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 5.6; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01392",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01392",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01392.json",
+   "groups": [
+    {
+     "group_id": "R01392_g01",
+     "figure_id": "Fig 1a",
+     "unit_reported": "",
+     "previous_mean": "9.87",
+     "previous_dispersion": "",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (15.2-1.47e+03)"
+    },
+    {
+     "group_id": "R01392_g02",
+     "figure_id": "Fig 1b",
+     "unit_reported": "",
+     "previous_mean": "1469.0",
+     "previous_dispersion": "618.0",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 63.8; mediana 32.8); difere >5x de outro grupo do mesmo artigo (9.87-15.2)"
+    },
+    {
+     "group_id": "R01392_g03",
+     "figure_id": "Fig 1c",
+     "unit_reported": "",
+     "previous_mean": "15.17",
+     "previous_dispersion": "5.09",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (9.87-1.47e+03)"
+    }
+   ]
+  }
+ ],
+ "S_011": [
+  {
+   "screen_id": "R01472",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01472",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01472.json",
+   "groups": [
+    {
+     "group_id": "R01472_g01",
+     "figure_id": "Fig 1B/C",
+     "unit_reported": "ratio of infarct volume to whole-brain volume",
+     "previous_mean": "174.5",
+     "previous_dispersion": "56.9",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 6.3; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01477",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01477.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01477.json",
+   "groups": [
+    {
+     "group_id": "R01477_g01",
+     "figure_id": "Fig 2D",
+     "unit_reported": "infarct volume (units not stated in text; T2 mapping)",
+     "previous_mean": "126.2",
+     "previous_dispersion": "12.95",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.2; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01586",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01586",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01586.json",
+   "groups": [
+    {
+     "group_id": "R01586_g01",
+     "figure_id": "Fig 1c",
+     "unit_reported": "",
+     "previous_mean": "325.9",
+     "previous_dispersion": "13.4",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 13.0; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01626",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01626",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01626.json",
+   "groups": [
+    {
+     "group_id": "R01626_g01",
+     "figure_id": "Fig 2 and Fig 3 (control bars)",
+     "unit_reported": "",
+     "previous_mean": "115.1",
+     "previous_dispersion": "11.75",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.7; mediana 32.8)"
+    }
+   ]
+  }
+ ],
+ "S_012": [
+  {
+   "screen_id": "R01662",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01662",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01662.json",
+   "groups": [
+    {
+     "group_id": "R01662_g01",
+     "figure_id": "Fig 1B",
+     "unit_reported": "",
+     "previous_mean": "317.3",
+     "previous_dispersion": "39.6",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 12.6; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01663",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01663",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01663.json",
+   "groups": [
+    {
+     "group_id": "R01663_g01",
+     "figure_id": "Fig 1b",
+     "unit_reported": "",
+     "previous_mean": "508.1",
+     "previous_dispersion": "54.05",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 21.1; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01721",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01721.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01721.json",
+   "groups": [
+    {
+     "group_id": "R01721_g01",
+     "figure_id": "Fig 1e",
+     "unit_reported": "",
+     "previous_mean": "156.2",
+     "previous_dispersion": "54.15",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 5.5; mediana 32.8); difere >5x de outro grupo do mesmo artigo (13.3-272)"
+    },
+    {
+     "group_id": "R01721_g02",
+     "figure_id": "Fig 1e",
+     "unit_reported": "",
+     "previous_mean": "183.6",
+     "previous_dispersion": "28.05",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 6.7; mediana 32.8); difere >5x de outro grupo do mesmo artigo (13.3-272)"
+    },
+    {
+     "group_id": "R01721_g03",
+     "figure_id": "Fig 2c",
+     "unit_reported": "",
+     "previous_mean": "248.5",
+     "previous_dispersion": "36.8",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 9.6; mediana 32.8); difere >5x de outro grupo do mesmo artigo (13.3-272)"
+    },
+    {
+     "group_id": "R01721_g04",
+     "figure_id": "Fig 2c",
+     "unit_reported": "",
+     "previous_mean": "271.55",
+     "previous_dispersion": "52.05",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 10.6; mediana 32.8); difere >5x de outro grupo do mesmo artigo (13.3-248)"
+    },
+    {
+     "group_id": "R01721_g05",
+     "figure_id": "Fig 3c",
+     "unit_reported": "",
+     "previous_mean": "144.3",
+     "previous_dispersion": "55.3",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 5.0; mediana 32.8); difere >5x de outro grupo do mesmo artigo (13.3-272)"
+    },
+    {
+     "group_id": "R01721_g06",
+     "figure_id": "Fig 3c",
+     "unit_reported": "",
+     "previous_mean": "207.45",
+     "previous_dispersion": "49.45",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 7.8; mediana 32.8); difere >5x de outro grupo do mesmo artigo (13.3-272)"
+    },
+    {
+     "group_id": "R01721_g07",
+     "figure_id": "Fig 4c",
+     "unit_reported": "",
+     "previous_mean": "13.275",
+     "previous_dispersion": "7.105",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (37.4-272)"
+    },
+    {
+     "group_id": "R01721_g08",
+     "figure_id": "Fig 4e",
+     "unit_reported": "",
+     "previous_mean": "37.355",
+     "previous_dispersion": "9.325",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (13.3-272)"
+    },
+    {
+     "group_id": "R01721_g09",
+     "figure_id": "Fig 5d",
+     "unit_reported": "",
+     "previous_mean": "194.7",
+     "previous_dispersion": "37.1",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 7.2; mediana 32.8); difere >5x de outro grupo do mesmo artigo (13.3-272)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01775",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01775",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01775.json",
+   "groups": [
+    {
+     "group_id": "R01775_g03",
+     "figure_id": "Fig 2H",
+     "unit_reported": "% ischemic area",
+     "previous_mean": "34.385",
+     "previous_dispersion": "7.475",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (2.43-40.1)"
+    },
+    {
+     "group_id": "R01775_g04",
+     "figure_id": "Fig 2H",
+     "unit_reported": "% ischemic area",
+     "previous_mean": "40.06",
+     "previous_dispersion": "1.73",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (2.43-34.4)"
+    },
+    {
+     "group_id": "R01775_g05",
+     "figure_id": "Fig 2I",
+     "unit_reported": "% ischemic area",
+     "previous_mean": "2.433",
+     "previous_dispersion": "0.467",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (6.18-40.1)"
+    },
+    {
+     "group_id": "R01775_g06",
+     "figure_id": "Fig 2I",
+     "unit_reported": "% ischemic area",
+     "previous_mean": "6.1795",
+     "previous_dispersion": "1.065",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (2.43-40.1)"
+    }
+   ]
+  }
+ ],
+ "S_013": [
+  {
+   "screen_id": "R01800",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01800.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01800.json",
+   "groups": [
+    {
+     "group_id": "R01800_g01",
+     "figure_id": "Fig 1B",
+     "unit_reported": "mm3",
+     "previous_mean": "459.5",
+     "previous_dispersion": "60.0",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 4.7; mediana 94.9)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01901",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01901",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01901.json",
+   "groups": [
+    {
+     "group_id": "R01901_g01",
+     "figure_id": "Fig. 1B (T2WI infarct volume, tMCAO group)",
+     "unit_reported": "",
+     "previous_mean": "114.8",
+     "previous_dispersion": "",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.6; mediana 32.8)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01917",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01917",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01917.json",
+   "groups": [
+    {
+     "group_id": "R01917_g01",
+     "figure_id": "Fig 4A",
+     "unit_reported": "% of hemisphere volume",
+     "previous_mean": "88.81",
+     "previous_dispersion": "",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.4; mediana 34.1)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01947",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01947.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01947.json",
+   "groups": [
+    {
+     "group_id": "R01947_g02",
+     "figure_id": "Fig 5F",
+     "unit_reported": "mm3",
+     "previous_mean": "234.0",
+     "previous_dispersion": "34.0",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (3.27-3.27)"
+    },
+    {
+     "group_id": "R01947_g03",
+     "figure_id": "Fig 5E",
+     "unit_reported": "mm3",
+     "previous_mean": "3.266",
+     "previous_dispersion": "1.18",
+     "what_looks_wrong": "difere >5x de outro grupo do mesmo artigo (234-234)"
+    }
+   ]
+  }
+ ],
+ "S_014": [
+  {
+   "screen_id": "R01954",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01954",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01954.json",
+   "groups": [
+    {
+     "group_id": "R01954_g01",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "previous_mean": "359.2",
+     "previous_dispersion": "15.9",
+     "what_looks_wrong": "fora da distribuicao da unidade (z robusto 3.4; mediana 94.9)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01965",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01965",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01965.json",
+   "groups": [
+    {
+     "group_id": "R01965_g01",
+     "figure_id": "Fig 6D (left)",
+     "unit_reported": "unstained area / total brain area (% of whole brain slice)",
+     "previous_mean": "3216000.0",
+     "previous_dispersion": "201000.0",
+     "what_looks_wrong": "percentual > 100; fora da distribuicao da unidade (z robusto 202820.8; mediana 34.1)"
+    },
+    {
+     "group_id": "R01965_g02",
+     "figure_id": "Fig 6D (right)",
+     "unit_reported": "unstained area / total brain area (% of whole brain slice)",
+     "previous_mean": "3171000.0",
+     "previous_dispersion": "348000.0",
+     "what_looks_wrong": "percentual > 100; fora da distribuicao da unidade (z robusto 199982.8; mediana 34.1)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01981",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01981.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_screened/S_R01981.json",
+   "groups": [
+    {
+     "group_id": "R01981_g01",
+     "figure_id": "Fig 8a (Total, Control bar)",
+     "unit_reported": "unlabelled y-axis (Fig 8a); text says percentage of total stroke volume",
+     "previous_mean": "304.85",
+     "previous_dispersion": "66.85",
+     "what_looks_wrong": "percentual > 100; fora da distribuicao da unidade (z robusto 17.1; mediana 34.1)"
+    }
+   ]
+  }
+ ]
+}

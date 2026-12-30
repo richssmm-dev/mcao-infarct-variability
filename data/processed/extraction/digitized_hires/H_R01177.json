@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01177",
+ "groups": [
+  {
+   "group_id": "R01177_g01",
+   "figure_id": "Fig 5B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01177_g01_H16.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 965.5,
+    "v0": 0,
+    "p1": 66.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 209.8,
+   "err_px": 200.5,
+   "mean": 67.25,
+   "dispersion_value": 0.83,
+   "dispersion_type": "SD or SEM not stated in reading; upper error bar end minus bar top",
+   "px_per_errorbar": 9.3,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": false,
+   "note": "MCAO bar. Cap is a thick line (~6 px); centre used. Bar top 209.8 to cap centre 200.5 gives SD 0.83, well below previous 2.4 (previous reading likely took the bracket or the cap outer edge). Raster in PDF is rendered at about half the 600 dpi detail."
+  }
+ ]
+}

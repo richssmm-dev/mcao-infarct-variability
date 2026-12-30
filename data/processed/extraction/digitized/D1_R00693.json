@@ -1,0 +1,41 @@
+{
+ "screen_id": "R00693",
+ "groups": [
+  {
+   "group_id": "R00693_g01",
+   "figure_id": "Fig. 5a",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00693_p7_D1.png",
+   "page": 7,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0,
+   "note": "Fig 5a plots infarct volume separately for striatal and cortical infarct patterns (cortical bar stacked with cortical part); no pooled bar per anesthesia group, so the group value matching n (18 isoflurane / 11 ketamine-xylazine) cannot be read. Isoflurane."
+  },
+  {
+   "group_id": "R00693_g02",
+   "figure_id": "Fig. 5a",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00693_p7_D1.png",
+   "page": 7,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0,
+   "note": "Fig 5a plots infarct volume separately for striatal and cortical infarct patterns (cortical bar stacked with cortical part); no pooled bar per anesthesia group, so the group value matching n (18 isoflurane / 11 ketamine-xylazine) cannot be read. Ketamine/xylazine."
+  }
+ ]
+}

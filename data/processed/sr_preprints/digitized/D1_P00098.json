@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00098",
+ "groups": [
+  {
+   "group_id": "P00098_g01",
+   "figure_id": "Fig 2B",
+   "panel": "Model",
+   "image": "data/raw/preprint_figures/P00098_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 1143,
+    "v0": 0,
+    "p1": 802,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 912,
+   "err_px": 24,
+   "dispersion_type": "SEM",
+   "n": 8,
+   "unit": "% of Model group (normalised infarct volume)",
+   "confidence_0_to_1": 0.75,
+   "note": "The axis is normalised to the Model group, which therefore sits at 100 by construction - the reading of 101.6 is pixel error. The absolute mean carries no information, but the ratio of dispersion to mean does, so the CV is still usable. Caption: error bars are SEM, n = 8."
+  }
+ ]
+}

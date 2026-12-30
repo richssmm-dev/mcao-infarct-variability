@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00053",
+ "groups": [
+  {
+   "group_id": "P00053_g01",
+   "figure_id": "Fig 4b",
+   "panel": "model",
+   "image": "data/raw/preprint_figures/P00053_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 2805.5,
+    "v0": 0,
+    "p1": 2347.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 2471,
+   "err_px": 56,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarction size",
+   "confidence_0_to_1": 0.9,
+   "note": "Five arms: sham, model, vehicle, nimodipine and benzoinum. Model is the untreated MCAO arm and the one this review takes as the control; vehicle is a separate arm. The caption gives n = 5 per group and mean +/- SD. The locator had only pages 13, 15 and 16 for this study, and none of them carries the infarct panel: page 13 is the graphical abstract and page 15 the HE and DCI figure, so I rendered page 14 by hand and added it to the page index. Bar top and whisker located by colour threshold on the red fill, not by eye; the whisker is drawn without a cross cap."
+  }
+ ]
+}

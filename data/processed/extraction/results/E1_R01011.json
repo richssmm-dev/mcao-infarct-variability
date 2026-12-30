@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01011",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat permanent filament MCAO with saline model group; TTC shown only as representative image (Fig. 3), infarct size not quantified.",
+ "ft_where": "Methods TTC staining; Fig. 3",
+ "study": {
+  "doi": "10.1007/s11011-016-9901-3",
+  "first_author": "Shi",
+  "year": 2017,
+  "country": "China",
+  "journal": "Metabolic Brain Disease",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

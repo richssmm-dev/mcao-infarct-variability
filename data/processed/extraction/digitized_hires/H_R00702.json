@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00702",
+ "groups": [
+  {
+   "group_id": "R00702_g01",
+   "figure_id": "Fig 1B",
+   "image": "fig_R00702_B_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 852,
+    "v0": 0,
+    "p1": 43,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 369,
+   "err_px": 345,
+   "mean": 35.82,
+   "dispersion_value": 1.78,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 24,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Upper error bar only; outer end of the thin cap. Calibration: 0 at x-axis line, 60 at top frame (ticks at 20/40 consistent). NS 24h."
+  },
+  {
+   "group_id": "R00702_g02",
+   "figure_id": "Fig 1B",
+   "image": "fig_R00702_B_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 852,
+    "v0": 0,
+    "p1": 43,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 387,
+   "err_px": 372,
+   "mean": 34.49,
+   "dispersion_value": 1.11,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 15,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Upper error bar only; outer end of the thin cap. Calibration: 0 at x-axis line, 60 at top frame (ticks at 20/40 consistent). NS 48h."
+  },
+  {
+   "group_id": "R00702_g03",
+   "figure_id": "Fig 1B",
+   "image": "fig_R00702_B_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 852,
+    "v0": 0,
+    "p1": 43,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 187,
+   "err_px": 140,
+   "mean": 49.32,
+   "dispersion_value": 3.49,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 47,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Upper error bar only; outer end of the thin cap. Calibration: 0 at x-axis line, 60 at top frame (ticks at 20/40 consistent). NS 72h."
+  }
+ ]
+}

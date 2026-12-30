@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00213",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat strain comparison of laser-Doppler cerebral blood flow under filament MCAO; no infarct volume measured or reported for any group.",
+ "ft_where": "Methods, Results, Figs 3-4",
+ "study": {
+  "doi": "10.1179/016164105X18214",
+  "first_author": "Prieto",
+  "year": 2005,
+  "country": "Spain",
+  "journal": "Neurological Research",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes (EC Directive 86/609/EEC)",
+  "mortality_reported": "no",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

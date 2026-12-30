@@ -1,0 +1,61 @@
+{
+ "screen_id": "R00688",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animals were randomly assigned to the operators by an independent person\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "\"Age- and sex-matched C57Bl/6 mice ... served as controls\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Assignment by independent person not involved in data acquisition and analysis. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"We performed surgery and evaluation of all read-out parameters while being blinded\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Evaluation of all read-outs performed blinded to experimental groups."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "298 mice; group n given as ranges; some deaths reported, exclusions not accounted in main text."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported; some detail deferred to supplement."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Vendor wild-type controls, not littermates; day-7 MRI limited to survivors (5/8 WT died)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Anaesthetic and temperature not in main text (supplemental methods not available in file)."
+}

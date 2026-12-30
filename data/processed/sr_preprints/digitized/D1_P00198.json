@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00198",
+ "groups": [
+  {
+   "group_id": "P00198_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00198_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 840,
+    "v0": 0,
+    "p1": 499,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 615,
+   "err_px": 42,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarction volume ratio",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO is the untreated control; O3 alone is an ozone-without-ischaemia arm. Caption repeats n = 6 rats per group, all data as mean +/- SD. One oddity worth recording: the sham bar sits at about 13% rather than near zero, so whatever the ratio measures it registers a floor in non-ischaemic animals - the measure is not a plain infarct-over-hemisphere percentage. Read from a 9x crop."
+  }
+ ]
+}

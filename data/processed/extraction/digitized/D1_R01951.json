@@ -1,0 +1,130 @@
+{
+ "screen_id": "R01951",
+ "groups": [
+  {
+   "group_id": "R01951_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01951_1B_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 630,
+    "v0": 0,
+    "p1": 62,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 183,
+   "err_px": 128,
+   "mean": 47.22,
+   "dispersion_value": 5.81,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "Infarct volumes (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Model bar; individual points visible"
+  },
+  {
+   "group_id": "R01951_g02",
+   "figure_id": "Fig 3F",
+   "panel": "F",
+   "image": "data/raw/pdf_pages/fig_R01951_3F_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 461,
+    "v0": 0,
+    "p1": 95,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 213,
+   "err_px": 187,
+   "mean": 40.66,
+   "dispersion_value": 4.26,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "Infarct volumes (%)",
+   "confidence_0_to_1": 0.65,
+   "note": "low-resolution panel"
+  },
+  {
+   "group_id": "R01951_g03",
+   "figure_id": "Fig 3H",
+   "panel": "H",
+   "image": "data/raw/pdf_pages/fig_R01951_3H_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 433,
+    "v0": 0,
+    "p1": 107,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 206,
+   "err_px": 181,
+   "mean": 41.78,
+   "dispersion_value": 4.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "Infarct volumes (%)",
+   "confidence_0_to_1": 0.65,
+   "note": "low-resolution panel"
+  },
+  {
+   "group_id": "R01951_g04",
+   "figure_id": "Fig 3J",
+   "panel": "J",
+   "image": "data/raw/pdf_pages/fig_R01951_3J_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 431,
+    "v0": 0,
+    "p1": 61,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 177,
+   "err_px": 152,
+   "mean": 41.19,
+   "dispersion_value": 4.05,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "Infarct volumes (%)",
+   "confidence_0_to_1": 0.65,
+   "note": "low-resolution panel"
+  },
+  {
+   "group_id": "R01951_g05",
+   "figure_id": "Fig 3L",
+   "panel": "L",
+   "image": "data/raw/pdf_pages/fig_R01951_3L_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 359,
+    "v0": 0,
+    "p1": 54,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 140,
+   "err_px": 113,
+   "mean": 43.08,
+   "dispersion_value": 5.31,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "Infarct volumes (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "low-resolution panel"
+  }
+ ]
+}

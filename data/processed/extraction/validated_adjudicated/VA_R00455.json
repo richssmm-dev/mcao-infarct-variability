@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00455",
+ "groups": [
+  {
+   "group_id": "R00455_g04",
+   "figure_id": "Fig 2A",
+   "image": "fig_R00455_g04_V.png",
+   "calibration": {
+    "p0": 762,
+    "v0": 0,
+    "p1": 114,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 267,
+   "err_px": 241,
+   "mean": 106.9,
+   "dispersion_value": 5.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Bar identity ambiguous in masked view (no group labels visible): chose 2nd of the three white (28-day, extra day-14 injection) bars, by analogy with the 2nd bar of the other sets being the control-peptide bar; alternative is the 3rd white bar (~55.8). Dispersion = error bar above mean."
+  }
+ ]
+}

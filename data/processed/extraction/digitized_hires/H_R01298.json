@@ -1,0 +1,74 @@
+{
+ "screen_id": "R01298",
+ "groups": [
+  {
+   "group_id": "R01298_g01",
+   "figure_id": "Fig 3A",
+   "image": "fig_R01298_3A_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 600,
+    "v0": 20,
+    "p1": 200,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 241,
+   "err_px": 227,
+   "mean": 55.9,
+   "dispersion_value": 1.4,
+   "dispersion_type": "SD (upper whisker)",
+   "px_per_errorbar": 14,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "I/R bar. Cap centre line used. Previous dispersion 1.56 is about 10% higher."
+  },
+  {
+   "group_id": "R01298_g02",
+   "figure_id": "Fig 3B",
+   "image": "fig_R01298_3B_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 596,
+    "v0": 20,
+    "p1": 180,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 191,
+   "err_px": 160,
+   "mean": 58.94,
+   "dispersion_value": 2.98,
+   "dispersion_type": "SD (upper whisker)",
+   "px_per_errorbar": 31,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "I/R bar. Cap centre line used."
+  },
+  {
+   "group_id": "R01298_g03",
+   "figure_id": "Fig 3A",
+   "image": "fig_R01298_3A_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 600,
+    "v0": 20,
+    "p1": 200,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 348,
+   "err_px": 328,
+   "mean": 45.2,
+   "dispersion_value": 2.0,
+   "dispersion_type": "SD (upper whisker)",
+   "px_per_errorbar": 20,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "I bar. Cap centre line used."
+  }
+ ]
+}

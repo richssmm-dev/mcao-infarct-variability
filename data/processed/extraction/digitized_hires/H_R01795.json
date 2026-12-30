@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01795",
+ "groups": [
+  {
+   "group_id": "R01795_g01",
+   "figure_id": "Fig 1D",
+   "image": "fig_R01795_g01_H.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": null,
+    "v0": null,
+    "p1": null,
+    "v1": null,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "px_per_errorbar": null,
+   "confidence_0_to_1": 0.1,
+   "agrees_with_previous": null,
+   "note": "Source is a 790x808 px raster (gr1.jpg), no higher resolution available; individual dots sit on the bar top and hide the error bar. Dispersion unresolved."
+  }
+ ]
+}

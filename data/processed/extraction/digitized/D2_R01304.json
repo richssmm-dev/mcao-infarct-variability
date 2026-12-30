@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01304",
+ "groups": [
+  {
+   "group_id": "R01304_g01",
+   "figure_id": "Fig 1(f)",
+   "panel": "f",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01304_f_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 581,
+    "v0": 0,
+    "p1": 93,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 216,
+   "err_px": 175,
+   "mean": 44.88,
+   "dispersion_value": 5.04,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Neg bar (black) in Fig 1(f). Axis labels read I/R 12h, 24h, 48h whereas legend/group says 24, 48, 72 h; mapped by order (1st, 2nd, 3rd Neg bar). From 0 baseline. Axis label '12h' for this bar."
+  },
+  {
+   "group_id": "R01304_g02",
+   "figure_id": "Fig 1(f)",
+   "panel": "f",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01304_f_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 581,
+    "v0": 0,
+    "p1": 93,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 307,
+   "err_px": 273,
+   "mean": 33.69,
+   "dispersion_value": 4.18,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Neg bar (black) in Fig 1(f). Axis labels read I/R 12h, 24h, 48h whereas legend/group says 24, 48, 72 h; mapped by order (1st, 2nd, 3rd Neg bar). From 0 baseline. Axis label '24h' for this bar."
+  },
+  {
+   "group_id": "R01304_g03",
+   "figure_id": "Fig 1(f)",
+   "panel": "f",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01304_f_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 581,
+    "v0": 0,
+    "p1": 93,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 404,
+   "err_px": 384,
+   "mean": 21.76,
+   "dispersion_value": 2.46,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Neg bar (black) in Fig 1(f). Axis labels read I/R 12h, 24h, 48h whereas legend/group says 24, 48, 72 h; mapped by order (1st, 2nd, 3rd Neg bar). From 0 baseline. Axis label '48h' for this bar."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01695",
+ "groups": [
+  {
+   "group_id": "R01695_g01",
+   "figure_id": "Fig 1b (Veh, NAM panel)",
+   "panel": "Veh",
+   "image": "data/raw/pdf_pages/fig_R01695_1b_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 235,
+    "v0": 0,
+    "p1": 22,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 134,
+   "err_px": 98,
+   "mean": 71.13,
+   "dispersion_value": 25.35,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "bar from zero; individual dots visible"
+  },
+  {
+   "group_id": "R01695_g02",
+   "figure_id": "Fig 1b (Veh, NR panel)",
+   "panel": "Veh",
+   "image": "data/raw/pdf_pages/fig_R01695_1b_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 235,
+    "v0": 0,
+    "p1": 22,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 121,
+   "err_px": 83,
+   "mean": 80.28,
+   "dispersion_value": 26.72,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "bar from zero"
+  },
+  {
+   "group_id": "R01695_g03",
+   "figure_id": "Fig 1c (Veh, NAM panel)",
+   "panel": "Veh",
+   "image": "data/raw/pdf_pages/fig_R01695_1c_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 235,
+    "v0": 0,
+    "p1": 22,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 141,
+   "err_px": 106,
+   "mean": 66.2,
+   "dispersion_value": 24.65,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "bar from zero"
+  },
+  {
+   "group_id": "R01695_g04",
+   "figure_id": "Fig 1c (Veh, NR panel)",
+   "panel": "Veh",
+   "image": "data/raw/pdf_pages/fig_R01695_1c_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 235,
+    "v0": 0,
+    "p1": 22,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 143,
+   "err_px": 107,
+   "mean": 64.79,
+   "dispersion_value": 25.35,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "bar from zero"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01829",
+ "groups": [
+  {
+   "group_id": "R01829_g01",
+   "figure_id": "Fig 6G",
+   "panel": "G (Vec)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01829_G_D2.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 561,
+    "v0": 0,
+    "p1": 80,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 340.5,
+   "err_px": null,
+   "mean": 36.7,
+   "dispersion_value": 6.9,
+   "dispersion_type": "individual_points",
+   "points": [
+    49.1,
+    38.4,
+    34.8,
+    36.8,
+    32.1,
+    28.9
+   ],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.5,
+   "note": "Violin plot with 6 visible points (n=6); mean = mean of read points, dispersion = SD of the 6 points (SEM would be ~2.8). Violin median 35.8, quartiles ~32-41 (px 346, 370, 314)."
+  }
+ ]
+}

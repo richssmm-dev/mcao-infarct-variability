@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00204",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00204_g01",
+   "figure_id": "Fig 1F",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00204_p19.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 1663,
+    "v0": 0,
+    "p1": 1118,
+    "v1": 0.2,
+    "scale": "linear"
+   },
+   "mean_px": 1296.5,
+   "err_px": 110.0,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "fraction of cerebral infarction (axis reads 'Volume of cerebral infarction(100%)' but runs 0 to 0.20, so 0.135 means 13.5%)",
+   "confidence_0_to_1": 0.9,
+   "note": "Hand re-reading of the whisker; the automatic pass found the TTC photographs of panel E first. Panel F's MCAO/R bar is white with a red outline: walls at x 2005 to 2011 and 2122 to 2128, top line rows 1294 to 1299 so the value sits on 1296.5. Cap rows 1186 to 1187 centred on 1186.5, 60 pixels wide and on the bar's own centre at x 2066.5, over a two-pixel stem that runs more than a hundred rows. The axis is labelled volume of cerebral infarction in per cent but runs 0 to 0.20, so the numbers are fractions; this is one of the figures already flagged for that. This confirms the first reading rather than changing it. Calibration unchanged."
+  }
+ ]
+}

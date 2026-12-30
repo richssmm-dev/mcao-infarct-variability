@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01816",
+ "groups": [
+  {
+   "group_id": "R01816_g01",
+   "figure_id": "Fig 2C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01816_g01_H.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 179.6,
+    "v0": 0,
+    "p1": 31.6,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 71.4,
+   "err_px": 65.35,
+   "mean": 29.24,
+   "dispersion_value": 1.64,
+   "dispersion_type": "SD (assumed)",
+   "px_per_errorbar": 6.05,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source JPG native 719x584; 9x Lanczos upscale of x535-650,y25-85; px are native image coordinates (from 5x/9x views). Cap centre of Model bar, partly under significance stars; SD assumed."
+  }
+ ]
+}

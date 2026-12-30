@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00613",
+ "groups": [
+  {
+   "group_id": "R00613_g01",
+   "figure_id": "Fig 3B ischemia (black bar)",
+   "image": "data/raw/pdf_pages/fig_R00613_g01_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 913,
+    "v0": 0,
+    "p1": 90,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 159,
+   "err_px": 127,
+   "mean": 36.65,
+   "dispersion_value": 1.55,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 32,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap outer edge; figure caption says means +/- SD."
+  }
+ ]
+}

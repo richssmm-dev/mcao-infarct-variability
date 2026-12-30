@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01477",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly grouped'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8 weeks, 300-320 g; no group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Ventilated cages, three per cage; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Caregivers and surgeons not described as blinded."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Method of selecting rats for MRI not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'MRI scanning ... data were analyzed by researchers blinded to the experiment design.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Model n=24 allocated, 14 and 8 analysed; deaths and exclusion numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes reported; MRI restricted to selected doses as described."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "MRI dose groups chosen after behavioural results; staged design."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Permanent MCAO; MRI at day 15, so deaths would matter, but none are reported."
+}

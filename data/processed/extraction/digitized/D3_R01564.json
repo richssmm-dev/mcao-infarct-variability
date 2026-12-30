@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01564",
+ "groups": [
+  {
+   "group_id": "R01564_g01",
+   "figure_id": "Fig 6G (Model, Day 3)",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01564_6Gz5_D3.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 45,
+    "v0": 60,
+    "p1": 584,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 98,
+   "err_px": 53,
+   "mean": 58.03,
+   "dispersion_value": 1.67,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.55,
+   "closer_to": "D2",
+   "why_they_differed": "Error cap hidden behind data points; D1 overestimated cap.",
+   "note": "Red bar; cap stub at left of points"
+  },
+  {
+   "group_id": "R01564_g02",
+   "figure_id": "Fig 6G (Model, Day 5)",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01564_6Gz5_D3.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 45,
+    "v0": 60,
+    "p1": 584,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 305,
+   "err_px": 285,
+   "mean": 50.35,
+   "dispersion_value": 0.74,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D2",
+   "why_they_differed": "Tiny error bar hidden by points; cap approximate in both.",
+   "note": "Blue bar; points overlap bar top"
+  }
+ ]
+}

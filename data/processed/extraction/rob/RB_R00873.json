@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00873",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animals were randomly assigned to groups\"; method not specified. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male Sprague-Dawley rats, all operated at 260±5 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for outcome assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Neuropathologist blinded for H&E and caspase-3; not stated for TTC infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Text says at least 20 per group; Table 1 shows 12 and 4. No deaths reported."
+  },
+  "selective_reporting": {
+   "judgement": "unclear",
+   "support": "TTC described at days 1, 3, 5, 7; infarct results given only for days 1 and 7."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Rectal temperature stated as 37±5°C; animal numbers internally inconsistent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Blinded assessment credited for histology by blinded neuropathologist, not for infarct volume."
+}

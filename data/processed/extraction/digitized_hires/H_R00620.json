@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00620",
+ "groups": [
+  {
+   "group_id": "R00620_g02",
+   "figure_id": "Fig 5C (control bar)",
+   "image": "data/raw/pdf_pages/fig_R00620_g02_H.png",
+   "page": 8,
+   "dpi": 600,
+   "calibration": {
+    "p0": 238,
+    "v0": 90,
+    "p1": 901,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 378,
+   "err_px": 327,
+   "mean": 75.22,
+   "dispersion_value": 5.38,
+   "dispersion_type": "SEM (as reported by paper)",
+   "px_per_errorbar": 51,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Source raster is blurry; one-sided upper bar read at outer edge of cap (326-328 px)."
+  }
+ ]
+}

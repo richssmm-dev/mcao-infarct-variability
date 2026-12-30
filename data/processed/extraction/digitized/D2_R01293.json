@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01293",
+ "groups": [
+  {
+   "group_id": "R01293_g01",
+   "figure_id": "Fig 5d",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01293_5d_up_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 601,
+    "v0": 0,
+    "p1": 170,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 227,
+   "err_px": 206,
+   "mean": 43.39,
+   "dispersion_value": 2.43,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.75,
+   "note": "MCAO bar (2nd bar; sham is zero); pixels in 6x upscaled crop of the source jpg."
+  }
+ ]
+}

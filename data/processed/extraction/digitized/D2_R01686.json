@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01686",
+ "groups": [
+  {
+   "group_id": "R01686_g02",
+   "figure_id": "Fig 5c",
+   "panel": "NM-Lipo (blue bar, 3rd)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01686_5c_D2z.png (4x upscaled copy of figures/R01686/gr5.jpg, box 0.48,0.2,0.75,0.4)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 613,
+    "v0": 0,
+    "p1": 157,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 251,
+   "err_px": 224,
+   "mean": 47.63,
+   "dispersion_value": 3.55,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume %",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-resolution JPEG (upscaled 4x); upper error bar only. Text-derived ratios do not match figure."
+  }
+ ]
+}

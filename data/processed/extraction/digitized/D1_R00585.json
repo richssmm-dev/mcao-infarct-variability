@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00585",
+ "groups": [
+  {
+   "group_id": "R00585_g01",
+   "figure_id": "Fig. 6h right",
+   "panel": "right (WT bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00585_6hR_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 157,
+    "v0": 0,
+    "p1": 28,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 56,
+   "err_px": 35,
+   "mean": 23.49,
+   "dispersion_value": 4.88,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of ischemic hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution crop; pixel reading approximate. Left panel (mm3 per level) not digitised."
+  }
+ ]
+}

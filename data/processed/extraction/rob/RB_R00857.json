@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00857",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described for MCAO rats or scan subsets."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Wistar rats, 357±44 g; no comparison between subsets."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct delineated on T2 MRI; blinding not mentioned."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "\"One animal was excluded from the study because of a very small infarct\"."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes, including infarct volume, are reported (some in supplement)."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "GE Healthcare funded and helped design study; small-infarct rat excluded from mean infarct volumes."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 3,
+ "notes": "MCAO anaesthetic and surgical temperature are only in supplement (not available); temperature control reported only during later PET/MRI."
+}

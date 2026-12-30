@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01726",
+ "groups": [
+  {
+   "group_id": "R01726_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01726_1C_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 759,
+    "v0": 0,
+    "p1": 71,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 345,
+   "err_px": 269,
+   "mean": 24.07,
+   "dispersion_value": 4.42,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; red SD bars; MCAO/R bar (third); individual points drawn."
+  },
+  {
+   "group_id": "R01726_g02",
+   "figure_id": "Fig 7B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01726_7B_D2.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 836,
+    "v0": 0,
+    "p1": 129,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 445,
+   "err_px": 347,
+   "mean": 27.65,
+   "dispersion_value": 6.93,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; red SD bars; MCAO/R first bar."
+  }
+ ]
+}

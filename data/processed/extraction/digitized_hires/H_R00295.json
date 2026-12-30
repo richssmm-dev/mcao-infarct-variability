@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00295",
+ "groups": [
+  {
+   "group_id": "R00295_g05",
+   "figure_id": "Fig 5B (24 h bar)",
+   "image": "data/raw/pdf_pages/fig_R00295_g05_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 987,
+    "v0": 0,
+    "p1": 287,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 341,
+   "err_px": 303,
+   "mean": 369.1,
+   "dispersion_value": 21.8,
+   "dispersion_type": "SEM (per paper, error bar upward)",
+   "px_per_errorbar": 38,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Bar top and outer cap edge at line centres; dispersion = 390.9-369.1."
+  },
+  {
+   "group_id": "R00295_g06",
+   "figure_id": "Fig 5B (14 d bar)",
+   "image": "data/raw/pdf_pages/fig_R00295_g06_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 987,
+    "v0": 0,
+    "p1": 287,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 705,
+   "err_px": 692,
+   "mean": 161.1,
+   "dispersion_value": 7.5,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 13,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Bar top and cap at line centres; short bar, 13 px."
+  }
+ ]
+}

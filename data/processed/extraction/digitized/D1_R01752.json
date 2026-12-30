@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01752",
+ "groups": [
+  {
+   "group_id": "R01752_g01",
+   "figure_id": "Fig 1A",
+   "panel": "bar",
+   "image": "data/raw/pdf_pages/fig_R01752_1Az_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 217,
+    "v0": 0,
+    "p1": 16,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 112,
+   "err_px": 97,
+   "mean": 20.9,
+   "dispersion_value": 2.98,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct area (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Bars from zero; legend SD."
+  },
+  {
+   "group_id": "R01752_g02",
+   "figure_id": "Fig 1A",
+   "panel": "bar",
+   "image": "data/raw/pdf_pages/fig_R01752_1Az_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 217,
+    "v0": 0,
+    "p1": 16,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 102,
+   "err_px": 91,
+   "mean": 22.89,
+   "dispersion_value": 2.18,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct area (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Bars from zero; legend SD."
+  }
+ ]
+}

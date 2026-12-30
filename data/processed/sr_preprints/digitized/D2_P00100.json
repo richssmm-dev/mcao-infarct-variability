@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00100",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00100_g01",
+   "figure_id": "Fig 4a",
+   "panel": "Vehicle",
+   "image": "data/raw/preprint_figures/P00100_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 725.5,
+    "v0": 0,
+    "p1": 333.5,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 467,
+   "err_px": 35,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% infarct volume of the hemisphere, 3 days after tMCAO",
+   "confidence_0_to_1": 0.9,
+   "note": "Second reading. Three arms: sham, marked N/A because it has no infarct, vehicle and semaglutide; the vehicle bar is the control. Caption gives mean plus or minus SEM with n = 6 per group for the two bar panels. Ticks at 333.5, 412, 490.5, 568.5, 647.5 and 725.5, 78.4 pixels per twenty per cent. Cap at 432 above a seven-pixel stem and bar top at 467. The sibling panel b is brain atrophy at 28 days, a different outcome."
+  }
+ ]
+}

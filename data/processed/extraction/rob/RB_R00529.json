@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00529",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Sprague–Dawley, 9 weeks, 325–375 g; group similarity not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded observer stated for neurological scores only, not infarct."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "30% MCAO failure and haemorrhage exclusions; numbers per group not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described in vivo outcomes all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Unequal groups (18 vs 13) unexplained; infarct n=5 per group."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Chloral hydrate; normotensive rats; blinding applies to neurological score."
+}

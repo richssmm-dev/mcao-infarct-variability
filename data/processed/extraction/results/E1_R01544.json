@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01544",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse pMCAO with vehicle control, but outcomes are behaviour and neurogenesis only; infarct volume not measured (mentioned only as prior work).",
+ "ft_where": "Methods; Results (all sections); Discussion",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

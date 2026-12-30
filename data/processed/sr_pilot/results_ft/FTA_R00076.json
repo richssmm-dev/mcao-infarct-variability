@@ -1,0 +1,12 @@
+{
+ "label": "FTA:R00076@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00076",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO; PBS-treated MCAO control; TTC infarct volume mean±SEM, n=6 per group in Figure 1b.",
+   "where": "Methods (groups, MCAO, PBS); Results Figure 1b legend"
+  }
+ ]
+}

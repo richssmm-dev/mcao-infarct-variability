@@ -1,0 +1,27 @@
+{
+ "ta": {
+  "review_id": "62662465-197e-4dff-adbd-603b41e8ed41",
+  "dataset": "e8f5ad2d4bc96009acb0bcb11d44386c13d41aae631d6ad3fc2009caad1e2108",
+  "stage": "ta",
+  "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+  "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+  "content_id": "593ab98b6165bb8cf2f8081f997192ed4dab2682e42caa7b542291e821e5088b",
+  "config_scope": "stage-v1",
+  "revision": 1,
+  "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+  "context_id": "71e8c97f9e9574febcc8d1a48a36894e587258a9bc300563c5180fb38864b76d"
+ },
+ "ft": {
+  "review_id": "62662465-197e-4dff-adbd-603b41e8ed41",
+  "dataset": "e8f5ad2d4bc96009acb0bcb11d44386c13d41aae631d6ad3fc2009caad1e2108",
+  "stage": "ft",
+  "protocol_hash": "3f5d0fee9135536010b7a3ac10bc2c2e2a08a193401e14ab5e71d200416cf6c7",
+  "config_hash": "8142308277de6bfe034e15c8626efd595605a1c964fff14f8026abf0fba7a1d3",
+  "input_hash": "914286d2cabee2885caa8cfcd1554d8daf96dc400b4576be24fd5ee093c9edde",
+  "content_id": "d1d50b8ffbfdd690ff5318c5fec8db43d81422b5e7780e1cb1e538a5957c20f8",
+  "config_scope": "stage-v1",
+  "revision": 1,
+  "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\ft_screening_protocol.md",
+  "context_id": "de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39"
+ }
+}

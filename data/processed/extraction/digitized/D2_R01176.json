@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01176",
+ "groups": [
+  {
+   "group_id": "R01176_g01",
+   "figure_id": "Fig 4b",
+   "panel": "b (MCAO bar, left)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01176_4bx_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 508,
+    "v0": 0,
+    "p1": 49,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 76,
+   "mean": 54.64,
+   "dispersion_value": 1.83,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "%",
+   "confidence_0_to_1": 0.8,
+   "note": "Image upscaled 3x from crop of Fig4 jpg; y-axis 0-60 Cerebral infarct %. 40 tick used as cross-check."
+  }
+ ]
+}

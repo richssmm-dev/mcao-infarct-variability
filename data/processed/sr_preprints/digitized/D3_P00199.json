@@ -1,0 +1,32 @@
+{
+ "screen_id": "P00199",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00199_g01",
+   "figure_id": "Fig 1C",
+   "panel": "IS",
+   "image": "data/raw/preprint_figures/P00199_p24.png",
+   "page": 24,
+   "calibration": {
+    "axis": "y",
+    "p0": 1018,
+    "v0": 0,
+    "p1": 807,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "q1_px": 1018,
+   "q3_px": 893,
+   "lo_px": 1018,
+   "hi_px": 859,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% total infarct volume, edema-corrected as (A-B)/A x 100",
+   "confidence_0_to_1": 0.5,
+   "note": "D3 adjudication, from the D1 reading. A box plot at n = 3 whose lower quartile and lower whisker both sit at zero, so at least one of three ischaemic animals showed no infarct at all, against a maximum of 60 per cent. Converted with the Wan 2014 estimator for the minimum, median and maximum at n = 3, giving a mean of 37.44 and an SD of 34.67, a CV of 0.93. The full five-number form is not used here: with three observations the lower quartile is just the minimum again, and feeding it in gives an SD of 47 and a CV of 1.55, which the estimator is not built to produce at this n. The answer is close to what the three drawn statistics give if they are read as the three observations themselves, 35.0 plus or minus 31.3 and a CV of 0.89. The value is extreme and it is driven by one animal, which is why the confidence is 0.5, but with two hours of ischaemia and no reperfusion an animal with no infarct is a real outcome, not a reading error.",
+   "mean_value": 37.441,
+   "dispersion_value": 34.669
+  }
+ ]
+}

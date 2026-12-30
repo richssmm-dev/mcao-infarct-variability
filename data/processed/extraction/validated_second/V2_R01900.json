@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01900",
+ "groups": [
+  {
+   "group_id": "R01900_g02",
+   "figure_id": "Fig. 1I",
+   "image": "fig_R01900_g02_V.png",
+   "calibration": {
+    "p0": 383,
+    "v0": 0,
+    "p1": 26,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 144,
+   "err_px": 127,
+   "mean": 40.17,
+   "dispersion_value": 2.86,
+   "unit": "%",
+   "confidence_0_to_1": 0.9,
+   "note": "MCAO/R bar; error bar read as upper cap minus bar top (SEM or SD not stated in figure)"
+  }
+ ]
+}

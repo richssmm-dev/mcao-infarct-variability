@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00804",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Groups defined by genotype; no random selection or ordering described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 10-14 weeks, 24-27 g; \"No significant difference in CBF at baseline\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for neurological scoring, not for MRI infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Only successfully occluded and reperfused animals \"selected\"; exclusions and deaths never counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, some in supplement."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "WT bought from Taconic, knockouts from Jackson-derived breeding; non-littermate controls."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "MCAO anaesthetic and temperature details are in a supplement not available here, so scored 0."
+}

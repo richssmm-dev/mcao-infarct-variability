@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00444",
+ "groups": [
+  {
+   "group_id": "R00444_g01",
+   "figure_id": "Fig 7D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00444_7D_D1b.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 202,
+    "v0": 0,
+    "p1": 45,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 80,
+   "err_px": 72,
+   "mean": 23.31,
+   "dispersion_value": 1.53,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% of whole brain (infarct percent)",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-resolution panel; PBS bar (left). Legend does not state error-bar type; SD per extraction."
+  }
+ ]
+}

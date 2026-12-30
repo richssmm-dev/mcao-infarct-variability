@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01940",
+ "groups": [
+  {
+   "group_id": "R01940_g03",
+   "figure_id": "Fig 2C",
+   "panel": "Infarct Volume (%)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01940_2C_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 662,
+    "v0": 0,
+    "p1": 90,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 422,
+   "err_px": 397,
+   "mean": 20.98,
+   "dispersion_value": 2.18,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO+vehicle bar; bar from zero baseline; 600 dpi crop of PDF page 4 (Fig 2 is on page 4, not the page cited)"
+  }
+ ]
+}

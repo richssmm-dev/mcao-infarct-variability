@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01078",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 90-min filament MCAO with untreated I/R group; outcomes are behaviour, DCX, GFAP and MAP2 only; no infarct volume reported (Chinese text; abstract and methods read as images).",
+ "ft_where": "Abstract; Methods 1.2-1.6 (PDF p.1-2)",
+ "study": {
+  "doi": "",
+  "first_author": "Huang",
+  "year": 2017,
+  "country": "China",
+  "journal": "Journal of Sichuan University (Medical Science Edition)",
+  "funding_source": "National Science and Technology Support Program (2011BAI08B11); National Natural Science Foundation of China Youth Fund (81401858)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

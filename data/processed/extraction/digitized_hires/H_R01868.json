@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01868",
+ "groups": [
+  {
+   "group_id": "R01868_g01",
+   "figure_id": "Fig 2C",
+   "image": "data/raw/pdf_pages/fig_R01868_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 369,
+    "v0": 0,
+    "p1": 239.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 254.5,
+   "err_px": 248,
+   "mean": 35.37,
+   "dispersion_value": 2.0,
+   "dispersion_type": "SD (not re-checked)",
+   "px_per_errorbar": 6.5,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": true,
+   "note": "MCAO bar. Raster JPG 753 px wide, only ~6 px for the upper error bar (cap row 248, anti-aliased grey; bar top outline 254-255). Lower half hidden inside red bar."
+  }
+ ]
+}

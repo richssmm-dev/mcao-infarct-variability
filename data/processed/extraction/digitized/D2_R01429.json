@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01429",
+ "groups": [
+  {
+   "group_id": "R01429_g01",
+   "figure_id": "Fig 1A",
+   "panel": "A 2h MCAO room air",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01429_F1u_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 308,
+    "v0": 0,
+    "p1": 48,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 141,
+   "err_px": 128,
+   "mean": 51.38,
+   "dispersion_value": 4.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of ipsilateral volume",
+   "confidence_0_to_1": 0.75,
+   "note": "File NRR-16-1017-g002.jpg, upscaled 2x; Room air bar."
+  },
+  {
+   "group_id": "R01429_g02",
+   "figure_id": "Fig 1A",
+   "panel": "A pMCAO room air",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01429_F1u_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 308,
+    "v0": 0,
+    "p1": 48,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 127,
+   "err_px": 117,
+   "mean": 55.69,
+   "dispersion_value": 3.08,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of ipsilateral volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Room air bar."
+  }
+ ]
+}

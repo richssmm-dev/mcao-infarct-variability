@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00117",
+ "groups": [
+  {
+   "group_id": "R00117_g01",
+   "figure_id": "Fig 4 (pMCAO)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00117_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1281,
+    "v0": 0,
+    "p1": 141,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 238,
+   "err_px": 165,
+   "mean": 128.1,
+   "dispersion_value": 9.0,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 73,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Outer edge of cap used."
+  }
+ ]
+}

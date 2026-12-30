@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00808",
+ "groups": [
+  {
+   "group_id": "R00808_g01",
+   "figure_id": "Fig 3F (Model)",
+   "image": "data/raw/pdf_pages/fig_R00808_g01_H.png",
+   "page": 5,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 426,
+    "v0": 0.25,
+    "p1": 154,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 194,
+   "err_px": 128,
+   "mean": 0.2926,
+   "dispersion_value": 0.0122,
+   "dispersion_type": "SEM (upper arm, cap centre)",
+   "px_per_errorbar": 66,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Rendered from PDF at 1200 dpi (vector-quality); bar top edge centre to cap centre line."
+  },
+  {
+   "group_id": "R00808_g02",
+   "figure_id": "Fig 4G (Vehicle)",
+   "image": "data/raw/pdf_pages/fig_R00808_g02_H.png",
+   "page": 6,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 1033,
+    "v0": 0.25,
+    "p1": 324,
+    "v1": 0.35,
+    "scale": "linear"
+   },
+   "mean_px": 588,
+   "err_px": 452,
+   "mean": 0.3128,
+   "dispersion_value": 0.0191,
+   "dispersion_type": "SEM (upper arm, cap centre)",
+   "px_per_errorbar": 136,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Rendered from PDF at 1200 dpi (vector-quality); bar top edge centre to cap centre line."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00928",
+ "groups": [
+  {
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "value_source": "figure",
+   "group_id": "R00928_g01",
+   "figure_id": "Fig 1d",
+   "panel": "d, MCAO/R bar",
+   "image": "IJE2015-903186.001.jpg",
+   "page": 1,
+   "calibration": {
+    "p0": 514,
+    "v0": 0,
+    "p1": 297,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean": 211.55,
+   "dispersion_value": 21.4,
+   "dispersion_type": "SEM",
+   "unit": "Corrected infarct volume (mm3)",
+   "confidence_0_to_1": 0.85,
+   "note": "Panel and group correct; axis is mm3, text confirms SEM. Value is in mm3 so differs from percentage-based unit median; genuine."
+  }
+ ]
+}

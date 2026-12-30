@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01318",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Animals were distributed into groups after quarantine; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Females, 180-210 g, 4-6 months; rats deviating over 10% from group mean weight rejected."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Standard vivarium conditions; random housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No random selection for assessment described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "ImageJ area measurement; blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "40 rats; per-group analysed n, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Garcia scale described in Methods, but no Garcia results reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Methods state permanent MCA occlusion; Discussion calls it transient."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Russian. Comorbidity: endothelial dysfunction from uterus/appendage removal. Control of interest is sham-operated plus MCAO group."
+}

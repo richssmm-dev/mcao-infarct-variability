@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00226",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Young (n=6) and old (n=8) MCAO rats without treatment; only mean lesioned striatum volume (18.13, 23.98 mm3) given, no dispersion, SEM or individual values.",
+ "ft_where": "Results paragraph 2; Methods (animals); no infarct table or figure",
+ "study": {
+  "doi": "10.1161/01.STR.0000173151.36031.be",
+  "first_author": "Darsalia",
+  "year": 2005,
+  "country": "Sweden",
+  "journal": "Stroke",
+  "funding_source": "Swedish Research Council; King Gustav V and Queen Victoria, Soderberg, Crafoord and Segerfalk Foundations; Swedish Foundation for Strategic Research",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

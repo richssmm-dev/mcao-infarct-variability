@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01800",
+ "groups": [
+  {
+   "group_id": "R01800_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01800_g01_D3.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 853,
+    "v0": 200,
+    "p1": 83,
+    "v1": 800,
+    "scale": "linear"
+   },
+   "mean_px": 520,
+   "err_px": 476,
+   "mean": 459.5,
+   "dispersion_value": 60.0,
+   "dispersion_type": "IQR",
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D1",
+   "why_they_differed": "D2 read quartile box edges too tight; box 476-553 px",
+   "note": "Violin+box, median and Q1/Q3 of box (433.8-493.8); no mean/SD drawn."
+  }
+ ]
+}

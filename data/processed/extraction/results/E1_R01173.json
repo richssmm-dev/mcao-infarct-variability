@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01173",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Untreated 3-VO mouse group: infarct volume stated as single value 24.1 mm3 with no dispersion and no n anywhere.",
+ "ft_where": "Results, 'Detection of Infarcted Lesion and the Cerebral Edema Index' (PDF p5)",
+ "study": {
+  "doi": "10.1007/s12035-018-1073-1",
+  "first_author": "Nakajo",
+  "year": 2019,
+  "country": "Japan",
+  "journal": "Molecular Neurobiology",
+  "funding_source": "Japan Cardiovascular Research Foundation (J003)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

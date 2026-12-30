@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01564",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation not mentioned."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All male C57BL/6J mice, 6-7 weeks, about 20-25 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Controlled environment described; random placement not stated."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths and allocated numbers not reported; TTC n=3, neuro score n=5-8."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described in vivo outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Company-affiliated author and supplied comparator despite no declared conflicts; control vehicle is saline only."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "GB vehicle contained glucosamine; model group got saline."
+}

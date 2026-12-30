@@ -1,0 +1,231 @@
+screen_id,doi,version,host_type,url,status,bytes
+R00001,10.1097/00004647-200001000-00015,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1097/00004647-200001000-00015,error: HTTPError 403,0
+R00008,10.1016/s0002-9440(10)64964-4,publishedVersion,publisher,http://ajp.amjpathol.org/article/S0002944010649644/pdf,error: HTTPError 403,0
+R00012,10.1097/00004647-200003000-00002,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1097/00004647-200003000-00002,error: HTTPError 403,0
+R00016,10.1523/jneurosci.20-09-03175.2000,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/20/9/3175.full.pdf,error: HTTPError 403,0
+R00017,10.1097/00004647-200004000-00010,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1097/00004647-200004000-00010,error: HTTPError 403,0
+R00021,10.1523/jneurosci.20-12-04398.2000,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/20/12/4398.full.pdf,error: HTTPError 403,0
+R00023,10.1002/1522-2594(200006)43:6<876::aid-mrm14>3.0.co;2-y,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1522-2594%28200006%2943%3A6%3C876%3A%3AAID-MRM14%3E3.0.CO%3B2-Y,error: HTTPError 403,0
+R00032,10.1002/1522-2594(200012)44:6<833::aid-mrm3>3.0.co;2-f,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1522-2594%28200012%2944%3A6%3C833%3A%3AAID-MRM3%3E3.0.CO%3B2-F,error: HTTPError 403,0
+R00037,10.1523/jneurosci.21-03-00798.2001,publishedVersion,publisher,http://www.jneurosci.org/content/jneuro/21/3/798.full.pdf,error: HTTPError 403,0
+R00040,10.1161/01.str.32.3.741,publishedVersion,publisher,https://www.ahajournals.org/doi/pdf/10.1161/01.STR.32.3.741,error: HTTPError 403,0
+R00043,10.1097/00004647-200103000-00006,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1097/00004647-200103000-00006,error: HTTPError 403,0
+R00049,10.1248/bpb.24.767,publishedVersion,publisher,https://www.jstage.jst.go.jp/article/bpb/24/7/24_7_767/_pdf,ok_cached,72711
+R00053,10.1097/00000542-200108000-00029,publishedVersion,publisher,https://pubs.asahq.org/anesthesiology/article-pdf/95/2/445/332321/0000542-200108000-00029.pdf,error: HTTPError 403,0
+R00054,10.1046/j.1471-4159.2001.00462.x,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1046/j.1471-4159.2001.00462.x,error: HTTPError 403,0
+R00055,10.1097/00004647-200109000-00007,acceptedVersion,repository,https://roderic.uv.es/bitstreams/a968cfe8-ba0e-458b-a0aa-0703b4b0cd62/download,error: URLError,0
+R00063,10.1161/hs1101.098369,publishedVersion,publisher,https://www.ahajournals.org/doi/pdf/10.1161/hs1101.098369?download=true,error: HTTPError 403,0
+R00075,10.1097/00004647-200206000-00002,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1097/00004647-200206000-00002,error: HTTPError 403,0
+R00077,10.1254/jjp.89.36,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0021519819301453/pdf,error: HTTPError 403,0
+R00103,10.1097/00000542-200302000-00028,publishedVersion,publisher,https://pubs.asahq.org/anesthesiology/article-pdf/98/2/465/653190/0000542-200302000-00028.pdf,error: HTTPError 403,0
+R00107,10.1034/j.1600-0404.2003.00010.x,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1034/j.1600-0404.2003.00010.x,error: HTTPError 403,0
+R00110,10.1097/01.wcb.0000056061.18772.72,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1097/01.WCB.0000056061.18772.72,error: HTTPError 403,0
+R00117,10.1097/01.wcb.0000080651.64357.c6,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1097/01.WCB.0000080651.64357.C6,error: HTTPError 403,0
+R00123,10.1038/sj.bjp.0705462,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1038/sj.bjp.0705462,error: HTTPError 403,0
+R00152,10.1016/j.ymthe.2003.10.012,publishedVersion,publisher,http://www.cell.com/article/S152500160300354X/pdf,error: HTTPError 403,0
+R00160,10.1161/01.str.0000125861.55804.f2,publishedVersion,publisher,https://www.ahajournals.org/doi/pdf/10.1161/01.STR.0000125861.55804.f2,error: HTTPError 403,0
+R00171,10.1523/jneurosci.1745-04.2004,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/24/36/7879.full.pdf,error: HTTPError 403,0
+R00181,10.1161/01.str.0000149629.32525.b7,acceptedVersion,repository,https://eprints.gla.ac.uk/19071/1/19071.pdf,ok_cached,464509
+R00202,10.1038/sj.jcbfm.9600021,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/sj.jcbfm.9600021,error: HTTPError 403,0
+R00215,10.1038/sj.jcbfm.9600109,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/sj.jcbfm.9600109,error: HTTPError 403,0
+R00217,10.1111/j.1471-4159.2005.03080.x,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1471-4159.2005.03080.x,error: HTTPError 403,0
+R00256,10.1038/sj.jcbfm.9600212,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/sj.jcbfm.9600212,error: HTTPError 403,0
+R00266,10.1292/jvms.68.277,publishedVersion,publisher,https://www.jstage.jst.go.jp/article/jvms/68/3/68_3_277/_pdf,ok_cached,327282
+R00273,10.1038/sj.jcbfm.9600369,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/sj.jcbfm.9600369,error: HTTPError 403,0
+R00288,10.1038/sj.jcbfm.9600417,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/sj.jcbfm.9600417,error: HTTPError 403,0
+R00322,10.1038/sj.jcbfm.9600464,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/sj.jcbfm.9600464,error: HTTPError 403,0
+R00327,10.1038/sj.jcbfm.9600477,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/sj.jcbfm.9600477,error: HTTPError 403,0
+R00333,10.1523/jneurosci.5376-06.2007,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/27/16/4403.full.pdf,error: HTTPError 403,0
+R00335,10.1038/sj.jcbfm.9600502,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/sj.jcbfm.9600502,error: HTTPError 403,0
+R00339,10.1523/jneurosci.0449-07.2007,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/27/23/6320.full.pdf,error: HTTPError 403,0
+R00356,10.1254/jphs.scz070901,publishedVersion,publisher,https://www.jstage.jst.go.jp/article/jphs/105/2/105_2_211/_pdf,ok_cached,454853
+R00384,10.1038/sj.jcbfm.9600606,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/sj.jcbfm.9600606,error: HTTPError 403,0
+R00411,10.1016/j.expneurol.2008.08.009,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0014488608003282,error: HTTPError 403,0
+R00417,10.1590/s0004-282x2008000500023,publishedVersion,publisher,https://www.scielo.br/j/anp/a/v5tm6v3s7xNDJTXR4CHtt9F/?lang=en&format=pdf,ok_cached,291454
+R00441,10.1038/jcbfm.2008.157,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2008.157,error: HTTPError 403,0
+R00454,10.1038/jcbfm.2009.40,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2009.40,error: HTTPError 403,0
+R00456,10.1523/jneurosci.1067-09.2009,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/29/16/5260.full.pdf,error: HTTPError 403,0
+R00459,10.1038/jcbfm.2009.62,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2009.62,error: HTTPError 403,0
+R00462,10.1038/jcbfm.2009.84,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2009.84,error: HTTPError 403,0
+R00468,10.2176/nmc.49.294,publishedVersion,publisher,https://www.jstage.jst.go.jp/article/nmc/49/7/49_7_294/_pdf,ok_cached,768475
+R00471,10.1038/jcbfm.2009.97,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2009.97,error: HTTPError 403,0
+R00476,10.1038/jcbfm.2009.185,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2009.185,error: HTTPError 403,0
+R00487,10.1124/jpet.109.160937,publishedVersion,publisher,https://jpet.aspetjournals.org/content/jpet/332/3/1006.full.pdf,error: HTTPError 403,0
+R00505,10.1038/jcbfm.2009.280,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2009.280,error: HTTPError 403,0
+R00509,10.1111/j.1476-5381.2009.00595.x,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1476-5381.2009.00595.x,error: HTTPError 403,0
+R00514,10.1016/j.jtcvs.2009.10.063,publishedVersion,publisher,http://www.jtcvs.org/article/S0022522309016833/pdf,error: HTTPError 403,0
+R00515,10.1038/jcbfm.2010.56,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2010.56,error: HTTPError 403,0
+R00516,10.1038/jcbfm.2010.50,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2010.50,error: HTTPError 403,0
+R00540,10.1523/jneurosci.3908-10.2010,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/30/42/14116.full.pdf,error: HTTPError 403,0
+R00549,10.1248/bpb.33.1958,publishedVersion,publisher,https://www.jstage.jst.go.jp/article/bpb/33/12/33_12_1958/_pdf,ok_cached,936003
+R00553,10.1016/j.brainres.2010.12.054,publishedVersion,repository,https://transmed.almazovcentre.ru/jour/article/download/53/54,ok_cached,136585
+R00571,10.1111/j.1742-7843.2010.00620.x,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1742-7843.2010.00620.x,error: HTTPError 403,0
+R00576,10.1007/s11427-011-4141-6,publishedVersion,publisher,https://link.springer.com/content/pdf/10.1007/s11427-011-4141-6.pdf,not_pdf (landing page or block),0
+R00605,10.3727/096368911x586783,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.3727/096368911X586783,error: HTTPError 403,0
+R00609,10.1161/strokeaha.111.632224,publishedVersion,publisher,https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.111.632224,error: HTTPError 403,0
+R00614,10.1016/j.scr.2011.07.001,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S1873506111000924/pdf,error: HTTPError 403,0
+R00635,10.7887/jcns.20.585,publishedVersion,publisher,https://www.jstage.jst.go.jp/article/jcns/20/8/20_KJ00007414103/_pdf,ok_cached,1130256
+R00640,10.1111/j.1476-5381.2011.01666.x,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1476-5381.2011.01666.x,error: HTTPError 403,0
+R00641,10.3109/02656736.2011.631963,publishedVersion,publisher,https://www.tandfonline.com/doi/pdf/10.3109/02656736.2011.631963?needAccess=true&role=button,error: HTTPError 403,0
+R00651,10.1016/j.scr.2012.02.002,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S1873506112000219/pdf,error: HTTPError 403,0
+R00653,10.5625/lar.2012.28.1.47,publishedVersion,publisher,https://synapse.koreamed.org/upload/SynapseData/PDFData/0169lar/lar-28-47.pdf,error: URLError,0
+R00655,10.1523/jneurosci.5828-11.2012,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/32/14/4887.full.pdf,error: HTTPError 403,0
+R00657,10.1590/s0102-86502012000400009,publishedVersion,publisher,https://www.scielo.br/j/acb/a/p8tTtkQbqhy3fkDjnWB6ZXf/?lang=en&format=pdf,ok_cached,457240
+R00671,10.1161/atvbaha.112.252619,acceptedVersion,repository,https://pmc.ncbi.nlm.nih.gov/articles/PMC3412625/pdf/nihms392558.pdf,not_pdf (landing page or block),0
+R00676,10.1292/jvms.12-0063,publishedVersion,publisher,https://www.jstage.jst.go.jp/article/jvms/74/11/74_12-0063/_pdf,ok_cached,1453745
+R00683,10.1248/bpb.b12-00133,publishedVersion,publisher,https://www.jstage.jst.go.jp/article/bpb/35/10/35_b12-00133/_pdf,ok_cached,1089883
+R00685,10.1097/aln.0b013e31826cb469,publishedVersion,publisher,https://pubs.asahq.org/anesthesiology/article-pdf/117/5/996/259382/0000542-201211000-00018.pdf,error: HTTPError 403,0
+R00686,10.1017/s0317167100015341,publishedVersion,publisher,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8505685B1542AD7711365E38C69F2428/S0317167100015341a.pdf/div-class-title-the-effects-of-exercise-intensity-on-p-nr2b-expression-in-cerebral-ischemic-rats-div.pdf,ok_cached,232516
+R00687,10.1111/j.1755-5949.2012.00380.x,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1755-5949.2012.00380.x,error: HTTPError 403,0
+R00699,10.1038/jcbfm.2012.164,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2012.164,error: HTTPError 403,0
+R00703,10.2967/jnumed.112.109017,publishedVersion,publisher,http://jnm.snmjournals.org/content/54/1/145.full.pdf,error: HTTPError 403,0
+R00705,10.1161/hypertensionaha.111.00202,publishedVersion,publisher,https://www.ahajournals.org/doi/pdf/10.1161/HYPERTENSIONAHA.111.00202?download=true,error: HTTPError 403,0
+R00730,10.2967/jnumed.112.111112,publishedVersion,publisher,http://jnm.snmjournals.org/content/54/5/785.full.pdf,error: HTTPError 403,0
+R00739,10.1161/strokeaha.111.000613,publishedVersion,publisher,https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.111.000613,error: HTTPError 403,0
+R00742,10.1038/jcbfm.2013.100,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2013.100,error: HTTPError 403,0
+R00743,10.3892/mmr.2013.1523,publishedVersion,publisher,http://www.spandidos-publications.com/mmr/8/2/681/download,ok_cached,362991
+R00749,10.1038/jcbfm.2013.112,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2013.112,error: HTTPError 403,0
+R00753,10.1038/jcbfm.2013.124,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2013.124,error: HTTPError 403,0
+R00754,10.1161/strokeaha.113.001612,publishedVersion,publisher,https://www.ahajournals.org/doi/pdf/10.1161/STROKEAHA.113.001612,error: HTTPError 403,0
+R00755,10.5966/sctm.2013-0066,publishedVersion,publisher,https://academic.oup.com/stcltm/article-pdf/2/9/703/41885766/stcltm_2_9_703.pdf,error: HTTPError 403,0
+R00765,10.1111/cns.12181,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cns.12181,error: HTTPError 403,0
+R00775,10.1007/s10059-013-0235-2,publishedVersion,publisher,https://link.springer.com/content/pdf/10.1007/s10059-013-0235-2.pdf,not_pdf (landing page or block),0
+R00785,10.1016/j.jns.2013.12.033,publishedVersion,publisher,http://www.jns-journal.com/article/S0022510X13031043/pdf,error: HTTPError 403,0
+R00811,10.3892/mmr.2014.2075,publishedVersion,publisher,http://www.spandidos-publications.com/mmr/9/6/2485/download,ok_cached,451675
+R00817,10.1038/jcbfm.2014.83,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2014.83,error: HTTPError 403,0
+R00826,10.1038/jcbfm.2014.103,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2014.103,error: HTTPError 403,0
+R00836,10.1016/j.brainres.2014.07.004,acceptedVersion,publisher,https://www.sciencedirect.com/science/article/am/pii/S0006899314009111,error: HTTPError 403,0
+R00837,10.1016/j.neurobiolaging.2014.06.013,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0197458014004321,error: HTTPError 403,0
+R00859,10.1161/circulationaha.114.011394,publishedVersion,publisher,https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.114.011394,error: HTTPError 403,0
+R00862,10.1016/s0254-6272(15)30064-9,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0254627215300649/pdf,error: HTTPError 403,0
+R00868,10.1016/j.nbd.2014.11.016,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0969996114003623/pdf,error: HTTPError 403,0
+R00870,10.1038/jcbfm.2014.220,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.2014.220,error: HTTPError 403,0
+R00872,10.2174/1874205x01408010027,publishedVersion,publisher,https://openneurologyjournal.com/VOLUME/8/PAGE/27/PDF/,ok_cached,230525
+R00873,10.1007/s12035-013-8486-7,publishedVersion,publisher,https://link.springer.com/content/pdf/10.1007/s12035-013-8486-7.pdf,not_pdf (landing page or block),0
+R00874,10.1016/j.ajoms.2013.04.014,acceptedVersion,publisher,https://www.sciencedirect.com/science/article/am/pii/S2212555813000665,error: HTTPError 403,0
+R00876,10.3923/ijp.2014.55.68,publishedVersion,publisher,https://scialert.net/qredirect.php?doi=ijp.2014.55.68&linkid=pdf,not_pdf (landing page or block),0
+R00909,10.3109/21691401.2015.1037886,publishedVersion,publisher,https://www.tandfonline.com/doi/pdf/10.3109/21691401.2015.1037886?needAccess=true&role=button,error: HTTPError 403,0
+R00913,10.3791/52701,publishedVersion,publisher,https://www.jove.com/pdf/52701/paw-dragging-a-novel-sensitive-analysis-of-the-mouse-cylinder-test,not_pdf (landing page or block),0
+R00922,10.1111/1440-1681.12445,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1440-1681.12445,error: HTTPError 403,0
+R00924,10.1111/cns.12435,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cns.12435,error: HTTPError 403,0
+R00951,10.1177/0271678x15610339,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1177/0271678X15610339,error: HTTPError 403,0
+R00964,10.17691/stm2015.7.4.07,publishedVersion,publisher,http://stm-journal.ru/en/numbers/2015/4/1192/pdf,error: URLError,0
+R00967,10.4172/1939-067x.1000143,publishedVersion,publisher,https://www.openaccessjournals.com/articles/macgreen-mice-a-novel-tool-to-investigate-inflammation-following-experimental-stroke.pdf,ok_cached,731139
+R00973,10.1016/j.neuroscience.2015.12.052,acceptedVersion,repository,https://serval.unil.ch/resource/serval:BIB_4E8A8109812E.P001/REF.pdf,not_pdf (landing page or block),0
+R00978,10.1016/j.neulet.2016.02.033,acceptedVersion,publisher,https://www.sciencedirect.com/science/article/am/pii/S0304394016300994,error: HTTPError 403,0
+R00990,10.1177/0271678x16647738,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1177/0271678X16647738,error: HTTPError 403,0
+R01004,10.1177/0271678x16658491,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1177/0271678X16658491,error: HTTPError 403,0
+R01005,10.1177/0960327116657401,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1177/0960327116657401,error: HTTPError 403,0
+R01019,10.3727/096368916x693031,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.3727/096368916X693031,error: HTTPError 403,0
+R01036,10.1136/neurintsurg-2016-012793,acceptedVersion,repository,https://nottingham-repository.worktribe.com/file/831993/1/GTN%20greg%202017.pdf,error: HTTPError 403,0
+R01037,10.3791/54701,publishedVersion,publisher,https://www.jove.com/pdf/54701/lateral-chronic-cranial-window-preparation-enables-vivo-observation,not_pdf (landing page or block),0
+R01049,10.5137/1019-5149.jtn.16772-15.3,publishedVersion,publisher,http://turkishneurosurgery.org.tr/pdf.php?id=1870,not_pdf (landing page or block),0
+R01057,10.3791/54805,publishedVersion,publisher,https://www.jove.com/pdf/54805/induction-ischemic-stroke-ischemia-reperfusion-mice-using-middle,not_pdf (landing page or block),0
+R01059,10.17305/bjbms.2017.1622,publishedVersion,publisher,http://www.bjbms.org/ojs/index.php/bjbms/article/download/1622/301,ok_cached,593905
+R01085,10.24920/j1001-9294.2017.020,publishedVersion,publisher,http://cmsj.cams.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=360,error: HTTPError 404,0
+R01092,10.1111/jnc.14140,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jnc.14140,error: HTTPError 403,0
+R01110,10.5114/fn.2017.70485,publishedVersion,publisher,https://www.termedia.pl/Journal/-20/pdf-30740-10?filename=Neuroprotective effect of safranal.pdf,error: InvalidURL,0
+R01118,10.3892/mmr.2017.8217,publishedVersion,publisher,http://www.spandidos-publications.com/10.3892/mmr.2017.8217/download,ok_cached,1991389
+R01124,10.1016/s0254-6272(17)30029-8,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0254627217300298/pdf,error: HTTPError 403,0
+R01126,10.1016/j.bjp.2017.02.003,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0102695X16304987/pdf,error: HTTPError 403,0
+R01127,10.1016/j.jff.2017.03.034,acceptedVersion,publisher,https://www.sciencedirect.com/science/article/am/pii/S1756464617301500,error: HTTPError 403,0
+R01153,10.1590/s0102-865020180020000003,publishedVersion,publisher,http://www.scielo.br/pdf/acb/v33n2/1678-2674-acb-33-02-00117.pdf,ok_cached,443344
+R01201,10.1016/j.expneurol.2018.10.001,acceptedVersion,repository,https://ir.lib.shimane-u.ac.jp/46692/files/600,ok_cached,418258
+R01206,10.1016/j.biopha.2018.09.084,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0753332218328439/pdf,error: HTTPError 403,0
+R01207,10.1016/j.biopha.2018.09.167,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S075333221834321X/pdf,error: HTTPError 403,0
+R01217,10.1016/j.alcohol.2018.08.005,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0741832918301447/pdf,error: HTTPError 403,0
+R01220,10.1016/j.ajps.2018.11.004,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S181808761830638X/pdf,error: HTTPError 403,0
+R01241,10.1016/j.brainres.2019.03.010,acceptedVersion,publisher,https://www.sciencedirect.com/science/article/am/pii/S0006899319301416,error: HTTPError 403,0
+R01246,10.1080/09687688.2019.1608378,publishedVersion,publisher,https://www.tandfonline.com/doi/pdf/10.1080/09687688.2019.1608378?needAccess=true,error: HTTPError 403,0
+R01258,10.1111/jne.12751,publishedVersion,repository,https://roderic.uv.es/bitstreams/4f56ac11-9ca3-4e85-88b2-43d9e6246b24/download,error: URLError,0
+R01265,10.1080/21691401.2019.1626408,publishedVersion,publisher,https://www.tandfonline.com/doi/pdf/10.1080/21691401.2019.1626408?needAccess=true,error: HTTPError 403,0
+R01269,10.21873/invivo.11588,publishedVersion,publisher,https://iv.iiarjournals.org/content/invivo/33/4/1175.full.pdf,error: HTTPError 403,0
+R01271,10.1016/j.brainres.2019.146388,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0006899319304421/pdf,error: HTTPError 403,0
+R01287,10.1016/j.jphs.2019.09.012,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S1347861319357159/pdf,error: HTTPError 403,0
+R01296,10.1016/j.lfs.2019.117133,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0024320519310616/pdf,error: HTTPError 403,0
+R01301,10.1002/jcb.28083,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcb.28083,error: HTTPError 403,0
+R01312,10.19163/2307-9266-2019-7-1-20-31,publishedVersion,publisher,https://www.pharmpharm.ru/jour/article/download/354/518,ok_cached,1425557
+R01313,10.21668/health.risk/2019.1.11.eng,publishedVersion,publisher,https://journal.fcrisk.ru/eng/sites/journal.fcrisk.ru.eng/files/upload/article/354/health-risk-analysis-2019-1-11.pdf,ok_cached,335602
+R01315,10.3389/fphar.2019.00297,publishedVersion,publisher,https://www.frontiersin.org/articles/10.3389/fphar.2019.00297/pdf,ok_cached,6779543
+R01332,10.1177/0271678x20904687,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1177/0271678X20904687,error: HTTPError 403,0
+R01350,10.1177/0271678x20923857,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1177/0271678X20923857,error: HTTPError 403,0
+R01354,10.1177/0271678x20926787,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1177/0271678X20926787,error: HTTPError 403,0
+R01360,10.1007/s13311-020-00884-9,publishedVersion,publisher,https://www.neurotherapeuticsjournal.org/article/S1878-7479(23)01283-7/pdf,error: HTTPError 403,0
+R01370,10.1272/jnms.jnms.2021_88-308,publishedVersion,publisher,https://www.jstage.jst.go.jp/article/jnms/88/3/88_JNMS.2021_88-308/_pdf,ok_cached,7065333
+R01388,10.1016/j.jstrokecerebrovasdis.2020.105286,publishedVersion,publisher,http://www.strokejournal.org/article/S1052305720307047/pdf,error: HTTPError 403,0
+R01398,10.1002/ar.24581,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ar.24581,error: HTTPError 403,0
+R01402,10.1248/bpb.b20-00604,publishedVersion,publisher,https://www.jstage.jst.go.jp/article/bpb/44/3/44_b20-00604/_pdf,ok_cached,1604854
+R01409,10.5114/aoms.2020.96620,publishedVersion,publisher,https://www.archivesofmedicalscience.com/pdf-122719-59587?filename=Upregulation of Foxo3a.pdf,error: InvalidURL,0
+R01410,10.1007/s11227-020-03224-y,publishedVersion,publisher,https://link.springer.com/content/pdf/10.1007/s11227-020-03224-y.pdf,not_pdf (landing page or block),0
+R01417,10.3389/fncel.2020.00152,publishedVersion,publisher,https://www.frontiersin.org/articles/10.3389/fncel.2020.00152/pdf,ok_cached,2212909
+R01418,10.3390/app10072578,publishedVersion,publisher,https://www.mdpi.com/2076-3417/10/7/2578/pdf?version=1586427669,ok_cached,3921536
+R01475,10.1002/stem.3426,publishedVersion,publisher,https://academic.oup.com/stmcls/article-pdf/39/10/1335/42606323/stem_39_10_1335.pdf,error: HTTPError 403,0
+R01480,10.1016/j.expneurol.2021.113804,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0014488621002120/pdf,error: HTTPError 403,0
+R01502,10.1016/j.tice.2021.101649,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0040816621001658/pdf,error: HTTPError 403,0
+R01505,10.1016/j.biopha.2021.112290,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S075333222101074X/pdf,error: HTTPError 403,0
+R01508,10.1016/j.wneu.2021.11.008,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S1878875021017095/pdf,error: HTTPError 403,0
+R01517,10.1016/j.neuroscience.2021.12.017,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0306452221006412/pdf,error: HTTPError 403,0
+R01526,10.1111/cns.13571,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cns.13571,error: HTTPError 403,0
+R01530,10.36468/pharmaceutical-sciences.spl.386,publishedVersion,publisher,https://www.ijpsonline.com/articles/effects-of-mecobalamin-on-cerebral-ischemiareperfusion-injury-of-spontaneously-hypertensive-stroke-prone-rats.pdf,ok_cached,601080
+R01550,10.1016/j.biopha.2022.112836,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0753332222002244/pdf,error: HTTPError 403,0
+R01576,10.1016/j.biopha.2022.113234,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0753332222006230/pdf,error: HTTPError 403,0
+R01580,10.1016/j.freeradbiomed.2022.06.231,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0891584922004580/pdf,error: HTTPError 403,0
+R01584,10.1093/jnen/nlac055,publishedVersion,publisher,https://academic.oup.com/jnen/article-pdf/81/10/836/45909608/nlac055.pdf,error: HTTPError 403,0
+R01589,10.1080/15384101.2022.2060627,publishedVersion,publisher,https://www.tandfonline.com/doi/pdf/10.1080/15384101.2022.2060627?download=true,error: HTTPError 403,0
+R01596,10.1016/j.biopha.2022.113587,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S0753332222009763/pdf,error: HTTPError 403,0
+R01630,10.1101/2022.08.17.504194,publishedVersion,publisher,https://academic.oup.com/stmcls/advance-article-pdf/doi/10.1093/stmcls/sxad034/50340819/sxad034.pdf,error: HTTPError 403,0
+R01631,10.1016/j.ccmp.2022.100040,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S2772371222000213/pdf,error: HTTPError 403,0
+R01632,10.1016/j.hest.2021.06.003,publishedVersion,publisher,https://www.sciencedirect.com/science/article/pii/S2589238X21000310/pdf,error: HTTPError 403,0
+R01641,10.29413/abs.2022-7.4.22,publishedVersion,publisher,https://www.actabiomedica.ru/jour/article/download/3660/2394,ok_cached,901916
+R01643,10.52547/phypha.26.1.3,publishedVersion,publisher,http://ppj.phypha.ir/files/site1/user_files_d87f0d/mahsa_30-A-10-1466-1-57acd6e.pdf,ok_cached,4606015
+R01644,10.52547/shefa.10.3.37,publishedVersion,publisher,http://shefayekhatam.ir/files/site1/user_files_a8010a/mahdieh-A-10-952-1-e72c53a.pdf,ok_cached,1355222
+R01692,10.1177/0271678x231185507,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1177/0271678X231185507?download=true,error: HTTPError 403,0
+R01695,10.1177/0271678x231156500,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1177/0271678X231156500?download=true,error: HTTPError 403,0
+R01698,10.1016/j.jcyt.2023.07.003,publishedVersion,publisher,http://www.isct-cytotherapy.org/article/S146532492301006X/pdf,error: HTTPError 403,0
+R01714,10.14715/cmb/2023.69.9.18,publishedVersion,publisher,https://cellmolbiol.org/index.php/CMB/article/download/4922/2659,ok_cached,597571
+R01721,10.1177/0271678x231212378,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1177/0271678X231212378?download=true,error: HTTPError 403,0
+R01740,10.1101/2023.02.20.529180,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/glia.24471,error: HTTPError 403,0
+R01743,10.18705/1607-419x-2023-29-6-579-592,publishedVersion,publisher,https://htn.almazovcentre.ru/jour/article/download/2371/1990,ok_cached,1125914
+R01745,10.3389/fncel.2023.1343842,publishedVersion,publisher,https://www.frontiersin.org/articles/10.3389/fncel.2023.1343842/pdf?isPublishedV2=False,ok_cached,4704453
+R01755,10.5114/fn.2023.131556,publishedVersion,publisher,https://www.termedia.pl/Journal/-20/pdf-51504-10?filename=Dexmedetomidine.pdf,ok_cached,115849
+R01793,10.1111/cbdd.14556,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cbdd.14556,error: HTTPError 403,0
+R01808,10.1007/s10753-024-02110-6,publishedVersion,publisher,https://link.springer.com/content/pdf/10.1007/s10753-024-02110-6.pdf,not_pdf (landing page or block),0
+R01817,10.1016/j.jstrokecerebrovasdis.2024.107776,publishedVersion,publisher,https://www.strokejournal.org/article/S1052-3057(24)00221-0/pdf,error: HTTPError 403,0
+R01857,10.1101/2024.01.22.576769,publishedVersion,publisher,https://journals.sagepub.com/doi/pdf/10.1177/0271678X241281841?download=true,error: HTTPError 403,0
+R01858,10.1101/2024.03.08.584085,publishedVersion,publisher,https://www.ahajournals.org/doi/pdf/10.1161/JAHA.124.040621?download=true,error: HTTPError 403,0
+R01864,10.18585/inabj.v16i2.2911,publishedVersion,publisher,https://inabj.org/index.php/ibj/article/download/2911/699,ok_cached,3838745
+R01865,10.33549/physiolres.935263,publishedVersion,publisher,https://doi.org/10.33549/physiolres.935263,ok_cached,1373039
+R01885,10.1038/s41401-025-01505-x,publishedVersion,repository,https://pmc.ncbi.nlm.nih.gov/articles/PMC12274362/pdf/41401_2025_Article_1505.pdf,not_pdf (landing page or block),0
+R01927,10.62347/jesq9191,publishedVersion,publisher,https://doi.org/10.62347/jesq9191,ok_cached,2020010
+R01934,10.1016/j.ultrasmedbio.2025.05.031,publishedVersion,publisher,https://www.umbjournal.org/article/S0301-5629(25)00185-1/pdf,error: HTTPError 403,0
+R01947,10.1016/j.brs.2025.08.024,publishedVersion,publisher,https://www.brainstimjrnl.com/article/S1935-861X(25)00317-1/pdf,error: HTTPError 403,0
+R01948,10.1002/cbdv.202500277,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cbdv.202500277,error: HTTPError 403,0
+R01950,10.1016/j.brainres.2025.149940,acceptedVersion,publisher,https://www.sciencedirect.com/science/article/am/pii/S0006899325005037,error: HTTPError 403,0
+R01979,10.1002/brb3.71172,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/brb3.71172,error: HTTPError 403,0
+R01980,10.1002/lpor.202401193,publishedVersion,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lpor.202401193,error: HTTPError 403,0
+R00479,10.1186/1471-2202-10-126,publishedVersion,publisher,https://bmcneurosci.biomedcentral.com/counter/pdf/10.1186/1471-2202-10-126,not_pdf (landing page or block),0
+R00770,10.1523/jneurosci.2346-12.2013,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/33/45/17814.full.pdf,error: HTTPError 403,0
+R00844,10.1523/jneurosci.0344-14.2014,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/34/34/11426.full.pdf,error: HTTPError 403,0
+R00892,10.1523/jneurosci.2453-14.2015,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/35/4/1706.full.pdf,error: HTTPError 403,0
+R00914,10.1523/jneurosci.1532-14.2015,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/35/20/7777.full.pdf,error: HTTPError 403,0
+R00949,10.1038/srep17956,publishedVersion,publisher,https://www.nature.com/articles/srep17956.pdf,not_pdf (landing page or block),0
+R00953,10.1523/jneurosci.2943-15.2015,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/35/50/16443.full.pdf,error: HTTPError 403,0
+R00955,10.1208/s12248-015-9854-1,publishedVersion,publisher,https://link.springer.com/content/pdf/10.1208/s12248-015-9854-1.pdf,not_pdf (landing page or block),0
+R01006,10.1523/jneurosci.1114-16.2016,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/36/28/7428.full.pdf,error: HTTPError 403,0
+R01061,10.1523/jneurosci.3199-16.2017,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/37/17/4493.full.pdf,error: HTTPError 403,0
+R01073,10.21037/sci.2017.03.10,publishedVersion,publisher,https://sci.amegroups.com/article/viewFile/14404/pdf,not_pdf (landing page or block),0
+R01191,10.1523/jneurosci.0649-18.2018,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/38/38/8233.full.pdf,error: HTTPError 403,0
+R01200,10.1523/jneurosci.3411-17.2018,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/38/47/10168.full.pdf,error: HTTPError 403,0
+R01297,10.1038/s41598-019-55663-0,publishedVersion,publisher,https://www.nature.com/articles/s41598-019-55663-0.pdf,not_pdf (landing page or block),0
+R01343,10.1523/jneurosci.2149-19.2020,publishedVersion,publisher,https://www.jneurosci.org/content/jneuro/40/19/3849.full.pdf,error: HTTPError 403,0
+R01365,10.1080/15548627.2020.1802089,publishedVersion,publisher,https://www.tandfonline.com/doi/pdf/10.1080/15548627.2020.1802089?needAccess=true,error: HTTPError 403,0
+R01461,10.1292/jvms.21-0089,publishedVersion,publisher,https://www.jstage.jst.go.jp/article/jvms/83/6/83_21-0089/_pdf,ok_cached,2474313
+R01565,10.4103/0028-3886.344631,publishedVersion,publisher,https://www.neurologyindia.com/article.asp?issn=0028-3886;year=2022;volume=70;issue=2;spage=530;epage=534;aulast=Machin;type=2,not_pdf (landing page or block),0
+R01661,10.1161/strokeaha.122.041651,acceptedVersion,repository,https://pmc.ncbi.nlm.nih.gov/articles/PMC10151037/pdf/nihms-1865533.pdf,not_pdf (landing page or block),0
+R01694,10.1007/s12975-023-01172-2,acceptedVersion,repository,https://pmc.ncbi.nlm.nih.gov/articles/PMC10782817/pdf/nihms-1928046.pdf,not_pdf (landing page or block),0
+R01704,10.1007/s10571-023-01400-1,publishedVersion,repository,https://pmc.ncbi.nlm.nih.gov/articles/PMC11407736/pdf/10571_2023_Article_1400.pdf,not_pdf (landing page or block),0
+R01762,10.1101/2024.01.22.575277,publishedVersion,publisher,https://www.pnas.org/doi/pdf/10.1073/pnas.2400213121,error: HTTPError 403,0
+R01827,10.3390/pathophysiology31030036,publishedVersion,publisher,https://www.mdpi.com/1873-149X/31/3/36/pdf,ok_cached,5224028
+R01840,10.1016/j.expneurol.2024.115067,acceptedVersion,publisher,https://www.sciencedirect.com/science/article/am/pii/S0014488624003935,error: HTTPError 403,0
+R01893,10.3892/etm.2025.12844,publishedVersion,publisher,http://www.spandidos-publications.com/10.3892/etm.2025.12844/download,ok_cached,3239643
+R01977,10.5599/admet.2967,publishedVersion,publisher,https://pub.iapchem.org/ojs/index.php/admet/article/download/2967/2677,ok_cached,1248311

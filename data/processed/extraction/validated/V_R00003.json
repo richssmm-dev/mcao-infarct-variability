@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00003",
+ "groups": [
+  {
+   "group_id": "R00003_g01",
+   "figure_id": "Fig. 3 (Total bar, Vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00003_g01_V.png",
+   "calibration": {
+    "p0": 738,
+    "v0": 0,
+    "p1": 149,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 350,
+   "err_px": 224,
+   "mean": 65.9,
+   "dispersion_value": 21.4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Total infarct bar chosen (vs cortex/basal ganglia). Page text with the value was incidentally visible when locating the figure."
+  }
+ ]
+}

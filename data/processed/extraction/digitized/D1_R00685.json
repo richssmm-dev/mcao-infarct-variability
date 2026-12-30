@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00685",
+ "groups": [
+  {
+   "group_id": "R00685_g01",
+   "figure_id": "Fig. 1B",
+   "panel": "B Control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00685_1B_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 354,
+    "v0": 0,
+    "p1": 43,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 104,
+   "err_px": 83,
+   "mean": 40.19,
+   "dispersion_value": 3.38,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R00685_g02",
+   "figure_id": "Fig. 1B",
+   "panel": "B Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00685_1B_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 354,
+    "v0": 0,
+    "p1": 43,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 114,
+   "err_px": 92,
+   "mean": 38.59,
+   "dispersion_value": 3.53,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle bar of Fig 1B"
+  },
+  {
+   "group_id": "R00685_g03",
+   "figure_id": "Fig. 3C",
+   "panel": "C Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00685_3C_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 273,
+    "v0": 0,
+    "p1": 32,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 87,
+   "err_px": 70,
+   "mean": 38.59,
+   "dispersion_value": 3.53,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle bar of Fig 3C (no separate DMSO+oxygen bar labelled)"
+  }
+ ]
+}

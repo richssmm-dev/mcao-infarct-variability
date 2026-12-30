@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00840",
+ "groups": [
+  {
+   "group_id": "R00840_g01",
+   "figure_id": "Fig 2A (MCAO bar)",
+   "panel": "A MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00840_f2a_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 338,
+    "v0": 0,
+    "p1": 32,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 137,
+   "err_px": 97,
+   "mean": 26.27,
+   "dispersion_value": 5.23,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of ipsilateral hemispheric volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Crop box 0.12,0.58,0.47,0.75 of page 3; bar from zero."
+  },
+  {
+   "group_id": "R00840_g02",
+   "figure_id": "Fig 2A (OVX+MCAO bar)",
+   "panel": "A OVX+MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00840_f2a_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 338,
+    "v0": 0,
+    "p1": 32,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 103,
+   "err_px": 62,
+   "mean": 30.72,
+   "dispersion_value": 5.36,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of ipsilateral hemispheric volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Same crop; bar from zero."
+  }
+ ]
+}

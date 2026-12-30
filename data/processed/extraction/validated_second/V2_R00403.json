@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00403",
+ "groups": [
+  {
+   "group_id": "R00403_g04",
+   "figure_id": "Fig 4 caudate-putamen",
+   "image": "fig_R00403_g04_V2.png",
+   "calibration": {
+    "p0": 430,
+    "v0": 0,
+    "p1": 70,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 107,
+   "err_px": 99,
+   "mean": 107.7,
+   "dispersion_value": 2.6,
+   "unit": "% of contralateral structure",
+   "confidence_0_to_1": 0.85,
+   "note": "Sham PC vehicle = black CP bar; error bar upper end 110.3 (SEM assumed upward)."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01958",
+ "groups": [
+  {
+   "group_id": "R01958_g01",
+   "figure_id": "Fig 2b",
+   "panel": "b",
+   "image": "data/raw/pdf_pages/fig_R01958_2b_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 875,
+    "v0": 0,
+    "p1": 100,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 217,
+   "err_px": 160,
+   "mean": 12.74,
+   "dispersion_value": 1.1,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 4,
+   "unit": "Infarct area (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Legend says median (IQR) but a bar with one-sided error bar is drawn; type unclear (text methods say mean+/-SD)"
+  }
+ ]
+}

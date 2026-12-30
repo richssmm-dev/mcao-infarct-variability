@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01358",
+ "groups": [
+  {
+   "group_id": "R01358_g01",
+   "figure_id": "Fig 3a",
+   "panel": "a Veh.",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01358_f3a_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 361,
+    "v0": 0,
+    "p1": 24,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 119,
+   "err_px": 41,
+   "mean": 71.8,
+   "dispersion_value": 23.2,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar from zero. Upper whisker 95.0, lower 54.3 (asymmetric reading, lower gives 17.5); upper end used. About 12 dots visible versus n=7 stated."
+  },
+  {
+   "group_id": "R01358_g02",
+   "figure_id": "Fig 3b",
+   "panel": "b Veh.",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01358_f3b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 356,
+    "v0": 0,
+    "p1": 20,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 129,
+   "err_px": 83,
+   "mean": 67.6,
+   "dispersion_value": 13.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero. Upper whisker 81.3, lower 53.0 (lower gives 14.6); upper end used. About 9 dots visible versus n=7 stated."
+  },
+  {
+   "group_id": "R01358_g03",
+   "figure_id": "Fig 3c",
+   "panel": "c Veh.",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01358_f3c_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 358,
+    "v0": 0,
+    "p1": 22,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 166,
+   "err_px": 106,
+   "mean": 57.1,
+   "dispersion_value": 17.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero. Upper whisker 75.0, lower 40.5 (lower gives 16.7); upper end used. About 11 dots visible versus n=7 stated."
+  },
+  {
+   "group_id": "R01358_g04",
+   "figure_id": "Fig 4b",
+   "panel": "b Veh.",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01358_f4b2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 777,
+    "v0": 0,
+    "p1": 92,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 313,
+   "err_px": 97,
+   "mean": 40.6,
+   "dispersion_value": 18.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar from zero; only the upper whisker is drawn (to 59.6). Source image is low resolution (800x425), upscaled 5x for reading."
+  }
+ ]
+}

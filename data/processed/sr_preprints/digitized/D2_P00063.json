@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00063",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00063_g01",
+   "figure_id": "Fig 1B",
+   "panel": "IR",
+   "image": "data/raw/preprint_figures/P00063_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 829,
+    "v0": 0,
+    "p1": 201.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 342,
+   "err_px": 23.5,
+   "dispersion_type": "unclear",
+   "n": null,
+   "unit": "% infarct volume of the cerebral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Three arms: sham, IR and BV; IR is the untreated ischaemia-reperfusion control. Ticks at 201.5, 326.5, 452.5, 577.5, 703.5 and 829, 125.5 pixels per ten per cent. The row profile separates the three asterisks at 290 to 304 from the error cap at 318.5 and the bar top at 342, giving a whisker of 23.5 pixels and a CV near 0.05. The caption names no dispersion type and no group size."
+  }
+ ]
+}

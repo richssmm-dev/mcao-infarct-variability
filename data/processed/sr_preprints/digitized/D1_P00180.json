@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00180",
+ "groups": [
+  {
+   "group_id": "P00180_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO-R",
+   "image": "data/raw/preprint_figures/P00180_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 1397,
+    "v0": 0,
+    "p1": 1030,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 1148,
+   "err_px": 25,
+   "dispersion_type": "SD",
+   "n": 15,
+   "unit": "% infarction, TTC as a share of total",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO-R is the untreated control. The caption says mean +/- SD with n = 15 per group, but only about eight markers are drawn in this panel - either the points overlap or not all animals are shown - so n is taken from the caption and the discrepancy recorded. The whisker was read rather than the points for the same reason; its two caps gave 2.1 and 2.05 and were averaged. Read from an 8x crop."
+  }
+ ]
+}

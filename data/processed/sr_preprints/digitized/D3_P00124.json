@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00124",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00124_g01",
+   "figure_id": "Fig 3c",
+   "panel": "MCAO/R alone",
+   "image": "data/raw/preprint_figures/P00124_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 875.5,
+    "v0": 0,
+    "p1": 381.5,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.95,
+   "note": "D3 adjudication, from the D2 reading. The queue drew this group as MCAO/R + DMSO, but the reader took Figure 3c, the stargazin experiment's plain MCAO/R arm, and no panel there is a solvent arm. The paper has two separate experiments, each with its own ischaemic control, and DMSO is the vehicle of the H89 one. The group is read as Figure 5c, MCAO/R 3 h + DMSO at 24 hours, which is what the drawn label names, and its value is taken from the paper's own text rather than from the figure: 25.17 plus or minus 3.51 with n = 6. The 3.51 is the SD, not the SEM the paper declares. That holds twice over: in Figure 5c the drawn whisker measures 19.5 pixels, 1.30 in the panel's units, against 3.51 over the square root of six, which is 1.43; and in Figure 3c the text's 0.07 against a drawn whisker of 0.026 gives the same ratio. The paper's figures draw the standard error and its text reports the standard deviation, whatever its statistics section says. Taking Figure 5c also avoids Figure 3c's axis, which is labelled per cent while scaled as a fraction.",
+   "mean_value": 25.17,
+   "dispersion_value": 3.51
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00833",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Rats were randomly allocated'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Sprague-Dawley, 280-320 g; no group-wise comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct or neurological assessment not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No deaths or exclusions mentioned; total animals used not stated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported; some physiological data stated but not shown."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "n=8 per group, yet infarct at three time points; animals per time point unclear."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Isoflurane also the preconditioning intervention; MCAO controls inhaled oxygen only during preconditioning."
+}

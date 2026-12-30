@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01287",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No randomisation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male ddY mice, 6 or 8 weeks, 27.8-38.8 g; groups not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"Operators (T. I. or S. I.) and observer (D. M.) were blinded to the treatment status\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described; infarct n smaller than neurological n."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"observer (D. M.) were blinded to the treatment status of the animals in each experiment\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "169 mice, 27 excluded; no reasons or group breakdown in main text."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described outcomes."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Dispersion reported ambiguously as SE or SD; group sizes differ between outcomes."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Anaesthetic agent not named; supplement not seen. Compound supplied by Nippon Soda."
+}

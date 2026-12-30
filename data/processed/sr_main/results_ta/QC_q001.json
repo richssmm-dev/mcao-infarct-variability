@@ -1,0 +1,59 @@
+{
+ "label": "QC:q001@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00013",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Outcome is ex vivo artery reactivity; no brain tissue assessed"
+  },
+  {
+   "id": "R00019",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Hippocampal slice oxygen-glucose deprivation, in vitro only"
+  },
+  {
+   "id": "R00558",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Book chapter overview"
+  },
+  {
+   "id": "R00560",
+   "d": "exclude",
+   "code": "E9",
+   "why": "Forepaw behavioural test methods paper; no ischaemia model studied"
+  },
+  {
+   "id": "R00579",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human endothelial cell OGD, in vitro only"
+  },
+  {
+   "id": "R01070",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia, not MCAO"
+  },
+  {
+   "id": "R01089",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Erratum"
+  },
+  {
+   "id": "R01571",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Corrigendum"
+  },
+  {
+   "id": "R01590",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Plasma miRNA reference gene methods; no brain tissue outcome or comparison"
+  }
+ ]
+}

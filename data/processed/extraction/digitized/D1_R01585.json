@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01585",
+ "groups": [
+  {
+   "group_id": "R01585_g01",
+   "figure_id": "Fig 1B (3 d TTC)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01585_Fig1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 598,
+    "v0": 0,
+    "p1": 40,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 177,
+   "err_px": 117,
+   "mean": 37.7,
+   "dispersion_value": 5.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Image 3x upscaled; error bar roughly symmetric (upper 43.1); bar from zero. Points drawn but overlapping, not read."
+  },
+  {
+   "group_id": "R01585_g02",
+   "figure_id": "Fig 1B (7 d cresyl violet)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01585_Fig1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 598,
+    "v0": 0,
+    "p1": 40,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 214,
+   "err_px": 170,
+   "mean": 34.4,
+   "dispersion_value": 3.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Image 3x upscaled; error bar roughly symmetric (upper 38.4); bar from zero. Points drawn but overlapping, not read."
+  },
+  {
+   "group_id": "R01585_g03",
+   "figure_id": "Fig 1B (14 d cresyl violet)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01585_Fig1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 598,
+    "v0": 0,
+    "p1": 40,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 266,
+   "err_px": 236,
+   "mean": 29.75,
+   "dispersion_value": 2.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Image 3x upscaled; error bar roughly symmetric (upper 32.4); bar from zero. Points drawn but overlapping, not read."
+  }
+ ]
+}

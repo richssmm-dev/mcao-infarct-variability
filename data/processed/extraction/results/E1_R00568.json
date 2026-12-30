@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00568",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO with saline model group, but TTC staining shown only as representative images (Fig 2); no infarct volume quantified. Outcomes are neuro scores and caveolin-1.",
+ "ft_where": "Results 3.2, Fig 2 (PDF p3)",
+ "study": {
+  "doi": "",
+  "first_author": "Niu",
+  "year": 2010,
+  "country": "China",
+  "journal": "Chinese Traditional and Herbal Drugs",
+  "funding_source": "Wenzhou Science and Technology Bureau international cooperation project (H20070034)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00528",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 90 min filament MCAO with vehicle group, but outcomes are PSD-95, nNOS, iNOS, caspase and TUNEL counts; no infarct volume reported.",
+ "ft_where": "Results; Tables 1-2; Figures 2-7",
+ "study": {
+  "doi": "10.1038/aps.2010.66",
+  "first_author": "Cheng",
+  "year": 2010,
+  "country": "Taiwan",
+  "journal": "Acta Pharmacologica Sinica",
+  "funding_source": "Taiwan Department of Health Clinical Trial and Research Center of Excellence (DOH99-TD-B-111-004)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

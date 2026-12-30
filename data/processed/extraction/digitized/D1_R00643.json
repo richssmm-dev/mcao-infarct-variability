@@ -1,0 +1,37 @@
+{
+ "screen_id": "R00643",
+ "groups": [
+  {
+   "group_id": "R00643_g01",
+   "figure_id": "Fig. 2",
+   "panel": "MCAO group dot plot",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00643_f2_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 80,
+    "v0": 50,
+    "p1": 1329,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 436,
+   "err_px": 378,
+   "mean": 35.75,
+   "dispersion_value": 2.32,
+   "dispersion_type": "SEM",
+   "points": [
+    40.59,
+    38.87,
+    41.19,
+    36.71,
+    29.78,
+    27.7
+   ],
+   "n": 7,
+   "unit": "% of infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Mean line at px 436; SEM bars 378/493 (symmetric ~2.3). 6 of 7 points distinguishable (overlapping circles)."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "screen_id": "R01263",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'The male animals were blindly and randomly assigned in our study.' | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8-10 wk, 22-25 g; no comparison between genotype groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "'blindly and randomly assigned'. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for neurological testing."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for mNSS only, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Group sizes vary by outcome (infarct 7 vs 4, edema 11 vs 7); deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "MCAO outcomes (infarct, Evans blue, edema, mNSS) all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Small, unequal groups that differ between outcomes without explanation."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "MCAO anaesthetic not named. Blinded assessment credited for neurological scoring only."
+}

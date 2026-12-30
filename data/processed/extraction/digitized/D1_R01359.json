@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01359",
+ "groups": [
+  {
+   "group_id": "R01359_g01",
+   "figure_id": "Fig 8c",
+   "panel": "C MCAO box",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01359_p11c_D1.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 128,
+    "v0": 50,
+    "p1": 392,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 221,
+   "err_px": 203,
+   "mean": 41.2,
+   "dispersion_value": 3.5,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": null,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot: value is the median (not a mean). Q3 42.9, Q1 39.4 (dispersion_value = Q3-Q1 = 3.5), whiskers 35.8 to 45.4. Legend says SD but plot is a box plot; n not read. Page shows Fig 7 legend; panel is the infarct volume box plot."
+  },
+  {
+   "group_id": "R01359_g02",
+   "figure_id": "Fig 8c",
+   "panel": "C MCAO+NC box",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01359_p11c_D1.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 128,
+    "v0": 50,
+    "p1": 392,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 234,
+   "err_px": 173,
+   "mean": 40.0,
+   "dispersion_value": 9.7,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": null,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot: value is the median. Q3 45.7, Q1 36.1 (dispersion_value = Q3-Q1 = 9.7), whiskers 33.0 to 49.2."
+  }
+ ]
+}

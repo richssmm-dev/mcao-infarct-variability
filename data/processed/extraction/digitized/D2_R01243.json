@@ -1,0 +1,23 @@
+{
+ "screen_id": "R01243",
+ "groups": [
+  {
+   "group_id": "R01243_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01243_f4_D2.png",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 11,
+   "unit": "% of whole coronal section area",
+   "confidence_0_to_1": 0,
+   "note": "Image files in data/raw/figures/R01243 (12975_2019_700_Fig1-4) belong to a different article (Sirt-1/undernutrition); SAT paper Fig 4B not available. Unreadable."
+  }
+ ]
+}

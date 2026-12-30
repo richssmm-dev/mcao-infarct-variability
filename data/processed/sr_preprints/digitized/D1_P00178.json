@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00178",
+ "groups": [
+  {
+   "group_id": "P00178_g01",
+   "figure_id": "Fig 2B",
+   "panel": "CIR",
+   "image": "data/raw/preprint_figures/P00178_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 818,
+    "v0": 0,
+    "p1": 350,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 483,
+   "err_px": 15,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "TTC % of total (infarction)",
+   "confidence_0_to_1": 0.9,
+   "note": "Five bars; CIR is the untreated MCAO control. Caption gives N = 4 for the CIR group in panel B, mean +/- SEM. Cross-check: the text says the CIR group accounted for approximately 35% of total brain volume and the bar reads 35.8."
+  }
+ ]
+}

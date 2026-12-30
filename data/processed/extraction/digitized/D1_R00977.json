@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00977",
+ "groups": [
+  {
+   "group_id": "R00977_g01",
+   "figure_id": "Fig 4D",
+   "panel": "Lesion Volume, Veh bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00977_4Dz_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 331,
+    "v0": 0,
+    "p1": 48,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 116,
+   "err_px": 97,
+   "mean": 91.17,
+   "dispersion_value": 8.05,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar drawn from zero baseline; upper error bar only."
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "batch": "p001",
+ "reviewer": "single",
+ "decisions": [
+  {
+   "id": "P00001",
+   "d": "include",
+   "code": "INC",
+   "why": "Mincle KO vs WT mice, tMCAO, tissue damage assessed"
+  },
+  {
+   "id": "P00002",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat 90-min MCAO vs sham but only HRV/EEG reported; brain tissue outcome not stated"
+  },
+  {
+   "id": "P00003",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO vs sham, cortical infarcts assessed alongside EEG"
+  },
+  {
+   "id": "P00004",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat distal MCAO vs sham, EEG complexity only; infarct not mentioned"
+  },
+  {
+   "id": "P00005",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, extract vs control, infarct volume"
+  },
+  {
+   "id": "P00006",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, WT vs Mcpip1-/-, brain BBB outcomes"
+  },
+  {
+   "id": "P00007",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO vs sham, histology of core and penumbra"
+  },
+  {
+   "id": "P00008",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, liposome delivery, brain damage assessed"
+  },
+  {
+   "id": "P00009",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO strain comparison, infarct volume"
+  },
+  {
+   "id": "P00010",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, hypothermia vs saline, infarct volume"
+  },
+  {
+   "id": "P00011",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent distal MCAO, vehicle vs S44819, infarct size"
+  },
+  {
+   "id": "P00012",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Mouse MCAO but outcome is bone perfusion and osteovasculature only"
+  },
+  {
+   "id": "P00013",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse permanent MCAO, brain RNA-Seq, young vs aged"
+  },
+  {
+   "id": "P00014",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Methods paper; mouse tMCAO used as application, comparison group unclear"
+  },
+  {
+   "id": "P00015",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, cerebral microvessel transcriptomics"
+  },
+  {
+   "id": "P00016",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse permanent distal MCAO, lesion volumes confirmed"
+  },
+  {
+   "id": "P00017",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO vs control, neuronal apoptosis and infarct volume"
+  },
+  {
+   "id": "P00018",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, estrogen vs control, ischaemic injury"
+  },
+  {
+   "id": "P00019",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, sevoflurane preconditioning vs control, infarct volume"
+  },
+  {
+   "id": "P00020",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, PTP1B inhibitor vs control, infarct volume"
+  },
+  {
+   "id": "P00021",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Cell tracker study; MCAO one of several models, brain outcome unclear"
+  },
+  {
+   "id": "P00022",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, genetic manipulation, infarct volume"
+  },
+  {
+   "id": "P00023",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, neflamapimod vs vehicle, functional recovery"
+  },
+  {
+   "id": "P00024",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO vs sham, astrocyte and microglial activation in brain"
+  },
+  {
+   "id": "P00025",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, remote preconditioning vs control, TTC infarct size"
+  },
+  {
+   "id": "P00026",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse tMCAO vs sham; brain cytokines measured but outcome is lung ACE2"
+  },
+  {
+   "id": "P00027",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse MCAO vs MCAO+treatment but outcome is gut microbiota only"
+  },
+  {
+   "id": "P00028",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, TTC infarct volume as ground truth"
+  },
+  {
+   "id": "P00029",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, Angong Niuhuang Pill, cerebral infarction volume"
+  },
+  {
+   "id": "P00030",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, gastrodin vs control, brain histology"
+  },
+  {
+   "id": "P00031",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, cGAS siRNA vs control, neuronal apoptosis"
+  },
+  {
+   "id": "P00032",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, MSC exosomes vs control, infarct volume"
+  },
+  {
+   "id": "P00033",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, Panax notoginseng saponins, TTC infarct volume"
+  },
+  {
+   "id": "P00034",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO-R, Buyang Huanwu Decoction, infarct size"
+  },
+  {
+   "id": "P00035",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, boswellic acid and myrrh, cerebral infarction area"
+  },
+  {
+   "id": "P00036",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, Panax notoginseng saponins, infarction volume"
+  },
+  {
+   "id": "P00037",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, mitochondrial transplantation, TTC infarction"
+  },
+  {
+   "id": "P00038",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat and mouse tMCAO, TREM2, infarct volume"
+  },
+  {
+   "id": "P00039",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, barbaloin vs control, brain infarct volume"
+  },
+  {
+   "id": "P00040",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, high salt diet vs normal, infarct volume"
+  },
+  {
+   "id": "P00041",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, AMD3100 vs control, infarct volume"
+  },
+  {
+   "id": "P00042",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, free radical scavenger, TTC infarction volume"
+  }
+ ]
+}

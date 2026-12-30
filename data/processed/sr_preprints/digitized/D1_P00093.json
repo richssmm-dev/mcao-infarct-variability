@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00093",
+ "groups": [
+  {
+   "group_id": "P00093_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00093_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 1416,
+    "v0": 0,
+    "p1": 957,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 1031,
+   "err_px": 19,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% cerebral infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": "MCAO is the untreated control. Infarct volume here is measured on T2-weighted MRI rather than TTC. Caption gives n = 6 and mean +/- SEM. Read from a 4x crop."
+  }
+ ]
+}

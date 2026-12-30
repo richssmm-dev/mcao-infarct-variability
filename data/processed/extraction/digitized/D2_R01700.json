@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01700",
+ "groups": [
+  {
+   "group_id": "R01700_g01",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01700_2D_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 340,
+    "v0": 0,
+    "p1": 37,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 98,
+   "err_px": 67,
+   "mean": 199.7,
+   "dispersion_value": 25.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; control = 0 mg/kg vehicle bar."
+  },
+  {
+   "group_id": "R01700_g02",
+   "figure_id": "Fig 3D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01700_3D_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 324,
+    "v0": 0,
+    "p1": 40,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 99,
+   "err_px": 70,
+   "mean": 198.1,
+   "dispersion_value": 25.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; MCAO vehicle bar; appears identical to Fig 2D control (possible reused control data)."
+  },
+  {
+   "group_id": "R01700_g03",
+   "figure_id": "Fig 8B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01700_8B_D2.png",
+   "page": 13,
+   "calibration": {
+    "axis": "y",
+    "p0": 257,
+    "v0": 0,
+    "p1": 8,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 59,
+   "err_px": 48,
+   "mean": 198.8,
+   "dispersion_value": 11.0,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar from zero; error bar ~11 mm3 is much smaller than SD in Fig 2D/3D for similar values (looks like SEM) although legend says SD; 6 points visible vs n=5 in batch (legend says n=6)."
+  }
+ ]
+}

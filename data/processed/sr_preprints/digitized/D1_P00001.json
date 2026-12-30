@@ -1,0 +1,54 @@
+{
+ "screen_id": "P00001",
+ "groups": [
+  {
+   "group_id": "P00001_g01",
+   "figure_id": "Fig 3a",
+   "panel": "WT, tMCAO",
+   "image": "data/raw/preprint_figures/P00001_p43.png",
+   "page": 43,
+   "calibration": {
+    "axis": "y",
+    "p0": 398,
+    "v0": 0,
+    "p1": 81,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "points_px": [
+    116,
+    142,
+    153,
+    153,
+    166,
+    180,
+    191,
+    191,
+    205,
+    205,
+    205,
+    221,
+    221,
+    243,
+    243,
+    243,
+    258,
+    267,
+    267,
+    274,
+    274,
+    283,
+    283,
+    298,
+    298,
+    304,
+    304
+   ],
+   "dispersion_type": "SD",
+   "n": 27,
+   "unit": "% ipsilateral infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": "The panel plots every animal and draws only a mean line, with no error bar, so the dispersion had to come from the points. I located them by thresholding the WT column, splitting the merged blobs by area against a single-dot area of 73 pixels and clustering each blob by row; that recovered exactly twenty-seven points, the n the paper states. Their mean lands at 53.27 against the drawn line at 53.01, which is the check that the reading is sound. The resulting SD is a sample SD computed from the points, not a figure the paper reports. Points run from about 29.5 to about 89, so the CV is near 0.33."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00222",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00222_g01",
+   "figure_id": "Fig 8a (Total)",
+   "panel": "Control",
+   "image": "data/raw/preprint_figures/P00222_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 1497.5,
+    "v0": 0,
+    "p1": 1109.5,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 1201,
+   "err_px": 64.5,
+   "dispersion_type": "unclear",
+   "n": 3,
+   "unit": "mm3 (infarct volume)",
+   "confidence_0_to_1": 0.8,
+   "note": "D3 adjudication, from the D2 reading. The extraction recorded n = 15 while the paper's own text gives n = 3 for the stroke-volume analysis. Three is taken. The paper allocates 60 rats to four groups of 15, then says each group was divided into five subgroups of three, one per analysis: stroke volume, oedema, blood-brain barrier permeability, superoxide dismutase and microRNA 327. Fifteen is the group as allocated; three is what the stroke-volume panel rests on."
+  }
+ ]
+}

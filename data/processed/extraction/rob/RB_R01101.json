@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01101",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'The mice were divided randomly'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male mice, 8-10 weeks, 23-25 g; physiological parameters similar."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'All treatments were administered in a blinded manner.'"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Neurological scoring blind; infarct volume measurement blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Table 1: 51/207 drop-outs with reasons, but not broken down by group."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes (infarct, scores, PCR, blotting, immunofluorescence) are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Inconsistent infarct timing (24 vs 72 h) and injection side; unedited accepted manuscript."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Ketamine/xylazine anaesthesia. Blinded assessment credited for neurological score only."
+}

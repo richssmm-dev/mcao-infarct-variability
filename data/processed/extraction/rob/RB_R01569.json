@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01569",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "Allocated by random number table into sham, model and electroacupuncture groups"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD, 250-300 g; no per-group comparison"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "5 rats per group taken for TTC; random selection not stated"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Success criterion score 1-3, yet deaths and exclusions not reported; 11 per group analysed"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Scores, infarct volume and Western blot results all reported"
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Replacement of failed or dead models not described"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Chinese-language article; Methods read from page images."
+}

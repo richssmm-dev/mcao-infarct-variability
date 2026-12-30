@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01899",
+ "groups": [
+  {
+   "group_id": "R01899_g01",
+   "figure_id": "Figure 2E",
+   "panel": "infarction volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01899_F2E_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 680,
+    "v0": 0,
+    "p1": 44,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 186,
+   "err_px": 148,
+   "mean": 62.14,
+   "dispersion_value": 4.78,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.8,
+   "note": "AAV-CON bar; upper cap read"
+  },
+  {
+   "group_id": "R01899_g02",
+   "figure_id": "Figure 8C",
+   "panel": "infarction volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01899_F8C_D1.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 1024,
+    "v0": 0,
+    "p1": 104,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 376,
+   "err_px": 327,
+   "mean": 56.35,
+   "dispersion_value": 4.26,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO/R (24 h) AKR-501 0 bar; upper cap read"
+  }
+ ]
+}

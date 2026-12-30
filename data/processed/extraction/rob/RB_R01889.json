@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01889",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 6-8 weeks; no weights or between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed five per cage; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding not described; one operator performed all surgeries."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Infarct n=5 or 6; deaths and exclusions not reported; allocated numbers only in supplement."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis, pooling or conflict problem apparent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Only \"kept warm\" after surgery, not counted as temperature control. Supplementary Table S1 (groups, sample sizes) not available."
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00117",
+ "groups": [
+  {
+   "group_id": "R00117_g01",
+   "figure_id": "Fig 4 (pMCAO)",
+   "panel": "Infarct volume, pMCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00117_F4_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 428,
+    "v0": 0,
+    "p1": 46,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 79,
+   "err_px": 55,
+   "mean": 127.9,
+   "dispersion_value": 8.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; upper error bar only."
+  }
+ ]
+}

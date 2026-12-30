@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00266",
+ "groups": [
+  {
+   "group_id": "R00266_g01",
+   "figure_id": "Fig 1B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00266_g01_V.png",
+   "calibration": {
+    "p0": 707,
+    "v0": 0,
+    "p1": 82,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 292,
+   "err_px": 259,
+   "mean": 33.2,
+   "dispersion_value": 2.6,
+   "unit": "%",
+   "confidence_0_to_1": 0.9,
+   "note": "Incidentally saw the printed Results value on the page while locating the figure; measurement is from the figure only."
+  }
+ ]
+}

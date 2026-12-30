@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01648",
+ "groups": [
+  {
+   "group_id": "R01648_g01",
+   "figure_id": "Fig 5B",
+   "image": "fig_g01_V.png",
+   "calibration": {
+    "p0": 147,
+    "v0": 40,
+    "p1": 417,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 299,
+   "err_px": 261,
+   "mean": 23.11,
+   "dispersion_value": 4.22,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "note": "dispersion_value = error bar length above mean (SEM/SD unknown); panel identity inferred from page layout, white bar = vehicle"
+  }
+ ]
+}

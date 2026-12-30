@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00215",
+ "groups": [
+  {
+   "group_id": "P00215_g01",
+   "figure_id": "Fig 5E",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00215_p25.png",
+   "page": 25,
+   "calibration": {
+    "axis": "y",
+    "p0": 1351.5,
+    "v0": 0,
+    "p1": 1037.5,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 1094,
+   "err_px": 8,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% cerebral infarction area",
+   "confidence_0_to_1": 0.7,
+   "note": "MCAO alone is the control; the other arms are exosomes and anti-miR-128-3p exosomes. The methods say mean plus or minus standard deviation, which settles the type the queue had left open. The group size does not settle: the paper allocates fifteen rats per group, its statistics section says three independent experiments per group, several legends give n = 3, and the extraction recorded 6, which is what is kept here. The locator ranked page 23 first, which holds the in vitro figures; the infarct panel is on page 25. The error bar is only eight pixels, so the CV comes out near 0.03, among the tightest in this stratum and worth a second reading."
+  }
+ ]
+}

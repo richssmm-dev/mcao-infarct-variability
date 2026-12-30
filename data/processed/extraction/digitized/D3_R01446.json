@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01446",
+ "groups": [
+  {
+   "group_id": "R01446_g02",
+   "figure_id": "Fig 4B",
+   "panel": "day 7 black bar (Group 2)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01446_g02_D3.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 1259,
+    "v0": 0,
+    "p1": 98.5,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 305.5,
+   "err_px": 281.5,
+   "mean": 287.6,
+   "dispersion_value": 7.2,
+   "dispersion_type": "SEM",
+   "n": 19,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "neither",
+   "why_they_differed": "Coarse pixels; D1/D2 read error cap too low (cap clear at 600 dpi).",
+   "note": "600 dpi render, bar top edge 304, cap centre 281.5"
+  }
+ ]
+}

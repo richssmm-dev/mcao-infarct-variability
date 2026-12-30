@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00349",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Experimental animals were divided into' groups; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male rats, 320-380 g overall; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons and caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'manually tracing the margin of infarcted area in a blinded way'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Allocated n, deaths and exclusions not reported; n varies (8; 10-20) without explanation."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All outcomes described in Methods have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Dosing schedule described inconsistently (single bolus versus three doses)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Vehicle group: 16 rats for haemorrhage, 8 for infarct volume; subset selection not explained. Embolic model with urokinase reperfusion."
+}

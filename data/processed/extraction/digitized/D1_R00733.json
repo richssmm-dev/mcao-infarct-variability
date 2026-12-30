@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00733",
+ "groups": [
+  {
+   "group_id": "R00733_g01",
+   "figure_id": "Fig 6A (vehicle)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00733_6A_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 240,
+    "v0": 0,
+    "p1": 33,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 129,
+   "err_px": 122,
+   "mean": 16.09,
+   "dispersion_value": 1.01,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 19,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Dot plot with mean line and error bars; error bar end read at ~122px; individual points not read. Dispersion presumed SEM per legend."
+  },
+  {
+   "group_id": "R00733_g02",
+   "figure_id": "Fig 6C (vehicle)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00733_6C_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 233,
+    "v0": 0,
+    "p1": 34,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 128,
+   "err_px": 121,
+   "mean": 15.83,
+   "dispersion_value": 1.05,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 12,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Dot plot with mean line and error bars; individual points not read. Dispersion presumed SEM per legend."
+  }
+ ]
+}

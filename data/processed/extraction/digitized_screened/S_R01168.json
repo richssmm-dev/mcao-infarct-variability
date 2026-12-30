@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01168",
+ "groups": [
+  {
+   "group_id": "R01168_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "fig_R01168_g01_S.png",
+   "page": 5,
+   "calibration": {
+    "p0": 530,
+    "v0": 0,
+    "p1": 92,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean": 160.7,
+   "dispersion_value": 4.8,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.93,
+   "note": "Axis in mm3 (not percent); vehicle bar top 160.7, cap 165.3 (SEM ~4.6-4.8). Median 32.8 reflects other units."
+  }
+ ]
+}

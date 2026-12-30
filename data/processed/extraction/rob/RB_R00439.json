@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00439",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No method of allocating mice to reperfusion times or assays described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Mice weighing 32-44 g; no comparison between groups, sex not stated."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed under diurnal lighting; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only EM sections chosen randomly; random selection of animals not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct areas measured by image software; blinding not mentioned."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "'Only animals with arterial blood pressure within the physiological range' included; exclusions and deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for the described methods, including hematoxylin and PAS areas."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Group sizes differ between Methods and Results (PAS at 6 h: n=4 versus n=5)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Ketamine/xylazine anaesthesia. No untreated-versus-treated design; all mice had 2 h MCAo."
+}

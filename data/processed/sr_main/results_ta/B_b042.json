@@ -1,0 +1,269 @@
+{
+ "label": "B:b042@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01906",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO with sTREM2, brain infarction"
+  },
+  {
+   "id": "R01907",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with fenofibrate"
+  },
+  {
+   "id": "R01908",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R with vitexin, TTC infarct"
+  },
+  {
+   "id": "R01909",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 1-h MCAO vs sham, chromatin characterisation"
+  },
+  {
+   "id": "R01910",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R treated with kirenol, infarct size"
+  },
+  {
+   "id": "R01911",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model vs emodin groups, TTC"
+  },
+  {
+   "id": "R01912",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO after fecal transplant or PAGln"
+  },
+  {
+   "id": "R01913",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO and dMCAO treated with extract, infarct volume"
+  },
+  {
+   "id": "R01914",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO with exercise training and JNK inhibitor"
+  },
+  {
+   "id": "R01915",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO treated with kaempferol"
+  },
+  {
+   "id": "R01916",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with MYDGF knockdown or treatment"
+  },
+  {
+   "id": "R01917",
+   "d": "include",
+   "code": "INC",
+   "why": "Female mice 60-min MCAO, alcohol vs water control"
+  },
+  {
+   "id": "R01918",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat thread MCAO, I/R vs treatment, infarct volume"
+  },
+  {
+   "id": "R01919",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse dMCAO with astrocyte Lcn2 ablation"
+  },
+  {
+   "id": "R01920",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO with fargesin, infarct volume"
+  },
+  {
+   "id": "R01921",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, model vs electroacupuncture groups"
+  },
+  {
+   "id": "R01922",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with SDC4 interference"
+  },
+  {
+   "id": "R01923",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse or rat tMCAO treated with compound, infarct volume"
+  },
+  {
+   "id": "R01924",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R treated with decoction, lipid imaging"
+  },
+  {
+   "id": "R01925",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO/R with ZFHX3 knockdown, infarct volume"
+  },
+  {
+   "id": "R01926",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, post-stroke pulmonary dysfunction mechanisms"
+  },
+  {
+   "id": "R01927",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with electroacupuncture, MRI infarct volume"
+  },
+  {
+   "id": "R01928",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with HCG27 silencing vs sham"
+  },
+  {
+   "id": "R01929",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO treated with naloxone, infarct volume"
+  },
+  {
+   "id": "R01930",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with voluntary exercise, infarct volume"
+  },
+  {
+   "id": "R01931",
+   "d": "include",
+   "code": "INC",
+   "why": "t/MCAO in vivo with miR-24-3p manipulation"
+  },
+  {
+   "id": "R01932",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAo MRI time-course characterisation"
+  },
+  {
+   "id": "R01933",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with HOXA5 overexpression, TTC"
+  },
+  {
+   "id": "R01934",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO with ultrasound stimulation, MRI infarct"
+  },
+  {
+   "id": "R01935",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, tamoxifen vs vehicle, infarct volume"
+  },
+  {
+   "id": "R01936",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R treated with calycosin glucoside"
+  },
+  {
+   "id": "R01937",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R with Hspb1 overexpression, infarct volume"
+  },
+  {
+   "id": "R01938",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO validation of herbal formula"
+  },
+  {
+   "id": "R01939",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Transient brain ischemia in mice, MCAO not stated"
+  },
+  {
+   "id": "R01940",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with NPTX1 administration or knockdown"
+  },
+  {
+   "id": "R01941",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats vs acupuncture groups, transcriptomics"
+  },
+  {
+   "id": "R01942",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R treated with ginsenoside Rb1, infarct volume"
+  },
+  {
+   "id": "R01943",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, normal pregnancy vs preeclampsia, TTC infarct"
+  },
+  {
+   "id": "R01944",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO, saline control vs drug groups"
+  },
+  {
+   "id": "R01945",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO treated with ferulic acid conjugate, TTC"
+  },
+  {
+   "id": "R01946",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO treated intranasally, TTC staining"
+  },
+  {
+   "id": "R01947",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO control vs treatment, infarct volume"
+  },
+  {
+   "id": "R01948",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats treated with ginsenoside Rg3"
+  },
+  {
+   "id": "R01949",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO treated with DST-3, infarct volume"
+  }
+ ]
+}

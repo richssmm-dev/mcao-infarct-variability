@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01995",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Female Wistar rat 60-min filament MCAO, untreated Stroke group, but infarct volume was never measured; outcomes are behaviour and hippocampal BDNF only.",
+ "ft_where": "Methods; Results; Discussion limitations",
+ "study": {
+  "doi": "10.1007/s12031-026-02513-0",
+  "first_author": "Barkhordari",
+  "year": 2026,
+  "country": "Iran",
+  "journal": "Journal of Molecular Neuroscience",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "no",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

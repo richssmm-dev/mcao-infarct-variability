@@ -1,0 +1,175 @@
+{
+ "batch": "pk_P00240",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00240",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "monofilament",
+   "occlusion_duration_min": 60,
+   "anesthetic_agent": "isoflurane",
+   "groups": [
+    {
+     "group_label": "tMCAO + saline",
+     "control_type": "vehicle",
+     "unit_reported": "infarcted area",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00241",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Gut-brain T cell trafficking study; the text never quantifies infarct volume, size or area"
+  },
+  {
+   "screen_id": "P00242",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "pentobarbital sodium",
+   "groups": [
+    {
+     "group_label": "model group",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarct size",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "captions give n = 3-17 and n = 3-8 for different panels; confirm which applies to the infarct panel"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00243",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "C57BL/6J",
+   "sex": "male",
+   "age_weeks": "15 months",
+   "permanence": "permanent",
+   "occlusion_method": "distal MCA electrocoagulation plus hypoxia",
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "MRI",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "vehicle",
+     "control_type": "vehicle",
+     "unit_reported": "infarct volume (MRI)",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "aged mice; MRI at 24 h used to confirm infarct generation"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00244",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "MCAO",
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "MRI",
+   "groups": [
+    {
+     "group_label": "MCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 6,
+     "unit_reported": "infarct size (MRI)",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "thirty rats in five groups of six"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00245",
+   "eligible": true,
+   "species": "rat",
+   "strain": "albino",
+   "sex": "male",
+   "permanence": "transient",
+   "occlusion_method": "MCAO",
+   "anesthetic_agent": "ketamine + xylazine",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "untreated stroke",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarct area (px2)",
+     "value_source": "figure",
+     "figure_id": "Fig 4",
+     "dispersion_type": "SD"
+    },
+    {
+     "group_label": "sham-stimulated",
+     "control_type": "vehicle",
+     "unit_reported": "infarct area (px2)",
+     "value_source": "figure",
+     "figure_id": "Fig 4",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00246",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "High-fat diet and sage extract study; the text never mentions infarct volume, size, area or TTC. Brain outcome is water content only"
+  },
+  {
+   "screen_id": "P00247",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Xuesaitong with enriched environment; no infarct volume, size or area quantified. The only matches in the text are primer-table rows"
+  },
+  {
+   "screen_id": "P00248",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "C57BL/6J",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "pentobarbital sodium",
+   "groups": [
+    {
+     "group_label": "AAV control, tMCAO",
+     "control_type": "vehicle",
+     "n_analyzed": 3,
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "n = 3 per group"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00249",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "coated monofilament",
+   "anesthetic_agent": "ketamine + xylazine",
+   "infarct_method": "MRI T2WI",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "MCAO control",
+     "control_type": "vehicle",
+     "n_analyzed": 3,
+     "unit_reported": "cerebral infarct volume (MRI)",
+     "value_source": "figure",
+     "dispersion_type": "SEM",
+     "note": "n = 3 per group"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01605",
+ "groups": [
+  {
+   "group_id": "R01605_g01",
+   "figure_id": "Fig 8A",
+   "panel": "percentage of infarct size, MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01605_8A_D2.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 642,
+    "v0": 0,
+    "p1": 100,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 245,
+   "err_px": 205,
+   "mean": 58.6,
+   "dispersion_value": 5.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; legend does not state error type (SD per extraction)"
+  }
+ ]
+}

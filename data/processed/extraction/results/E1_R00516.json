@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00516",
+ "ft_decision": "exclude",
+ "ft_code": "E4",
+ "ft_why": "Every ischaemic group (air, NBO, HBO) received rt-PA after thromboembolic MCAO; no vehicle or untreated ischaemic control without active therapy.",
+ "ft_where": "Methods, Surgical Procedure and Experimental Protocol",
+ "study": {
+  "doi": "10.1038/jcbfm.2010.50",
+  "first_author": "Sun",
+  "year": 2010,
+  "country": "Germany",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

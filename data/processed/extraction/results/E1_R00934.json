@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00934",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 2 h filament MCAO with vehicle group, but no infarct volume measured; only neurological score, brain water content and biochemistry (abstract mentions infarct size, none in methods or results).",
+ "ft_where": "Methods; Results; Figs 1-4",
+ "study": {
+  "doi": "10.1016/j.pharep.2015.02.003",
+  "first_author": "Yaidikar",
+  "year": 2015,
+  "country": "India",
+  "journal": "Pharmacological Reports",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

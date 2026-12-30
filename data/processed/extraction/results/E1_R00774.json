@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00774",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Oct-2 transcription factor study in rat MCAO; molecular readouts only, no infarct volume or size quantified in text.",
+ "ft_where": "Whole article (18 pages; text layer read)",
+ "study": {
+  "doi": "10.1007/s12017-013-8279-1",
+  "first_author": "Camos",
+  "year": 2014,
+  "country": "Spain",
+  "journal": "Neuromolecular Medicine",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

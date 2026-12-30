@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00209",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00209_g01",
+   "figure_id": "Fig 2A (day 1)",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00209_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 868,
+    "v0": 0,
+    "p1": 630,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 685,
+   "err_px": 13.5,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% cerebral infarction volume",
+   "confidence_0_to_1": 0.65,
+   "note": "Second reading. Four arms: sham, MCAO, electroacupuncture and an inhibitor; MCAO is the model control. Panels A, B and C are days 1, 7 and 14, so the protocol's nearest-24-hour rule picks panel A. The axis carries no tick marks the probe could find, so calibration is from the label centres: 868 for zero, 788 for 10, 709.5 for 20 and 630 for 30, 79.3 pixels per ten per cent. Cap rows 670 to 673 centred on 671.5, stem 674 to 683, bar top 685. The bars are cross-hatched, so interior rows return fewer dark pixels than the border and the top border reads about five pixels thick; placing its edge one pixel either way moves the dispersion by some eight per cent. The caption says eight rats per group while the extraction recorded twelve, a discrepancy worth settling at adjudication."
+  }
+ ]
+}

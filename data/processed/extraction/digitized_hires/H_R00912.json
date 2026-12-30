@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00912",
+ "groups": [
+  {
+   "group_id": "R00912_g01",
+   "figure_id": "Fig 1 (model bar)",
+   "image": "data/raw/pdf_pages/fig_R00912_g01_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1020.5,
+    "v0": 0,
+    "p1": 297.5,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 330.5,
+   "err_px": 289,
+   "mean": 28.63,
+   "dispersion_value": 1.72,
+   "dispersion_type": "SD (Methods: mean±SD; upward arm)",
+   "px_per_errorbar": 41.5,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Model bar. Source figure is a very low-resolution embedded raster (1 native pixel = 9 px at 600 dpi), so the bar spans ~4.6 native px; cap is a single anti-aliased native-pixel row (centre 289), uncertainty about +/-4.5 px (~0.2 units). Dispersion 1.72 vs previous 2.135."
+  }
+ ]
+}

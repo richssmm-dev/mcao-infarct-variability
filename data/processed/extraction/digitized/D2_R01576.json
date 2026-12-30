@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01576",
+ "groups": [
+  {
+   "group_id": "R01576_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01576_f4b_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 647,
+    "v0": 0,
+    "p1": 73,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 252,
+   "err_px": 215,
+   "mean": 24.09,
+   "dispersion_value": 2.25,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R01576_g02",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01576_f4b_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 647,
+    "v0": 0,
+    "p1": 73,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 258,
+   "err_px": 222,
+   "mean": 23.72,
+   "dispersion_value": 2.19,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

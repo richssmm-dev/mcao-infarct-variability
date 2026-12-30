@@ -1,0 +1,96 @@
+{
+ "articles": [
+  {
+   "id": "R00118",
+   "n_eligible_control_groups": 0,
+   "groups": [],
+   "mortality_reported": "yes",
+   "exclusions_reported": "yes",
+   "note": "Only ES and pMCAO model groups (untreated, compared with each other); shams and leg-compression controls are non-ischaemic. If untreated MCAO groups counted, 2. ES n=10 vs 6, 4 died."
+  },
+  {
+   "id": "R00122",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "untreated MCAO, TTC day 15",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Methods TTC staining (N=5 each group); Results 53.8 +/- 2.1%; Figure 8b legend"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Control is untreated MCAO; no vehicle infusion stated. Other readouts used N=3-6 and behavior N=10."
+  },
+  {
+   "id": "R00141",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO/R (solvent), TTC 24 h reperfusion",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods 2.8, 2.11, 2.17; Figure 8E legend (n=6)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct unit not stated (figure only). MCAO/R group solvent treatment implied (solvent given orally) but not explicit."
+  },
+  {
+   "id": "R00144",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "placebo, SH rats, toluidine blue day 3",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "mm3",
+     "dispersion_type": "SD",
+     "value_source": "text",
+     "n_reported_how": "range",
+     "where": "Results Infarct volumes (150.55 +/- 23.11 mm3); Figure 1 legend n=15-16/group; Methods n=19 randomized"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "no",
+   "note": "Spontaneously hypertensive rats. Placebo n=19 randomized, 3 died, figure n=15-16. 20M group value printed identical to placebo (likely typo)."
+  },
+  {
+   "id": "R00153",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "untreated MCAO, TTC infarct area",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "unclear",
+     "occlusion_min": null,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "range",
+     "where": "Methods TTC staining; Figure 2B legend (n=4-5)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Nylon embolus/filament, no withdrawal or duration stated. Infarct = infarcted area over normal area, unit category uncertain. n=10 per group at start, 4-5 analysed."
+  }
+ ]
+}

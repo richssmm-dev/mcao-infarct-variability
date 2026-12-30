@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00705",
+ "groups": [
+  {
+   "group_id": "R00705_g01",
+   "figure_id": "Figure 6C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00705_f6C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 150,
+    "v0": 0,
+    "p1": 36,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 78,
+   "err_px": 75,
+   "mean": 15.79,
+   "dispersion_value": 0.66,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% (infarct volume)",
+   "confidence_0_to_1": 0.45,
+   "note": "Vehicle bar R-A- (open); source image is 750 px wide, panel only ~170 px tall, tick positions estimated from labels (0 and 25 used); low precision."
+  },
+  {
+   "group_id": "R00705_g02",
+   "figure_id": "Figure 6C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00705_f6C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 150,
+    "v0": 0,
+    "p1": 36,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 49,
+   "err_px": 43,
+   "mean": 22.15,
+   "dispersion_value": 1.31,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% (infarct volume)",
+   "confidence_0_to_1": 0.45,
+   "note": "Vehicle bar R+A+ (filled); source image is 750 px wide, panel only ~170 px tall, tick positions estimated from labels (0 and 25 used); low precision."
+  }
+ ]
+}

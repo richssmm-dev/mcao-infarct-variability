@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00043",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00043_g01",
+   "figure_id": "Fig 5B",
+   "panel": "MCAO + Vehicle",
+   "image": "data/raw/preprint_figures/P00043_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 831,
+    "v0": 0,
+    "p1": 456,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 637.5,
+   "err_px": 21.0,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "mm3 (infarct lesion, MRI)",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker; the automatic pass could not pick the chart out of panel B, whose MRI images sit beside it. Given the bar's columns, x 1993 to 2104, the same measurement the script makes everywhere else applies: the bar is white with a black outline whose top line is two pixels thick, so the value sits on 637.5, and the cap is the 59-pixel run centred on 616.5 over a three-pixel stem. The caption gives mean plus or minus SEM with n = 4 per group for this panel. This confirms the first reading rather than changing it. Calibration unchanged."
+  }
+ ]
+}

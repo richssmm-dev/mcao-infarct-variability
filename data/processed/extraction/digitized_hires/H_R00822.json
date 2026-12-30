@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00822",
+ "groups": [
+  {
+   "group_id": "R00822_g01",
+   "figure_id": "Fig 1C (MCAO)",
+   "image": "data/raw/pdf_pages/fig_R00822_g01_H.png",
+   "page": 2,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 491,
+    "v0": 40,
+    "p1": 96,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 187,
+   "err_px": 122,
+   "mean": 55.39,
+   "dispersion_value": 3.29,
+   "dispersion_type": "SEM (upper arm, cap centre)",
+   "px_per_errorbar": 65,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Rendered from PDF at 1200 dpi (vector-quality); bar top edge centre to cap centre line. Hatched bar; cap centre line used."
+  }
+ ]
+}

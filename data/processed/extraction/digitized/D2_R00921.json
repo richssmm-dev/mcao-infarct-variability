@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00921",
+ "groups": [
+  {
+   "group_id": "R00921_g01",
+   "figure_id": "Fig 1A",
+   "panel": "Ctl",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00921_f1A_D2.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 410,
+    "v0": 0,
+    "p1": 90,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 143,
+   "err_px": 114,
+   "mean": 29.2,
+   "dispersion_value": 3.18,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 9,
+   "unit": "% of ipsilateral hemisphere volume",
+   "confidence_0_to_1": 0.8,
+   "note": "error bar type not stated in legend"
+  },
+  {
+   "group_id": "R00921_g02",
+   "figure_id": "Fig 5A",
+   "panel": "0 (vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00921_f5A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 303,
+    "v0": 0,
+    "p1": 76,
+    "v1": 75,
+    "scale": "linear"
+   },
+   "mean_px": 146,
+   "err_px": 133,
+   "mean": 51.87,
+   "dispersion_value": 4.3,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% of ipsilateral hemisphere volume",
+   "confidence_0_to_1": 0.75,
+   "note": "legend: mean+SEM"
+  },
+  {
+   "group_id": "R00921_g03",
+   "figure_id": "Fig 7A",
+   "panel": "Ctl 3 days",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00921_f7A_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 486,
+    "v0": 0,
+    "p1": 94,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 154,
+   "err_px": 123,
+   "mean": 29.64,
+   "dispersion_value": 2.77,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 7,
+   "unit": "% of ipsilateral hemisphere volume",
+   "confidence_0_to_1": 0.85,
+   "note": "error bar type not stated"
+  },
+  {
+   "group_id": "R00921_g04",
+   "figure_id": "Fig 7A",
+   "panel": "Ctl 7 days",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00921_f7A_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 486,
+    "v0": 0,
+    "p1": 94,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 158,
+   "err_px": 123,
+   "mean": 29.29,
+   "dispersion_value": 3.12,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 7,
+   "unit": "% of ipsilateral hemisphere volume",
+   "confidence_0_to_1": 0.85,
+   "note": "error bar type not stated"
+  }
+ ]
+}

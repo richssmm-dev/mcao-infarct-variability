@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00156",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse permanent filament MCAO gene-expression screen (RMDD, pooled RNA); no infarct volume or size reported.",
+ "ft_where": "Methods; Results; Table 1",
+ "study": {
+  "doi": "10.1046/j.1471-4159.2003.02228.x",
+  "first_author": "Schneider",
+  "year": 2004,
+  "country": "Germany",
+  "journal": "Journal of Neurochemistry",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

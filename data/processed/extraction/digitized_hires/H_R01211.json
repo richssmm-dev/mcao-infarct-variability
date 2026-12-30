@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01211",
+ "groups": [
+  {
+   "group_id": "R01211_g01",
+   "figure_id": "Fig 2D (cortical volume), vehicle bar",
+   "image": "fig_R01211_g01_H6.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 433.6,
+    "v0": 0,
+    "p1": 268.8,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 314.3,
+   "err_px": 307.4,
+   "mean": 28.96,
+   "dispersion_value": 1.67,
+   "dispersion_type": "SEM (assumed bar error)",
+   "px_per_errorbar": 6.9,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source figure only 747x512 px (embedded JPG), so 600 dpi gives no extra resolution; read natively on 6x upscale, ~7 px bar. Cap centre convention. Group matches panel D vehicle bar (Fig 2B vehicle ~10.2 not used)."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00202",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00202_g01",
+   "figure_id": "Fig 2F (BASAL)",
+   "panel": "CTRL",
+   "image": "data/raw/preprint_figures/P00202_p26.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 1351,
+    "v0": 120,
+    "p1": 1185.5,
+    "v1": 320,
+    "scale": "linear"
+   },
+   "mean_px": 1231.5,
+   "err_px": 9,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "mm3 (infarct volume by MRI)",
+   "confidence_0_to_1": 0.55,
+   "note": "Second reading. Four arms: control diet with no exercise (CTRL), diet, physical activity and the combination; CTRL is the comparator. Panel F repeats the four arms at five times: BASAL, then 3, 7, 14 and 28 days. BASAL is the DWI lesion measured once the occlusion succeeded and the rest are T2 lesions, but the paper's own axis calls all five infarct volume, so the protocol rule of the time nearest 24 hours picks BASAL, zero hours away by 24, over three days, away by 48. The axis starts at 120, not zero: ticks at 1351, 1317.5, 1285.5, 1250.5, 1218.5 and 1185.5 for 120 through 320, about 33 pixels per 40 cubic millimetres. For CTRL at BASAL the cap is rows 1221 to 1224 centred on 1222.5, the four-pixel stem runs 1225 to 1230 and the bar top is 1231.5, giving 264 plus or minus 11. Should adjudication prefer the three-day T2 instead, that bar reads cap 1218.5, top 1245, which is 248 plus or minus 32: a very different dispersion, so this group needs a decision rather than an average."
+  }
+ ]
+}

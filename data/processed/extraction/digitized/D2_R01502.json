@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01502",
+ "groups": [
+  {
+   "group_id": "R01502_g01",
+   "figure_id": "Fig 6C",
+   "panel": "C, MCAO bar",
+   "image": "data/raw/pdf_pages/fig_R01502_6C_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 229,
+    "v0": 0,
+    "p1": 29,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 92,
+   "err_px": 75,
+   "mean": 0.274,
+   "dispersion_value": 0.034,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "Infarction Volume (%) (axis 0-0.4, as printed)",
+   "confidence_0_to_1": 0.65,
+   "note": "Axis values are as printed (0-0.4), implausibly small for % infarct; possibly fraction or mislabelled unit. Legend gives no error-bar type; upper error bar only."
+  }
+ ]
+}

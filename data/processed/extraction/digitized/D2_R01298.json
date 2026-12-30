@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01298",
+ "groups": [
+  {
+   "group_id": "R01298_g01",
+   "figure_id": "Fig 3A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01298_3A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 580,
+    "v0": 0,
+    "p1": 43,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 204,
+   "err_px": 194,
+   "mean": 56.01,
+   "dispersion_value": 1.49,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "Hemisphere area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "I/R bar, from 0 baseline."
+  },
+  {
+   "group_id": "R01298_g02",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01298_3B_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 579,
+    "v0": 0,
+    "p1": 24,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 171,
+   "err_px": 151,
+   "mean": 58.81,
+   "dispersion_value": 2.88,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "Infarction volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "I/R bar, from 0 baseline."
+  },
+  {
+   "group_id": "R01298_g03",
+   "figure_id": "Fig 3A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01298_3A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 580,
+    "v0": 0,
+    "p1": 43,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 276,
+   "err_px": 263,
+   "mean": 45.29,
+   "dispersion_value": 1.94,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "Hemisphere area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "I bar, from 0 baseline."
+  },
+  {
+   "group_id": "R01298_g04",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01298_3B_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 579,
+    "v0": 0,
+    "p1": 24,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 250,
+   "err_px": 194,
+   "mean": 47.42,
+   "dispersion_value": 8.08,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "Infarction volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "I bar, from 0 baseline."
+  }
+ ]
+}

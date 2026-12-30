@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00402",
+ "ft_decision": "exclude",
+ "ft_code": "E1",
+ "ft_why": "Brief communication presenting a global re-analysis of previously published data (David 2008; Haelewyn in press); no control infarct volumes reported in text or table.",
+ "ft_where": "Abstract, p.1; Methods p.2; Fig. 1",
+ "study": {
+  "doi": "10.1016/j.expneurol.2008.05.012",
+  "first_author": "Haelewyn",
+  "year": 2008,
+  "country": "France",
+  "journal": "Experimental Neurology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

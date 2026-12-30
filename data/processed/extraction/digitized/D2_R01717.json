@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01717",
+ "groups": [
+  {
+   "group_id": "R01717_g01",
+   "figure_id": "Fig 1a",
+   "panel": "a MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01717_1a_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 303,
+    "v0": 0,
+    "p1": 101,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 149,
+   "err_px": 118,
+   "mean": 19.06,
+   "dispersion_value": 3.84,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% cerebral infarct area",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; upper whisker used."
+  }
+ ]
+}

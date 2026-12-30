@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00471",
+ "groups": [
+  {
+   "group_id": "R00471_g01",
+   "figure_id": "Fig 2A (page 4 right, Total lesion)",
+   "image": "fig_g471_V.png",
+   "calibration": {
+    "p0": 637,
+    "v0": 0,
+    "p1": 135,
+    "v1": 180,
+    "scale": "linear"
+   },
+   "mean_px": 345,
+   "err_px": 229,
+   "mean": 104.7,
+   "dispersion_value": 41.6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Direct lesion, black bar assumed to be PBS. Indirect lesion black bar: mean 68.8, err top 116.5 (dispersion 47.7). Which of direct/indirect is intended and which bar is PBS is a guess. dispersion = upper error end minus mean."
+  }
+ ]
+}

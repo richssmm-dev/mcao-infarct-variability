@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00264",
+ "groups": [
+  {
+   "group_id": "R00264_g01",
+   "figure_id": "Fig 4a (saline bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00264_g01_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 589,
+    "v0": 0,
+    "p1": 154,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 198.5,
+   "err_px": 171.5,
+   "mean": 44.89,
+   "dispersion_value": 3.1,
+   "dispersion_type": "SEM (per legend)",
+   "px_per_errorbar": 27,
+   "confidence_0_to_1": 0.95,
+   "agrees_with_previous": true,
+   "note": "Line centres used for ticks, bar top and cap centre (cap line 170-173 px). Vector figure; 27 px error bar."
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01360",
+ "groups": [
+  {
+   "group_id": "R01360_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B Total, Saline",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01360_g01_Db.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 604,
+    "v0": 0,
+    "p1": 158,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 245,
+   "err_px": 226,
+   "mean": 20.12,
+   "dispersion_value": 1.07,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D2",
+   "why_they_differed": "Small differences in mean line and cap reading.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01939",
+ "groups": [
+  {
+   "group_id": "R01939_g01",
+   "figure_id": "Fig 5B (legend cites 5C)",
+   "panel": "Infarcted area per hemisphere, TTC bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01939_5Bz_D2.png",
+   "page": "image",
+   "calibration": {
+    "axis": "y",
+    "p0": 201,
+    "v0": 0,
+    "p1": 47,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 146,
+   "err_px": 132,
+   "mean": 17.86,
+   "dispersion_value": 4.54,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "Quantification is panel B (TTC vs Nestin); TTC bar used; small image, upper error bar only."
+  }
+ ]
+}

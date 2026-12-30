@@ -1,0 +1,173 @@
+{
+ "screen_id": "R00223",
+ "groups": [
+  {
+   "group_id": "R00223_g01",
+   "figure_id": "Fig 1",
+   "panel": "control bar, 30 min",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00223_fig1_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 318,
+    "v0": 0,
+    "p1": 84,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 160,
+   "err_px": 139,
+   "mean": 108,
+   "dispersion_value": 14.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.8,
+   "note": "Open control bar, group order 30/120/180 min after 60 min MCAO; legend n=10-12"
+  },
+  {
+   "group_id": "R00223_g02",
+   "figure_id": "Fig 1",
+   "panel": "control bar, 120 min",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00223_fig1_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 318,
+    "v0": 0,
+    "p1": 84,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 125,
+   "err_px": 102,
+   "mean": 132,
+   "dispersion_value": 15.7,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.8,
+   "note": "Open control bar, group order 30/120/180 min after 60 min MCAO; legend n=10-12"
+  },
+  {
+   "group_id": "R00223_g03",
+   "figure_id": "Fig 1",
+   "panel": "control bar, 180 min",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00223_fig1_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 318,
+    "v0": 0,
+    "p1": 84,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 125,
+   "err_px": 103,
+   "mean": 132,
+   "dispersion_value": 15.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.8,
+   "note": "Open control bar, group order 30/120/180 min after 60 min MCAO; legend n=10-12"
+  },
+  {
+   "group_id": "R00223_g04",
+   "figure_id": "Fig 3A",
+   "panel": "A vehicle line (5 cutting levels)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00223_fig3A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 355,
+    "v0": 0,
+    "p1": 58,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 229.6,
+   "err_px": null,
+   "mean": 10.56,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "points": [
+    2.1,
+    11.28,
+    17.85,
+    13.38,
+    8.17
+   ],
+   "n": 10,
+   "unit": "mm2 per cutting level",
+   "confidence_0_to_1": 0.6,
+   "note": "Line plot of vehicle infarct area at 5 levels (points = level means 1-5); mean = unweighted average of the 5 level means; SEM per level not pooled so dispersion_value null (small error bars per level)"
+  },
+  {
+   "group_id": "R00223_g05",
+   "figure_id": "Fig 3B",
+   "panel": "B vehicle line (5 cutting levels)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00223_fig3B_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 355,
+    "v0": 0,
+    "p1": 58,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 226.2,
+   "err_px": null,
+   "mean": 10.84,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "points": [
+    4.8,
+    9.85,
+    16.16,
+    14.39,
+    9.01
+   ],
+   "n": 10,
+   "unit": "mm2 per cutting level",
+   "confidence_0_to_1": 0.6,
+   "note": "Line plot of vehicle infarct area at 5 levels (points = level means 1-5); mean = unweighted average of the 5 level means; SEM per level not pooled so dispersion_value null (small error bars per level)"
+  },
+  {
+   "group_id": "R00223_g06",
+   "figure_id": "Fig 3C",
+   "panel": "C vehicle line (5 cutting levels)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00223_fig3C_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 349,
+    "v0": 0,
+    "p1": 58,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 159.8,
+   "err_px": null,
+   "mean": 16.26,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "points": [
+    6.44,
+    15.55,
+    21.31,
+    21.74,
+    16.24
+   ],
+   "n": 10,
+   "unit": "mm2 per cutting level",
+   "confidence_0_to_1": 0.6,
+   "note": "Line plot of vehicle infarct area at 5 levels (points = level means 1-5); mean = unweighted average of the 5 level means; SEM per level not pooled so dispersion_value null (small error bars per level)"
+  }
+ ]
+}

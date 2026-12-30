@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01252",
+ "groups": [
+  {
+   "group_id": "R01252_g01",
+   "figure_id": "Fig 2b",
+   "panel": "b",
+   "image": "data/raw/pdf_pages/fig_R01252_2b_D2.png",
+   "page": 25,
+   "calibration": {
+    "axis": "y",
+    "p0": 342,
+    "v0": 0,
+    "p1": 52,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 148,
+   "err_px": 139,
+   "mean": 26.76,
+   "dispersion_value": 1.24,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "Relative infarction volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "First (white) bar ORM1+/+"
+  },
+  {
+   "group_id": "R01252_g02",
+   "figure_id": "Fig 3b",
+   "panel": "b",
+   "image": "data/raw/pdf_pages/fig_R01252_3b_D2.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 305,
+    "v0": 0,
+    "p1": 54,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 130,
+   "err_px": 120,
+   "mean": 27.89,
+   "dispersion_value": 1.59,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "Relative infarction volume (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Control bar; error bar partly crossed by significance lines"
+  },
+  {
+   "group_id": "R01252_g03",
+   "figure_id": "Fig 3d",
+   "panel": "d",
+   "image": "data/raw/pdf_pages/fig_R01252_3d_D2.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 407,
+    "v0": 0,
+    "p1": 52,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 139,
+   "err_px": 125,
+   "mean": 18.87,
+   "dispersion_value": 0.99,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "Relative infarction volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Control (white) bar, day 7"
+  }
+ ]
+}

@@ -1,0 +1,715 @@
+BATCH b005 -- 50 records: R00201 .. R00250
+
+### R00201 | 2005 | Journal Article | Lang: English
+TI: Wavelet-based cluster analysis: data-driven grouping of voxel time courses with application to perfusion-weighted and pharmacological MRI of the
+    rat brain.
+AB: MRI time series experiments produce a wealth of information contained in two or three spatial dimensions that evolve over time. Such experiments
+    can, for example, localize brain response to pharmacological stimuli, but frequently the spatiotemporal characteristics of the cerebral response
+    are unknown a priori and variable, and thus difficult to evaluate using hypothesis-based methods alone. Here we used features in the temporal
+    dimension to group voxels with similar time courses based on a nonparametric discrete wavelet transform (DWT) representation of each time course.
+    Applying the DWT to each voxel decomposes its temporal information into coefficients associated with both time and scale. Discarding scales in the
+    DWT that are associated with high-frequency oscillations (noise) provided a straight-forward data reduction step and decreased the computational
+    burden. Optimization-based clustering was then applied to the remaining wavelet coefficients in order to produce a finite number of voxel
+    clusters. This wavelet-based cluster analysis (WCA) was evaluated using two representative classes of MRI neuroimaging experiments. In
+    perfusion-weighted MRI, following occlusion of the middle cerebral artery (MCAO), WCA differentiated healthy tissue and different regions within
+    the ischemic hemisphere. Following an acute cocaine challenge, WCA localized subtle differences in the pharmacokinetic profile of the cerebral
+    response. We conclude that WCA provides a robust method for blind analysis of time series image data.
+
+### R00202 | 2005 | Comparative Study Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Deficiency of PAR-2 gene increases acute focal ischemic brain injury.
+AB: The expression profile of the protease-activated receptor-2 (PAR-2) and effects of PAR-2 gene knockout (PAR-2 KO) on the infarct size were
+    investigated after 60 minutes of transient middle cerebral artery occlusion (tMCAO) in mice in relation to phosphorylated extracellular
+    signal-regulated kinase (p-ERK) and astrocyte activation. PAR-2 was normally distributed mainly in neurons of the central nervous system (CNS),
+    and strongly upregulated at 8-24 hours after tMCAO. Deficiency of PAR-2 gene significantly increased the infarct volume and the number of
+    TUNEL-positive cells at 24 hours of reperfusion. The strong neuronal expression of p-ERK was induced at 5 minutes as a peak after reperfusion in
+    wild-type mice, but the signal change was significantly reduced in PAR-2 KO mice. Astroglial activation was also greatly inhibited at 24 hours
+    after tMCAO in PAR-2 KO mice. These results show that the deficiency of PAR-2 gene increases the acute ischemic cerebral injury associating with
+    suppression of neuronal ERK activation and reactive astroglial activation.
+
+### R00203 | n/a | 2005 | Lang: 10.1016/j.expneurol.2004.09.005
+TI: Testing forelimb placing "across the midline"" reveals distinct
+AB: lesion-dependent patterns of recovery in rats."
+
+### R00204 | 2005 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Evolution of GADD34 expression after focal cerebral ischaemia.
+AB: GADD34, a stress response protein associated with cell rescue, DNA repair and apoptosis, is expressed in the ischaemic brain. The C-terminal
+    region of GADD34 has homology with the Herpes Simplex Virus protein, ICP34.5, which overcomes the protein synthesis block after viral infection by
+    actively dephosphorylating eukaryotic translation initiation factor 2alpha (eIF2alpha). The carboxy terminus of GADD34 is also capable of
+    dephosphorylating eIF2alpha and therefore has the capacity to restore the protein synthesis shutoff associated with ischaemia. This study examines
+    the distribution and time course of GADD34 expression after focal cerebral ischaemia. Focal ischaemia or sham procedure was carried out on
+    Sprague-Dawley rats with survival times of 4, 12, 24 h, 7 and 30 days. Brains were processed for histology and immunohistochemistry. Ischaemic
+    damage was mapped onto line diagrams and GADD34 positive cells counted in selected regions of cortex and caudate. GADD34 immunopositive cells
+    (mainly neurones), expressed as cells/mm2, were present in ischaemic brains at 4 h (e.g., peri-infarct cortex 20 +/- 5; contralateral cortex 3 +/-
+    1, P < 0.05). Of the time points examined, numbers of GADD34 positive cells were highest 24 h after ischaemia (peri-infarct cortex 31 +/- 7.3,
+    contralateral cortex 0.1 +/- 0.1, P < 0.05). Immunopositive cells, following a similar time course, were identified within the peri-infarct zone
+    in the caudate nucleus and in ipsilateral cingulate cortex (possibly as a consequence of cortical spreading depression). GADD34 positive cells did
+    not co-localise with a marker of irreversible cell death (TUNEL). Taken together, GADD34 positive cells in key neuroanatomical locations pertinent
+    to the evolving ischaemic lesion, the lack of co-localisation with TUNEL and the protein's known effects on restoring protein synthesis, repairing
+    DNA and involvement in ischaemic pre-conditioning suggests that it has the potential to influence cell survival in ischaemically compromised
+    tissue.
+
+### R00205 | n/a | an EEG burst suppression dose of etomidate | Lang: L-NAME (30 mg/kg)
+TI: The role of nitric oxide synthase inhibition in the adverse effects of etomidate in the setting of focal cerebral ischemia in rats.
+AB: We evaluated the effect of N(G)-nitro-L-arginine-methyl-ester (l-NAME, a nitric oxide synthase [NOS] inhibitor) and L-arginine (nitric oxide
+    substrate) on cerebral mitochondrial dysfunction (hereafter referred to as "injury"") after temporary middle cerebral artery occlusion (MCAo)
+    during halothane or etomidate anesthesia in spontaneously hypertensive rats. Sixty minutes before MCAo
+
+### R00206 | 2005 | Comparative Study Journal Article | Lang: English
+TI: Methanesulfonyl fluoride, an acetylcholinesterase inhibitor, attenuates simple learning and memory deficits in ischemic rats.
+AB: Methanesulfonyl fluoride (MSF), a highly selective CNS inhibitor of acetylcholinesterase, has been recently demonstrated to promote improvement in
+    cognitive performance in patients with senile dementia of Alzheimer type. Because a similar cognitive impairment may accompany stroke, we
+    investigated in the present study whether treatment with MSF could produce beneficial effects in adult rats subjected to an experimental stroke
+    model. Sprague-Dawley rats received transient 60 min intraluminal occlusion of the right middle cerebral artery (MCAo) and were given i.p.
+    injections of either MSF (1 mg/kg at 24 and 48 h post-MCAo and 0.3 mg/kg thereafter every other day) or the vehicle, peanut oil, for 4 weeks.
+    Behavioral tests and biochemical assays were performed at 28 days post-surgery. MSF treatment produced about 90% inhibition of
+    acetylcholinesterase in the brain. Ischemic animals that received the vehicle displayed significant elevated body swing biased activity (84.8 +/-
+    10%) and significantly prolonged acquisition (398 +/- 62 s) and shortened retention (79 +/- 26 s) of the passive avoidance task. Interestingly,
+    while the ischemic animals that received the MSF exhibited elevated body swing biased activity (87.7 +/- 8%), they performed significantly better
+    in the passive avoidance task (255 +/- 36 s and 145 +/- 18 s in acquisition and retention) than the vehicle-treated animals. Moreover, whereas
+    brains from both groups of animals revealed similar extent and degree of cerebral infarction, the MSF-treated ischemic animals showed more intense
+    immunoreactivity, as well as a significantly higher number (10-15% increase) of septal choline acetyltransferase-positive cells than the
+    vehicle-treated ischemic animals. These results show that MSF, possibly by preserving a functional cholinergic system, attenuated stroke-induced
+    deficits in a simple learning and memory task.
+
+### R00207 | 2005 | Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Research Support, U.S. Gov't, P.H.S. | Lang: English
+TI: Leukocyte-derived matrix metalloproteinase-9 mediates blood-brain barrier breakdown and is proinflammatory after transient focal cerebral
+    ischemia.
+AB: Results of recent studies reveal vascular and neuroprotective effects of matrix metalloproteinase-9 (MMP-9) inhibition and MMP-9 gene deletion in
+    experimental stroke. However, the cellular source of MMP-9 produced in the ischemic brain and the mechanistic basis of MMP-9-mediated brain injury
+    require elucidation. In the present study, we used MMP-9-/- mice and chimeric knockouts lacking either MMP-9 in leukocytes or in resident brain
+    cells to test the hypothesis that MMP-9 released from leukocytes recruited to the brain during postischemic reperfusion contributes to this injury
+    phenotype. We also tested the hypothesis that MMP-9 promotes leukocyte recruitment to the ischemic brain and thus is proinflammatory. The extent
+    of blood-brain barrier (BBB) breakdown, the neurological deficit, and the volume of infarction resulting from transient focal stroke were
+    abrogated to a similar extent in MMP-9-/- mice and in chimeras lacking leukocytic MMP-9 but not in chimeras with MMP-9-containing leukocytes.
+    Zymography and Western blot analysis from these chimeras confirmed that the elevated MMP-9 expression in the brain at 24 h of reperfusion is
+    derived largely from leukocytes. MMP-9-/- mice exhibited a reduction in leukocyte-endothelial adherence and a reduction in the number of
+    neutrophils plugging capillaries and infiltrating the ischemic brain during reperfusion; microvessel immunopositivity for collagen IV was also
+    preserved in these animals. These latter results document proinflammatory actions of MMP-9 in the ischemic brain. Overall, our findings implicate
+    leukocytes, most likely neutrophils, as a key cellular source of MMP-9, which, in turn, promotes leukocyte recruitment, causes BBB breakdown
+    secondary to microvascular basal lamina proteolysis, and ultimately contributes to neuronal injury after transient focal stroke.
+
+### R00208 | 2005 | Journal Article | Lang: English
+TI: Normobaric hyperoxia extends the reperfusion window in focal cerebral ischemia.
+AB: A major limitation in thrombolysis for acute ischemic stroke is the restricted time window for safe and effective therapy. Any method that can
+    extend the reperfusion time window would be important. In this study, we show that normobaric hyperoxia extends the time window for effective
+    reperfusion from 1 to 3 hours in rats subjected to focal cerebral ischemia. Normobaric hyperoxia did not increase cellular markers of superoxide
+    generation or brain levels of matrix metalloproteinase-9. Normobaric hyperoxia may be a clinically feasible adjunct method for significantly
+    increasing the time window for effective thrombolytic therapy in acute ischemic stroke.
+
+### R00209 | 2005 | Journal Article | Lang: English
+TI: DY-9760e, a calmodulin antagonist, reduces brain damage after permanent focal cerebral ischemia in cats.
+AB: DY-9760e (3-[2-[4-(3-chloro-2-methylphenyl)-1-piperazinyl]ethyl]-5,6-dimethoxy-1-(4-imidazolylmethyl)-1H-indazole dihydrochloride 3.5 hydrate), a
+    calmodulin antagonist, provides protection against Ca(2+) overload-associated cytotoxicity and brain injury after cerebral ischemia in rats. In
+    this study, we assessed the effect of DY-9760e on ischemic infarct volume in cats subjected to permanent focal cerebral ischemia. DY-9760e was
+    infused for 6 h, beginning 5 min after occlusion of the middle cerebral artery. The infarct volume was measured at the end of drug infusion.
+    DY-9760e, at the dose of 0.25 but not 0.1 mg/kg/h, significantly reduced cerebral infarct volume without affecting any physiological parameters,
+    and its protective effect was mainly evident in the cerebral cortex, where the penumbra, a salvageable zone, exists. The present study
+    demonstrates that DY-9760e protects against brain injury after focal ischemia in a gyrencephalic animal as well as in the rodents reported
+    previously and suggests its therapeutic value for the treatment of acute stroke.
+
+### R00210 | 2005 | Comparative Study Journal Article | Lang: English
+TI: Spatial resolution of calpain-catalyzed proteolysis in focal cerebral ischemia.
+AB: Transient forebrain ischemia induces calpain-mediated degradation of the neuronal cytoskeleton, alpha-fodrin, and this results in ischemic
+    neuronal death. In this study, we investigated the spatial distribution and temporal changes of calpain-catalyzed alpha-fodrin proteolysis in
+    focal cerebral ischemia and examined the effects of a calpain inhibitor. Ischemia was induced in gerbils by 3-h middle cerebral artery occlusion
+    followed by reperfusion. Animals were divided into four groups: a sham-operated group, an ischemic group, a vehicle-treated group, and a calpain
+    inhibitor-treated group. Intravenous injections of vehicle or calpain inhibitor I were administered 30 min before ischemia. Infarct volumes were
+    measured 1 day after reperfusion and the spatial distribution of calpain-catalyzed alpha-fodrin proteolysis was investigated by
+    immunohistochemistry 15 min, 1 h, 4 h, and 1 day after reperfusion. Infarct volume (mean +/- SD) in the ischemic group and the vehicle-treated
+    group was 204.6 +/- 19.1 mm3 and 212.4 +/- 16.3 mm3, respectively, and the calpain inhibitor I reduced the infarct volume [149.4 +/- 25.2 mm3 (P <
+    0.05)]. Immunoblot analysis demonstrated that calpain inhibitor reduced proteolysis. Ischemia induced fodrin proteolysis in the ischemic core and
+    the peri-infarct zone within 15 min after reperfusion, with proteolysis developing quickly in the ischemic core and more slowly in the
+    peri-infarct zone. Proteolysis preceded neuronal death in the peri-infarct zone. Calpain inhibitor I ameliorated neuronal death in the
+    peri-infarct zone but not in the ischemic core. Thus, calpain plays a pivotal role on focal ischemia as well as in global ischemia.
+
+### R00211 | 2005 | Comparative Study Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Decomposition and long-lasting downregulation of extracellular matrix in perineuronal nets induced by focal cerebral ischemia in rats.
+AB: The upregulation of extracellular matrix components, especially chondroitin sulfate proteoglycans, after brain injury and stroke is known to
+    accompany the glial reaction, forming repellent scars that hinder axonal growth and the reorganization of the injured neuronal networks. The
+    extracellular matrix associated with perineuronal nets (PNs) in the primarily injured and remote regions has not yet been systematically analyzed.
+    We use the model of permanent middle cerebral artery occlusion (MCAO) to investigate the acute and long-lasting consequences of ischemia for PNs,
+    related to the damage of neurons and reactions of glial cells, in spontaneously hypertensive rats. Extracellular matrix components associated with
+    PNs around cortical interneurons and neurons in thalamic nuclei were characterized 1, 7, 14, and 35 days after MCAO, using Wisteria floribunda
+    agglutinin (WFA) staining and immunocytochemistry. The degradation of PNs in the infarct core was initiated by loss of WFA-binding matrix
+    components, indicating the cleavage of glycosaminoglycan chains of chondroitin sulfate proteoglycans. Immunostaining showed the subsequent removal
+    of proteoglycan core proteins within the extending microglia/macrophage invasion zone lasting for 2 weeks after MCAO. In the cortical periinfarct
+    region, delineated by an astrocytic scar against the infarct core, the number of WFA-stained and proteoglycan core protein-immunoreactive PNs was
+    permanently reduced. In the homolateral ventroposterior thalamus, the delayed decrease in perineuronal matrix was related to the distribution
+    pattern of activated microglia and massive neuronal degeneration. It can be concluded from these results that complementary to the known
+    upregulation of matrix components in the glial scar, deficits in the expression of the neuron-associated extracellular matrix develop in the
+    periinfarct and remote regions. These deficits may contribute to the long-lasting functional impairments after stroke.
+
+### R00212 | 2005 | Journal Article | Lang: English
+TI: Release of bradykinin and expression of kinin B2 receptors in the brain: role for cell death and brain edema formation after focal cerebral
+    ischemia in mice.
+AB: Pharmacological studies using bradykinin B2 receptor antagonists suggest that bradykinin, an early mediator of inflammation and the main
+    metabolite of the kallikrein-kinin system, is involved in secondary brain damage after cerebral ischemia. However, the time-course of bradykinin
+    production and kinin receptor expression as well as the conclusive role of bradykinin B2 receptors for brain damage after experimental stroke have
+    not been elucidated so far. C57/Bl6 mice were subjected to 45 mins of middle cerebral artery occlusion (MCAO) and 2, 4, 8, 24, and 48 h later
+    brains were removed for the analysis of tissue bradykinin concentration and kinin B2 receptor mRNA and protein expression. Brain edema, infarct
+    volume, functional outcome, and long-term survival were assessed in WT and B2-/- mice 24 h or 7 days after MCAO. Tissue bradykinin was maximally
+    increased 12 h after ischemia (three-fold), while kinin B2 receptor mRNA upregulation peaked 24 to 48 h after MCAO (10- to 12-fold versus naïve
+    brain tissue). Immunohistochemistry revealed that kinin B2 receptors were constitutively and widely expressed in mouse brain, were upregulated 2 h
+    after ischemia in cells showing signs of ischemic damage, and remained upregulated in the penumbra up to 24 h after ischemia. B2-/- mice had
+    improved motor function (P<0.05), smaller infarct volumes (-38%; P<0.01), developed less brain edema (-87%; P<0.05), and survived longer (P<0.01)
+    as compared with wild-type controls. The current results show that bradykinin is produced in the brain, kinin B2 receptors are upregulated on
+    dying cells, and B2 receptors are involved in cell death and brain edema formation after experimental stroke.
+
+### R00213 | 2005 | Comparative Study Journal Article | Lang: English
+TI: The intraluminal thread model revisited: rat strain differences in local cerebral blood flow.
+AB: There are major differences in the outcome of focal cerebral ischemia between rat strains. This study aimed to investigate whether inter-strain
+    differences exist in the local cerebral blood flow, changes produced by intraluminal middle cerebral artery occlusion (MCAO). Fifty-four male
+    Long-Evans, Sprague-Dawley or Wistar rats were subjected to 60 minutes of transient MCAO, carried out with a silicone-coated 4-0 nylon
+    monofilament. Local cerebral blood flow was monitored on the parietal cortex with laser-Doppler flowmetry. The decrease in local cerebral blood
+    flow during the first 20 minutes of occlusion was significantly greater in Long-Evans (74.6 +/- 8.9%) than in Sprague-Dawley (50.7 +/- 26.8%) and
+    Wistar (49.0 +/- 21.9%) rats. Strain differences in local cerebral blood flow reduction were maintained, or increased, throughout the occlusion
+    period. These results show that the intraluminal model of MCAO produces a more pronounced, persistent and stable local cerebral blood flow
+    reduction, with less interanimal variability, in Long-Evans than in Sprague-Dawley or Wistar rats.
+
+### R00214 | 2005 | Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Research Support, U.S. Gov't, P.H.S. | Lang: English
+TI: Oxidative stress transiently decreases the IKK complex (IKKalpha, beta, and gamma), an upstream component of NF-kappaB signaling, after transient
+    focal cerebral ischemia in mice.
+AB: Nuclear factor-kappaB (NF-kappaB) has a central role in coordinating the expression of a wide variety of genes that control cerebral ischemia.
+    Although there has been intense research on NF-kappaB, its mechanisms in the ischemic brain have not been clearly elucidated. We investigated the
+    temporal profile of NF-kappaB-related genes using a complementary DNA array method in wild-type mice and human copper/zinc-superoxide dismutase
+    transgenic (SOD 1 Tg) mice that had low-level reactive oxygen species (ROS) by scavenging superoxide. Our DNA array showed that IkappaB kinase
+    (IKK) complex (IKKalpha, beta, and gamma) mRNA in the wild-type mice was decreased as early as 1 h after reperfusion, after 30 mins of transient
+    focal cerebral ischemia (tFCI). In contrast, tFCI in the SOD1 Tg mice caused an increase in the IKK complex. The IKK complex protein levels were
+    also drastically decreased at 1 h in the wild-type mice, but did not change in the SOD 1 Tg mice throughout the 7 days. Electrophoretic mobility
+    shift assay revealed activation of NF-kappaB DNA binding after tFCI in the wild-type mice. Nuclear factor-kappaB activation occurred at the same
+    time, as did the phosphorylation and degradation of the inhibitory protein IkappaBalpha. However, SOD 1 prevented NF-kappaB activation, and
+    phosphorylation and degradation of IkappaBalpha after tFCI. Superoxide production and ubiquitinated protein in the SOD 1 Tg mice were also lower
+    than in the wild-type mice after tFCI. These results suggest that ROS are implicated in transient downregulation of IKKalpha, beta, and gamma in
+    cerebral ischemia.
+
+### R00215 | 2005 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: VEGF protects brain against focal ischemia without increasing blood--brain permeability when administered intracerebroventricularly.
+AB: Delayed administration of vascular endothelial growth factor (VEGF) promotes functional recovery after focal cerebral ischemia. However, early
+    intravenous injection of VEGF increases blood-brain barrier (BBB) leakage, hemorrhagic transformation and infarct volume whereas its application
+    to cortical surface is neuroprotective. We have investigated whether or not early intracerebroventricular administration of VEGF could replicate
+    the neuroprotective effect observed with topical application and the mechanism of action of this protection. Mice were subjected to 90 mins middle
+    cerebral artery (MCA) occlusion and 24 h of reperfusion. Vascular endothelial growth factor (8 ng, intracerebroventricular) was administered 1 or
+    3 h after reperfusion. Compared with the vehicle-treated (intracerebroventricular) group, VEGF decreased the infarct volume along with BBB leakage
+    in both treatment groups. Neurologic disability scores improved in parallel to the changes in infarct volume. Independently of the decrease in
+    infarct size, VEGF also reduced the number of TUNEL-positive apoptotic neurons. Phospo-Akt levels were significantly higher in ischemic
+    hemispheres of the VEGF-treated mice. Contrary to intracerebroventricular route, intravenous administration of VEGF (15 microg/kg) enhanced the
+    infarct volume as previously reported for the rat. In conclusion, single intracerebroventricular injection of VEGF protects brain against ischemia
+    without adversely affecting BBB permeability, and has a relatively long therapeutic time window. This early neuroprotective action, observed well
+    before recovery-promoting actions such as angiogenesis, possibly involves activation of the PI-3-Akt pathway.
+
+### R00216 | 2005 | Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Research Support, U.S. Gov't, P.H.S. | Lang: English
+TI: The administration of cobra venom factor reduces post-ischemic cerebral injury in adult and neonatal rats.
+AB: The role of complement in post-ischemic cerebral injury is incompletely understood. Therefore, experiments were designed to test the effect of
+    complement depletion on cerebral infarct volume in adult rats and cerebral atrophy in neonatal rats. Cerebral infarcts were induced in adult rats
+    by transient filamentous occlusion of the right middle cerebral artery (MCAO). Cerebral atrophy was induced by subjecting 7-day-old rats to
+    ligation of the right common carotid artery followed by 2.5h of hypoxia (8% O2). Forty-eight hours after MCAO, coronal sections of adult brains
+    were obtained and stained with 2,3,5-triphenyl tetrazolium chloride. The infant rat brains were removed for analysis 6 weeks after the
+    hypoxic-ischemic insult. Volumes of infarcts and normal hemispheric parenchyma were quantified by computer-based planimetry. Twenty-four hours
+    prior to MCAO (adults) or hypoxia-ischemia (neonates), each animal received an i.p. injection of either 1 mcg/g body weight cobra venom factor
+    (CVF; adult n=11; neonatal n=20) or normal saline (adult n=12; neonatal n=24). In the neonates, a second dose of CVF or saline was administered 2
+    days after hypoxia-ischemia. The administration of CVF significantly reduced: (1) post-ischemic cerebral infarct volume in the adults and (2)
+    post-hypoxic-ischemic cerebral atrophy in the neonates. Therefore, complement activation augmented post-ischemic cerebral injury in adult and
+    neonatal rats. Complement depletion induced by CVF significantly reduced post-ischemic cerebral infarct volume and atrophy in adult and neonatal
+    rats.
+
+### R00217 | 2005 | Comparative Study Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Involvement of gamma protein kinase C in estrogen-induced neuroprotection against focal brain ischemia through G protein-coupled estrogen
+    receptor.
+AB: The neuroprotective effects of estrogen were studied in the ischemic model mice by 90 min transient unilateral middle cerebral artery occlusion
+    (MCAO) followed by 22.5 h reperfusion. The total infarct size in C57BL/6 female mice after MCAO and reperfusion was significantly smaller than
+    that in male mice. Intraperitoneal injection of estrogen after the start of reperfusion significantly reduced the infarct volume in the male mice.
+    However, no significant gender difference was found in total infarct size in gamma protein kinase C (PKC)-knockout mice, suggesting that the
+    neuroprotective effects of estrogen are due to the activation of a specific subtype of PKC, gammaPKC, a neuron-specific PKC subtype, in the brain.
+    We demonstrated that exogenous estrogen-induced neuroprotection was attenuated in gammaPKC-knockout mice. Immunocytochemical study showed that
+    gammaPKC was translocated to nerve fiber-like structures when observed shortly after MCAO and reperfusion. We also visualized the rapid and
+    reversible translocation of gammaPKC-GFP (green fluorescent protein) by estrogen stimulation in living CHO-K1 cells. These results suggest that
+    the activation of gammaPKC through the G-protein-coupled estrogen receptors on the plasma membrane is involved in the estrogen-induced
+    neuroprotection against focal brain ischemia.
+
+### R00218 | 2005 | Comparative Study Journal Article | Lang: English
+TI: Minocycline inhibits oxidative stress and decreases in vitro and in vivo ischemic neuronal damage.
+AB: The neuroprotective effects of minocycline-which is broadly protective in neurologic-disease models featuring cell death and is being evaluated in
+    clinical trials-were investigated both in vitro and in vivo. For the in vivo study, focal cerebral ischemia was induced by permanent middle
+    cerebral artery occlusion in mice. Minocycline at 90 mg/kg intraperitoneally administered 60 min before or 30 min after (but not 4 h after) the
+    occlusion reduced infarction, brain swelling, and neurologic deficits at 24 h after the occlusion. For the in vitro studies, we used
+    cortical-neuron cultures from rat fetuses in which neurotoxicity was induced by 24-h exposure to 500 microM glutamate. Furthermore, the effects of
+    minocycline on oxidative stress [such as lipid peroxidation in mouse forebrain homogenates and free radical-scavenging activity against
+    diphenyl-p-picrylhydrazyl (DPPH)] were evaluated to clarify the underlying mechanism. Minocycline significantly inhibited glutamate-induced cell
+    death at 2 microM and lipid peroxidation and free radical scavenging at 0.2 and 2 microM, respectively. These findings indicate that minocycline
+    has neuroprotective effects in vivo against permanent focal cerebral ischemia and in vitro against glutamate-induced cell death and that an
+    inhibition of oxidative stress by minocycline may be partly responsible for these effects.
+
+### R00219 | 2005 | Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Research Support, U.S. Gov't, P.H.S. | Lang: English
+TI: Minocycline confers early but transient protection in the immature brain following focal cerebral ischemia-reperfusion.
+AB: The incidence of neonatal stroke is high and currently there are no strategies to protect the neonatal brain from stroke or reduce the sequelae.
+    Agents capable of modifying inflammatory processes hold promise. We set out to determine whether delayed administration of one such agent,
+    minocycline, protects the immature brain in a model of transient middle cerebral artery (MCA) occlusion in 7-day-old rat pups. Injury volume in
+    minocycline (45 mg/kg/dose, beginning at 2 h after MCA occlusion) and vehicle-treated pups was determined 24 h and 7 days after onset of
+    reperfusion. Accumulation of activated microglia/macrophages, phosphorylation of mitogen-activated protein kinase (MAPK) p38 in the brain, and
+    concentrations of inflammatory mediators in plasma and brain were determined at 24 h. Minocycline significantly reduced the volume of injury at 24
+    h but not 7 days after transient MCA occlusion. The beneficial effect of minocycline acutely after reperfusion was not associated with changed ED1
+    phenotype, nor was the pattern of MAPK p38 phosphorylation altered. Minocycline reduced accumulation of IL-1beta and CINC-1 in the systemic
+    circulation but failed to affect the increased levels of IL-1beta, IL-18, MCP-1 or CINC-1 in the injured brain tissue. Therefore, minocycline
+    provides early but transient protection, which is largely independent of microglial activation or activation of the MAPK p38 pathway.
+
+### R00220 | 2005 | Journal Article | Lang: English
+TI: Down-regulation of the sodium channel Na(v)1.1 alpha-subunit following focal ischemic brain injury in rats: in situ hybridization and
+    immunohistochemical analysis.
+AB: Change in sodium channel (NaCh) activity can play a role in reorganization, recovery, or possibly excitotoxic damage after CNS injury. Alteration
+    of sodium channel function has been reported to occur in a variety of neuropathological states including epilepsy and brain injury. Previously we
+    reported that out of five NaCh alpha subunit genes that were down-regulated, Na(v)1.1 exhibited the most dramatic and sustained alterations
+    following focal cerebral ischemia in the rat. In the present study, we evaluated the acute spatial and temporal time course distribution of
+    Na(v)1.1 mRNA (in situ hybridization) and protein (immunohistochemistry) following ischemic brain injury. Male rats were subjected to 2 h of
+    middle cerebral artery occlusion (MCAo) followed by reperfusion and brain tissue was collected at 2, 6, 24, and 48 h post-MCAo. Analysis of brain
+    tissue revealed a qualitative drop in both mRNA and protein levels of Na(v)1.1 throughout ischemic regions, beginning at the early stage of injury
+    (6 h) with dramatic losses at later stages (24 and 48 h). Quantitative cell counts and optical density measurements indicated significant
+    decreases in the percent of brain cells immunoreactive for Na(v)1.1 as well as a loss of signal in those cells positive for Na(v)1.1 in the
+    injured cortex and striatum as compared to the contralateral hemisphere. Double labeling with NeuN and Na(v)1.1 immunoflouresence confirmed that
+    the predominate loss of Na(v)1.1 immunoreactivity was in neurons. In conclusion, these data map the time-dependent loss of Na(v)1.1 mRNA and
+    protein following focal ischemic brain injury in the rat out to 48 h post-injury.
+
+### R00221 | 2005 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: CSF hypocretin-1/orexin-A concentrations in patients with subarachnoid hemorrhage (SAH).
+AB: The aim of this study was to examine the role of the hypothalamic hypocretin/orexin system in complications of delayed ischemic neuronal deficit
+    (DIND) resulting from symptomatic vasospasm in patients with aneurysmal subarachnoid hemorrhage (SAH). CSF hypocretin-1/orexin-A levels were
+    measured in 15 SAH patients. DIND complications occurred in seven patients with symptomatic vasospasm. Hypocretin-1/orexin-A levels were low in
+    SAH patients during the 10 days following the SAH event. CSF hypocretin-1/orexin-A levels were lower in patients with DIND complications than in
+    those who did not develop DIND. A significant transient decline in CSF hypocretin-1/orexin-A levels was also observed at the onset of DIND in all
+    patients with symptomatic vasospasm. The reduced hypocretin/orexin production observed in SAH patients may reflect reduced brain function due to
+    the decrease in cerebral blood flow. These results, taken together with recent experimental findings in rats that indicate hypocretin receptor 1
+    (orexin 1 receptor) mRNA and protein are elevated following middle cerebral artery occlusion, suggest that a reduction in hypocretin/orexin
+    production in SAH and DIND patients is associated with alterations in brain hypocretin/orexin signaling in response to ischemia.
+
+### R00222 | 2005 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Aggravation of ischemic brain injury by prion protein deficiency: role of ERK-1/-2 and STAT-1.
+AB: The cellular isoform of prion protein, PrPc, may confer neuroprotection in the brain, according to recent studies. To elucidate the role of PrPc
+    in stroke pathology, we subjected PrPc-knockout (Prnp(0/0)), wild-type and PrPc-transgenic (tga20) mice to 30 min of intraluminal middle cerebral
+    artery occlusion, followed by 3, 24 or 72 h reperfusion, and examined how PrPc levels influence brain injury and cell signaling. In
+    immunohistochemical experiments and Western blots, we show that PrPc expression is absent in the brains of Prnp(0/0) mice, detectable in wild-type
+    controls and approximately 4.0-fold elevated in tga20 mice. We provide evidence that PrPc deficiency increases infarct size by approximately 200%,
+    while transgenic PrPc restores tissue viability, albeit not above levels in wild-type animals. To elucidate the mechanisms underlying
+    Prnp(0/0)-induced injury, we performed Western blots, which revealed increased activities of ERK-1/-2, STAT-1 and caspase-3 in ischemic brains of
+    Prnp(0/0)mice. Our data suggest a role of cytosolic signaling pathways in Prnp(0/0)-induced cell death.
+
+### R00223 | 2005 | Comparative Study Journal Article | Lang: English
+TI: The AMPA-antagonist talampanel is neuroprotective in rodent models of focal cerebral ischemia.
+AB: Cerebroprotection after administration of glutamate receptor antagonists has been well documented. The present study is intended to determine
+    whether the non-competitive alpha-amino-3-hydroxy-methyl-4-isoxazolyl-propionic acid (AMPA) receptor antagonist talampanel, known as antiepileptic
+    drug, has neuroprotective effects in stroke models in rodents. The infarct size was measured in three models of stroke by
+    2,3,5-triphenyltetrazolium chloride staining. Therapeutic time window was also examined in rats subjected to 1h middle cerebral artery occlusion.
+    The degree of neuroprotection was tested in mice, using 1.5, 2 h or permanent middle cerebral artery occlusions. Effect on photochemically induced
+    thrombosis was investigated in rats applying 30 min time window after brain irradiation. Talampanel reduced the infarct size by 47.3% (p<0.01)
+    after a 30 min delay and 48.5% (p<0.01) after 2 h delay following middle cerebral artery occlusion in rats. In mice, talampanel reduced the
+    extension of the infarcted tissue at the levels of striatum and hippocampus by 44.5% (p<0.05) and 39.3% (p<0.01) after 1.5 h transient ischemia
+    and still caused 37.0% (p<0.05) and 37.0% (p<0.05) inhibitions when 2 h occlusion was applied. In photothrombosis talampanel showed a 40.1%
+    (p<0.05) inhibition. Protective actions of talampanel in various stroke models, in rats and mice, suggest a possible therapeutic role of the
+    compound in stroke patients.
+
+### R00224 | 2005 | Journal Article | Lang: English
+TI: Transformation of diffuse beta-amyloid precursor protein and beta-amyloid deposits to plaques in the thalamus after transient occlusion of the
+    middle cerebral artery in rats.
+AB: BACKGROUND AND PURPOSE:  The present study examined the long-term presence of beta-amyloid precursor protein (APP) and beta-amyloid (Abeta)
+    accumulation in the rat thalamus after focal cerebral ischemia. METHODS:  Male Wistar rats were subjected to transient middle cerebral artery
+    occlusion (MCAO) for 2 hours. Sensorimotor outcome was assessed using a tapered/ledged beam-walking task after operation. The distribution of APP
+    and Abeta was examined immunohistochemically at 1 week, 1 month, and 9 months after MCAO. RESULTS:  MCAO caused a long-lasting deficit in forelimb
+    and hind limb function assessed using the beam-walking test. Histologic examination revealed a transient increase in APP and Abeta staining in
+    axons in the corpus callosum and in neurons at the border of the ischemic region. APP and Abeta deposits persisted in the thalamic nuclei
+    (ventroposterior lateral and ventroposterior medial nuclei), eventually leading to dense plaque-like deposits by the end of the 9-month follow-up.
+    The deposits were surrounded by an astroglial scar. The deposits were positive for Abeta and N-terminal APP, but not for C-terminal APP.
+    Antibodies against the C-terminal of Abeta, ie, Abeta42 and Abeta40, showed a preferential staining for Abeta42. Congo red or thioflavine S did
+    not stain the deposits. CONCLUSIONS:  The present results demonstrated the persistent presence and aggregation of APP and Abeta, or their
+    fragments, to dense plaque-like deposits in the ventroposterior lateral and ventroposterior medial nuclei of rats subjected to focal cerebral
+    ischemia.
+
+### R00225 | 2005 | Journal Article | Lang: English
+TI: Pharmacokinetics of repinotan in healthy and brain injured animals.
+AB: Repinotan hydrochloride (repinotan) is a highly potent and selective 5-HT(1A) full receptor agonist. The ability of repinotan to cross the
+    blood-brain barrier (BBB) and penetrate into rat brain tissue was investigated, because rapid penetration into brain tissue is thought to be
+    essential for neuroprotective efficacy. Intravenous (i.v.) repinotan was rapidly distributed into brain, and the distribution equilibrium between
+    blood and brain was reached immediately after the start of infusion. Free concentrations of repinotan were identical in brain and plasma,
+    indicating that repinotan crosses the BBB freely in both directions with diffusion as a driving force. The brain concentration of repinotan was
+    determined by the free plasma concentration. Thus, the total plasma concentration of repinotan (sum of bound and unbound compound) is only
+    indicative for the brain concentration as long as the unbound fraction remains constant. Metabolites of repinotan do not penetrate the BBB and are
+    retained in the perfusing blood due to their increased polarity. The penetration of [14C] repinotan into ischemic areas of the brain was dependent
+    on time. In studies using injured animals (pMCAO), high levels of [14C] repinotan could be detected in ischemic areas when the compound was
+    administered up to 5 h post injury. [14C] repinotan radioactivity could no longer be detected in ischemic areas when administered 18 h after
+    pMCA-O. After the end of infusion, repinotan was rapidly and completely eliminated from rat brains. Elimination occurred in parallel from plasma
+    and brain with half-lives of about 1 h. In conclusion, repinotan rapidly and to a considerable extent penetrates into brain tissue of healthy and
+    injured animals.
+
+### R00226 | 2005 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Stroke-induced neurogenesis in aged brain.
+AB: BACKGROUND AND PURPOSE:  Stroke induced by middle cerebral artery occlusion (MCAO) triggers increased neurogenesis in the damaged striatum and
+    nondamaged hippocampus of young adult rodents. We explored whether stroke influences neurogenesis similarly in the aged brain. METHODS:  Young
+    adult (3 months) and old (15 months) rats were subjected to 1 hour of MCAO, and new cells were labeled by intraperitoneal injection of
+    5-bromo-2'-deoxyuridine 5'-monophosphate (BrdU), a marker for dividing cells, for 2 weeks thereafter. Animals were euthanized at 7 weeks after the
+    insult, and neurogenesis was assessed immunocytochemically with antibodies against BrdU and neuronal markers with epifluorescence or confocal
+    microscopy. RESULTS:  Young and old rats exhibited the same increased numbers of new striatal neurons after stroke, despite basal cell
+    proliferation in the subventricular zone being reduced in the aged brain. In contrast, both the number of stroke-generated granule cells and basal
+    neurogenesis in the dentate subgranular zone were lower in old compared with young animals. Also, the ability of newly formed cells to
+    differentiate into neurons was impaired in the aged dentate gyrus. CONCLUSIONS:  Basal neurogenesis is impaired in the subgranular and
+    subventricular zones of aged animals, but both regions react to stroke with increased formation of new neurons. The magnitude of striatal
+    neurogenesis after stroke is similar in young and old animals, indicating that this potential mechanism for self-repair also operates in the aged
+    brain.
+
+### R00227 | 2005 | Comparative Study Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Long-term protective effect of atorvastatin in permanent focal cerebral ischemia.
+AB: Statins exert beneficial effects in brain diseases including stroke. Here, we investigated whether oral prophylactic atorvastatin provides
+    long-term neuroprotection and functional recovery in permanent middle cerebral artery occlusion (pMCAO), and whether cerebral hemodynamics are
+    affected. Male Long-Evans rats were treated with 10 mg/kg oral atorvastatin for 14 days and subjected to pMCAO. Cerebral hemodynamics were
+    measured by bolus tracking MRI and laser Doppler flowmetry (LDF). Infarct volume was quantified at 1 week by T2-MRI and at 3 weeks by histology.
+    Rats were also subjected to neuroscoring and cylinder test. The number of animals per group was 10. The infarct volumes were 100.8 +/- 8.2 and
+    47.3 +/- 5.5 mm(3) in vehicle, and 68.7 +/- 11.0 and 28.6 +/- 3.82 mm(3) in atorvastatin group at 7 and 21 days post-ischemia, respectively (mean
+    +/- SEM). Atorvastatin significantly reduced infarct volume both at 7 and 21 days (P = 0.04 and 0.03, respectively, 1-way ANOVA). Interestingly,
+    no improvement in cerebral hemodynamic parameters was observed in atorvastatin treated animals. The vehicle group recovered normal neuroscore at
+    day 13, whereas atorvastatin group recovered already at day 10 after pMCAO. All treatment groups preferred to use the unaffected forelimb for
+    rearing in Cylinder test, whereas the defected forelimb use was minimal in all groups. These results suggest that oral atorvastatin protects
+    cerebral tissue against the subsequent pMCAO without influencing cerebral hemodynamic parameters, and it may well be that persons with ongoing
+    atorvastatin treatment benefit in the incidence of stroke.
+
+### R00228 | 2005 | Comparative Study Journal Article | Lang: English
+TI: Differences in ischemic lesion evolution in different rat strains using diffusion and perfusion imaging.
+AB: BACKGROUND AND PURPOSE:  Interstrain differences in the temporal evolution of ischemia after middle cerebral artery occlusion (MCAO) in rats may
+    considerably influence the results of experimental stroke research. We investigated, in 2 commonly used rat strains (Sprague-Dawley [SD] and
+    Wistar-Kyoto [WK]), the spatiotemporal evolution of ischemia after permanent suture MCAO using diffusion and perfusion imaging. METHODS:  Serial
+    measurements of quantitative cerebral blood flow (CBF) and apparent diffusion coefficient (ADC) were performed up to 210 min after MCAO. Lesion
+    volumes were calculated by using previously established viability thresholds and correlated with infarct volume defined by
+    2,3,5-triphenyltetrazolium chloride staining 24 hours after MCAO. RESULTS:  While the ADC-derived lesion volume increased rapidly during the first
+    120 min after MCAO and essentially stopped growing after 3 hours in SD rats, ADC lesion in WK rats increased progressively during the entire
+    210-min period and was significantly smaller at all time points (P<0.05). The abnormal perfusion volume correlated highly with the TTC-defined
+    infarct size in both groups. In WK rats, the abnormal perfusion volume was significantly larger than the abnormal diffusion volume up to 90 min
+    after MCAO (P<0.001), whereas the diffusion/perfusion mismatch was significant (P<0.001) only at 45 min in SD rats. ADC-CBF scatterplots analysis
+    revealed a slower and less robust ADC decline over time in WK rats in pixels with severe (<20% of normal) and moderate (21 to 40% of normal) CBF
+    reduction. CONCLUSIONS:  This study demonstrated substantial differences in acute ischemic lesion evolution between SD and WK rats. These
+    interstrain variations must be taken into account when assessing new therapeutic approaches on ischemic lesion evolution in the rat MCAO model.
+
+### R00229 | 2005 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: The Neuroprotection of puerarin against cerebral ischemia is associated with the prevention of apoptosis in rats.
+AB: Previous work has shown that puerarin (Pur), extracted from the dried root of Pueraria lobata (Wild) Ohwi, increases cerebral blood flow in dogs
+    and attenuates cerebral and spinal cord injury resulting from ischemia and reperfusion in rats and rabbits. The present study further demonstrates
+    the neuroprotective effects of Pur on cerebral ischemic injury in rats and the mechanisms underlying the protective effects. Male Sprague-Dawley
+    rats were subjected to middle cerebral artery occlusion (MCAo) for 50 min followed by reperfusion for 24 h. Pur (50, 100 mg/kg, i.p) was
+    administered at the onset of MCAo. Twenty-four hours after reperfusion, neurological deficits were evaluated in Pur- and vehicle-treated rats. The
+    infarct volume and edema ratios were assessed from stained brain slices. The results showed that Pur (100 mg/kg) markedly decreased the infarct
+    volume by 34 % ( P < 0.01) in cerebral cortex and improved the neurological functions ( P < 0.05) after MCAo. Furthermore, flow cytometric
+    analysis of annexin-V and PI labeling cells showed that the percentages of apoptosis and necrosis in the dorsolateral cortex were significantly
+    reduced by 38.6 % and 28.5 % ( P < 0.01 and P < 0.05) following treatment with Pur (100 mg/kg) in MCAo rats. Caspase-3 activity, a biochemical
+    marker of apoptosis, was significantly inhibited after treatment with Pur in the dorsolateral cortex. In agreement with this result, the
+    expression of the X-chromosome-linked inhibitor of apoptosis protein (XIAP) was obviously up-regulated after administration of Pur (100 mg/kg),
+    while caspase-3 gene was down-regulated in the dorsolateral cortex. These results suggest that the neuroprotection of puerarin against cerebral
+    ischemia is associated with anti-apoptosis.
+
+### R00230 | 2005 | Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't Research Support, U.S. Gov't, P.H.S. | Lang: English
+TI: Tissue plasminogen activator promotes matrix metalloproteinase-9 upregulation after focal cerebral ischemia.
+AB: BACKGROUND AND PURPOSE:  Thrombolytic therapy with tissue plasminogen activator (tPA) in ischemic stroke is limited by increased risks of cerebral
+    hemorrhage and brain injury. In part, these phenomena may be related to neurovascular proteolysis mediated by matrix metalloproteinases (MMPs).
+    Here, we used a combination of pharmacological and genetic approaches to show that tPA promotes MMP-9 levels in stroke in vivo. METHODS:  In the
+    first experiment, spontaneously hypertensive rats were subjected to 3 hours of transient focal cerebral ischemia. The effects of tPA (10 mg/kg IV)
+    on ischemic brain MMP-9 levels were assessed by zymography. In the second experiment, wild-type (WT) and tPA knockout mice were subjected to 2
+    hours of transient focal cerebral ischemia, and MMP-9 levels and brain edema during reperfusion were assessed. Phenotype rescue was performed by
+    administering tPA to the tPA knockout mice. RESULTS:  In the first experiment, exogenous tPA did not change infarct size but amplified MMP-9
+    levels in ischemic rat brain at 24 hours. Coinfusion of the plasmin inhibitor tranexamic acid (300 mg/kg) did not ameliorate this effect,
+    suggesting that it was independent of plasmin. In the second experiment, ischemic MMP-9 levels, infarct size, and brain edema in tPA knockouts
+    were significantly lower than WT mice. Administration of exogenous tPA (10 mg/kg IV) did not alter infarction but reinstated the ischemic MMP-9
+    response back up to WT levels and correspondingly worsened edema. CONCLUSIONS:  These data demonstrate that tPA upregulates brain MMP-9 levels in
+    stroke in vivo, and suggest that combination therapies targeting MMPs may improve tPA therapy.
+
+### R00231 | 2005 | Journal Article | Lang: English
+TI: Early T1- and T2-weighted MRI signatures of transient and permanent middle cerebral artery occlusion in a murine stroke model studied at 9.4T.
+AB: Early reperfusion following stroke results in reduced tissue injury. Paradoxically, restoration of blood flow under certain conditions may also
+    cause delayed neuronal damage (reperfusion injury). The interrelationship of changes in T1, T2 and diffusion weighted images of tissue water were
+    studied in mouse models of permanent and transient focal cerebral ischemia. A sham surgery or either permanent or transient (30 min) middle
+    cerebral artery occlusion (MCAO) were induced in 14 mice. Magnetic resonance (MR) images of the brain were acquired including: T2 maps, T1 maps
+    and diffusion weighted spin-echo images to produce apparent diffusion coefficient of water apparent diffusion coefficient (ADC) maps. Images were
+    collected on average 90 min after MCAO in both the transient and permanent ischemia groups. Scans were repeated at 24h post-occlusion in mice with
+    transient ischemia. Permanent MCAO resulted in decreases in ADC and no significant change in T2 acutely following MCAO. There were increases in T1
+    compared to sham controls within the ischemic region in mice following either transient or permanent MCAO (P<0.001). In contrast to permanent
+    MCAO, there were increases in T2 (P<0.001) in the infarct area present in the reperfusion phase within 90 min of transient MCAO. There was
+    considerable infarct growth at 24h (P<0.001). This study demonstrates that following either type of occlusion there are early increases in T1
+    suggesting an elevated water content in the stroke lesion, while only following transient MCAO are there early increases in T2, indicative of
+    early vasogenic oedema with breakdown of the blood-brain barrier.
+
+### R00232 | 2005 | Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't | Lang: English
+TI: Moderate-to-severe ischemic conditions increase activity and phosphorylation of the cerebral microvascular endothelial cell Na+-K+-Cl-
+    cotransporter.
+AB: Brain edema that forms during the early stages of stroke involves increased transport of Na+ and Cl- across an intact blood-brain barrier (BBB).
+    Our previous studies have shown that a luminal BBB Na+-K+-Cl- cotransporter is stimulated by conditions present during ischemia and that
+    inhibition of the cotransporter by intravenous bumetanide greatly reduces edema formation in the rat middle cerebral artery occlusion model of
+    stroke. The present study focused on investigating the effects of hypoxia, which develops rapidly in the brain during ischemia, on the activity
+    and expression of the BBB Na+-K+-Cl- cotransporter, as well as on Na+-K+-ATPase activity, cell ATP content, and intracellular volume. Cerebral
+    microvascular endothelial cells (CMECs) were assessed for Na+-K+-Cl- cotransporter and Na+-K+-ATPase activities as bumetanide-sensitive and
+    ouabain-sensitive 86Rb influxes, respectively. ATP content was assessed by luciferase assay and intracellular volume by [3H]-3-O-methyl-D-glucose
+    and [14C]-sucrose equilibration. We found that 30-min exposure of CMECs to hypoxia ranging from 7.5% to 0.5% O2 (vs. 19% normoxic O2)
+    significantly increased cotransporter activity as did 7.5% or 2% O2 for up to 2 h. This was not associated with reduction in Na+-K+-ATPase
+    activity or ATP content. CMEC intracellular volume increased only after 4 to 5 h of hypoxia. Furthermore, glucose and pyruvate deprivation
+    increased cotransporter activity under both normoxic and hypoxic conditions. Finally, we found that hypoxia increased phosphorylation but not
+    abundance of the cotransporter protein. These findings support the hypothesis that hypoxia stimulation of the BBB Na+-K+-Cl- cotransporter
+    contributes to ischemia-induced brain edema formation.
+
+### R00233 | 2005 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Estradiol prevents the injury-induced decrease of Akt activation and Bad phosphorylation.
+AB: Estradiol prevents neuronal cell death through the inhibition of apoptotic signals and the activation of cell survival signals. This study
+    investigated whether estradiol modulates the anti-apoptotic signal through the activation of Akt and its downstream targets, including Bad,
+    Bcl-x(L), and 14-3-3. Adult female rats were ovariectomied and treated with estradiol prior to middle cerebral artery occlusion (MCAO). Brains
+    were collected 24 h after MCAO and infarct volumes were analyzed. We confirmed that estradiol significantly reduces infarct volume and decreases
+    the positive cells of TUNEL staining in the cerebral cortex. Potential activation was measured by phosphorylation of Akt at Ser473 and Bad at
+    Ser136 using Western blot analysis. Estradiol prevents the injury-induced decrease of pAkt, pBad, and Bcl-x(L). Further, in the presence of
+    estradiol, the interaction of pBad and 14-3-3 increased, compared to that of oil-treated animals. Our findings suggest that estradiol prevents
+    cell death due to brain injury and that Akt activation and Bad phosphorylation by estradiol mediated these protective effects.
+
+### R00234 | n/a | 16185938 | Lang: Vascul Pharmacol
+TI: Tissue plasminogen activator mediated blood-brain barrier damage in transient focal cerebral ischemia in rats: relevance of interactions between
+    thrombotic material and thrombolytic agent.
+AB: Thrombolysis with tPA for acute ischemic stroke is associated with an increased risk of intracerebral hemorrhage. We investigated the impact of
+    thrombolysis with tPA on the blood-brain barrier in a suture occlusion model in rats. Cerebral ischemia was performed for 2 h followed by 22 h of
+    reperfusion. Treatment groups received either saline (A), 10 mg/kg bw rtPA (B) or "activated"" rtPA (ArtPA
+
+### R00235 | 2005 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Brain-derived erythropoietin protects from focal cerebral ischemia by dual activation of ERK-1/-2 and Akt pathways.
+AB: Apart from its hematopoietic function, erythropoietin (Epo) exerts neuroprotective functions in brain hypoxia and ischemia. To examine the
+    mechanisms mediating Epo's neuroprotective activity in vivo, we made use of our transgenic mouse line tg21 that constitutively expresses human Epo
+    in brain without inducing excessive erythrocytosis. We show that human Epo is expressed in tg21 brains and that cortical and striatal neurons
+    carry the Epo receptor. After middle cerebral artery occlusion, human Epo potently protected brains of tg21 mice against ischemic injury, both
+    when severe (90 min) and mild (30 min) ischemia was imposed. Histochemical studies revealed that Epo induced an activation of JAK-2, ERK-1/-2, and
+    Akt pathways in the ischemic brain. This activation was associated with elevated Bcl-XL and decreased NO synthase-1 and -2 levels in neurons.
+    Intracerebroventricular injections of selective inhibitors of ERK-1/-2 (PD98059) or Akt (wortmannin) pathways revealed that both ERK-1/-2 and Akt
+    were required for Epo's neuroprotective function, antagonization of either pathway completely abolishing tissue protection. On the other hand,
+    ERK-1/-2 and Akt blockade did not reverse the neuronal NO synthase-1/-2 inhibition, indicating that Epo down-regulates these NO synthases in an
+    ERK-1/-2 and Akt independent manner. On the basis of our data, the dual activation of ERK-1/-2 and Akt is crucial for Epo's neuroprotective
+    activity.
+
+### R00236 | 2005 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Caffeic acid phenethyl ester ameliorates cerebral infarction in rats subjected to focal cerebral ischemia.
+AB: The effects of caffeic acid phenethyl ester (CAPE), an antioxidant derived from propolis, on the infarct volume elicited by focal cerebral
+    ischemia were studied on Long-Evans rats. Cerebral infarction was induced by microsurgical procedures with ligation of the right middle cerebral
+    artery (MCA) and clipping of bilateral common carotid arteries (CCA) for 60 min. The rats were sacrificed 24 h later and serial brain slices of 2
+    mm thickness were taken and stained for the measurement of infarct area. CAPE was administered intravenously 15 min before MCA occlusion.
+    Pretreatment of CAPE (0.1, 1 and 10 microg/kg) significantly reduced the total infarct volume from 169.6 +/- 14.5 mm3 (control) to 61.0 +/- 24.1
+    mm3 (0.1 microg/kg CAPE), 47.4 +/- 9.1 mm3 (1 microg/kg CAPE), and 42.4 +/- 8.7 mm3 (10 microg/kg CAPE), respectively. Plasma nitric oxide (NO)
+    content was significantly increased in rats subjected to focal cerebral ischemia. It is concluded that CAPE possesses neuroprotective properties
+    in focal cerebral ischemia injury in rats possibly through its antioxidant effect and/or via the upregulation of NO production.
+
+### R00237 | 2005 | English Abstract Journal Article Research Support, Non-U.S. Gov't | Lang: Chinese
+TI: [Photomacrography of brain surface for evaluating blood-brain barrier disruption within 24 h after focal cerebral ischemia in mice].
+AB: OBJECTIVE:  To establish a new photomacrographic analysis of morphological changes on brain surface to evaluate blood-brain barrier (BBB)
+    disruption. METHODS:  Permanent focal cerebral ischemia was induced by middle cerebral artery occlusion (MCAO) in mice. Brains were removed 10
+    min, 0.5, 1, 3, 6, 12 and 24 h after MCAO. The whole brains and brain slices were photographed by a digital camera. BBB disruption was evaluated
+    by hemorrhage and traced Evans blue (EB) on the brain surface. Fluoremetric quantitation of EB and water content in the brains were also performed
+    at various time points. RESULT:  Photomacrographic morphological analysis showed that hemorrhage and traced EB on the surface of the brains
+    significantly increased from 3 h after focal cerebral ischemia,which were correlated to the results in the brain slices. EB content in the
+    ischemic hemispheres was significantly increased from 0.5 h after MCAO, and water content was increased from 1 h after MCAO. CONCLUSION:
+    Photomacrographic measurement is a simple and useful method for evaluating BBB disruption semi-quantitatively, and can detect BBB disruption
+    earlier after focal cerebral ischemia in mice.
+
+### R00238 | 2005 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: The neuroprotective and vasculo-neuro-regenerative roles of adrenomedullin in ischemic brain and its therapeutic potential.
+AB: Adrenomedullin (AM) is a vasodilating hormone secreted mainly from vascular wall, and its expression is markedly enhanced after stroke. We have
+    revealed that AM promotes not only vasodilation but also vascular regeneration. In this study, we focused on the roles of AM in the ischemic brain
+    and examined its therapeutic potential. We developed novel AM-transgenic (AM-Tg) mice that overproduce AM in the liver and performed middle
+    cerebral artery occlusion for 20 min (20m-MCAO) to examine the effects of AM on degenerative or regenerative processes in ischemic brain. The
+    infarct area and gliosis after 20m-MCAO was reduced in AM-Tg mice in association with suppression of leukocyte infiltration, oxidative stress, and
+    apoptosis in the ischemic core. In addition, vascular regeneration and subsequent neurogenesis were enhanced in AM-Tg mice, preceded by increase
+    in mobilization of CD34(+) mononuclear cells, which can differentiate into endothelial cells. The vasculo-neuro-regenerative actions observed in
+    AM-Tg mice in combination with neuroprotection resulted in improved recovery of motor function. Brain edema was also significantly reduced in
+    AM-Tg mice via suppression of vascular permeability. In vitro, AM exerted direct antiapoptotic and neurogenic actions on neuronal cells. Exogenous
+    administration of AM in mice after 20m-MCAO also reduced the infarct area, and promoted vascular regeneration and functional recovery. In summary,
+    this study suggests the neuroprotective and vasculo-neuro-regenerative roles of AM and provides basis for a new strategy to rescue ischemic brain
+    through its multiple hormonal actions.
+
+### R00239 | 2005 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Differential expression patterns of gangliosides in the ischemic cerebral cortex produced by middle cerebral artery occlusion.
+AB: Neuronal damage subsequent to transient cerebral ischemia is a multifactorial process involving several overlapping mechanisms. Gangliosides,
+    sialic acid-conjugated glycosphingolipids, reduce the severity of acute brain damage in vitro. However their in vivo effects on the cerebral
+    cortex damaged by ischemic infarct are unknown. To assess the possible protective role of gangliosides we examined their expression in the
+    cerebral cortex damaged by ischemic infarct in the rat. Ischemia was induced by middle cerebral artery (MCA) occlusion, and the resulting damage
+    was observed by staining with 2, 3, 5-triphenylterazolium chloride (TTC). High-performance thin-layer chromatography (HPTLC) showed that
+    gangliosides GM3 and GM1 increased in the damaged cerebral cortex, and immunofluorescence microscopy also revealed a significant change in
+    expression of GM1. In addition, in situ hybridization demonstrated an increase in the mRNA for ganglioside GM3 synthase. These results suggest
+    that gangliosides GM1 and GM3 may be synthesized in vivo to protect the cerebral cortex from ischemic damage.
+
+### R00240 | 2005 | Comparative Study Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Tissue plasminogen activator-induced ischemic injury is reversed by NMDA antagonist MK-801 in vivo.
+AB: In vitro studies suggested that tissue plasminogen activator (t-PA) may aggravate ischemic injury by enhancing N-methyl-D-aspartate (NMDA)
+    receptor signalling. It remained unclear whether NMDA signalling is also relevant for t-PA toxicity in vivo. We herein examined effects of
+    intravenous t-PA (10 mg/kg), administered alone or in combination with the NMDA antagonist MK-801 (0.2 mg/kg), following 90 min of middle cerebral
+    artery occlusion in mice. In our study, MK-801 alone, administered intraperitoneally, neither affected infarct volume nor brain swelling at 24 h
+    after reperfusion. t-PA significantly increased infarct size, in accordance with previous findings. t-PA-induced ischemic injury was completely
+    abolished and brain swelling markedly reduced when t-PA-treated animals received additional MK-801 injections. To elucidate how t-PA influences
+    brain damage, we examined actions of t-PA on the expression of NO synthases by immunohistochemistry, showing that t-PA does not influence neuronal
+    NO synthase, but increases inducible NO synthase in ischemic areas. The effect of t-PA on inducible NO synthase levels was completely reversed
+    after cotreatment with MK-801. Our study provides in vivo evidence in a model of focal cerebral ischemia that t-PA-induced brain injury involves
+    an NMDA receptor-dependent mechanism.
+
+### R00241 | 2005 | Journal Article | Lang: English
+TI: Mitochondrial permeability transition dynamics: an indicator of mitochondrial potassium channel opener.
+AB: Mitochondrial permeability transition (MPT) is an intracellular event that is closely related to apoptosis and necrosis. However, whether this
+    process underlies the recently reported neuroprotective potency of mitochondrial potassium channel openers applied in vivo remains uncertain. This
+    study aims to clarify this issue by determining the effects of potassium channel openers on MPT dynamics in vitro along with their in vivo
+    effects. Male Sprague-Dawley rats were subjected to middle cerebral artery occlusion (MCAO) for 90 min, followed by reperfusion. 30μl of
+    diazoxide, an opener of the mitochondrial adenosine triphosphate-sensitive K+channel (mitoK<inf>ATP</inf>), or NS1619, an opener of the
+    mitochondrial Ca2+-activated potassium channel (mitoK<inf>Ca</inf>) (2 mM and 0.1 mM respectively), was infused into the right lateral cerebral
+    ventricle 15 min before the induction of ischemia. Neurological scores were assessed 24 h after MCAO and then infarct area was determined by
+    standard 2,3,5-triphenyltetrazolium chloride staining techniques. To further clarify the capacity of diazoxide and NS1619 to protect mitochondria
+    from Ca2+-induced MPT, we isolated brain-derived non-synaptosomal mitochondria and evaluated the effects of diazoxide and NS1619 on Ca2+-induced
+    MPT dynamics through measurement of spectrophotometric alterations in light scattering at 520 nm. Neurological scores and infarct size were
+    improved in animals pretreated with diazoxide and NS1619. In isolated mitochondria, MPT was readily induced by 200 μM Ca2+and was effectively
+    inhibited by diazoxide and NS1619. The specific MPT pore opener atractyloside abolished the inhibitory effects. According to time-constant
+    analysis, MPT dynamics was in accordance with the neuroprotective effects of channel openers in vivo.
+
+### R00242 | 2005 | JOUR; NA | Lang: n/a
+TI: Focal cerebral ischemia preferentially affects neurons distant from their neighboring microvessels
+AB: Developing cerebral infarction obscures the relationship of neurons to their local supply microvessels. We tested the notion that in the basal
+    ganglia (i) an ordered relationship between neurons and their nearest neighboring microvessel exists, and (ii) focal ischemia predictably affects
+    neuron integrity based on microvessel-neuron proximity. Distances between individual microvessels and their nearest neurons ([m-n distance]s) were
+    measured in normal primates and ischemic subjects undergoing middle cerebral artery occlusion for 2 hours. An ordered microvessel-neuron
+    relationship exists in the normal nonischemic basal ganglia within the early hours of focal ischemia. During ischemia normal (n) and sensitive
+    (n*) neurons are interspersed. On average, neurons more distant from their nearest microvessel are most sensitive ([m-n distance] = 16.2+/-11.2
+    mum versus [m-n* distance] = 22.2+/-13.0 +/-m, 2Pmuch less than0.00000001). Neurons not expressing glutamic acid decarboxylase were more likely to
+    be sensitive than those with a normal microvessel-neuron relationship. In contrast, the [m-n distance] distribution of injured tyrosine
+    hydroxylase-containing neurons was similar to those without tyrosine hydroxylase. Hence, the [m-n distance] relationship in the normal and
+    ischemic basal ganglia is highly ordered, and distant neurons are consistently perturbed by ischemia, although this is not uniformly dependent on
+    neurotransmitter type.
+
+### R00243 | 2005 | JOUR; NA | Lang: n/a
+TI: A matrix metalloproteinase protein array reveals a strong relation between MMP-9 and MMP-13 with diffusion-weighted image lesion increase in human
+    stroke
+AB: Background and Purpose - Matrix metalloproteinases ( MMPs) are involved in tissue destruction produced by the neuroinflammatory response that
+    follows ischemic stroke. In the present study we use an MMP array to investigate the blood levels of several MMPs in stroke patients and its
+    relation with brain tissue damage and neurological outcome. Methods - Twenty-four patients with middle cerebral artery occlusion who received
+    thrombolytic therapy were included. Blood samples were drawn before tissue plasminogen activator treatment and an MMP array ( multiplex
+    enzyme-linked immunosorbent assay [ELISA]) was performed including gelatinases (MMP-2 and MMP-9), collagenases (MMP-1, MMP-8, and MMP-13),
+    stromelysines (MMP- 3 and MMP- 10), and MMP endogen inhibitors (TIMP-1 and TIMP-2). To assess tissue lesion a serial multimodal MRI study was
+    performed (pretreatment and at 24 hours). Results - Neither initial diffusion lesion nor hypoperfused volume was associated with metalloproteinase
+    expression within the first 3 hours after stroke onset. Nevertheless, a strong correlation was found between MMP- 9 and MMP- 13 with
+    diffusion-weighted image (DWI) lesion expansion (r = 0.54, P = 0.05 and r = 0.60, P = 0.017, respectively). Baseline levels of both MMP- 9 (OR,
+    14; 95 % CI, 1.5 to 131; P = 0.019) and MMP- 13 (OR, 73; 95 % CI, 3.9 to 1388; P = 0.004) were independent predictors of final increase in brain
+    infarct volume at 24 hours. Conclusions - Our results demonstrate that within the neuroinflammatory response, high levels of MMP- 9 and MMP- 13
+    are involved in DWI lesion growth despite thrombolytic therapy, suggesting its ultra-early role in brain injury.
+
+### R00244 | 2005 | JOUR; NA | Lang: n/a
+TI: Arundic Acid (ONO-2506) Ameliorates Delayed Ischemic Brain Damage by Preventing Astrocytic Overproduction of S100B
+AB: After focal cerebral ischemia, the infarct volume increases rapidly within acute infarct expansion (initial 12 to 24 h) and continues slowly
+    during delayed infarct expansion (25 to 168 h). While acute infarct expansion represents progressive necrosis within the ischemic core, delayed
+    infarct expansion starts as disseminated apoptotic cell death in a narrow rim surrounding the infarct border, which gradually coalesces to form a
+    larger infarct. Discovery of a distinct correlation between reactive astrogliosis along the infarct border and delayed infarct expansion in the
+    rodent ischemia model led us to investigate the possible causal relationship between the two events. Specifically, the calcium binding protein
+    S100B exerts detrimental effects on cell survival through activation of various intracellular signaling pathways, resulting in altered protein
+    expression. Arundic acid [(R)-(-)-2-propyloctanoic acid, ONO-2506] is a novel agent that inhibits S100B synthesis in cultured astrocytes. In the
+    rodent ischemia model, this agent was shown to inhibit both the astrocytic overexpression of S100B and the subsequent activation of signaling
+    pathways in the peri-infarct area. Concurrently, delayed infarct expansion was prevented, and neurologic deficits were promptly ameliorated. The
+    results of subsequent studies suggest that the efficacy of arundic acid is mediated by restoring the activity of astroglial glutamate transporters
+    via enhanced genetic expression.
+
+### R00245 | 2005 | JOUR; Article | Lang: Chinese
+TI: Ambulant expressions of CRH and NGF in hypothalamus of focal cerebral ischemia-reperfusion rats
+AB: Objective: To investigates the influences of focal cerebral ischemia on CRH, NGF and HPA in hypothalamus of rats. Methods: Thirty-two senile
+    Wistar rats including fourteen female and fourteen male rats were divided into seven groups at random and there were four rats per group. One
+    group was control group, the other six groups were operation groups. Operation groups consisted of ischemia 15 min group and ischemia 15 min
+    groups in which rats were reperfused for 1, 6 h and 1, 2, 4, 9 d. The expressions of CRH and NGF in hypothalamus of focal cerebral ischemia senile
+    rats were observed dynamically with the immunohistochemical method. Results: There was a little expressions of CRH and NGF in hypothalamus in
+    control group, the expressions of CRH and NGF in hypothalamus didn't change during 1 h after ischemia reperfusion in operation groups, then the
+    expressions of CRH and NGF in hypothalamus disappeared transiently at 6 h after ischemia reperfusion, but after that the expressions of CRH and
+    NGF in hypothalamus increased obviously at 2 d after ischemia reperfusion. Conclusion: The activity of CRH secretory cells in hypothalamus is not
+    immediately in the strength phase after cerebral ischemia; the activity strength effect of CRH secretory cells in hypothalamus exists in the later
+    stage after cerebral ischemia; NGF is possibly important to the activity of HPA.
+
+### R00246 | 2005 | JOUR; Article | Lang: Chinese
+TI: Anti-oxidative and mitochondria-protective effects of extract of astragalus on focal cerebral ischemia-reperfusion injury in rats
+AB: Aim: To study the anti-oxidative and mitochondria-protective effects of estract of astragalus (EA) on focal cerebral ischemia-reperfusion injury
+    and its mechanism in rats. Methods: Middle cerebral artery occlusion (MACO) was used to induce focal cerebral ischemia-reperfusion model. After 24
+    h reperfusion, MDA, LD content and SOD activity of brain homogenate were tested. MDA content, SOD and ATPase activity in mitochondrion were also
+    tested. Transmission electron microscopy was used to assess the ultrastructure dstraction. Results: EA (20, 40, 80 mg · kg-1) significantly
+    inhibited the increase of MDA, LD after cerebral ischemia-reperfusion. EA (40, 80 mg · kg-1) also inhibited the decrease of activit of SOD in
+    rats. EA (20, 40, 80 mg · kg-1) inhibited the increase of MDA and inhibited the decrease of activities of SOD, Na+, K+-ATPase, Ca 2+, Mg2+-ATPaSe
+    in mitochondrion. The examination by transmission electron microscopy showed that EA (20, 40 mg · kg -1) protected the ultrastructure destruction.
+    Conclusion: EA had protective effects against focal cerebral ischemia reperfusion injuries via attenuating cerebral oxygen free radical (OFR)
+    lipid peroxidation and protecting mitochondria.
+
+### R00247 | 2005 | JOUR; Article | Lang: Chinese
+TI: Choice of the best therapeutic occasion of ultrashortware therapy after cerebral ischemia-reper fusion injury
+AB: Aim: To observe the effects of ultra-high frequency electrical field - ultrashortwave on cerebral edema in rats after focal cerebral
+    ischemia-reperfusion injury, and investigate the best occasion for the treatment. Methods: The experiment was completed in the laboratory of
+    Department of Physiotherapy, the First Affiliated Hospital of China Medical University from June to October 2004. 1 Forty-five Wistar rats were
+    randomly divided into six groups: blank control group (n=6), control group (n=8) and four treatment groups (n=31, immediate treatment group, 6, 12
+    and 18-hour treatment groups). The modals of unilateral focal cerebral ischemia in rats were produced with thread occlusion of the middle cerebral
+    artery by 2-hour ischemia and 24-hour reperfusion. 2 Rats in the four treatment groups were treated with ultrashortwave (the frequency was 40.68
+    MHz, the maximal output power was 40 W) for 10 minutes respectively at immediate, 6, 12 and 18 hours after reperfusion; The thread was inserted
+    for 1.0 cm in the blank control group, so that the rats were not led to cerebral infarction; Rats in the control group received ultrashortwave
+    treatment after model establishment without output. The rats were screened with neurologic impairment by the Zea-Longa 5-degree scoring, the dead
+    ones and those with the score of grade 3 or 4 were deleted; The cerebral water content of rats met the experimental criteria was measured with the
+    dry and wet weighing; The morphological changes were observed under light microscope with haematine-eosin staining; The water content and
+    pathological changes were compared among the groups. Results: Nine rats were deleted for death or neurological score of grade 3 or 4, and 36 rats
+    were involved in the analysis of results with 6 rats in each group. 1 Results of pathological observation: In the control group, the size of the
+    focal cerebral hemisphere was obviously increased; Under light microscope, the interspaces around the neurons were obviously broadened, the
+    nucleoli were decreased, shrank and even disappeared, and number of neutrophils in vascular lumen was obviously increased; The pathological
+    changes were not relieved in the immediate treatment group, but moderate or mild edema was observed in the focal side of the 6, 12 and 18-hour
+    treatment groups, and the number of neutrophils in vascular lumen was increased slightly, and pathological injuries were relieved. 2 Comparison of
+    water content: There was no significant difference in the average water content in the injured side between the control group [(81.50±0.74)%] and
+    immediate treatment group [(81.02±0.83)%] (q=1.53, P > 0.05); It was significantly lower in the 6, 12 and 18-hour treatment groups [(79.78±0.70)%,
+    (79.74±0.84)%, (79.39±1.06)%] than in the control group (q=5.49, 5.61, 6.73; P < 0.05). Conclusion: Ultrashortwave has a neuroprotective effect
+    against focal cerebral ischemia-reperfusion injuries, and it can decrease the cerebral water content and relieve the pathological changes, it is
+    indicated that the best occasion for the treatment is 6 hours after reperfusion.
+
+### R00248 | 2005 | JOUR; Article | Lang: English
+TI: Effect of Ginkgo biloba on expression of N-methyl-D-aspartate (NMDA) receptor 1 mRNA on post-ischemia reperfusion injury in the rat brain
+AB: Objective: To study the relationship between expression of NMDA receptor 1 (NR1) mRNA and neuron apoptosis in rats during focal cerebral
+    ischemia-reperfusion (I/R), the effect of Ginkgo biloba extract (Egb) on them and related mechanism. Methods: One hundred and forty SD rats were
+    randomized into 3 groups: sham-operated group (group I, n = 20), ischemia-reperfusion group (MCAO group/group II, n = 60) and Egb treatment group
+    (group III, n = 60). The rats were killed at 6, 24, 48, 96 h after reperfusion for TUNEL and in situ hybridization analysis. TUNEL was used to
+    show cell apoptosis. Results: Compared with group I, the expression of NR1 mRNA and the number of apoptosis cells in I/R brain tissue increased
+    significantly in group II. Compared with group II, NR1 mRNA expression and cell apoptosis decreased obviously in group III. Conclusions: The
+    expression of NR1 mRNA in I/R brain tissue increased significantly than that in group I and might be closely related to neuron apoptosis. And Egb
+    can inhibit the expression of NR1 mRNA in ischemic areas and the neuron apoptosis subsequently.
+
+### R00249 | 2005 | JOUR; Article | Lang: Chinese
+TI: Effect of home-made compound Chinese herb on the content of nitrogen monoxide in brain tissue of rats with focal cerebral ischemia
+AB: Aim: To observe the effect of home-made compound Chinese herb on the area of cerebral infarction and the content of nitrogen monoxide (NO) in
+    brain tissue of rats with focal cerebral ischemia as compared with buchang naoxin tong. Methods: The experiment were completed at the College of
+    Traditional Chinese Medicine Affiliated to Hebei Medical University from September to December 2004. Totally 176 SD rats were randomly divided
+    into 5 groups: 1 sham operation group: separation, vessel exposure, without ligation of common carotid artery and external carotid artery, without
+    nylon line and perfusion with 5 g/L carboxymethylcellulose sodium; 2 model group: Models of rats with focal cerebral ischemia were reprepared with
+    line method, and 5 g/L carboxymethylcellulose sodium was used to perfuse; 3 1.88 g/mL zhongeng kang group: Models of rats with focal cerebral
+    ischemia were established, and 1.88 g/mL zhongieng kang were perfused (constitution of barbary wolfberry fruit, twotooth achyranthes root,
+    Szechwan lovge rhizome, leech, earth-worm, tangerine, arisaema with bile, rhizoma acoori graminei, borneol, etc.); 4 0.94 g/mL zhongfeng kang
+    group: Models of rats with focal cerebral ischemia were established, and 0.94 g/mL zhongfeng kang were perfused. 5 Buchang naoxin tong group:
+    Models of rats with focal cerebral ischemia were established, and 0.33 g/mL buchang naoxin tong were perfused. Eight rats in sham operation group
+    were obtained at each time point, but 9 rats in other gcoups. Area of cerebral infarction and content of NO in brain tissue of rats in each group
+    were observed at 6, 12, 24, 48-hour ischemia. Results: One rat in model group died during the experiment, 2 in 1.88 g/mL zhongfeng kang group, 2
+    in buchang naoxin tong group and 3 in 0.94 g/mL zhongfeng kang group, and modeling in failure was 3, 2, 2 and 1 respectively. Totally 32 rats
+    entered the final analysis with 8 at each time point. 1 Area cerebral infarction of rats in each group: That in model group was increased 6 hours
+    after focal cerebral ischemia. Along the time of ischemia, the area of infarction was developed regularly, reached the peak at 24 hour and
+    decreased at 48 hour. Area of cerebral infarction was decreased in each group, especially in 1.88 g/mL zhongfeng kang group (P < 0.05 or P <
+    0.01). Area of cerebral infarction was obviously less in 1.88 g/mL zhongfeng kang group than that in buchang naoxin tong group 6 hours after
+    ischemia [(88±31), (136±35) mm2, P < 0.01]. 2 NO content in brain tissue of rats in each group: NO content in model group was increased 6 hours
+    after ischemia, reached the peak at 24 hour. At the 24- and 48-hour focal cerebral ischemia, NO content was obviously lower in 1.88 g/mL zhongfeng
+    kang group than that in model group [(20.69± 3.52), (24.89±3.13) μmol/g; (17.15±4.07), (22.37±3.04) μmol/g, P < 0.05 or P < 0.01]. At 48-hour
+    focal cerebral ischemia, NO content was obviously lower in buchang naoxin tong group than that in model group [(18.27 ±3.35), (22.37±3.04) μmol/g,
+    P < 0.05]. Conclusion: Zhongfengkang, which is superior to buchang naoxin tong, can relieve cellular poison, decrease volume of cerebral
+    infarction and relieve ischemic injury induced by focal cerebral infarction through decreasing the content of NO in brain tissue.
+
+### R00250 | 2005 | JOUR; Article | Lang: English
+TI: Effect of mild hypothermia on cardiac function in rats with experimental cerebral infraction
+AB: Background: Mild hypothermia might in some degree affect the functions and metabolism of the vital organs, and its effects can be harmful
+    sometimes but may also be favorable on some other occasions, which remained to be further studied. Objective: To examine the effect of mild
+    hypothermia on cardiac function of rats with experimental cerebral infarction by observing the changes tn the cardiac energy reserve and
+    electrocardiogram (ECG) manifestations, as well as the ultrastructural changes of the myocardium. Design: Randomized controlled experiment.
+    Setting: Department of Neurology, Renmin Hospital of Wuhan University. Materials: This experiment was carried out in the Laboratory of Department
+    of Neurology, Renmin Hospital of Wuhan University. Totally 58 SD rats were randomized into sham operation group (n=10), cerebral infarction with
+    normal temperature group (normal temperature group, n=24), cerebral infarction with mild hypothermia treatment group (mild hypothermia group,
+    n=24). Methods: Middle cerebral artery occlusion (MCAO) was induced in normal temperature group and mild hypothermia group with a suture
+    introduced into the middle cerebral artery of the rats. The rats in sham operation group were only subjected to skin incision and vessel ligation
+    without suture insertion into the middle cerebral artery. The rats in mild hypothermia group were kept at 4 °C with their anal temperature
+    maintained at (34±1.0) °C, while the rats in sham operation group and normal temperature group were kept at room temperature (20 °C). Twelve hours
+    later, the levels of myocardial ATP, DTP, adenosine phosphate and energy reserve were determined, and the changes in myocardial ultrastructure
+    were observed under electron microscope. Main outcome measures: 1 Changes of myocardial energy metabolism; 2 Changes of cardiac electrophysiology;
+    3 Ultrastructural changes of the myocardium. Results: All the 58 rats survived the operation and all enter the result analysis. The levels of
+    myocardial ATP, DTP and energy reserve were significantly lowered in normal temperature group and mild hypothermia 12 hours after the ischemia in
+    comparison with the sham operation group (P < 0.01), but the level of ATP and energy reserve in mild hypothermia group was higher than those of
+    normal temperature group (P < 0.01). No significant difference was noted in ECG abnormality rate between normal temperature group and mild
+    hypothermia group (P > 0.05), but the heart rate was found obviously lower in mild hypothermia group [(290.92±44.18) vs (472.20±12.79) bpm, P <
+    0.01], with 3 rats showing heart rate less than 150 bpm. Ultrastructural observation revealed the presence of myocardial ischemic impairment in
+    normal temperature group and mild hypothermia group, but the impairment in mild hypothermia group was less severe. Conclusion: Heart rate can be
+    markedly reduced during general mild hypothermia treatment for cerebral infarction to improve myocardial energy reserve and alleviate myocardial
+    ischemia due to cerebral infarction without increasing the abnormality rate of ECG.
+
+=== END OF BATCH b005 (50 records) ===

@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01476",
+ "groups": [
+  {
+   "group_id": "R01476_g01",
+   "figure_id": "Fig 4C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01476_p7_D3.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 3919.5,
+    "v0": 10,
+    "p1": 3603.5,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 3682.5,
+   "err_px": 3629.5,
+   "mean": 25.0,
+   "dispersion_value": 3.2,
+   "dispersion_type": "SEM",
+   "n": 3,
+   "unit": "% cerebral infarct volume",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D1",
+   "why_they_differed": "Small pixel-calibration and error cap differences between readers",
+   "note": "Pixels from 600 dpi render of page 7 (ticks auto-detected); MCAO bar top 3682.5, caps 3629.5/3730.5 (28.35/21.96), baseline 0.03."
+  }
+ ]
+}

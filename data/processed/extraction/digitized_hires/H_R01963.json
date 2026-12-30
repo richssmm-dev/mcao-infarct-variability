@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01963",
+ "groups": [
+  {
+   "group_id": "R01963_g01",
+   "figure_id": "Fig 6b",
+   "image": "fig_R01963_nat.png",
+   "page": 10,
+   "dpi": 600,
+   "calibration": {
+    "p0": 836.3,
+    "v0": 10,
+    "p1": 644.8,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 724.4,
+   "err_px": 718.7,
+   "mean": 33.37,
+   "dispersion_value": 1.19,
+   "dispersion_type": "error bar as drawn (caption says SD; drawn bar looks like SEM)",
+   "px_per_errorbar": 5.7,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": false,
+   "note": "PDF page 10 holds the figure as an embedded 1700x1616 raster (~300 dpi); extracted native image and read pixel profiles (ticks 10..50% at rows 836.3..644.8). Mean = top edge of CIR bar (724.4). Upper cap row 718.7 (cap centre), lower cap ~729 hidden in bar. Dispersion 1.19 vs previous 2.17: the 5 data points visible have SD ~2.1, so previous value matches data-point SD, but the drawn error bar is only ~5.7 px (~1.2 %), consistent with SEM. Mean agrees (33.37 vs 33.26)."
+  }
+ ]
+}

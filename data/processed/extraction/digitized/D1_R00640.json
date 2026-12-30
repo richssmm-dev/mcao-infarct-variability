@@ -1,0 +1,130 @@
+{
+ "screen_id": "R00640",
+ "groups": [
+  {
+   "group_id": "R00640_g01",
+   "figure_id": "Fig 2",
+   "panel": "upper graph DMSO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_f2d_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 97,
+    "v0": 500,
+    "p1": 641,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 299,
+   "err_px": null,
+   "mean": 314.3,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Mean = horizontal bar across the dots (calibration from fig_R00640_f2a_D1.png). Dots overlap so individual values not read. Box plot (px 224/245/276/391/403 -> whisker 383, Q3 364, median 336, Q1 230, whisker 219). No error bar drawn."
+  },
+  {
+   "group_id": "R00640_g02",
+   "figure_id": "Fig 2",
+   "panel": "upper graph saline",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_f2c_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 104,
+    "v0": 500,
+    "p1": 832,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 433,
+   "err_px": null,
+   "mean": 319.2,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Mean = horizontal bar through squares at px 433 (calibration from fig_R00640_f2d_D1.png, same crop y-range/dpi as f2c). Squares overlap. Box: whiskers 362.6/259.9, Q3 354.9, median 319.8, Q1 287.9. No error bar drawn."
+  },
+  {
+   "group_id": "R00640_g03",
+   "figure_id": "Fig 5",
+   "panel": "upper left DMSO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_f5_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 110,
+    "v0": 400,
+    "p1": 817,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 298,
+   "err_px": 200,
+   "mean": 293.6,
+   "dispersion_value": 55.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero baseline; error bar upward only (SD per legend); error end value 349.1."
+  },
+  {
+   "group_id": "R00640_g04",
+   "figure_id": "Fig 6",
+   "panel": "upper graph DMSO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_f6a_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 197,
+    "v0": 600,
+    "p1": 1108,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 428,
+   "err_px": null,
+   "mean": 447.9,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Mean = horizontal bar at px 428. Dots overlap. Box: whiskers 483.4/393.9, Q3 466.3, Q1 423.5. No error bar drawn."
+  },
+  {
+   "group_id": "R00640_g05",
+   "figure_id": "Fig 6",
+   "panel": "upper graph saline",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_f6b_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 197,
+    "v0": 600,
+    "p1": 1108,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 490,
+   "err_px": null,
+   "mean": 407.0,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.45,
+   "note": "Mean bar partly hidden by squares (stub at px 490); box median 388.6, Q3 406.4, Q1 337.9, whiskers 426.8/281.2. Same y-range/dpi as f6a so calibration shared. n in legend 10 but fewer squares distinguishable."
+  }
+ ]
+}

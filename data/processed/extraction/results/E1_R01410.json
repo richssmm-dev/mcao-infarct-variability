@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01410",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Image-analysis software paper; untreated MCAO rats at days 1/7/14/28 but infarct proportions only as line plots (Fig 23), no numeric values or dispersion; n per day only from methods.",
+ "ft_where": "Section 2.2, Section 5, Fig. 23",
+ "study": {
+  "doi": "10.1007/s11227-020-03224-y",
+  "first_author": "Chan",
+  "year": 2020,
+  "country": "Taiwan",
+  "journal": "The Journal of Supercomputing",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

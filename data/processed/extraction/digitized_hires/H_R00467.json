@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00467",
+ "groups": [
+  {
+   "group_id": "R00467_g01",
+   "figure_id": "Fig 1B (also Fig 2 pooled vehicle)",
+   "image": "fig_R00467_g01_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 40.5,
+    "v0": 500,
+    "p1": 166.5,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 79.5,
+   "err_px": 50.5,
+   "mean": 469.0,
+   "dispersion_value": 23.1,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 29,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Stroke centres used for bar top and cap. SEM."
+  }
+ ]
+}

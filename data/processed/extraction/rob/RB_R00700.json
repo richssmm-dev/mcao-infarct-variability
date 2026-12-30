@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00700",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Rats were randomized to the treatment conditions\"; method not described. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult male rats 300-325 g; no between-group comparison of weight or age."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Group identity coded for testing; concealment at assignment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Individual cages; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Coding to avoid bias \"while testing\"; surgeon and caregiver blinding not stated."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"Fixed sections were coded for hiding group identity and then scanned\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No survivors excluded, but number of deaths or replacements not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Behaviour, infarct volume, serum VDH and protein results reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Senior author discloses royalties and consultancy related to progesterone."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Surgical anaesthetic not reported; isoflurane mentioned only at sacrifice. Infarct measured at day 7."
+}

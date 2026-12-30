@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01233",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat permanent MCAO with untreated model group, but infarct shown only as representative TTC slices (Fig 3); no quantification of infarct size or volume.",
+ "ft_where": "Results, Cerebral Infarction Area; Fig 3 (p5)",
+ "study": {
+  "doi": "",
+  "first_author": "Wang",
+  "year": 2019,
+  "country": "China",
+  "journal": "European Review for Medical and Pharmacological Sciences",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

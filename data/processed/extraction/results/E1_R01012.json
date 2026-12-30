@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01012",
+ "ft_decision": "exclude",
+ "ft_code": "E4",
+ "ft_why": "Pharmacokinetic study; the only MCAO rats received BZP and brain drug levels were measured; no vehicle ischaemic control and no infarct data.",
+ "ft_where": "Methods: Tissue distribution of brain in MCAO rats",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

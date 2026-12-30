@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00905",
+ "groups": [
+  {
+   "group_id": "R00905_g01",
+   "figure_id": "Fig 3C",
+   "image": "fig_R00905_g01_H2.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 99,
+    "v0": 80,
+    "p1": 1057,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 538,
+   "err_px": 495,
+   "mean": 43.34,
+   "dispersion_value": 3.59,
+   "dispersion_type": "error bar (SEM presumed), cap line centre",
+   "px_per_errorbar": 43,
+   "confidence_0_to_1": 0.75,
+   "agrees_with_previous": true,
+   "note": "WT I/R open bar. Source jpg native 738 px wide, upscaled 8x; pixels in upscaled image (~5.4 native px). Line-centre convention for bar top (outline) and cap; previous dispersion 3.26 is 9% lower, mean 0.9% lower."
+  }
+ ]
+}

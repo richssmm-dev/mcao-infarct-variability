@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01854",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Permanent MCAO, vehicle model group; infarct rate only in Fig 3C (mean+/-SEM) and n per group per timepoint not stated (120 mice, 6 groups, 3 timepoints).",
+ "ft_where": "Methods 2.5; Fig 3C",
+ "study": {
+  "doi": "10.1016/j.jep.2024.119240",
+  "first_author": "Zhang",
+  "year": 2025,
+  "country": "China",
+  "journal": "Journal of Ethnopharmacology",
+  "funding_source": "China Academy of Chinese Medical Sciences innovation project (CI2021A00605; CI2021B015); Fundamental Research Funds for the Central Public Welfare Research Institutes (ZXKT21030, ZZ15-YQ-034)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

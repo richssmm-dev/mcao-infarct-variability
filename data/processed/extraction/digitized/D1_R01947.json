@@ -1,0 +1,73 @@
+{
+ "screen_id": "R01947",
+ "groups": [
+  {
+   "group_id": "R01947_g01",
+   "figure_id": "Fig 5F",
+   "panel": "F",
+   "image": null,
+   "page": 7,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0,
+   "note": "Fig 5F shows a single (post-treatment) bar per group; the 2-week pre-treatment value is not plotted."
+  },
+  {
+   "group_id": "R01947_g02",
+   "figure_id": "Fig 5F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01947_5F_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 273,
+    "v0": 0,
+    "p1": 67,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 152,
+   "err_px": 135,
+   "mean": 235,
+   "dispersion_value": 33,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Control bar, mean+-SEM; bar from zero baseline."
+  },
+  {
+   "group_id": "R01947_g03",
+   "figure_id": "Fig 5E",
+   "panel": "E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01947_5E_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 272,
+    "v0": 0,
+    "p1": 65,
+    "v1": 4,
+    "scale": "linear"
+   },
+   "mean_px": 103,
+   "err_px": 164,
+   "mean": 3.27,
+   "dispersion_value": null,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Box plot control: median ~3.27 (coincides with upper quartile ~3.30), Q1 ~2.09 (px 164); whiskers min-max."
+  }
+ ]
+}

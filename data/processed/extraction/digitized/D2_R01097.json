@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01097",
+ "groups": [
+  {
+   "group_id": "R01097_g01",
+   "figure_id": "Figure 2A (infarct area panel; tMCAO bar)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01097_fig2A_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 170,
+    "v0": 0,
+    "p1": 7,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 63,
+   "err_px": 51,
+   "mean": 26.26,
+   "dispersion_value": 2.94,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total",
+   "confidence_0_to_1": 0.8,
+   "note": "Infarct panel is labelled A in image (text cites 2C/2D). Control = tMCAO model bar; upper error bar only."
+  }
+ ]
+}

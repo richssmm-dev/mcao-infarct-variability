@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01731",
+ "groups": [
+  {
+   "group_id": "R01731_g01",
+   "figure_id": "Fig 3g (ZT18 stroke)",
+   "panel": "g, ZT18 stroke",
+   "image": "data/raw/pdf_pages/fig_R01731_3g_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 280,
+    "v0": 0,
+    "p1": 30,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 161,
+   "err_px": 117,
+   "mean": 23.8,
+   "dispersion_value": 8.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Bars with individual points; dispersion from upper error cap; points not individually read"
+  },
+  {
+   "group_id": "R01731_g02",
+   "figure_id": "Fig 3g (ZT06 stroke)",
+   "panel": "g, ZT06 stroke",
+   "image": "data/raw/pdf_pages/fig_R01731_3g_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 280,
+    "v0": 0,
+    "p1": 30,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 80,
+   "err_px": 60,
+   "mean": 40.0,
+   "dispersion_value": 4.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Bars with individual points; upper error cap used"
+  }
+ ]
+}

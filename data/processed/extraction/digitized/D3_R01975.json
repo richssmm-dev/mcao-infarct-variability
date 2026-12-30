@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01975",
+ "groups": [
+  {
+   "group_id": "R01975_g03",
+   "figure_id": "Fig 2A",
+   "panel": "A mild 15 d",
+   "image": "data/raw/pdf_pages/fig_R01975_2A_D3.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 705,
+    "v0": 0,
+    "p1": 118,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 520,
+   "err_px": 506.6,
+   "mean": 9.455,
+   "dispersion_value": 0.69,
+   "dispersion_type": "unclear",
+   "n": 5,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D1",
+   "why_they_differed": "overlapping markers hid error cap; D2 cap too wide",
+   "note": "Error type not stated (likely SEM); bar from zero; 5 points."
+  },
+  {
+   "group_id": "R01975_g04",
+   "figure_id": "Fig 2A",
+   "panel": "A moderate 15 d",
+   "image": "data/raw/pdf_pages/fig_R01975_2A_D3.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 705,
+    "v0": 0,
+    "p1": 118,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 611,
+   "err_px": 600,
+   "mean": 4.8,
+   "dispersion_value": 0.56,
+   "dispersion_type": "unclear",
+   "n": 3,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.65,
+   "closer_to": "D1",
+   "why_they_differed": "markers overlap error bar; D2 cap read too far",
+   "note": "Error type not stated; bar from zero; only 3 squares distinguishable."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00936",
+ "groups": [
+  {
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "value_source": "figure",
+   "group_id": "R00936_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C, control siRNA MCAO bar",
+   "image": "fig_R00936_S_full.png",
+   "page": 6,
+   "calibration": {
+    "p0": 459,
+    "v0": 0,
+    "p1": 349,
+    "v1": 1250,
+    "scale": "linear"
+   },
+   "mean": 890.4,
+   "dispersion_value": 165.1,
+   "dispersion_type": "SEM",
+   "unit": "infarct volume (mm3)",
+   "confidence_0_to_1": 0.8,
+   "note": "Axis 0-1250 mm3; infarct volume computed from area and intensity (Methods), explaining large values; legend says mean +/- SEM."
+  }
+ ]
+}

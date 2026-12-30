@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00133",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00133_g01",
+   "figure_id": "Fig 3G",
+   "panel": "tMCAO 24 h, vehicle",
+   "image": "data/raw/preprint_figures/P00133_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 1627.5,
+    "v0": 0,
+    "p1": 1390,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 1471,
+   "err_px": 34,
+   "dispersion_type": "unclear",
+   "n": 5,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Second reading. Panel G plots four points rather than bars: sham, tMCAO at 10 h, tMCAO at 24 h and GLB. Both tMCAO points are vehicle-injected and differ only in when the animals were killed; the 24 h point is read, since that is when the GLB arm was taken and it matches the convention used elsewhere in this stratum. Ticks at 1390, 1449.5, 1509.5, 1569.5 and 1627.5, 59.4 pixels per twenty per cent. The caps are the short runs at 1437 and 1504.5 and the marker centre sits at 1471, halfway between them. Caption declares no dispersion type."
+  }
+ ]
+}

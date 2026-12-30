@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00177",
+ "groups": [
+  {
+   "group_id": "P00177_g01",
+   "figure_id": "Fig 5B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00177_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 2025,
+    "v0": 0,
+    "p1": 1780,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 1810,
+   "err_px": 14,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "infarct volume ratio, a fraction (the caption calls it a percentage of brain, so 0.263 means 26.3%)",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO is the untreated control; NBP is a reference drug arm. The axis is a ratio running from -0.1 to 0.3 while the caption calls the same quantity a percentage of brain - the fourth study in this stratum where the axis and the caption disagree about the scale. Methods say mean +/- SD; this panel's caption gives n = 3 (other panels of the same paper use n = 8 and n = 9). The infarct quantification is Figure 5B, not Figure 1, which is the study's flow diagram. Read from a 7x crop."
+  }
+ ]
+}

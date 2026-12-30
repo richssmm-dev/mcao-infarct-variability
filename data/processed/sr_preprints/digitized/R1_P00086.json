@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00086",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00086_g01",
+   "figure_id": "Fig 4H",
+   "panel": "tMCAO",
+   "image": "data/raw/preprint_figures/P00086_p24.png",
+   "page": 24,
+   "calibration": {
+    "axis": "y",
+    "p0": 2224.0,
+    "v0": 0.0,
+    "p1": 1843.0,
+    "v1": 60.0,
+    "scale": "linear"
+   },
+   "mean_px": 1957.0,
+   "err_px": 7.5,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker, with the calibration re-measured too: the first reading put the baseline at 2262, where this page has no axis line at all. Panel H's own axis labels centre on 1843, 1906.5, 1970.5, 2034, 2098, 2161.5 and 2224 for 60 down to zero, 63.5 pixels per ten per cent, and the baseline the probe finds is 2228. On that scale the mean comes out at 42.05 against the 42.26 of the first reading, so the old calibration was wrong but close enough to barely matter for the mean. The tMCAO bar is solid black at x 971 to 1071, top 1957; cap rows 1947 to 1952 centred on 1949.5, 55 pixels wide, over a six-pixel stem. The first reading's eighteen pixels reach past the cap into white space."
+  }
+ ]
+}

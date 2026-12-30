@@ -1,0 +1,65 @@
+{
+ "screen_id": "R00762",
+ "groups": [
+  {
+   "group_id": "R00762_g01",
+   "figure_id": "Fig. 5B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00762_5B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 285,
+    "v0": 35,
+    "p1": 47,
+    "v1": 55,
+    "scale": "linear"
+   },
+   "mean_px": 240,
+   "err_px": 211,
+   "mean": 38.78,
+   "dispersion_value": 1.93,
+   "dispersion_type": "IQR",
+   "points": [
+    37.1,
+    37.35,
+    38.78,
+    41.22,
+    42.98
+   ],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Successful heparin-free box plot; mean=median; dispersion=half IQR (Q1 37.35,Q3 41.22); whiskers 37.1-42.98"
+  },
+  {
+   "group_id": "R00762_g02",
+   "figure_id": "Fig. 5B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00762_5B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 285,
+    "v0": 35,
+    "p1": 47,
+    "v1": 55,
+    "scale": "linear"
+   },
+   "mean_px": 70,
+   "err_px": 59,
+   "mean": 53.07,
+   "dispersion_value": 0.96,
+   "dispersion_type": "IQR",
+   "points": [
+    52.06,
+    53.07,
+    53.99
+   ],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Failed-reperfusion heparin-free box plot; mean=median; dispersion=half IQR (Q1 52.06,Q3 53.99)"
+  }
+ ]
+}

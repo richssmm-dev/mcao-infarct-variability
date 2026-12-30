@@ -1,0 +1,121 @@
+{
+ "articles": [
+  {
+   "id": "R00166",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO + saline, 14 d TTC infarct (SC herb pair study)",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods 2.3, 2.4, 2.5, 2.16; Figure 2C legend (n = 10)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Unit of infarct (called volume in methods, area in legend) not stated; value only in figure; SD from general statistics statement."
+  },
+  {
+   "id": "R00175",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "MCAO + saline vehicle at 24 h post-ischemia, infarct volume 72 h post-sepsis, cresyl violet",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 20,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods; Results; Figure 2B legend (n = 6 per group)"
+    },
+    {
+     "label": "MCAO + saline vehicle 24 h before MCAO (preconditioning), infarct volume 3 d after MCAO",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 20,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Supplementary Figure S2 legend (n = 4 per group)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct unit not stated (volumetry per Wang 2018). Second group is from supplementary figure legend only; counting it is uncertain."
+  },
+  {
+   "id": "R00177",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO/R + PBS, 7 d TTC infarct volume (%)",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods 2.4, 2.6, 2.15; Figure 1H legend (n = 3)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct as percent of total tissue (direct method). n = 3 for infarct versus n = 20 per group allocated."
+  },
+  {
+   "id": "R00178",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "wildtype MCAO + vehicle (delayed start 24 h), infarct volume at 14 d, cresyl violet",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 20,
+     "unit_category": "mm3",
+     "dispersion_type": "SD",
+     "value_source": "text",
+     "n_reported_how": "range",
+     "where": "Results section 1 (3.38 +/- 1.22 mm3); Methods statistics (mean +/- SD); Fig 2 legend n = 6-8"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "n for the 14 d infarct statement not given directly (n=6-8 from Fig 2 same cohort). Vehicle 24 h infarct (Suppl Fig 4) has no visible data; not counted."
+  },
+  {
+   "id": "R00179",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO + vehicle (glycol 6000/4000), 24 h TTC infarct",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "text",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods (Cerebral Ischemia-Reperfusion Model, Infarct); Results 39.89 +/- 2.43%; Figure 1B legend n = 8 per group"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Legend says SEM, statistics section says SD. Legend says % of ipsilateral hemisphere, methods say whole brain volume."
+  }
+ ]
+}

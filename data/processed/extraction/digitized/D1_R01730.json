@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01730",
+ "groups": [
+  {
+   "group_id": "R01730_g01",
+   "figure_id": "Fig 7B",
+   "panel": "B, PBS MCAO",
+   "image": "data/raw/pdf_pages/fig_R01730_7B_D1.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 223,
+    "v0": 0,
+    "p1": 41,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 84,
+   "err_px": 62,
+   "mean": 38.19,
+   "dispersion_value": 6.04,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "Infarct size (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution raster; error bar upper end only"
+  }
+ ]
+}

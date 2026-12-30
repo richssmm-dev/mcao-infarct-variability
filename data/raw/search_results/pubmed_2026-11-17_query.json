@@ -1,0 +1,15 @@
+{
+ "source": "PubMed (NCBI E-utilities)",
+ "run_date": "2026-11-17",
+ "query": "((\"middle cerebral artery occlusion\"[tiab] OR MCAO[tiab] OR tMCAO[tiab] OR pMCAO[tiab] OR \"focal cerebral ischemia\"[tiab] OR \"focal cerebral ischaemia\"[tiab] OR \"intraluminal filament\"[tiab] OR \"intraluminal suture\"[tiab]) AND (rat[tiab] OR rats[tiab] OR mouse[tiab] OR mice[tiab] OR rodent*[tiab] OR Rats[mh] OR Mice[mh] OR Rodentia[mh]) NOT (review[pt] OR systematic review[pt] OR meta-analysis[pt] OR comment[pt] OR editorial[pt])) AND 2000:2025[dp]",
+ "hits": 16096,
+ "records_parsed": 16096,
+ "hits_by_year_slice": {
+  "2000-2009": 3695,
+  "2010-2015": 3965,
+  "2016-2020": 3983,
+  "2021-2025": 4828
+ },
+ "retrieval": "esearch usehistory + efetch XML, batches of 500, in year slices (10,000-record API limit)",
+ "year_rule": "earliest of journal issue year (or MedlineDate year) and electronic publication year"
+}

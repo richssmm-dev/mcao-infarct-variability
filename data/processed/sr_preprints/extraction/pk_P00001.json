@@ -1,0 +1,232 @@
+{
+ "batch": "pk_P00001",
+ "extractor": "E1",
+ "note": "Core variability fields only. S8 is a pooled-estimate analysis, so the moderator fields of the main dictionary (filament diameter, CBF threshold, slice thickness and the rest) are not extracted for this stratum; they are left NA and that is declared.",
+ "studies": [
+  {
+   "screen_id": "P00001",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "groups": [
+    {
+     "group_label": "WT, tMCAO, no treatment",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 27,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "figure_id": "Fig 3a",
+     "dispersion_type": "unclear",
+     "note": "infarct volume shown only in Fig 3a; queue for digitisation"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00003",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "permanent",
+   "occlusion_method": "distal MCA electrocoagulation",
+   "groups": [
+    {
+     "group_label": "MCAO, EEG experiment",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 8,
+     "infarct_mean": 23.9,
+     "dispersion_value": 3.1,
+     "dispersion_type": "SEM",
+     "unit_reported": "mm3",
+     "value_source": "text",
+     "page_or_section": "Results, Histological results"
+    },
+    {
+     "group_label": "MCAO, MEA experiment",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 6,
+     "infarct_mean": 17.4,
+     "dispersion_value": 1.7,
+     "dispersion_type": "SEM",
+     "unit_reported": "mm3",
+     "value_source": "text",
+     "page_or_section": "Results, Histological results"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00004",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "permanent",
+   "occlusion_method": "distal MCA electrocoagulation",
+   "groups": [
+    {
+     "group_label": "MCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 8,
+     "unit_reported": "mm3",
+     "value_source": "text",
+     "dispersion_type": "unclear",
+     "note": "value seen as '... mm3 (N = 8, Fig...' - confirm the mean and dispersion against the figure before use"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00008",
+   "eligible": false,
+   "why": "MCAO mice but no infarct volume or area reported for any group; liposomal transport outcomes only"
+  },
+  {
+   "screen_id": "P00009",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "permanent",
+   "occlusion_method": "distal MCA occlusion",
+   "groups": [
+    {
+     "group_label": "A/J after pMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "mm3",
+     "value_source": "figure",
+     "figure_id": "Fig 1D",
+     "dispersion_type": "unclear",
+     "note": "eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+    },
+    {
+     "group_label": "C57BL/6J after pMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "mm3",
+     "value_source": "figure",
+     "figure_id": "Fig 1D",
+     "dispersion_type": "unclear",
+     "note": "eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+    },
+    {
+     "group_label": "PWK/PhJ after pMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "mm3",
+     "value_source": "figure",
+     "figure_id": "Fig 1D",
+     "dispersion_type": "unclear",
+     "note": "eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+    },
+    {
+     "group_label": "NOD/ShiLtJ after pMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "mm3",
+     "value_source": "figure",
+     "figure_id": "Fig 1D",
+     "dispersion_type": "unclear",
+     "note": "eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+    },
+    {
+     "group_label": "NZO/HILtJ after pMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "mm3",
+     "value_source": "figure",
+     "figure_id": "Fig 1D",
+     "dispersion_type": "unclear",
+     "note": "eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+    },
+    {
+     "group_label": "129S1/SvImJ after pMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "mm3",
+     "value_source": "figure",
+     "figure_id": "Fig 1D",
+     "dispersion_type": "unclear",
+     "note": "eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+    },
+    {
+     "group_label": "WSB/EiJ after pMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "mm3",
+     "value_source": "figure",
+     "figure_id": "Fig 1D",
+     "dispersion_type": "unclear",
+     "note": "eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+    },
+    {
+     "group_label": "CAST/EiJ after pMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "mm3",
+     "value_source": "figure",
+     "figure_id": "Fig 1D",
+     "dispersion_type": "unclear",
+     "note": "eight founder strains with no treatment arm, so each strain's pMCAO group is a control group; per-strain n is not given in the caption"
+    }
+   ],
+   "note": "expanded from one row to eight at digitisation: Fig 1D plots each founder strain separately and the study has no treatment arm"
+  },
+  {
+   "screen_id": "P00010",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "groups": [
+    {
+     "group_label": "I/R, normothermia",
+     "control_type": "untreated MCAO",
+     "unit_reported": "% of hemisphere",
+     "value_source": "figure",
+     "figure_id": "Fig 3A",
+     "dispersion_type": "unclear",
+     "note": "text declares mean +/- SEM in one place and mean +/- SD in two others; flag as ambiguous dispersion"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00011",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "permanent",
+   "occlusion_method": "distal MCA occlusion",
+   "groups": [
+    {
+     "group_label": "vehicle, oral gavage",
+     "control_type": "vehicle",
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "figure_id": "Fig 1C",
+     "dispersion_type": "SD",
+     "note": "infarct area in Fig 1C; text declares mean +/- SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00013",
+   "eligible": false,
+   "why": "Transcriptomic study; no infarct volume or area reported"
+  },
+  {
+   "screen_id": "P00014",
+   "eligible": false,
+   "why": "Single-cell chromatin accessibility; no infarct volume or area reported"
+  },
+  {
+   "screen_id": "P00015",
+   "eligible": false,
+   "why": "Microvessel transcriptomics; no infarct volume or area reported"
+  },
+  {
+   "screen_id": "P00016",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "permanent",
+   "occlusion_method": "distal MCA electrocoagulation",
+   "groups": [
+    {
+     "group_label": "pMCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "figure_id": "Fig 1",
+     "dispersion_type": "SEM",
+     "note": "lesion volume over time in Fig 1; caption declares mean +/- SEM, n=5"
+    }
+   ]
+  }
+ ]
+}

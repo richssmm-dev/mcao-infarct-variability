@@ -1,0 +1,125 @@
+{
+ "label": "QC:q004@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01556",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Plasma PK-PD only, no brain tissue outcome"
+  },
+  {
+   "id": "R01603",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Corrigendum"
+  },
+  {
+   "id": "R01622",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Kainate epilepsy model, not ischaemia"
+  },
+  {
+   "id": "R01628",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Warfarin pharmacokinetics only, no brain tissue outcome"
+  },
+  {
+   "id": "R01637",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombosis model"
+  },
+  {
+   "id": "R01645",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Genomic database analysis, in silico"
+  },
+  {
+   "id": "R01647",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference abstract; pig model"
+  },
+  {
+   "id": "R01652",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia"
+  },
+  {
+   "id": "R01653",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombotic occlusion model"
+  },
+  {
+   "id": "R01669",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In silico GEO dataset analysis"
+  },
+  {
+   "id": "R01681",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Editorial publication type"
+  },
+  {
+   "id": "R01744",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In silico bioinformatics of GEO data"
+  },
+  {
+   "id": "R01770",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In silico GEO dataset analysis"
+  },
+  {
+   "id": "R01785",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Erratum"
+  },
+  {
+   "id": "R01837",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Bilateral carotid artery occlusion, not MCAO"
+  },
+  {
+   "id": "R01845",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Methods video on laser Doppler monitoring, no tissue outcome"
+  },
+  {
+   "id": "R01870",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Corrigendum"
+  },
+  {
+   "id": "R01891",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Erratum"
+  },
+  {
+   "id": "R01996",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Erratum"
+  },
+  {
+   "id": "R02000",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human randomized trial"
+  }
+ ]
+}

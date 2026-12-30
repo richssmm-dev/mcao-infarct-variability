@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01125",
+ "groups": [
+  {
+   "group_id": "R01125_g01",
+   "figure_id": "Fig 2A (MCAO control bar)",
+   "image": "fig_R01125_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 372,
+    "v0": 0,
+    "p1": 58,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 164.8,
+   "err_px": 154.5,
+   "mean": 65.99,
+   "dispersion_value": 3.28,
+   "dispersion_type": "SEM (upper whisker cap); lower cap gives 3.03",
+   "px_per_errorbar": 10.3,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Native raster JPG (661 px wide); dotted bar top found from first pattern row, faint grey axis. Whisker slightly asymmetric (3.28 up, 3.03 down); previous dispersion 3.52 is ~7% higher."
+  }
+ ]
+}

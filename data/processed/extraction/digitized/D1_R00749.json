@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00749",
+ "groups": [
+  {
+   "group_id": "R00749_g01",
+   "figure_id": "Fig 7B",
+   "panel": "V (vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00749_7B_D1z.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 800,
+    "v0": 0,
+    "p1": 270,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 274,
+   "err_px": 218,
+   "mean": 198.5,
+   "dispersion_value": 21.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; legend gives n=9, error type SEM per batch (legend does not state it)."
+  }
+ ]
+}

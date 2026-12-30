@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00487",
+ "groups": [
+  {
+   "group_id": "R00487_g02",
+   "figure_id": "Fig 7B",
+   "panel": "Ctl bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00487_fig7B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 657,
+    "v0": 0,
+    "p1": 67,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 177,
+   "err_px": 92,
+   "mean": 284.7,
+   "dispersion_value": 50.5,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-resolution jpg upscaled 5x; Ctl bar from zero baseline; n not in figure."
+  }
+ ]
+}

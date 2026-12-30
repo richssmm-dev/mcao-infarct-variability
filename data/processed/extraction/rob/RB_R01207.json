@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01207",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"the principle of randomization\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 190-240 g, 6-8 weeks; no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described how the TTC subset (n=4) was chosen."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "\"blind principle\" stated for neurological scoring only, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Score 0 or 4 and early deaths excluded; numbers never reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct reported as \"0.84%\" (implausible units); 13 rats per group seem few for all assays."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Temperature mentioned only for housing. Blinded assessment covers neurological score only. Anaesthetic chloral hydrate."
+}

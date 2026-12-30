@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00908",
+ "groups": [
+  {
+   "group_id": "R00908_g01",
+   "figure_id": "Fig 1A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00908_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1157,
+    "v0": 0,
+    "p1": 110,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 398,
+   "err_px": 347,
+   "mean": 25.37,
+   "dispersion_value": 2.78,
+   "dispersion_type": "IQR",
+   "n": 6,
+   "unit": "% infarction area",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D1",
+   "why_they_differed": "D2 calibration offset (-5 tick) inflated median",
+   "note": "Box plot: line is median 25.37, Q1 24.30, Q3 27.08, whisker 28.21, outlier ~17. Mean unavailable; median used. Legend says SD but plot shows quartiles."
+  }
+ ]
+}

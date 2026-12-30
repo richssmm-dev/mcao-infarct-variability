@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01962",
+ "groups": [
+  {
+   "group_id": "R01962_g01",
+   "figure_id": "Fig 1E",
+   "panel": "E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01962_1E_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 498,
+    "v0": 0,
+    "p1": 65,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 210,
+   "err_px": 163,
+   "mean": 26.61,
+   "dispersion_value": 4.34,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D2",
+   "why_they_differed": "D1 found no image of Fig 1E; only D2 measured it.",
+   "note": "MCAO/R bar from zero, one-sided error bar; low-res JPG (CNS-31-e70653-g005.jpg). Confirms D2."
+  }
+ ]
+}

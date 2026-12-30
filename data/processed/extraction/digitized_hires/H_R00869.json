@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00869",
+ "groups": [
+  {
+   "group_id": "R00869_g02",
+   "figure_id": "Fig 2A Saline",
+   "image": "data/raw/pdf_pages/fig_R00869_g02_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 60,
+    "v0": 80,
+    "p1": 626,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 216,
+   "err_px": 191,
+   "mean": 57.95,
+   "dispersion_value": 3.53,
+   "dispersion_type": "SEM (assumed from legend)",
+   "px_per_errorbar": 25,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Cap rows 188-193 centre 191; bar-top outline rows 212-217 centre 216; ticks 80 at y=60 and 0 at y=626. Stroke-centre convention."
+  }
+ ]
+}

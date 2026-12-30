@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00945",
+ "groups": [
+  {
+   "group_id": "R00945_g01",
+   "figure_id": "Fig 2b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00945_fig2b_D2.png",
+   "page": 35,
+   "calibration": {
+    "axis": "y",
+    "p0": 366,
+    "v0": 0,
+    "p1": 28,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 103,
+   "err_px": 77,
+   "mean": 38.9,
+   "dispersion_value": 3.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% hemispheric infarction area",
+   "confidence_0_to_1": 0.8,
+   "note": "Saline bar; calibrated on crop; pixel coords are crop-local"
+  },
+  {
+   "group_id": "R00945_g02",
+   "figure_id": "Fig 3b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00945_p37_D2.png",
+   "page": 37,
+   "calibration": {
+    "axis": "y",
+    "p0": 1420,
+    "v0": 0,
+    "p1": 965,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1068,
+   "err_px": 1033,
+   "mean": 38.7,
+   "dispersion_value": 3.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% hemispheric infarction area",
+   "confidence_0_to_1": 0.8,
+   "note": "First bar (saline+saline); page pixel coordinates (PDF p37, journal p36)"
+  },
+  {
+   "group_id": "R00945_g03",
+   "figure_id": "Fig 6b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00945_p41_D2.png",
+   "page": 41,
+   "calibration": {
+    "axis": "y",
+    "p0": 1428,
+    "v0": 0,
+    "p1": 1024,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1102,
+   "err_px": 1079,
+   "mean": 40.4,
+   "dispersion_value": 2.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% hemispheric infarction area",
+   "confidence_0_to_1": 0.8,
+   "note": "First bar (saline+saline); page pixel coordinates (PDF p41, journal p40)"
+  }
+ ]
+}

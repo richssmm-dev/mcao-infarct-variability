@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00665",
+ "groups": [
+  {
+   "group_id": "R00665_g01",
+   "figure_id": "Fig. 8",
+   "panel": "90-min MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00665_8_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 383,
+    "v0": 0,
+    "p1": 35,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 229,
+   "err_px": 163,
+   "mean": 13.28,
+   "dispersion_value": 5.69,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.85,
+   "note": "Text states 13%."
+  },
+  {
+   "group_id": "R00665_g02",
+   "figure_id": "Fig. 8",
+   "panel": "120-min MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00665_8_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 383,
+    "v0": 0,
+    "p1": 35,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 99,
+   "err_px": 58,
+   "mean": 24.48,
+   "dispersion_value": 3.54,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 12,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.85,
+   "note": "Text states 25%."
+  }
+ ]
+}

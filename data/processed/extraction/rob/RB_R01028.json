@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01028",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "high",
+   "support": "\"Animals were not randomised to groups\"."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 8–10 weeks; \"two groups were matched for body weight at baseline\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Groups housed in different settings; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "MCAO by one experimenter \"blinded to the animal identity\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Order of assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"the assessor was blinded to the experimental group\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "\"All animals entered into the study completed the entire experimental protocol\"."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other evident problem."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Permanent MCAO. Caregiver blinding during the photoperiod protocol is not described."
+}

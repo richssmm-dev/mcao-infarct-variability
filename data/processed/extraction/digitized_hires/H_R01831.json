@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01831",
+ "groups": [
+  {
+   "group_id": "R01831_g01",
+   "figure_id": "Fig 1B",
+   "image": "fig_R01831_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 668,
+    "v0": 0,
+    "p1": 90,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 228,
+   "err_px": 196,
+   "mean": 45.67,
+   "dispersion_value": 3.33,
+   "dispersion_type": "SD (upward bar only; text says mean +/- SD)",
+   "px_per_errorbar": 32,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Model group. Bar top read at centre of top border line, error bar at centre of cap line."
+  }
+ ]
+}

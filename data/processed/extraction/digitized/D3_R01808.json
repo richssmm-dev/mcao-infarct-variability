@@ -1,0 +1,109 @@
+{
+ "screen_id": "R01808",
+ "groups": [
+  {
+   "group_id": "R01808_g01",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01808_2D_D3.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 1388,
+    "v0": 0,
+    "p1": 65,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 520,
+   "err_px": 490,
+   "mean": 16.4,
+   "dispersion_value": 0.52,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "neither",
+   "why_they_differed": "Raster low-res; cap hidden behind dots; SD from 5 dot positions",
+   "note": "Bar outline centre; dispersion from individual dots (SD of points), cap not visible."
+  },
+  {
+   "group_id": "R01808_g02",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "data/raw/pdf_pages/fig_R01808_2D_D3.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 1388,
+    "v0": 0,
+    "p1": 65,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 465,
+   "err_px": 410,
+   "mean": 17.44,
+   "dispersion_value": 1.04,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D2",
+   "why_they_differed": "D1 read cap/bar-top a few px off in low-res raster",
+   "note": ""
+  },
+  {
+   "group_id": "R01808_g03",
+   "figure_id": "Fig 7C",
+   "panel": "C",
+   "image": "data/raw/pdf_pages/fig_R01808_7C_D3.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 1497,
+    "v0": 0,
+    "p1": 102,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 580,
+   "err_px": 538,
+   "mean": 16.43,
+   "dispersion_value": 0.76,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.45,
+   "closer_to": "neither",
+   "why_they_differed": "Cap line faint, overlaps dots; low-res raster",
+   "note": "Cap at 538 px; dots suggest SD ~0.5, so dispersion uncertain."
+  },
+  {
+   "group_id": "R01808_g04",
+   "figure_id": "Fig 7C",
+   "panel": "C",
+   "image": "data/raw/pdf_pages/fig_R01808_7C_D3.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 1497,
+    "v0": 0,
+    "p1": 102,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 542,
+   "err_px": 500,
+   "mean": 17.11,
+   "dispersion_value": 0.76,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.55,
+   "closer_to": "D2",
+   "why_they_differed": "Cap/top read to +-2 px in low-res raster",
+   "note": ""
+  }
+ ]
+}

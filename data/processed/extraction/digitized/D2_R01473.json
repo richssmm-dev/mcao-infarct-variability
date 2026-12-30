@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01473",
+ "groups": [
+  {
+   "group_id": "R01473_g01",
+   "figure_id": "Fig 2B (infarct plot is panel A)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01473_2A_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 243,
+    "v0": 0,
+    "p1": 33,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 106,
+   "err_px": 93,
+   "mean": 65.24,
+   "dispersion_value": 6.19,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.7,
+   "note": "Infarct-size bar charts are the left plots of panels A (24 h) and C (72 h) in the PDF; legend letters B/D label the neurological score plots. Bar from zero; vehicle bar read."
+  },
+  {
+   "group_id": "R01473_g02",
+   "figure_id": "Fig 2D (infarct plot is panel C)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01473_2C_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 231,
+    "v0": 0,
+    "p1": 21,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 80,
+   "err_px": 65,
+   "mean": 71.9,
+   "dispersion_value": 7.15,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.65,
+   "note": "Infarct-size bar charts are the left plots of panels A (24 h) and C (72 h) in the PDF; legend letters B/D label the neurological score plots. Bar from zero; vehicle bar read. n not stated for 72 h (legend n=5, 17-18 for survival)."
+  }
+ ]
+}

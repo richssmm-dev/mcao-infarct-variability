@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01508",
+ "groups": [
+  {
+   "group_id": "R01508_g02",
+   "figure_id": "Fig 1B (MCAO bar, 48 h)",
+   "image": "fig_R01508_g02_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1007,
+    "v0": 0,
+    "p1": 226,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 451,
+   "err_px": 411,
+   "mean": 21.36,
+   "dispersion_value": 1.53,
+   "dispersion_type": "SD (upper cap)",
+   "px_per_errorbar": 40,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Upper cap read at the centre of the cap line; bar top at centre of hatched border."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00648",
+ "groups": [
+  {
+   "group_id": "R00648_g01",
+   "figure_id": "Fig 1B",
+   "panel": "control ischemia 30 min bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00648_1_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 403,
+    "v0": 0,
+    "p1": 75,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 146,
+   "err_px": 134,
+   "mean": 47.01,
+   "dispersion_value": 2.2,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% infarction",
+   "confidence_0_to_1": 0.8,
+   "note": "Axis labelled Infarction % (normalised to non-ischemic cortex per text)."
+  }
+ ]
+}

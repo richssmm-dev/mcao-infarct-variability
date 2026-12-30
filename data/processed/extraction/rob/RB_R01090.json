@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01090",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly allocated to four groups'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All male Sprague-Dawley, 200-220 g, 9 weeks old at allocation."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "40 rats in four groups, but data n=5 per group; difference and deaths unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume, glucose, body weight and Prx-2 assays all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Actin primers printed identical to Prx-2 primers; infarct expressed per slice area."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Zoletil (tiletamine, NMDA antagonist) scored like ketamine. Only room temperature controlled. Comorbidity: streptozotocin diabetes."
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01716",
+ "groups": [
+  {
+   "group_id": "R01716_g02",
+   "figure_id": "Fig 2C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01716_g02_H.png",
+   "page": 4,
+   "dpi": 1500,
+   "calibration": {
+    "p0": 1400,
+    "v0": 0,
+    "p1": 175,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 128,
+   "err_px": 47,
+   "mean": 41.53,
+   "dispersion_value": 2.65,
+   "dispersion_type": "error bar as published (SD/SEM per paper)",
+   "px_per_errorbar": 81,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "MCAO+Vehicle bar; cap centre read. Previous 41.645/2.795."
+  }
+ ]
+}

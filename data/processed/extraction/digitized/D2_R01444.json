@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01444",
+ "groups": [
+  {
+   "group_id": "R01444_g02",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01444_C2_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 465,
+    "v0": 0,
+    "p1": 72,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 162,
+   "err_px": 200,
+   "mean": 46.26,
+   "dispersion_value": 5.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.4,
+   "note": "Dot plot with mean+/-SD lines, MCAO+Vehicle group (third); low-resolution, crop taken from gridded page image upscaled 5x (grid lines overlaid); mean line and lower SD cap read."
+  }
+ ]
+}

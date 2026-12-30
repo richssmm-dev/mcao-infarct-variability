@@ -1,0 +1,992 @@
+{
+ "H_001": [
+  {
+   "screen_id": "R01368",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01368",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01368.json",
+   "groups": [
+    {
+     "group_id": "R01368_g01",
+     "figure_id": "Fig 2B",
+     "unit_reported": "% infarct volume",
+     "previous_mean": "34.16",
+     "previous_dispersion": "1.09",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01368_g01_D3c.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01369",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01369.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01369.json",
+   "groups": [
+    {
+     "group_id": "R01369_g01",
+     "figure_id": "Fig. 4B",
+     "unit_reported": "infarct size percentage (%) of right hemisphere",
+     "previous_mean": "54.475",
+     "previous_dispersion": "1.45",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01369_Fig4B_D2.png",
+     "previous_page": 6
+    }
+   ]
+  },
+  {
+   "screen_id": "R01371",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01371.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01371.json",
+   "groups": [
+    {
+     "group_id": "R01371_g01",
+     "figure_id": "Fig. 3C",
+     "unit_reported": "Infarct volume (%)",
+     "previous_mean": "23.255",
+     "previous_dispersion": "1.41",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01371_g01_D2.png",
+     "previous_page": 10
+    },
+    {
+     "group_id": "R01371_g02",
+     "figure_id": "Fig. 6E",
+     "unit_reported": "Infarct volume (%)",
+     "previous_mean": "0.2647",
+     "previous_dispersion": "0.0164",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01371_g02_D2.png",
+     "previous_page": 15
+    },
+    {
+     "group_id": "R01371_g03",
+     "figure_id": "Fig. 6M",
+     "unit_reported": "Infarct volume (%)",
+     "previous_mean": "33.855",
+     "previous_dispersion": "2.365",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01371_g03_D2.png",
+     "previous_page": 15
+    }
+   ]
+  },
+  {
+   "screen_id": "R01375",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01375.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01375.json",
+   "groups": [
+    {
+     "group_id": "R01375_g01",
+     "figure_id": "Fig. 1d",
+     "unit_reported": "% contralateral hemisphere (indirect lesion area)",
+     "previous_mean": "43.805",
+     "previous_dispersion": "3.125",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01375_Fig1d_D2.png",
+     "previous_page": 4
+    }
+   ]
+  }
+ ],
+ "H_002": [
+  {
+   "screen_id": "R01389",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01389",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01389.json",
+   "groups": [
+    {
+     "group_id": "R01389_g01",
+     "figure_id": "Fig 1A-B",
+     "unit_reported": "",
+     "previous_mean": "26.175",
+     "previous_dispersion": "1.41",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01389_1B_D2.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01400",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01400",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01400.json",
+   "groups": [
+    {
+     "group_id": "R01400_g01",
+     "figure_id": "Fig 10B",
+     "unit_reported": "",
+     "previous_mean": "32.73",
+     "previous_dispersion": "2.08",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01400_Fig10B_D2.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01402",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs_oa/R01402.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01402.json",
+   "groups": [
+    {
+     "group_id": "R01402_g01",
+     "figure_id": "Fig 3B",
+     "unit_reported": "half-brain lesion volume percentage (% HLV)",
+     "previous_mean": "52.33",
+     "previous_dispersion": "2.69",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01402_3B_D2b.png",
+     "previous_page": 3
+    }
+   ]
+  },
+  {
+   "screen_id": "R01404",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01404",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01404.json",
+   "groups": [
+    {
+     "group_id": "R01404_g01",
+     "figure_id": "Fig 1D",
+     "unit_reported": "infarction volume rates",
+     "previous_mean": "29.95",
+     "previous_dispersion": "1.21",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01404_g01_D3.png",
+     "previous_page": null
+    }
+   ]
+  }
+ ],
+ "H_003": [
+  {
+   "screen_id": "R01428",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01428",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01428.json",
+   "groups": [
+    {
+     "group_id": "R01428_g01",
+     "figure_id": "Fig 2C",
+     "unit_reported": "percentage of infarct area",
+     "previous_mean": "43.75",
+     "previous_dispersion": "0.895",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01428_F2Cu_D2.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01428_g05",
+     "figure_id": "Fig 3 (infarct volume panel, legend D; text cites 3C)",
+     "unit_reported": "percentage of infarct area",
+     "previous_mean": "38.145",
+     "previous_dispersion": "2.01",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01428_F3C_D2.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01428_g06",
+     "figure_id": "Fig 4E",
+     "unit_reported": "percentage of infarct area",
+     "previous_mean": "35.195",
+     "previous_dispersion": "2.135",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01428_F4E_D2.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01429",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01429",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01429.json",
+   "groups": [
+    {
+     "group_id": "R01429_g02",
+     "figure_id": "Fig 1A",
+     "unit_reported": "percentage of total ipsilateral brain volume",
+     "previous_mean": "55.63",
+     "previous_dispersion": "3.07",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01429_F1u_D2.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01430",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01430",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01430.json",
+   "groups": [
+    {
+     "group_id": "R01430_g01",
+     "figure_id": "Fig 2C",
+     "unit_reported": "percentage (infarct volume)",
+     "previous_mean": "32.145",
+     "previous_dispersion": "1.98",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01430_F2C_D2.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01438",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01438.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01438.json",
+   "groups": [
+    {
+     "group_id": "R01438_g02",
+     "figure_id": "Fig 3C",
+     "unit_reported": "Brain infarct percentage (%)",
+     "previous_mean": "43.935",
+     "previous_dispersion": "2.785",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01438_C_D2.png",
+     "previous_page": 5
+    }
+   ]
+  }
+ ],
+ "H_004": [
+  {
+   "screen_id": "R01439",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01439.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01439.json",
+   "groups": [
+    {
+     "group_id": "R01439_g01",
+     "figure_id": "Fig 2B",
+     "unit_reported": "Infarct ratio (%)",
+     "previous_mean": "21.41",
+     "previous_dispersion": "1.46",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01439_g01_D3.png",
+     "previous_page": 4
+    }
+   ]
+  },
+  {
+   "screen_id": "R01445",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01445.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01445.json",
+   "groups": [
+    {
+     "group_id": "R01445_g01",
+     "figure_id": "Fig 5B (I/R bar)",
+     "unit_reported": "% ((infarct volume / whole brain volume) x 100); Methods describe edema-corrected ratio relative to contralateral hemisphere",
+     "previous_mean": "46.02",
+     "previous_dispersion": "1.8",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01445_g01_D3.png",
+     "previous_page": 6
+    },
+    {
+     "group_id": "R01445_g02",
+     "figure_id": "Fig 9B (I/R bar)",
+     "unit_reported": "% ((infarct volume / whole brain volume) x 100)",
+     "previous_mean": "43.78",
+     "previous_dispersion": "1.75",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01445_g02_D3.png",
+     "previous_page": 10
+    }
+   ]
+  },
+  {
+   "screen_id": "R01446",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01446.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01446.json",
+   "groups": [
+    {
+     "group_id": "R01446_g01",
+     "figure_id": "Fig 4B (Group 1, day 7)",
+     "unit_reported": "mm3 (high intensity volume of MRI, T2WI)",
+     "previous_mean": "294.7",
+     "previous_dispersion": "5.45",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01446_4B_D2.png",
+     "previous_page": 5
+    },
+    {
+     "group_id": "R01446_g02",
+     "figure_id": "Fig 4B (Group 2, day 7)",
+     "unit_reported": "mm3 (high intensity volume of MRI, T2WI)",
+     "previous_mean": "287.6",
+     "previous_dispersion": "7.2",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01446_g02_D3.png",
+     "previous_page": 5
+    }
+   ]
+  },
+  {
+   "screen_id": "R01460",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01460.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01460.json",
+   "groups": [
+    {
+     "group_id": "R01460_g01",
+     "figure_id": "Fig 3B (I/R bar)",
+     "unit_reported": "Cerebral infarction volume (%)",
+     "previous_mean": "41.075",
+     "previous_dispersion": "3.045",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01460_3B_D2.png",
+     "previous_page": 6
+    },
+    {
+     "group_id": "R01460_g02",
+     "figure_id": "Fig 7A (siNC bar)",
+     "unit_reported": "Cerebral infarction volume (%)",
+     "previous_mean": "37.01",
+     "previous_dispersion": "2.15",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01460_7A_D2.png",
+     "previous_page": 10
+    }
+   ]
+  }
+ ],
+ "H_005": [
+  {
+   "screen_id": "R01462",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01462",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01462.json",
+   "groups": [
+    {
+     "group_id": "R01462_g02",
+     "figure_id": "Fig 7L (beta-cyclodextrin)",
+     "unit_reported": "whole brain infarct sizes (proportion of infarct area per section; unit not stated in legend)",
+     "previous_mean": "24.8",
+     "previous_dispersion": "1.13",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01462_g02_D3.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01463",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01463.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01463.json",
+   "groups": [
+    {
+     "group_id": "R01463_g01",
+     "figure_id": "Fig 1B (MCAO bar)",
+     "unit_reported": "Infarct Volume Percentage (%)",
+     "previous_mean": "42.81",
+     "previous_dispersion": "0.86",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01463_1B_D2.png",
+     "previous_page": 4
+    },
+    {
+     "group_id": "R01463_g02",
+     "figure_id": "Fig 4E (MCAO bar)",
+     "unit_reported": "Infarct Volume Percentage (%)",
+     "previous_mean": "40.345",
+     "previous_dispersion": "1.525",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01463_4E_D2.png",
+     "previous_page": 8
+    }
+   ]
+  },
+  {
+   "screen_id": "R01464",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01464",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01464.json",
+   "groups": [
+    {
+     "group_id": "R01464_g01",
+     "figure_id": "Fig 1B (MCAO)",
+     "unit_reported": "infarct size percentage",
+     "previous_mean": "0.4504",
+     "previous_dispersion": "0.0081",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01464_g01_D3.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01469",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01469",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01469.json",
+   "groups": [
+    {
+     "group_id": "R01469_g01",
+     "figure_id": "Fig 7D/E",
+     "unit_reported": "not stated in text",
+     "previous_mean": "30.62",
+     "previous_dispersion": "1.43",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01469_g01_D3.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01469_g02",
+     "figure_id": "Fig 7D/E",
+     "unit_reported": "not stated in text",
+     "previous_mean": "29.69",
+     "previous_dispersion": "1.42",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01469_g01_D3.png",
+     "previous_page": null
+    }
+   ]
+  }
+ ],
+ "H_006": [
+  {
+   "screen_id": "R01813",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01813",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01813.json",
+   "groups": [
+    {
+     "group_id": "R01813_g01",
+     "figure_id": "Fig 1C",
+     "unit_reported": "infarct volume percentage (%) of total brain tissue",
+     "previous_mean": "29.4",
+     "previous_dispersion": "1.38",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01813_g01_D3c.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01815",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01815.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01815.json",
+   "groups": [
+    {
+     "group_id": "R01815_g01",
+     "figure_id": "Fig 1c",
+     "unit_reported": "infarcted volume (%)",
+     "previous_mean": "44.72",
+     "previous_dispersion": "0.61",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01815_g01_D3z.png",
+     "previous_page": 5
+    },
+    {
+     "group_id": "R01815_g02",
+     "figure_id": "Fig 2a",
+     "unit_reported": "infarct volume percentage",
+     "previous_mean": "39.79",
+     "previous_dispersion": "1.28",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01815_g02_D3z.png",
+     "previous_page": 6
+    }
+   ]
+  },
+  {
+   "screen_id": "R01816",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01816",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01816.json",
+   "groups": [
+    {
+     "group_id": "R01816_g01",
+     "figure_id": "Fig 2B-C",
+     "unit_reported": "infarct volume (%)",
+     "previous_mean": "29.31",
+     "previous_dispersion": "1.62",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01816_g01_D3z.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01822",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01822",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01822.json",
+   "groups": [
+    {
+     "group_id": "R01822_g01",
+     "figure_id": "Fig 7B,C",
+     "unit_reported": "%",
+     "previous_mean": "29.79",
+     "previous_dispersion": "0.81",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01822_g01_D3z.png",
+     "previous_page": null
+    }
+   ]
+  }
+ ],
+ "H_007": [
+  {
+   "screen_id": "R01847",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01847",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01847.json",
+   "groups": [
+    {
+     "group_id": "R01847_g01",
+     "figure_id": "Fig. 1C",
+     "unit_reported": "infarct area as percent of total section area (both hemispheres)",
+     "previous_mean": "37.2",
+     "previous_dispersion": "2.9",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01847_f1d3_D3.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01847_g03",
+     "figure_id": "Fig. 1C",
+     "unit_reported": "infarct area as percent of total section area (both hemispheres)",
+     "previous_mean": "35.0",
+     "previous_dispersion": "2.7",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01847_f1d14_D3.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01847_g04",
+     "figure_id": "Fig. 5E",
+     "unit_reported": "infarct area as percent of total section area (both hemispheres)",
+     "previous_mean": "22.125",
+     "previous_dispersion": "1.41",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01847_E5_D2.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01847_g06",
+     "figure_id": "Fig. 6C",
+     "unit_reported": "infarct area as percent of total section area (both hemispheres)",
+     "previous_mean": "21.3",
+     "previous_dispersion": "1.05",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01847_f6C_D3.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01860",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01860.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01860.json",
+   "groups": [
+    {
+     "group_id": "R01860_g01",
+     "figure_id": "Fig 2B",
+     "unit_reported": "% (infarct volume / whole brain volume)",
+     "previous_mean": "39.345",
+     "previous_dispersion": "3.11",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01860_f2B_D2.png",
+     "previous_page": 4
+    }
+   ]
+  },
+  {
+   "screen_id": "R01868",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01868",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01868.json",
+   "groups": [
+    {
+     "group_id": "R01868_g01",
+     "figure_id": "Fig 2C",
+     "unit_reported": "%",
+     "previous_mean": "35.37",
+     "previous_dispersion": "1.96",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01868_2C_D3.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01877",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01877.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01877.json",
+   "groups": [
+    {
+     "group_id": "R01877_g02",
+     "figure_id": "Figure 4D",
+     "unit_reported": "% of total brain volume",
+     "previous_mean": "23.44",
+     "previous_dispersion": "1.58",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01877_4D_D3.png",
+     "previous_page": 9
+    }
+   ]
+  }
+ ],
+ "H_008": [
+  {
+   "screen_id": "R01883",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01883",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01883.json",
+   "groups": [
+    {
+     "group_id": "R01883_g02",
+     "figure_id": "Fig 3B",
+     "unit_reported": "corrected infarct volume ratio to contralateral hemisphere",
+     "previous_mean": "24.59",
+     "previous_dispersion": "1.38",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01883_g02_D3.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01883_g03",
+     "figure_id": "Fig 3B",
+     "unit_reported": "corrected infarct volume ratio to contralateral hemisphere",
+     "previous_mean": "30.46",
+     "previous_dispersion": "1.23",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01883_3Bt_D2.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01889",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01889.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01889.json",
+   "groups": [
+    {
+     "group_id": "R01889_g02",
+     "figure_id": "Figure 7a",
+     "unit_reported": "corrected infarct volume (%)",
+     "previous_mean": "58.9",
+     "previous_dispersion": "2.025",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01889_7a_D2.png",
+     "previous_page": 12
+    }
+   ]
+  },
+  {
+   "screen_id": "R01890",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01890",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01890.json",
+   "groups": [
+    {
+     "group_id": "R01890_g01",
+     "figure_id": "Fig 2B",
+     "unit_reported": "percentage of cerebral infarction area (infarct area / total brain area x 100%)",
+     "previous_mean": "0.2973",
+     "previous_dispersion": "0.0126",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01890_fig2b_up_D2.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01890_g02",
+     "figure_id": "Fig 2B",
+     "unit_reported": "percentage of cerebral infarction area (infarct area / total brain area x 100%)",
+     "previous_mean": "0.3073",
+     "previous_dispersion": "0.0118",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01890_fig2b_up_D2.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01899",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01899.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01899.json",
+   "groups": [
+    {
+     "group_id": "R01899_g01",
+     "figure_id": "Figure 2E",
+     "unit_reported": "% of contralateral (infarction volume)",
+     "previous_mean": "62.02",
+     "previous_dispersion": "4.89",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01899_2E_D2.png",
+     "previous_page": 7
+    },
+    {
+     "group_id": "R01899_g02",
+     "figure_id": "Figure 8C",
+     "unit_reported": "% of contralateral (infarction volume)",
+     "previous_mean": "56.325",
+     "previous_dispersion": "4.23",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01899_8C_D2.png",
+     "previous_page": 15
+    }
+   ]
+  }
+ ],
+ "H_009": [
+  {
+   "screen_id": "R01901",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01901",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01901.json",
+   "groups": [
+    {
+     "group_id": "R01901_g01",
+     "figure_id": "Fig. 1B (T2WI infarct volume, tMCAO group)",
+     "unit_reported": "",
+     "previous_mean": "114.1",
+     "previous_dispersion": "7.3",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01901_g01_D3.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01911",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01911",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01911.json",
+   "groups": [
+    {
+     "group_id": "R01911_g01",
+     "figure_id": "Fig 2C",
+     "unit_reported": "infarct volume ratio",
+     "previous_mean": "44.715",
+     "previous_dispersion": "2.445",
+     "previous_image": "fig_R01911_Fig2C_D2.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01913",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01913.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01913.json",
+   "groups": [
+    {
+     "group_id": "R01913_g01",
+     "figure_id": "Fig 2a",
+     "unit_reported": "infarct volume (%)",
+     "previous_mean": "59.575",
+     "previous_dispersion": "4.695",
+     "previous_image": "fig_R01913_Fig2a_D2b.png",
+     "previous_page": 8
+    }
+   ]
+  },
+  {
+   "screen_id": "R01917",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01917",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01917.json",
+   "groups": [
+    {
+     "group_id": "R01917_g01",
+     "figure_id": "Fig 4A",
+     "unit_reported": "% of hemisphere volume",
+     "previous_mean": "89.05",
+     "previous_dispersion": "1.34",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01917_g004b_D3.png",
+     "previous_page": null
+    }
+   ]
+  }
+ ],
+ "H_010": [
+  {
+   "screen_id": "R01921",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01921.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01921.json",
+   "groups": [
+    {
+     "group_id": "R01921_g01",
+     "figure_id": "Fig 2",
+     "unit_reported": "% (contralateral hemisphere volume - non-infarcted ipsilateral volume)/contralateral volume",
+     "previous_mean": "58.16",
+     "previous_dispersion": "2.17",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01921_fig2_D2.png",
+     "previous_page": 6
+    }
+   ]
+  },
+  {
+   "screen_id": "R01927",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs_oa/R01927.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01927.json",
+   "groups": [
+    {
+     "group_id": "R01927_g01",
+     "figure_id": "Fig 2B",
+     "unit_reported": "cerebral infarct volume (axis unit not stated; ~20-32)",
+     "previous_mean": "28.8",
+     "previous_dispersion": "0.96",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01927_fig2B_D2.png",
+     "previous_page": 6
+    }
+   ]
+  },
+  {
+   "screen_id": "R01937",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01937.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01937.json",
+   "groups": [
+    {
+     "group_id": "R01937_g01",
+     "figure_id": "Fig 1D",
+     "unit_reported": "infarct volume (%), percentage of ipsilateral hemisphere area",
+     "previous_mean": "28.24",
+     "previous_dispersion": "1.51",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01937_f1D_D2.png",
+     "previous_page": 5
+    },
+    {
+     "group_id": "R01937_g02",
+     "figure_id": "Fig 1D",
+     "unit_reported": "infarct volume (%), percentage of ipsilateral hemisphere area",
+     "previous_mean": "30.92",
+     "previous_dispersion": "1.215",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01937_f1D_D2.png",
+     "previous_page": 5
+    }
+   ]
+  },
+  {
+   "screen_id": "R01941",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01941",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01941.json",
+   "groups": [
+    {
+     "group_id": "R01941_g01",
+     "figure_id": "Fig 2D",
+     "unit_reported": "% (infarct area / total brain area)",
+     "previous_mean": "30.205",
+     "previous_dispersion": "1.57",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01941_f2D_D2.png",
+     "previous_page": null
+    }
+   ]
+  }
+ ],
+ "H_011": [
+  {
+   "screen_id": "R01942",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01942",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01942.json",
+   "groups": [
+    {
+     "group_id": "R01942_g01",
+     "figure_id": "Fig 3C (text cites Fig 2C,D)",
+     "unit_reported": "infarct volume ratio (unit not stated)",
+     "previous_mean": "53.14",
+     "previous_dispersion": "3.68",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01942_f3C_D2.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01942_g02",
+     "figure_id": "Fig 3C (text cites Fig 2C,D)",
+     "unit_reported": "infarct volume ratio (unit not stated)",
+     "previous_mean": "55.18",
+     "previous_dispersion": "2.76",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01942_g003c_D3.png",
+     "previous_page": "fnagi-17-1555067-g003.jpg"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01954",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01954",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01954.json",
+   "groups": [
+    {
+     "group_id": "R01954_g01",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "previous_mean": "359.8",
+     "previous_dispersion": "14.1",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3B_D1.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01954_g02",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "previous_mean": "319.0",
+     "previous_dispersion": "15.3",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3B_D1.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01954_g03",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "previous_mean": "280.5",
+     "previous_dispersion": "8.5",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3B_D1.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01954_g04",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "previous_mean": "251.0",
+     "previous_dispersion": "7.4",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3B_D1.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01963",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01963.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01963.json",
+   "groups": [
+    {
+     "group_id": "R01963_g01",
+     "figure_id": "Fig 6b",
+     "unit_reported": "% infarct area (infarct area / contralateral hemisphere area)",
+     "previous_mean": "33.26",
+     "previous_dispersion": "2.17",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01963_6b_D3.png",
+     "previous_page": 10
+    }
+   ]
+  },
+  {
+   "screen_id": "R01965",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01965",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01965.json",
+   "groups": [
+    {
+     "group_id": "R01965_g01",
+     "figure_id": "Fig 6D (left)",
+     "unit_reported": "unstained area / total brain area (% of whole brain slice)",
+     "previous_mean": "3233000.0",
+     "previous_dispersion": "201000.0",
+     "previous_image": "data/raw/pdf_pages/fig_R01965_6D_D3.png",
+     "previous_page": null
+    }
+   ]
+  }
+ ],
+ "H_012": [
+  {
+   "screen_id": "R01968",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01968.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01968.json",
+   "groups": [
+    {
+     "group_id": "R01968_g01",
+     "figure_id": "Fig 5B",
+     "unit_reported": "% (contralateral minus non-infarcted ipsilateral area)/(2 x contralateral area)",
+     "previous_mean": "30.18",
+     "previous_dispersion": "0.9",
+     "previous_image": "data/raw/pdf_pages/fig_R01968_5B_D3.png",
+     "previous_page": 9
+    }
+   ]
+  },
+  {
+   "screen_id": "R01970",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01970",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01970.json",
+   "groups": [
+    {
+     "group_id": "R01970_g01",
+     "figure_id": "Fig 1B",
+     "unit_reported": "",
+     "previous_mean": "34.235",
+     "previous_dispersion": "1.68",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01970_1B_D2.png",
+     "previous_page": null
+    },
+    {
+     "group_id": "R01970_g02",
+     "figure_id": "Fig 1E",
+     "unit_reported": "",
+     "previous_mean": "31.82",
+     "previous_dispersion": "1.98",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01970_1E_D2.png",
+     "previous_page": null
+    }
+   ]
+  },
+  {
+   "screen_id": "R01975",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01975.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01975.json",
+   "groups": [
+    {
+     "group_id": "R01975_g03",
+     "figure_id": "Fig 2A",
+     "unit_reported": "% of total brain volume (edema corrected)",
+     "previous_mean": "9.455",
+     "previous_dispersion": "0.69",
+     "previous_image": "data/raw/pdf_pages/fig_R01975_2A_D3.png",
+     "previous_page": 4
+    }
+   ]
+  },
+  {
+   "screen_id": "R01999",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01999.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized_hires/H_R01999.json",
+   "groups": [
+    {
+     "group_id": "R01999_g01",
+     "figure_id": "Fig 1d",
+     "unit_reported": "infarct volume (%)",
+     "previous_mean": "29.52",
+     "previous_dispersion": "1.25",
+     "previous_image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01999_1d_D2.png",
+     "previous_page": 3
+    }
+   ]
+  }
+ ]
+}

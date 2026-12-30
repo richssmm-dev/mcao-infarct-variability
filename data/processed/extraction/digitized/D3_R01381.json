@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01381",
+ "groups": [
+  {
+   "group_id": "R01381_g02",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01381_g02_D3.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 752,
+    "v0": 0,
+    "p1": 132,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 305,
+   "err_px": 251,
+   "mean": 57.68,
+   "dispersion_value": 6.97,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% ipsilateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D1",
+   "why_they_differed": "Tiny panel, cap/mean lines blurred at low dpi",
+   "note": "Vehicle = first group; upper cap 64.65, lower 50.45"
+  },
+  {
+   "group_id": "R01381_g03",
+   "figure_id": "Fig 6C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01381_g03_D3.png",
+   "page": 36,
+   "calibration": {
+    "axis": "y",
+    "p0": 607,
+    "v0": 0,
+    "p1": 50,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 202,
+   "err_px": 160,
+   "mean": 58.17,
+   "dispersion_value": 6.0,
+   "dispersion_type": "SD",
+   "n": 9,
+   "unit": "% ipsilateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D2",
+   "why_they_differed": "D1 mean line read ~3 units too high",
+   "note": "tMCAO (no peptide) group; caps 64.2 / 52.42"
+  }
+ ]
+}

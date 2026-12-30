@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00608",
+ "groups": [
+  {
+   "group_id": "R00608_g01",
+   "figure_id": "Fig 4B hemisphere WT",
+   "image": "data/raw/pdf_pages/fig_R00608_g01_H.png",
+   "page": "image",
+   "dpi": 600,
+   "calibration": {
+    "p0": 704,
+    "v0": 0,
+    "p1": 54,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 533,
+   "err_px": 523,
+   "mean": 18.42,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 3.3,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Source JPG is only 498 px wide; upscaled 3x, so bar rests on ~3 native px. Cap outer edge. Dispersion unresolved (<4 native px); tentative 1.07 (cap 19.49) not used."
+  }
+ ]
+}

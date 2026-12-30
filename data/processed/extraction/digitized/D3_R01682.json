@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01682",
+ "groups": [
+  {
+   "group_id": "R01682_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01682_2B_D3.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 1551,
+    "v0": 0,
+    "p1": 86,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 539,
+   "err_px": 622,
+   "mean": 34.54,
+   "dispersion_value": 3.99,
+   "dispersion_type": "IQR",
+   "n": 6,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "neither",
+   "why_they_differed": "Dispersion defined differently: Q3-median vs whisker-median",
+   "note": "Box plot: median 34.54, Q3 38.53, Q1 31.71, whiskers 40.41/29.22; dispersion = Q3-median (whisker-median 5.87)"
+  }
+ ]
+}

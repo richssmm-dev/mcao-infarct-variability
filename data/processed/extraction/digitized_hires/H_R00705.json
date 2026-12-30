@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00705",
+ "groups": [
+  {
+   "group_id": "R00705_g01",
+   "figure_id": "Figure 6C (infarct volume, vehicle R-A-)",
+   "image": "fig_R00705_C_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 884,
+    "v0": 0,
+    "p1": 195,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 453,
+   "err_px": 429,
+   "mean": 15.64,
+   "dispersion_value": 0.87,
+   "dispersion_type": "SEM (unverified)",
+   "px_per_errorbar": 24,
+   "confidence_0_to_1": 0.75,
+   "agrees_with_previous": true,
+   "note": "Unit % of hemisphere. Native-resolution JPG upscaled 6x; error bar end read at outer edge of cap. Ticks 0-25 used."
+  },
+  {
+   "group_id": "R00705_g02",
+   "figure_id": "Figure 6C (infarct volume, vehicle R+A+)",
+   "image": "fig_R00705_C_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 884,
+    "v0": 0,
+    "p1": 195,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 272,
+   "err_px": 238,
+   "mean": 22.21,
+   "dispersion_value": 1.23,
+   "dispersion_type": "SEM (unverified)",
+   "px_per_errorbar": 34,
+   "confidence_0_to_1": 0.75,
+   "agrees_with_previous": true,
+   "note": "Unit % of hemisphere. Native-resolution JPG upscaled 6x; error bar end read at outer edge of cap. Ticks 0-25 used."
+  }
+ ]
+}

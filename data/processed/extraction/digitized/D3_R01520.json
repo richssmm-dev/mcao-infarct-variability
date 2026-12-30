@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01520",
+ "groups": [
+  {
+   "group_id": "R01520_g01",
+   "figure_id": "Fig 4J",
+   "panel": "J (MCAO bar)",
+   "image": "data/raw/pdfs/R01520.pdf",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 784.5,
+    "v0": 0,
+    "p1": 310.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 430.5,
+   "err_px": 401,
+   "mean": 37.35,
+   "dispersion_value": 3.1,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D1",
+   "why_they_differed": "D2 low-res clip; SD overread (5.0 vs 3.1); mean agreed",
+   "note": "Legend/methods state mean +- SD. 600 dpi render of page 8; ticks 0..50 at 784.5/689.5/595.5/500.5/406.5/310.5. Bar top 430.5, whisker cap 401."
+  }
+ ]
+}

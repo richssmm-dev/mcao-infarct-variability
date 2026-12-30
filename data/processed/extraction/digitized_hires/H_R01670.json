@@ -1,0 +1,74 @@
+{
+ "screen_id": "R01670",
+ "groups": [
+  {
+   "group_id": "R01670_g01",
+   "figure_id": "Figure 1D",
+   "image": "NRR-18-1983-g002.jpg (native, x6 upsample)",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 306,
+    "v0": 0,
+    "p1": 191.6,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 249.8,
+   "err_px": null,
+   "mean": 19.65,
+   "dispersion_value": null,
+   "dispersion_type": null,
+   "px_per_errorbar": 1.5,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": true,
+   "note": "Embedded raster figure is only 754x355 px natively; panel D bars are ~110 px tall and error bars about 1-2 px, so 600 dpi cannot add resolution. Mean read from outer top edge of bar; dispersion not resolvable."
+  },
+  {
+   "group_id": "R01670_g02",
+   "figure_id": "Figure 1D",
+   "image": "NRR-18-1983-g002.jpg (native, x6 upsample)",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 306,
+    "v0": 0,
+    "p1": 191.6,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 243,
+   "err_px": null,
+   "mean": 22.03,
+   "dispersion_value": null,
+   "dispersion_type": null,
+   "px_per_errorbar": 1.5,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": true,
+   "note": "Embedded raster figure is only 754x355 px natively; panel D bars are ~110 px tall and error bars about 1-2 px, so 600 dpi cannot add resolution. Mean read from outer top edge of bar; dispersion not resolvable."
+  },
+  {
+   "group_id": "R01670_g03",
+   "figure_id": "Figure 1D",
+   "image": "NRR-18-1983-g002.jpg (native, x6 upsample)",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 306,
+    "v0": 0,
+    "p1": 191.6,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 246.2,
+   "err_px": null,
+   "mean": 20.91,
+   "dispersion_value": null,
+   "dispersion_type": null,
+   "px_per_errorbar": 1.5,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": true,
+   "note": "Embedded raster figure is only 754x355 px natively; panel D bars are ~110 px tall and error bars about 1-2 px, so 600 dpi cannot add resolution. Mean read from outer top edge of bar; dispersion not resolvable."
+  }
+ ]
+}

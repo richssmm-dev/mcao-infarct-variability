@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01585",
+ "groups": [
+  {
+   "group_id": "R01585_g01",
+   "figure_id": "Fig 1B (3 d TTC)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01585_f1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 199,
+    "v0": 0,
+    "p1": 13,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 59,
+   "err_px": 39,
+   "mean": 37.63,
+   "dispersion_value": 5.38,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle bar, upper error bar read."
+  },
+  {
+   "group_id": "R01585_g02",
+   "figure_id": "Fig 1B (7 d cresyl violet)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01585_f1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 199,
+    "v0": 0,
+    "p1": 13,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 72,
+   "err_px": 56,
+   "mean": 34.14,
+   "dispersion_value": 4.3,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R01585_g03",
+   "figure_id": "Fig 1B (14 d cresyl violet)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01585_f1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 199,
+    "v0": 0,
+    "p1": 13,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 89,
+   "err_px": 78,
+   "mean": 29.57,
+   "dispersion_value": 2.96,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% of hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

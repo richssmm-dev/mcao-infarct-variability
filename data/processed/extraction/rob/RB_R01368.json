@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01368",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'we randomly divided the 120 rats'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Body weight, temperature, heart rate and saturation reported similar to vehicle (Fig 1)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "24 per group split into subsets of 3-6; no deaths or exclusions mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All outcomes described in Methods have results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Infarct n conflicts: Methods state three brains per group, figure legend n=6."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Zoletil (tiletamine, ketamine-like) scored as not satisfying anaesthetic item. Body temperature recorded, but active control not described."
+}

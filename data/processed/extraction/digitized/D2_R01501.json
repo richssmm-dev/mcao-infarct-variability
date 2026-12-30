@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01501",
+ "groups": [
+  {
+   "group_id": "R01501_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B, PBS bar (3rd)",
+   "image": "data/raw/pdf_pages/fig_R01501_Fig1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 714,
+    "v0": 0,
+    "p1": 118,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 318,
+   "err_px": 262,
+   "mean": 33.22,
+   "dispersion_value": 4.7,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.7,
+   "note": "Pixels read on a 4x upscaled crop (y: 0 at 714, 50 at 118) of the source JPG, not on the tool grid image; only upper error bar drawn. Legend gives no error-bar type (batch says SD)."
+  },
+  {
+   "group_id": "R01501_g02",
+   "figure_id": "Fig 1B",
+   "panel": "B, first MCAO bar (untreated)",
+   "image": "data/raw/pdf_pages/fig_R01501_Fig1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 714,
+    "v0": 0,
+    "p1": 118,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 279,
+   "err_px": 252,
+   "mean": 36.49,
+   "dispersion_value": 2.27,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.7,
+   "note": "Pixels read on a 4x upscaled crop (y: 0 at 714, 50 at 118) of the source JPG, not on the tool grid image; only upper error bar drawn. Bar is the unlabelled MCAO bar left of EETs; legend gives no error-bar type."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00079",
+ "groups": [
+  {
+   "group_id": "R00079_g02",
+   "figure_id": "Fig 2B",
+   "image": "fig_R00079_g02_V.png",
+   "calibration": {
+    "p0": 843,
+    "v0": 0,
+    "p1": 76,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 354,
+   "err_px": 100,
+   "mean": 31.9,
+   "dispersion_value": 16.5,
+   "unit": "% of contralateral hemispheric volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Vehicle bar (open); error bar upper end only, dispersion = end minus mean."
+  }
+ ]
+}

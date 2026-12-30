@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00534",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into three groups'; random method not described"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD, 250-300 g overall; no group-wise comparison of weight"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed separately; random placement not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "'Half of the rats' used per outcome; random selection not stated"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of behavioural or infarct assessment not described"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=6 matches allocation; deaths, exclusions or replacements never mentioned"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Physiology, mRNA, behaviour and infarct volume all reported"
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No conflict of interest statement; no other clear problem identified"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Infarct volume error shown as S.E. in Figure 4 legend, behaviour as S.D."
+}

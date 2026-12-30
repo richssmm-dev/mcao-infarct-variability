@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00047",
+ "groups": [
+  {
+   "group_id": "R00047_g01",
+   "figure_id": "Results text; Fig 1-4",
+   "image": "data/raw/pdf_pages/fig_R00047_p3.png",
+   "calibration": {
+    "p0": 763,
+    "v0": 0,
+    "p1": 123,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 277,
+   "err_px": 212,
+   "mean": 91.1,
+   "dispersion_value": 12.2,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Page 3 panel labelled C57Bl/6 Transient MCAO, black 'Control' bar of the infarct volume plot (right axis, mm3). Assumed Control = non-preconditioned; cannot tell whether edema-corrected from figure. dispersion_value = upper error end minus mean (103.3-91.1)."
+  },
+  {
+   "group_id": "R00047_g02",
+   "figure_id": "Results text; Fig 1-4",
+   "image": "data/raw/pdf_pages/fig_R00047_p4a.png",
+   "calibration": {
+    "p0": 691,
+    "v0": 0,
+    "p1": 153,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 201,
+   "err_px": 132,
+   "mean": 72.9,
+   "dispersion_value": 10.3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Page 4 upper panel labelled 129SvEv Transient MCAO, black 'Control' bar of infarct volume plot (mm3). Assumed Control = non-preconditioned; dispersion_value = upper error end minus mean (83.1-72.9)."
+  }
+ ]
+}

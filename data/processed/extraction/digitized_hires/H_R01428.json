@@ -1,0 +1,74 @@
+{
+ "screen_id": "R01428",
+ "groups": [
+  {
+   "group_id": "R01428_g01",
+   "figure_id": "Fig 2C",
+   "image": "fig_R01428_g01_H2.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 321.77,
+    "v0": 50,
+    "p1": 406.5,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 332.23,
+   "err_px": 330.28,
+   "mean": 43.83,
+   "dispersion_value": null,
+   "dispersion_type": "not stated (SD/SEM unknown)",
+   "px_per_errorbar": 1.95,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": true,
+   "note": "Source is a native low-resolution raster (nlaa129f2.jpg, 800 px wide); upscaling adds no information, so pixels were read at native resolution with sub-pixel edge/centroid estimates and px_per_errorbar is in native source pixels. 24h bar: bar top edge to outer top edge of cap is only ~1.95 native px (cap centre ~1.2 px above bar top), below the ~4 px limit, so dispersion left null. For information only: the pixel reading would give ~1.15 (previous 0.895)."
+  },
+  {
+   "group_id": "R01428_g05",
+   "figure_id": "Fig 3C",
+   "image": "fig_R01428_g05_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 56.17,
+    "v0": 40,
+    "p1": 146.0,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 60.24,
+   "err_px": 55.5,
+   "mean": 38.19,
+   "dispersion_value": 2.11,
+   "dispersion_type": "not stated (SD/SEM unknown)",
+   "px_per_errorbar": 4.74,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source is a native low-resolution raster (nlaa129f3.jpg); upscaling adds no information, so pixels were read at native resolution with sub-pixel edge/centroid estimates and px_per_errorbar is in native source pixels. shRNA-Ctrl bar; err end read at OUTER top edge of the cap (cap centre would give 1.76; cap ~1.6 px thick). Ticks 40 and 0 used (all five ticks equally spaced)."
+  },
+  {
+   "group_id": "R01428_g06",
+   "figure_id": "Fig 4E",
+   "image": "fig_R01428_g06_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 264.0,
+    "v0": 40,
+    "p1": 367.0,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 275.92,
+   "err_px": 269.94,
+   "mean": 35.37,
+   "dispersion_value": 2.32,
+   "dispersion_type": "not stated (SD/SEM unknown)",
+   "px_per_errorbar": 5.98,
+   "confidence_0_to_1": 0.65,
+   "agrees_with_previous": true,
+   "note": "Source is a native low-resolution raster (nlaa129f4.jpg); upscaling adds no information, so pixels were read at native resolution with sub-pixel edge/centroid estimates and px_per_errorbar is in native source pixels. Ctrl vector bar; err end read at OUTER top edge of the cap (cap centre would give 1.95; cap ~1.9 px thick). Ticks 40 and 0 used."
+  }
+ ]
+}

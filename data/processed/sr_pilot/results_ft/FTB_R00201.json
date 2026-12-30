@@ -1,0 +1,12 @@
+{
+ "label": "FTB:R00201@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00201",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO/R untreated group; MRI infarct size (mm2) quantified, mean ± SEM, n=4 per group.",
+   "where": "Results, Fig 3c legend; Methods, Ischemic Stroke"
+  }
+ ]
+}

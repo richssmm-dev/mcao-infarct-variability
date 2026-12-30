@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00883",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided' (随机分为) stated, but no randomisation method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats, 7-8 weeks, 250-350 g; no between-group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random time-point subgroups stated; random selection for TTC versus immunohistochemistry not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Image-software infarct measurement; no blinding mentioned."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=7 per subgroup matches allocation, but no statement on deaths or exclusions after MCAO."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume, histology and NF-kB results all reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis problem or conflict apparent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 2,
+ "notes": "Chinese article (page images read). MCAO anaesthetic not stated; pentobarbital only at sacrifice. No mortality reported across 169 rats."
+}

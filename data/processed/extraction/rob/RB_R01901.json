@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01901",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly assigned to three groups\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "All male, 8 weeks, 23-26 g; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Maximum five per cage; arrangement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding reported for MRI infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "167 mice; no per-group allocation, deaths or exclusions; MRI \"n = 3-10\"."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes appear in results or additional figures."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct n varies 3-10 between groups; infarct volume reported only in figure."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Temperature refers to housing only. Pentobarbital stated for sham; tMCAO protocol cited from earlier work."
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01220",
+ "groups": [
+  {
+   "group_id": "R01220_g01",
+   "figure_id": "Fig 4A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01220_a_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 282,
+    "v0": 0,
+    "p1": 90,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 151,
+   "err_px": 137,
+   "mean": 27.29,
+   "dispersion_value": 2.92,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 15,
+   "unit": "% infarcted area",
+   "confidence_0_to_1": 0.7,
+   "note": "Individual points with mean line and error bars; error bar end read from upper cap; points not individually read. Dispersion looks like SD-size rather than SEM (n=15); verify."
+  }
+ ]
+}

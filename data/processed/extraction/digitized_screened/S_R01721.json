@@ -1,0 +1,212 @@
+{
+ "screen_id": "R01721",
+ "groups": [
+  {
+   "group_id": "R01721_g01",
+   "figure_id": "Fig 1e",
+   "panel": "e (lesion volume, adult male, Cont siRNA, day 7)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01721_g01_S.png",
+   "page": 4,
+   "calibration": {
+    "p0": 481,
+    "v0": 0,
+    "p1": 57,
+    "v1": 270,
+    "scale": "linear"
+   },
+   "mean": 155.4,
+   "dispersion_value": 54,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.92,
+   "note": "Axis is lesion volume in mm3 (rat), not percent; reading matches earlier value."
+  },
+  {
+   "group_id": "R01721_g02",
+   "figure_id": "Fig 1e",
+   "panel": "e (lesion volume, adult female, Cont siRNA, day 7)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01721_g01_S.png",
+   "page": 4,
+   "calibration": {
+    "p0": 481,
+    "v0": 0,
+    "p1": 57,
+    "v1": 270,
+    "scale": "linear"
+   },
+   "mean": 183.4,
+   "dispersion_value": 28,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.92,
+   "note": "mm3 axis."
+  },
+  {
+   "group_id": "R01721_g03",
+   "figure_id": "Fig 2c",
+   "panel": "c (lesion volume, aged male, Cont siRNA, day 3)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01721_g03_S.png",
+   "page": 5,
+   "calibration": {
+    "p0": 481,
+    "v0": 0,
+    "p1": 22,
+    "v1": 360,
+    "scale": "linear"
+   },
+   "mean": 249.4,
+   "dispersion_value": 38,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.92,
+   "note": "mm3 axis."
+  },
+  {
+   "group_id": "R01721_g04",
+   "figure_id": "Fig 2c",
+   "panel": "c (lesion volume, aged female, Cont siRNA, day 3)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01721_g03_S.png",
+   "page": 5,
+   "calibration": {
+    "p0": 481,
+    "v0": 0,
+    "p1": 22,
+    "v1": 360,
+    "scale": "linear"
+   },
+   "mean": 273.7,
+   "dispersion_value": 52,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.92,
+   "note": "mm3 axis."
+  },
+  {
+   "group_id": "R01721_g05",
+   "figure_id": "Fig 3c",
+   "panel": "c (lesion volume, 2 h post-MCAO Cont siRNA, day 7)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01721_g05_S.png",
+   "page": 6,
+   "calibration": {
+    "p0": 526,
+    "v0": 0,
+    "p1": 60,
+    "v1": 270,
+    "scale": "linear"
+   },
+   "mean": 143.7,
+   "dispersion_value": 55,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.92,
+   "note": "mm3 axis."
+  },
+  {
+   "group_id": "R01721_g06",
+   "figure_id": "Fig 3c",
+   "panel": "c (lesion volume, 3.5 h post-MCAO Cont siRNA, day 7)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01721_g05_S.png",
+   "page": 6,
+   "calibration": {
+    "p0": 526,
+    "v0": 0,
+    "p1": 60,
+    "v1": 270,
+    "scale": "linear"
+   },
+   "mean": 206.8,
+   "dispersion_value": 49,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.92,
+   "note": "mm3 axis."
+  },
+  {
+   "group_id": "R01721_g07",
+   "figure_id": "Fig 4c",
+   "panel": "c (atrophy volume, adult mice, Cont siRNA, day 7)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01721_g07_S.png",
+   "page": 8,
+   "calibration": {
+    "p0": 489,
+    "v0": 0,
+    "p1": 92,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean": 13.3,
+   "dispersion_value": 7.05,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Mouse, y-axis labelled 'Atrophy volume (mm3)' (tissue loss at day 7), a different measure from the rat lesion volumes; low value is real species/measure difference."
+  },
+  {
+   "group_id": "R01721_g08",
+   "figure_id": "Fig 4e",
+   "panel": "e (lesion volume, db/db mice, Cont siRNA, day 7)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01721_g08_S.png",
+   "page": 8,
+   "calibration": {
+    "p0": 494,
+    "v0": 0,
+    "p1": 98,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean": 37.6,
+   "dispersion_value": 9.4,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Mouse lesion volume in mm3; smaller than rat values because of species."
+  },
+  {
+   "group_id": "R01721_g09",
+   "figure_id": "Fig 5d",
+   "panel": "d (lesion volume, FosDT+/+ Cont siRNA, day 7)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01721_g09_S.png",
+   "page": 9,
+   "calibration": {
+    "p0": 501,
+    "v0": 0,
+    "p1": 44,
+    "v1": 270,
+    "scale": "linear"
+   },
+   "mean": 195.5,
+   "dispersion_value": 37,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.92,
+   "note": "mm3 axis; FosDT+/+ control siRNA group."
+  }
+ ]
+}

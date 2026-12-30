@@ -1,0 +1,305 @@
+{
+ "label": "A:b001@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00001",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, ICI vs vehicle"
+  },
+  {
+   "id": "R00002",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia, LPS vs vehicle"
+  },
+  {
+   "id": "R00003",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO, drug comparison"
+  },
+  {
+   "id": "R00004",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia MRI characterisation"
+  },
+  {
+   "id": "R00005",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, treated vs control"
+  },
+  {
+   "id": "R00006",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAo with control group"
+  },
+  {
+   "id": "R00007",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCA occlusion with control"
+  },
+  {
+   "id": "R00008",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO characterisation study"
+  },
+  {
+   "id": "R00009",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCA clip focal ischemia, spermine"
+  },
+  {
+   "id": "R00010",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO characterisation"
+  },
+  {
+   "id": "R00011",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Gerbil carotid occlusion model, not rat or mouse"
+  },
+  {
+   "id": "R00012",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAO with untreated comparison"
+  },
+  {
+   "id": "R00013",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Ex vivo artery reactivity only, no brain tissue outcome"
+  },
+  {
+   "id": "R00014",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, DWI and histology"
+  },
+  {
+   "id": "R00015",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, saline control, infarct volume"
+  },
+  {
+   "id": "R00016",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAo, wild-type vs mutant"
+  },
+  {
+   "id": "R00017",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia MRI characterisation"
+  },
+  {
+   "id": "R00018",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent permanent focal ischemia, lesion size"
+  },
+  {
+   "id": "R00019",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Hippocampal slice in vitro only"
+  },
+  {
+   "id": "R00020",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient and permanent MCAO"
+  },
+  {
+   "id": "R00021",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, control vs treated"
+  },
+  {
+   "id": "R00022",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Gerbil global and endothelin-1 focal model"
+  },
+  {
+   "id": "R00023",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia MRI method"
+  },
+  {
+   "id": "R00024",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, IL-6 knockout vs wild type"
+  },
+  {
+   "id": "R00025",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, NOS inhibitors infarct volume"
+  },
+  {
+   "id": "R00026",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO characterisation"
+  },
+  {
+   "id": "R00027",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, Ginkgo treatment infarct"
+  },
+  {
+   "id": "R00028",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO time course"
+  },
+  {
+   "id": "R00029",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia, atipamezole vs groups"
+  },
+  {
+   "id": "R00030",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, vehicle vs isradipine"
+  },
+  {
+   "id": "R00031",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO infarct, transgenic vs wild type"
+  },
+  {
+   "id": "R00032",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO and global models"
+  },
+  {
+   "id": "R00033",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, vehicle and IgG controls"
+  },
+  {
+   "id": "R00034",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model consistency, infarct variability"
+  },
+  {
+   "id": "R00035",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO, NOS inhibitors"
+  },
+  {
+   "id": "R00036",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, estradiol vs oil"
+  },
+  {
+   "id": "R00037",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO characterisation of expression"
+  },
+  {
+   "id": "R00038",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, BDNF conjugate vs controls"
+  },
+  {
+   "id": "R00039",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, bFGF treatment"
+  },
+  {
+   "id": "R00040",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, transgenic vs wild type"
+  },
+  {
+   "id": "R00041",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference paper, narrative discussion"
+  },
+  {
+   "id": "R00042",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient focal ischemia, TTC infarct"
+  },
+  {
+   "id": "R00043",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, ceramide vs vehicle"
+  },
+  {
+   "id": "R00044",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCA model with control group"
+  },
+  {
+   "id": "R00045",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO characterisation"
+  },
+  {
+   "id": "R00046",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, vehicle vs dexanabinol"
+  },
+  {
+   "id": "R00047",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, preconditioning vs untreated"
+  },
+  {
+   "id": "R00048",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, MCAO alone and PBS controls"
+  },
+  {
+   "id": "R00049",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, drug timing infarct"
+  },
+  {
+   "id": "R00050",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO characterisation, infarct volumes"
+  }
+ ]
+}

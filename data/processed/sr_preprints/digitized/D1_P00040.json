@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00040",
+ "groups": [
+  {
+   "group_id": "P00040_g01",
+   "figure_id": "Fig 1B",
+   "panel": "ND (normal diet), 3 d",
+   "image": "data/raw/preprint_figures/P00040_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 533,
+    "v0": 0,
+    "p1": 329,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 470,
+   "err_px": 12,
+   "dispersion_type": "SEM",
+   "n": "6-8",
+   "unit": "mm3 (infarct volume)",
+   "confidence_0_to_1": 0.6,
+   "note": "High-salt diet is the exposure; the normal-diet arm is the control. Caption gives N = 6-8 per group for panels B-C; the paper declares mean +/- SEM. The 3 d panel is taken as the earlier timepoint. Panel is small on the page, so the reading is coarse."
+  }
+ ]
+}

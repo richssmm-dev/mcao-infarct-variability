@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01462",
+ "groups": [
+  {
+   "group_id": "R01462_g01",
+   "figure_id": "Fig 7",
+   "panel": "J",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01462_7J_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 164,
+    "v0": 0,
+    "p1": 25,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 58,
+   "err_px": 48,
+   "mean": 22.88,
+   "dispersion_value": 2.16,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "low-resolution JPG; control bar (black)"
+  },
+  {
+   "group_id": "R01462_g02",
+   "figure_id": "Fig 7",
+   "panel": "L",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01462_7L_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 176,
+    "v0": 0,
+    "p1": 42,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 66,
+   "err_px": 61,
+   "mean": 24.63,
+   "dispersion_value": 1.12,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.55,
+   "note": "low-resolution JPG; beta-cyclodextrin bar (black)"
+  }
+ ]
+}

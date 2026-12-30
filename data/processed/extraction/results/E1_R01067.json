@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01067",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Rat tMCAO with vehicle control (n=8, SEM, TTC %contralateral) but control infarct value appears only in Fig 2B, which is absent from the PDF; text gives only a 78% reduction.",
+ "ft_where": "Results; Fig 2B legend (figure image not in file)",
+ "study": {
+  "doi": "10.1016/j.bbi.2017.04.002",
+  "first_author": "Garcia-Pupo",
+  "year": 2017,
+  "country": "Cuba",
+  "journal": "Brain, Behavior, and Immunity",
+  "funding_source": "VLIR-Belgium bilateral grant ZEIN2011PR383",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "yes",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00747",
+ "groups": [
+  {
+   "group_id": "R00747_g01",
+   "figure_id": "Fig 2D",
+   "panel": "CI/R bar",
+   "image": "data/raw/pdf_pages/fig_R00747_2D_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 500,
+    "v0": 0,
+    "p1": 52,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 199,
+   "err_px": 157,
+   "mean": 235.2,
+   "dispersion_value": 32.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01519",
+ "groups": [
+  {
+   "group_id": "R01519_g01",
+   "figure_id": "Fig 3b",
+   "panel": "infarct volume (%)",
+   "image": "data/raw/figures/R01519/JHE2021-3097432.003.jpg",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 367,
+    "v0": 0,
+    "p1": 266,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 272.5,
+   "err_px": 268.7,
+   "mean": 0.374,
+   "dispersion_value": 0.015,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D2 calibrated with the 0.1 tick as 0.4 axis value; error bar tiny",
+   "note": "Ticks 0..0.5 at 367/342/317/292/266/241. Bar top 272.5, whisker top 268.7."
+  }
+ ]
+}

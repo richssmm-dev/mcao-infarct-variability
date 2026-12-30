@@ -1,0 +1,11 @@
+{
+ "label": "ADJ:b013@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00598",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Rat MCAO but outcomes are lung injury only; no brain tissue assessed"
+  }
+ ]
+}

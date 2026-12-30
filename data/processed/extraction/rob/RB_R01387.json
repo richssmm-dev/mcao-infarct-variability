@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01387",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "Block randomisation using a GraphPad QuickCalcs randomisation table."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Baseline ADC lesion and area at risk did not differ significantly; ADC adjusted for."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment at assignment, before surgery, not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "high",
+   "support": "Allocation \"could not be concealed from the investigator performing the RIC treatment\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "low",
+   "support": "Animals delivered for neuroscoring \"with ID concealment and in random order\"."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "MRI analyses blinded; TTC infarct areas \"measured blindly\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "80 rats, 47 analysed; predefined exclusion criteria and CONSORT chart reported."
+  },
+  "selective_reporting": {
+   "judgement": "unclear",
+   "support": "Planned death and haemorrhage counts not in text; CONSORT figure not available."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Extra exclusion criterion (infarct exceeding area at risk by >20%) added after experiments."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "High exclusion rate (30% London, 45% Lyon). Temperature control described during MRI, including per-occlusion imaging."
+}

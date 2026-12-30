@@ -1,0 +1,292 @@
+EXTRACTION BATCH pk_P00203 -- 12 preprints: P00203 .. P00219
+
+### P00203 | 2023 | Research Square | 10.21203/rs.3.rs-3667838/v1
+TI: LRRC8A contributes to neuroinflammation after acute ischemic stroke by interacting with S1PR1 regulating MAPK signal pathway
+
+[species]
+  @6848 All procedures are designed to reduce the suffering of mice and the number of mice used.
+  @10208 The tMCAO/R mouse model was developed using the intraluminal filament technique.
+  @11016 mice, arteries were visualized but not ligated.
+[occlusion]
+  @10208 The tMCAO/R mouse model was developed using the intraluminal filament technique.
+[duration]
+  @10919 was produced by withdrawal of line embolism to ICA 90 min after the occlusion.
+[permanence]
+  @7923 group and tMCAO + DCPIB group (n = 3/ each group).
+  @10208 The tMCAO/R mouse model was developed using the intraluminal filament technique.
+  @11718 mNSS < 6 or > 13 at 24 h after tMCAO were excluded.
+[dispersion]
+  @22537 All data are expressed as the mean ± standard deviation (SD).
+  @49976 presented as the mean ± SD; n=15/group.
+  @51511 as the mean ± SD; n=10/group.
+[groups_and_n]
+  @24294 significantly reduced the infarct size in tMCAO/R + DCPIB group compared with control group (Fig.
+[infarct_values]
+  @13051 percentage = infarct volume/volume of the contralateral hemisphere × 100%.
+  @17204 IL-6 forward: GTCCGGAGAGGAG ACTTCAC, IL-6 reverse: CTGCA AGTGCATCATCGTTGT.
+  @51087 characteristics in the cerebral infarction area at 7 days after reperfusion.
+  @51193 TUNEL-positive cell andMAP2-positive cells on peri-infarct at 7 days after reperfusion.
+
+### P00204 | 2023 | Research Square | 10.21203/rs.3.rs-3703061/v1
+TI: Electroacupuncture attenuates ferroptosis by promoting Nrf2 nuclear translocation and activating Nrf2/SLC7A11/GPX4 pathway in ischemic stroke
+
+[species]
+  @7467 ameliorating mitochondrial functional damage in MCAO rats[22].
+  @9910 Male SPF Sprague-Dawley(SD) rats (200 ± 20 g) were purchased from Hunan Slack (Certificate No.
+  @11561 MCAO/R, Rats with scores of 1–3 were included in this study.
+[sex_weight]
+  @9910 Male SPF Sprague-Dawley(SD) rats (200 ± 20 g) were purchased from Hunan Slack (Certificate No.
+[occlusion]
+  @10915 And then a nylon monofilament with a silicone-coated tip (Beijing Sinon Technology Co.
+  @11311 monofilament and the wound was sutured.
+  @11408 insertion and the withdraw of the nylon monofilament.
+[permanence]
+  @10399 occlusion/reperfusion(MCAO/R) model[37].
+  @41804 Reperfusion Injury.
+  @42354 ischemia/reperfusion by inhibiting inflammatory response and oxidative stress.
+[groups_and_n]
+  @11851 control (n = 18).
+[infarct_values]
+  @53537 (E,F) Representative images of TTC stained section and quantitation (n = 6).
+  @56843 Evaluation of cerebral infarction volume of rats by TTC staining and analysis (n = 6).
+
+### P00209 | 2024 | Research Square | 10.21203/rs.3.rs-3791862/v1
+TI: Effects of Electroacupuncture on Neural Function and Expression of Inflammation-Related Proteins NLRP3/Caspase-1 in Rats with Ischemic Stroke
+
+[species]
+  @9393 Acupoint selection was done according to Hua Xingbang et al "Development of Rat Acupoint Sites.
+  @10509 neurological deficit in rats.
+  @11811 alterations in the rat brain.
+[occlusion]
+  @8585 external carotid artery during perfusion and by embolization via the external suture.
+[permanence]
+  @1525 an ischemia-reperfusion injury model.
+  @9207 was seen in the ICA, indicating successful reperfusion.
+  @19651 ischemia-reperfusion trauma[11–12].
+[dispersion]
+  @14739 were expressed as mean ± standard deviation (±s).
+[infarct_values]
+  @2070 infarction was measured by 2, 3, 5-triphenyltetrazolium chloride staining.
+  @2703 05), significantly reduced brain infarct volume (p < 0.
+  @4602 cerebral infarction[6].
+  @11317 infarction (percentage)=[pale area mass /(pale area mass + non-pale area mass)]×100%.
+  @15304 cerebral infarction volume in the EA group and the inhibitor group were reduced (p < 0.
+
+### P00210 | 2024 | Research Square | 10.21203/rs.3.rs-3860392/v1
+TI: Volume regulated anion channel blocker, DCPIB modulates microglial M1/M2 polarization via MAPK pathway and attenuates oxidative stress after AIS
+
+[species]
+  @5904 We tested our hypothesis in a transient middle cerebral artery occlusion (tMCAO) mouse model.
+  @7096 tMCAO/R mice functional recovery, especially at the 3 and 7 days.
+  @7164 DCPIB significantly alleviated the pathological injury in tMCAO mice.
+[occlusion]
+  @22870 The tMCAO/R mouse model was developed using the intraluminal filament technique.
+[duration]
+  @23581 was produced by withdrawal of line embolism to ICA 90 min after the occlusion.
+  @47487 GSH(C) and SOD(D) in the ischemia penumbra after 6h reperfusion.
+[permanence]
+  @1403 were subjected to transient middle cerebral artery occlusion (tMCAO).
+  @1520 Behavior assessments were conducted at 1, 3, and 7 days after tMCAO.
+  @5492 polarization-related inflammatory responses and oxidative stress in cerebral ischemia-reperfusion injury.
+[dispersion]
+  @34279 All data are expressed as the mean ± standard deviation (SD).
+  @42978 presented as the mean ± SD; n=15/group.
+  @44539 Data are presented as the mean ± SD; n=10/group.
+[groups_and_n]
+  @7444 significantly reduced the infarct size in tMCAO/R + DCPIB group compared with control group (Fig.
+  @21575 sham group, tMCAO + DMSO group and tMCAO + DCPIB group (n = 5/ each group).
+  @22328 three groups: control, control + DCPIB, OGD/R, OGD/R + DCPIB (n = 5/ each group).
+[infarct_values]
+  @29813 GTCCGGAGAGGAG ACTTCAC, IL-6 reverse: CTGCA AGTGCATCATCGTTGT.
+  @29976 AGGTGGCCTCTT GAGGTATGTG, CD206 reverse: GTCAACCCAAGGGCTC TTCTAA.
+
+### P00211 | 2024 | Research Square | 10.21203/rs.3.rs-3865292/v1
+TI: Unveiling Pyroptosis-Related Hub Genes in Ischemic Stroke Provides Insights for Enhanced Risk Assessment
+
+[species]
+  @1940 The expression of key pyroptosis genes was validated in the MCAO rat model.
+  @15960 pyroptosis genes in the MCAO rat model was validated using qRT-PCR (Fig.
+  @52045 TLR4 signaling in mice.
+[permanence]
+  @3459 However, this restoration induces cell death through ischemia-reperfusion injury (IRI).
+  @46492 Zheng Y, Xu X, Chi F, Cong N (2022) Pyroptosis: a newly discovered therapeutic target for ischemia-reperfusion injury.
+  @47033 Eltzschig HK, Eckle T (2011) Ischemia and reperfusion—from mechanism to translation.
+[dispersion]
+  @14768 Continuous variables are presented as mean ± standard deviation.
+[infarct_values]
+  @3225 treatment strategy for IS, aiming to restore blood supply to the ischemic area and protect neuron vitality and function [3].
+
+### P00212 | 2024 | Research Square | 10.21203/rs.3.rs-3885047/v1
+TI: Ampelopsin (AMP) preserves glutamate homeostasis between astrocyte and neuron against cerebral ischemia injury
+
+[species]
+  @7807 Mice were anesthetized by intraperitoneal injection of sodium pentobarbital 0.
+  @9918 the cervical vertebra of the mice was rapidly dislocated and sacrificed.
+  @11679 10% brain homogenates from the brain tissue of the affected side of mice were used as samples.
+[occlusion]
+  @8327 suture was distal, and the other was proximal to the bifurcation.
+  @8526 silicon-coated monofilament suture was inserted into the incision proximal to ECA.
+  @8626 completely cut at the site distal to the permanent suture and the suture direction was reversed.
+[duration]
+  @9213 The neurological deficit scores at 24 h after reperfusion were evaluated using scoring system.
+  @36185 TTC-stained brain coronal sections at 24 h after MCAO.
+  @38077 GS at 24 h after MCAO.
+[permanence]
+  @5280 hypoxia and reperfusion-induced damage by uptake of excess glutamate.
+  @8626 completely cut at the site distal to the permanent suture and the suture direction was reversed.
+  @9032 reperfusion, biochemical indexes were detected.
+[anaesthesia]
+  @7807 Mice were anesthetized by intraperitoneal injection of sodium pentobarbital 0.
+[dispersion]
+  @36394 presented as mean ± SEM.
+  @36997 Data are presented as mean ± SEM.
+[infarct_values]
+  @9810 Cerebral infarct volume assessed by 2,3,5-triphenyltetrazolchloride (TTC) staining.
+  @10161 4% TTC solution for 30 min at 37℃, in the dark.
+  @36185 TTC-stained brain coronal sections at 24 h after MCAO.
+
+### P00213 | 2024 | Research Square | 10.21203/rs.3.rs-3928031/v1
+TI: Rhodiola rosea glycosides modulate ERβ/BNIP3-mediated mitochondrial autophagy in cerebral ischemic neuroprotection
+
+[species]
+  @9395 Every effort was made to minimise the number of rats used and the suffering of the animals.
+  @11484 The rat MCAO/R injury model was prepared with reference to the literature (Jin et al.
+  @12208 24h after reperfusion, rats were sacrificed.
+[occlusion]
+  @41233 occlusion without craniectomy in rats.
+[duration]
+  @12208 24h after reperfusion, rats were sacrificed.
+  @16476 oxidative stress 24h after reperfusion.
+[permanence]
+  @1630 embolism method, and reperfusion was performed for 24h after 1h of ischaemia.
+  @4611 the injury, which is known as cerebral ischemia-reperfusion injury (CIRI)(H.
+  @12208 24h after reperfusion, rats were sacrificed.
+[infarct_values]
+  @12894 Cerebral infarct volume was determined using 2% 2,3,5-triphenyl tetrazolium chloride (TTC) staining.
+  @21367 3A), worsening of cerebral infarct volume (Fig.
+  @23893 5A), cerebral infarct volume (Fig.
+  @48590 (D):Cerebral infarct volume was determined by TTC staining (n=3/group).
+  @50350 (B):Cerebral infarct volume was determined by TTC staining (n=3/group).
+
+### P00215 | 2024 | Research Square | 10.21203/rs.3.rs-3964083/v1
+TI: Extracellular vesicles containing anti-miR-128-3p derived from mesenchymal stem cells attenuate cerebral ischemia-reperfusion injury by suppressing neuronal pyroptosis and modulating microglia polarization
+
+[species]
+  @3807 Meanwhile, exosomal anti-miR-128-3p markedly decreased infarct area in MCAO rats.
+  @6586 of miR-128-3p was able to aggravate the infarct volume of brain tissues in MCAO mice [17].
+  @8492 Mouse microglia (BV2) were bought from iCell Bioscience Inc.
+[permanence]
+  @2663 Cerebral ischemia-reperfusion (CI/R) injury seriously threatens the patients with ischemic stroke.
+  @3232 oxygen-glucose deprivation/reperfusion (OGD/R) for constructing in vitro model of CI/R.
+  @27600 ischemia/reperfusion injury.
+[infarct_values]
+  @3807 Meanwhile, exosomal anti-miR-128-3p markedly decreased infarct area in MCAO rats.
+  @6586 of miR-128-3p was able to aggravate the infarct volume of brain tissues in MCAO mice [17].
+  @7971 5‘-TGAGAAGTCAGGTGTGCGTA-3’ and reverse 5‘-AGAGACTTCTTCCAGGCAAC-3’.
+  @8055 5’-AGACAGCCACTCACCTCTTCA-3’ and reverse 5’-CACCAGGCAAGTCTCCTCAT-3’.
+  @8137 5’-CTCTTCTCCTTCCTGATCGTG-3’ and reverse 5‘-TTTGCTACAACATGGGCTACA-3’.
+  @8225 5’-GCCTTCCGTGTCCCCACTGC-3’ and reverse 5’-GGCTGGTGGTCCAGGGGTCT-3’.
+  @31499 miR-542-3p suppresses inflammation and prevents cerebral infarction.
+  @38588 examined by TTC staining (n=6).
+
+### P00216 | 2024 | Research Square | 10.21203/rs.3.rs-4263429/v1
+TI: Cerebral [18F]AIF-FAPI-42-based PET imaging of fibroblast activation protein for non-invasive quantification of fibrosis after ischaemic stroke
+
+[species]
+  @5769 Rats were randomized to undergo MCAO or sham surgery.
+  @7479 The rats were euthanized under deep anaesthesia 24 h after surgery.
+  @9269 injections of [18F]AlF-FAPI-42 (20–29 MBq/rat).
+[occlusion]
+  @31346 craniectomy in rats.
+[permanence]
+  @6665 its permanent ligation [22].
+  @20833 reperfusion [28, 29].
+  @20932 brain than the reperfusion model [30].
+[anaesthesia]
+  @8351 Anesthesia was induced using 4% isoflurane before scanning and maintained using 2–2.
+  @8439 isoflurane in 100% O2 during scanning.
+[dispersion]
+  @12653 Data were expressed as mean ± standard deviation (SD).
+  @32507 Results are presented as mean ± SD.
+[infarct_values]
+  @22958 infarct region after undergoing [18F]AlF-FAPI-42 PET/CT imaging (Fig.
+
+### P00217 | 2024 | Research Square | 10.21203/rs.3.rs-4336966/v1
+TI: Minocycline alleviates microglial ferroptosis by inhibiting HO-1 during cerebral ischaemia reperfusion injury
+
+[species]
+  @1699 A middle cerebral artery occlusion (MCAO) model was applied to induce CIRI in rats.
+  @1803 h postoperation, 45 mg/kg minocycline was intraperitoneally injected into the rats.
+  @7350 temperature of the rats at 37 ± 0.
+[occlusion]
+  @7073 After 1 h, the filament was gently removed for reperfusion.
+  @7151 group were subjected only to blood vessel separation and ligation without the insertion of a suture.
+  @36736 craniectomy in rats.
+[duration]
+  @2007 structure were observed and checked at 72 h after reperfusion.
+  @7073 After 1 h, the filament was gently removed for reperfusion.
+[permanence]
+  @1407 reperfusion therapy.
+  @2007 structure were observed and checked at 72 h after reperfusion.
+  @2109 glucose deprivation/reperfusion (OGD/R) model was established.
+[infarct_values]
+  @5854 2,3,5-Triphenyl-tetrazolium chloride (TTC) was obtained from Sigma-Aldrich Co.
+  @8453 1% TTC solution at 37 ºC for 30 min, mounted on dry paper and photographed with a digital camera.
+  @15692 AAGGAGGTACACATCCAAGCCGA GA-3', reverse, 5' -CATAGACTGGGTTCTGCTTGTTGCG-3'.
+  @15866 5' – GCCAAAGTCCTAGGAAAC GC- 3', reverse, 5' - CCGGGTTGAAAGGTTCAGGA- 3'.
+  @15958 GTCTCAT TGGTAGCCTCAGATG- 3', reverse, 5' – AGGGACAGTTC CAGGAGTAA- 3'.
+  @40801 TTC, 2,3,5-triphenyltetrazolium chloride; NDSs, neurological deficit scores; Mino, minocycline.
+  @46488 TTC staining photographs of coronal brain sections (2 mm) in the above four groups.
+
+### P00218 | 2024 | Research Square | 10.21203/rs.3.rs-4456765/v1
+TI: Temporary CD19+ B Cell Inhibition Alleviates Ischemic Brain Damage in Mice
+
+[species]
+  @2115 alleviate ischemic brain injury in a stroke mouse model by suppressing meningeal immunity.
+  @2408 mice were euthanized 24h after tMCAO for histological and immunological analyses.
+  @3652 injury in a mouse model of stroke by suppressing systemic immune reactions.
+[occlusion]
+  @8619 minutes, followed by reperfusion achieved by withdrawing the suture [18].
+  @47243 undergone decompressive craniectomy.
+  @56914 cerebral artery occlusion without craniectomy in rats.
+[duration]
+  @24837 before 1 hour of tMCAO, after which reperfusion was allowed, and outcomes were assessed for 7 days.
+[permanence]
+  @2326 aCD19 Ab or Iso Ab was administered intraperitoneally 3 days prior to tMCAO.
+  @2408 mice were euthanized 24h after tMCAO for histological and immunological analyses.
+  @8320 Focal ischemia was induced using the transient middle cerebral artery occlusion (tMCAO) method.
+[dispersion]
+  @25213 Data were presented as mean ± SD (n=5).
+  @25989 Data were presented as mean ± SD (n=3).
+  @29626 as mean ± SD, n = 6, **p < 0.
+[infarct_values]
+  @10720 and incubated in 2% TTC solution at 37°C for 15 minutes.
+  @22099 brain infarcts, demonstrating an average reduction of approximately 10.
+  @24622 1 aCD19 Ab treatment reduced the infarct size, inhibited apoptosis and alleviated edema in MCAO/R models.
+  @25547 (e) H&E staining results showed the ischemic area in 10 times magnification.
+  @36944 infarct area (data were presented as mean ± SD, n = 3).
+[figure_captions_with_infarct]
+  Fig. 1 aCD19 Ab treatment reduced the infarct size, inhibited apoptosis and alleviated edema in MCAO/R models.
+
+### P00219 | 2024 | Research Square | 10.21203/rs.3.rs-4459124/v1
+TI: 6-Shogaol Alleviates Neuronal Cell Excessive Autophagy and Calcium Overload in Cerebral Ischemia-Reperfusion Injury via Modulating miRNA-26a-5p/DAPK1 Signaling Axis
+
+[species]
+  @24491 ischemia/reperfusion in rats.
+  @25839 ischemia/reperfusion injury in rats.
+  @38688 rats and HT22 cells.
+[occlusion]
+  @2354 was established in vivo utilizing the suture-occluded approach.
+  @10614 the suture method.
+  @11129 of ischemia, the suture was removed to restore blood flow to the middle cerebral artery.
+[duration]
+  @24405 for 2 hours followed by 48 hours of reperfusion.
+[permanence]
+  @1372 create an in vitro model of cerebral ischemia-reperfusion Injury (CIRI).
+  @4108 excessive autophagy and calcium overload caused by cerebral ischemia-reperfusion Injury.
+  @6076 in ischemia-reperfusion brain injury.
+[anaesthesia]
+  @10720 with 2% isoflurane throughout the surgery.
+  @13647 euthanized under deep anesthesia with 4% isoflurane.
+[dispersion]
+  @18632 presented as mean ± standard deviation (SD).

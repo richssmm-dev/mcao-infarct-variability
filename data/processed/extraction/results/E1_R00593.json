@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00593",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat permanent MCAO with vehicle group, but only PP2A subunit B levels (2D gel, Western, IHC) reported; no infarct volume quantified.",
+ "ft_where": "Results; Figs 1-4",
+ "study": {
+  "doi": "10.1111/j.1600-079X.2011.00918.x",
+  "first_author": "Koh",
+  "year": 2012,
+  "country": "South Korea",
+  "journal": "Journal of Pineal Research",
+  "funding_source": "National Research Foundation of Korea (MEST 2010-0007881)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

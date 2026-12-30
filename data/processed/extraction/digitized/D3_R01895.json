@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01895",
+ "groups": [
+  {
+   "group_id": "R01895_g01",
+   "figure_id": "Fig 2b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01895_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 972,
+    "v0": 0,
+    "p1": 100,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 428,
+   "err_px": null,
+   "mean": 24.95,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "n": 12,
+   "unit": "infarction area (units unlabelled, likely %)",
+   "confidence_0_to_1": 0.4,
+   "closer_to": "D2",
+   "why_they_differed": "Mean line vs dot clusters confused; error caps hidden behind dots",
+   "note": "Only a single horizontal line (mean) visible at 428 px; caps overlap dots so dispersion unreadable; low-res 9x upscale; px refer to that upscaled crop"
+  }
+ ]
+}

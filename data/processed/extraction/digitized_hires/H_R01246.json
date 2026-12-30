@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01246",
+ "groups": [
+  {
+   "group_id": "R01246_g04",
+   "figure_id": "Fig 4b",
+   "image": "fig_R01246_g04_H.png",
+   "page": 8,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1123,
+    "v0": 0,
+    "p1": 69,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 281,
+   "err_px": 229,
+   "mean": 23.97,
+   "dispersion_value": 1.48,
+   "dispersion_type": "SEM (assumed from caption/figure; cap-outer-edge convention)",
+   "px_per_errorbar": 52,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap centre line used; agrees with previous."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01170",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 60-min MCAO PET tracer study; T2 MRI only for lesion location/validation, no infarct volume or size reported; outcomes are BPND and NR1 intensity.",
+ "ft_where": "Sections 3.2-3.4; Figs 4-10",
+ "study": {
+  "doi": "",
+  "first_author": "Zhou",
+  "year": 2018,
+  "country": "China",
+  "journal": "Nuclear Medicine and Biology",
+  "funding_source": "National Natural Science Foundation of China (81601173, 81571345); Shanghai Municipal Science & Technology Program (16411968700, 17511107103)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

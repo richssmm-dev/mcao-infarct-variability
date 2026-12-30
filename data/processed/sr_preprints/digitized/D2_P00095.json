@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00095",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00095_g01",
+   "figure_id": "Fig 3B",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00095_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 766,
+    "v0": 0,
+    "p1": 228,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 394,
+   "err_px": 25.5,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% cerebral infarction volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Second reading. Three arms: sham, I/R and I/R plus the miR-499a-5p mimic; the plain I/R bar is the control. Caption gives n = 6 per group and mean plus or minus SD. Ticks at 228, 407.5, 586.5 and 766, 179.3 pixels per twenty per cent. Asterisks at 343 to 353, cap at 368.5, bar top at 394."
+  }
+ ]
+}

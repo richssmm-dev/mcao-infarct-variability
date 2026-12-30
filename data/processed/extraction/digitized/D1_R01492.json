@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01492",
+ "groups": [
+  {
+   "group_id": "R01492_g01",
+   "figure_id": "Fig 1A",
+   "panel": "bar graph",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01492_1A_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 170,
+    "v0": 30,
+    "p1": 37,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 100,
+   "err_px": 90,
+   "mean": 51.05,
+   "dispersion_value": 3.01,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "infarct percentage (%)",
+   "confidence_0_to_1": 0.55,
+   "note": "Y axis starts at 30 not 0; bars drawn from 30 baseline; I/R bar; small figure"
+  }
+ ]
+}

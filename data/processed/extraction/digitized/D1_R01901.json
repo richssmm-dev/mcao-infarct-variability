@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01901",
+ "groups": [
+  {
+   "group_id": "R01901_g01",
+   "figure_id": "Fig. 1B",
+   "panel": "T2WI infarct volume, tMCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01901_1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 141,
+    "v0": 0,
+    "p1": 20,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 46,
+   "err_px": 42,
+   "mean": 117.8,
+   "dispersion_value": 4.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Low-resolution jpg; legend n=3-10 (n=3 is the sham), bar read from tMCAO bar (control); y-axis in mm3, not %. Error bar tiny, pixel-limited."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01808",
+ "groups": [
+  {
+   "group_id": "R01808_g01",
+   "figure_id": "Fig 2D",
+   "panel": "Fig 2D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01808_2Dz_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 247,
+    "v0": 0,
+    "p1": 21,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 100,
+   "err_px": 96,
+   "mean": 16.26,
+   "dispersion_value": 0.44,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution figure; bar top and error cap read to about +/-2 px."
+  },
+  {
+   "group_id": "R01808_g02",
+   "figure_id": "Fig 2D",
+   "panel": "Fig 2D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01808_2Dz_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 247,
+    "v0": 0,
+    "p1": 21,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 82,
+   "mean": 17.37,
+   "dispersion_value": 0.88,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution figure; bar top and error cap read to about +/-2 px."
+  },
+  {
+   "group_id": "R01808_g03",
+   "figure_id": "Fig 7C",
+   "panel": "Fig 7C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01808_7Cz_D1.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 255,
+    "v0": 0,
+    "p1": 20,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 100,
+   "err_px": 94,
+   "mean": 16.49,
+   "dispersion_value": 0.64,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution figure; bar top and error cap read to about +/-2 px."
+  },
+  {
+   "group_id": "R01808_g04",
+   "figure_id": "Fig 7C",
+   "panel": "Fig 7C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01808_7Cz_D1.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 255,
+    "v0": 0,
+    "p1": 20,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 93,
+   "err_px": 85,
+   "mean": 17.23,
+   "dispersion_value": 0.86,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution figure; bar top and error cap read to about +/-2 px."
+  }
+ ]
+}

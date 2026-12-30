@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01945",
+ "groups": [
+  {
+   "group_id": "R01945_g01",
+   "figure_id": "Fig 5B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01945_5B_D1b.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 170,
+    "v0": 0,
+    "p1": 22,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 64,
+   "err_px": 44,
+   "mean": 42.97,
+   "dispersion_value": 8.11,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution figure image; I/R bar (text reports 43.42%)."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00945",
+ "groups": [
+  {
+   "group_id": "R00945_g01",
+   "figure_id": "Fig 2b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00945_f2b_D1.png",
+   "page": 35,
+   "calibration": {
+    "axis": "y",
+    "p0": 430,
+    "v0": 0,
+    "p1": 96,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 169,
+   "err_px": 144,
+   "mean": 39.07,
+   "dispersion_value": 3.74,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; saline bar. Legend states mean+-SEM. Crop px."
+  },
+  {
+   "group_id": "R00945_g02",
+   "figure_id": "Fig 3b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00945_p37_D1.png",
+   "page": 37,
+   "calibration": {
+    "axis": "y",
+    "p0": 1420,
+    "v0": 0,
+    "p1": 1055,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1068,
+   "err_px": 1033,
+   "mean": 38.58,
+   "dispersion_value": 3.83,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.8,
+   "note": "Saline+Saline (white) bar; full-page grid px; legend mean+-SEM; figure on PDF p37, legend p36."
+  },
+  {
+   "group_id": "R00945_g03",
+   "figure_id": "Fig 6b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00945_p41_D1.png",
+   "page": 41,
+   "calibration": {
+    "axis": "y",
+    "p0": 1428,
+    "v0": 0,
+    "p1": 1103,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1102,
+   "err_px": 1079,
+   "mean": 40.12,
+   "dispersion_value": 2.83,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.8,
+   "note": "Saline+Saline (white) bar; full-page grid px; legend mean+-SEM; figure on PDF p41, legend p40."
+  }
+ ]
+}

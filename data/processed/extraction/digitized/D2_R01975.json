@@ -1,0 +1,130 @@
+{
+ "screen_id": "R01975",
+ "groups": [
+  {
+   "group_id": "R01975_g01",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01975_2A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 571,
+    "v0": 0,
+    "p1": 96,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 277,
+   "err_px": 247,
+   "mean": 18.57,
+   "dispersion_value": 1.89,
+   "dispersion_type": "unclear",
+   "points": [
+    22.74,
+    19.52,
+    18.32,
+    13.33
+   ],
+   "n": 4,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Mild 48 h; only 4 points visible (text n=6); error bar type not stated in legend (likely SEM)."
+  },
+  {
+   "group_id": "R01975_g02",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01975_2A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 571,
+    "v0": 0,
+    "p1": 96,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 245,
+   "err_px": 213,
+   "mean": 20.59,
+   "dispersion_value": 2.02,
+   "dispersion_type": "unclear",
+   "points": [
+    30,
+    28.55,
+    21.41,
+    19.71,
+    17.87,
+    17.56,
+    15.85,
+    13.71
+   ],
+   "n": 8,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Moderate 48 h; 8 points visible (text n=6); error bar type not stated."
+  },
+  {
+   "group_id": "R01975_g03",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01975_2A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 571,
+    "v0": 0,
+    "p1": 96,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 421,
+   "err_px": 409,
+   "mean": 9.47,
+   "dispersion_value": 0.76,
+   "dispersion_type": "unclear",
+   "points": [
+    11.94,
+    9.92,
+    9.66,
+    8.84,
+    8.46,
+    7.7
+   ],
+   "n": 6,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Mild 15 d; points overlap bar top/error bar; error bar type not stated."
+  },
+  {
+   "group_id": "R01975_g04",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01975_2A_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 571,
+    "v0": 0,
+    "p1": 96,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 494,
+   "err_px": 478,
+   "mean": 4.86,
+   "dispersion_value": 1.01,
+   "dispersion_type": "unclear",
+   "points": [
+    5.56,
+    5.31,
+    3.73
+   ],
+   "n": 3,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.5,
+   "note": "Moderate 15 d; markers overlap error bar, only 3 points distinguishable; error bar type not stated."
+  }
+ ]
+}

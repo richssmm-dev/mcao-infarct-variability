@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01658",
+ "groups": [
+  {
+   "group_id": "R01658_g01",
+   "figure_id": "Fig 5A",
+   "panel": "A",
+   "image": "data/raw/pdf_pages/fig_R01658_fig5a_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 625,
+    "v0": 0,
+    "p1": 135,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 199,
+   "err_px": 177,
+   "mean": 52.16,
+   "dispersion_value": 2.7,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% ratio of ischemic volume to ipsilateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle bar; only upper error bar drawn; baseline zero."
+  }
+ ]
+}

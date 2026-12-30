@@ -1,0 +1,130 @@
+{
+ "screen_id": "R00336",
+ "groups": [
+  {
+   "group_id": "R00336_g01",
+   "figure_id": "Figure 2A",
+   "panel": "A (24 h bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00336_2A_D1e.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 642,
+    "v0": 0,
+    "p1": 104,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 130,
+   "err_px": 111,
+   "mean": 38.07,
+   "dispersion_value": 1.41,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of whole ipsilateral hemisphere (axis label: pMCAO-induced brain damage, %)",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R00336_g02",
+   "figure_id": "Figure 2A",
+   "panel": "A (4 h bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00336_2A_D1e.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 642,
+    "v0": 0,
+    "p1": 104,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 421,
+   "err_px": 397,
+   "mean": 16.43,
+   "dispersion_value": 1.79,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of whole ipsilateral hemisphere (axis label: pMCAO-induced brain damage, %)",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R00336_g03",
+   "figure_id": "Figure 2A",
+   "panel": "A (2 d bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00336_2A_D1e.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 642,
+    "v0": 0,
+    "p1": 104,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 240,
+   "err_px": 186,
+   "mean": 29.89,
+   "dispersion_value": 4.01,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of whole ipsilateral hemisphere (axis label: pMCAO-induced brain damage, %)",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R00336_g04",
+   "figure_id": "Figure 2A",
+   "panel": "A (3 d bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00336_2A_D1e.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 642,
+    "v0": 0,
+    "p1": 104,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 230,
+   "err_px": 149,
+   "mean": 30.63,
+   "dispersion_value": 6.02,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of whole ipsilateral hemisphere (axis label: pMCAO-induced brain damage, %)",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R00336_g05",
+   "figure_id": "Figure 2A",
+   "panel": "A (7 d bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00336_2A_D1e.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 642,
+    "v0": 0,
+    "p1": 104,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 219,
+   "err_px": 141,
+   "mean": 31.45,
+   "dispersion_value": 5.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of whole ipsilateral hemisphere (axis label: pMCAO-induced brain damage, %)",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  }
+ ]
+}

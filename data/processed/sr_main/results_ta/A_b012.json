@@ -1,0 +1,299 @@
+{
+ "label": "A:b012@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00535",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAO experimental study"
+  },
+  {
+   "id": "R00536",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO with vehicle group"
+  },
+  {
+   "id": "R00537",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse focal ischemia, treated vs control"
+  },
+  {
+   "id": "R00538",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with untreated group"
+  },
+  {
+   "id": "R00539",
+   "d": "include",
+   "code": "INC",
+   "why": "In vivo MCAO with vehicle control, plus in vitro"
+  },
+  {
+   "id": "R00540",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO model characterisation"
+  },
+  {
+   "id": "R00541",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, model vs treated group"
+  },
+  {
+   "id": "R00542",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO time-course characterisation"
+  },
+  {
+   "id": "R00543",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, infarct by TTC"
+  },
+  {
+   "id": "R00544",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, knockout vs wild-type"
+  },
+  {
+   "id": "R00545",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO herbal treatment study"
+  },
+  {
+   "id": "R00546",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, saline control, infarct volume"
+  },
+  {
+   "id": "R00547",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, saline control"
+  },
+  {
+   "id": "R00548",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with vehicle group"
+  },
+  {
+   "id": "R00549",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO treatment study"
+  },
+  {
+   "id": "R00550",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with control group, TTC"
+  },
+  {
+   "id": "R00551",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse permanent MCAO, knockout vs wild-type"
+  },
+  {
+   "id": "R00552",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model with untreated comparison"
+  },
+  {
+   "id": "R00553",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO postconditioning, infarct size"
+  },
+  {
+   "id": "R00554",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO treatment study, TTC infarct"
+  },
+  {
+   "id": "R00555",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO treatment study"
+  },
+  {
+   "id": "R00556",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO infarct and swelling characterisation"
+  },
+  {
+   "id": "R00557",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO time course, MK801 comparison"
+  },
+  {
+   "id": "R00558",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Book chapter overview"
+  },
+  {
+   "id": "R00559",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO I/R with TTC infarct"
+  },
+  {
+   "id": "R00560",
+   "d": "exclude",
+   "code": "E9",
+   "why": "Behavioural test method paper, no ischaemia model"
+  },
+  {
+   "id": "R00561",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R with model control, TTC"
+  },
+  {
+   "id": "R00562",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with saline control, TTC"
+  },
+  {
+   "id": "R00563",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with ischemia control group"
+  },
+  {
+   "id": "R00564",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with saline control group"
+  },
+  {
+   "id": "R00565",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, BMSC transplantation vs control"
+  },
+  {
+   "id": "R00566",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO characterisation"
+  },
+  {
+   "id": "R00567",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with PBS control groups"
+  },
+  {
+   "id": "R00568",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with model group, TTC"
+  },
+  {
+   "id": "R00569",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with saline control, TTC"
+  },
+  {
+   "id": "R00570",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO vs treated MCAO group"
+  },
+  {
+   "id": "R00571",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with vehicle comparison"
+  },
+  {
+   "id": "R00572",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, infarct volume, treated groups"
+  },
+  {
+   "id": "R00573",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Isolated guinea pig brain in vitro"
+  },
+  {
+   "id": "R00574",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO knockout vs wild-type, infarct size"
+  },
+  {
+   "id": "R00575",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO in vivo with monotherapy groups"
+  },
+  {
+   "id": "R00576",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, infarct volume, comparison route"
+  },
+  {
+   "id": "R00577",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In vitro model and guinea pig whole brain"
+  },
+  {
+   "id": "R00578",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, infarct volume, preconditioning vs control"
+  },
+  {
+   "id": "R00579",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human endothelial cells OGD, in vitro only"
+  },
+  {
+   "id": "R00580",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO time course with TTC infarct"
+  },
+  {
+   "id": "R00581",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, ginkgolide B vs saline"
+  },
+  {
+   "id": "R00582",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAo vs exercise+MCAo, infarct volume"
+  },
+  {
+   "id": "R00583",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, stem cells vs untreated control"
+  }
+ ]
+}

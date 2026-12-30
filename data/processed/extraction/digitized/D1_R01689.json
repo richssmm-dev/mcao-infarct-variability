@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01689",
+ "groups": [
+  {
+   "group_id": "R01689_g01",
+   "figure_id": "Fig 3g",
+   "panel": "g",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01689_3g_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 744,
+    "v0": 0,
+    "p1": 28,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 216,
+   "err_px": 170,
+   "mean": 22.12,
+   "dispersion_value": 1.93,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Cerebral infarction rate (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Group B (model), 2nd bar, upper error bar only."
+  },
+  {
+   "group_id": "R01689_g02",
+   "figure_id": "Fig 3f",
+   "panel": "f",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01689_3f_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 745,
+    "v0": 0,
+    "p1": 135,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 415,
+   "err_px": 384,
+   "mean": 16.23,
+   "dispersion_value": 1.52,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Cerebral infarction rate (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Group B (model), gravimetric method."
+  },
+  {
+   "group_id": "R01689_g03",
+   "figure_id": "Fig 3g",
+   "panel": "g",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01689_3g_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 744,
+    "v0": 0,
+    "p1": 28,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 211,
+   "err_px": 182,
+   "mean": 22.33,
+   "dispersion_value": 1.22,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Cerebral infarction rate (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Group C (Tween model), corrected formula."
+  },
+  {
+   "group_id": "R01689_g04",
+   "figure_id": "Fig 3f",
+   "panel": "f",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01689_3f_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 745,
+    "v0": 0,
+    "p1": 135,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 422,
+   "err_px": 404,
+   "mean": 15.89,
+   "dispersion_value": 0.88,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Cerebral infarction rate (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Group C (Tween model), gravimetric method."
+  }
+ ]
+}

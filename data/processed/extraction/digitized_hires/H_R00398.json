@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00398",
+ "groups": [
+  {
+   "group_id": "R00398_g01",
+   "figure_id": "Fig 3 total infarct, vehicle",
+   "image": "fig_R00398_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 843,
+    "v0": 0,
+    "p1": 38,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 161,
+   "err_px": 116,
+   "mean": 338.9,
+   "dispersion_value": 22.3,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 45,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap centre used."
+  }
+ ]
+}

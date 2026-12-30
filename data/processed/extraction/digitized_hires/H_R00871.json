@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00871",
+ "groups": [
+  {
+   "group_id": "R00871_g01",
+   "figure_id": "Fig 1B",
+   "image": "fig_R00871_g01_H2.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 453.4,
+    "v0": 0.4,
+    "p1": 593.6,
+    "v1": 0.1,
+    "scale": "linear"
+   },
+   "mean_px": 498.4,
+   "err_px": 490.8,
+   "mean": 0.3037,
+   "dispersion_value": 0.0163,
+   "dispersion_type": "error bar (SEM presumed), cap line centre",
+   "px_per_errorbar": 38,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "DX+MCAO bar. Source jpg is 711 px wide (native resolution, no PDF); I upscaled 5x with grid, pixel values are in original-image px (bar 5x-crop coordinates /5 +offset); px_per_errorbar is in 5x-upscaled px (~7.6 native px). Line-centre convention for bar top and cap."
+  }
+ ]
+}

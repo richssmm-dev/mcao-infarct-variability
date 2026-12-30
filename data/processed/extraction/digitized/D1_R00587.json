@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00587",
+ "groups": [
+  {
+   "group_id": "R00587_g01",
+   "figure_id": "Fig 1B (Pre-treatment vehicle; same value as Fig 1A 2 mg/kg vehicle)",
+   "panel": "vehicle bar, pre-treatment",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00587_f1b_D1.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 277,
+    "v0": 0,
+    "p1": 35,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 104,
+   "err_px": 93,
+   "mean": 14.3,
+   "dispersion_value": 0.91,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Fig 1A has three vehicle bars (1,2,5 mg/kg); Fig 1B pre-treatment bar used as exp 1 vehicle - assignment ambiguous"
+  },
+  {
+   "group_id": "R00587_g02",
+   "figure_id": "Fig 1B (Post-treatment vehicle)",
+   "panel": "vehicle bar, post-treatment",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00587_f1b_D1.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 277,
+    "v0": 0,
+    "p1": 35,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 111,
+   "err_px": 98,
+   "mean": 13.72,
+   "dispersion_value": 1.07,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero; upper error bar only"
+  }
+ ]
+}

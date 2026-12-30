@@ -1,0 +1,25 @@
+{
+ "tool": "sr-screener 1.0.0",
+ "files": [
+  {
+   "file": "sample_2000_for_screening.csv",
+   "format": "csv",
+   "records": 2000,
+   "databases": {
+    "Sample (5 databases)": 2000
+   }
+  }
+ ],
+ "by_database": {
+  "Sample (5 databases)": 2000
+ },
+ "raw_total": 2000,
+ "unique_total": 2000,
+ "duplicates_removed": 0,
+ "no_abstract": 5,
+ "overlap": {
+  "Sample (5 databases)": 2000
+ },
+ "batches": 44,
+ "max_record_lines": 39
+}

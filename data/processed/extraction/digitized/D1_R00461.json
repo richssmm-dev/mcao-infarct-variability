@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00461",
+ "groups": [
+  {
+   "group_id": "R00461_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO (vehicle) bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00461_fig1B_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 328,
+    "v0": 0,
+    "p1": 39,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 88,
+   "err_px": 63,
+   "mean": 249.1,
+   "dispersion_value": 26.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-res crop; error bar drawn upward only; dispersion type per text."
+  }
+ ]
+}

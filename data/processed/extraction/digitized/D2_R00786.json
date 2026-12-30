@@ -1,0 +1,36 @@
+{
+ "screen_id": "R00786",
+ "groups": [
+  {
+   "group_id": "R00786_g01",
+   "figure_id": "Fig 6D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00786_f6_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 533.5,
+    "v0": 0,
+    "p1": 362,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 416.5,
+   "err_px": 376,
+   "mean": 10.23,
+   "dispersion_value": 3.55,
+   "dispersion_type": "SD",
+   "points": [
+    14.04,
+    12.64,
+    11.5,
+    7.39,
+    5.64
+   ],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Dot plot with mean line and caps; cap half-width 3.55 equals SD of the 5 points (SEM would be ~1.6), though text says s.e.m. Points read from pixel centroids."
+  }
+ ]
+}

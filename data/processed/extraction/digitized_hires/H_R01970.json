@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01970",
+ "groups": [
+  {
+   "group_id": "R01970_g01",
+   "figure_id": "Fig 1B",
+   "image": "data/raw/pdf_pages/fig_R01970_g01_H.png",
+   "page": null,
+   "dpi": 0,
+   "calibration": {
+    "p0": 57.1,
+    "v0": 48,
+    "p1": 127.04,
+    "v1": 24,
+    "scale": "linear"
+   },
+   "mean_px": 97.09,
+   "err_px": 92.17,
+   "mean": 34.28,
+   "dispersion_value": 1.69,
+   "dispersion_type": "SEM/SD (type not re-verified; as previously extracted)",
+   "px_per_errorbar": 4.9,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source is a 793x902 JPG (molecules-30-04504-g001.jpg); no extra resolution at 600 dpi, so pixels are NATIVE source pixels (sub-pixel centroids of tick, bar top and cap rows; the PNG is an 8x enlargement for viewing, origin x=165,y=40). Ticks 48 and 24; bar top = centre of the outline; error end = centre of the upper cap. Only ~4.9 px: resolution-limited, dispersion uncertainty about +/-0.2. Agrees with previous (34.235 / 1.68)."
+  },
+  {
+   "group_id": "R01970_g02",
+   "figure_id": "Fig 1E",
+   "image": "data/raw/pdf_pages/fig_R01970_g02_H.png",
+   "page": null,
+   "dpi": 0,
+   "calibration": {
+    "p0": 57.0,
+    "v0": 48,
+    "p1": 126.5,
+    "v1": 24,
+    "scale": "linear"
+   },
+   "mean_px": 104.06,
+   "err_px": 98.1,
+   "mean": 31.75,
+   "dispersion_value": 2.06,
+   "dispersion_type": "SEM/SD (type not re-verified; as previously extracted)",
+   "px_per_errorbar": 5.96,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": true,
+   "note": "Source is a 793x902 JPG; pixels are NATIVE source pixels (PNG is an 8x enlargement, origin x=550,y=40). Ticks 48 and 24; bar top = centre of outline; error end = centre of upper cap (cap partly overlapped by points). About 6 px: resolution-limited, uncertainty about +/-0.2. Agrees with previous (31.82 / 1.98)."
+  }
+ ]
+}

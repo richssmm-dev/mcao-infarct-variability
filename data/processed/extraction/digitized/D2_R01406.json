@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01406",
+ "groups": [
+  {
+   "group_id": "R01406_g01",
+   "figure_id": "Fig. 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01406_3B_D2b.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 153,
+    "v0": 0,
+    "p1": 8,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 54,
+   "err_px": 38,
+   "mean": 20.48,
+   "dispersion_value": 3.31,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Vehicle bar (dotted)."
+  },
+  {
+   "group_id": "R01406_g02",
+   "figure_id": "Fig. 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01406_3B_D2b.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 153,
+    "v0": 0,
+    "p1": 8,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 72,
+   "err_px": 57,
+   "mean": 16.76,
+   "dispersion_value": 3.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Naive (MCAO, no treatment) bar (white)."
+  }
+ ]
+}

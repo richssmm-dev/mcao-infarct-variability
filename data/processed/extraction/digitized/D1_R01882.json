@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01882",
+ "groups": [
+  {
+   "group_id": "R01882_g01",
+   "figure_id": "Figure 3D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01882_3D_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 242,
+    "v0": 0,
+    "p1": 42,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 96,
+   "err_px": 75,
+   "mean": 7.3,
+   "dispersion_value": 1.05,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% atrophy (percent of contralesional)",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  }
+ ]
+}

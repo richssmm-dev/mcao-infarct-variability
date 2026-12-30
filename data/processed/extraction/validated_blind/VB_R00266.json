@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00266",
+ "groups": [
+  {
+   "group_id": "R00266_g01",
+   "figure_id": "Fig 1B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00266_g01_V.png",
+   "calibration": {
+    "p0": 415,
+    "v0": 0,
+    "p1": 23,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 156,
+   "err_px": 135,
+   "mean": 33.0,
+   "dispersion_value": 2.7,
+   "unit": "% lesion area",
+   "confidence_0_to_1": 0.85,
+   "note": "Oil bar; error bar upper end only."
+  }
+ ]
+}

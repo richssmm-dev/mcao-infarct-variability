@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01008",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat filament MCAO with saline vehicle MCAO controls, but outcomes are immunohistochemical glial/TNF-a/SNOC labelling; no infarct volume or size measured.",
+ "ft_where": "Methods (Immunohistochemistry); Results; Figs 1-7",
+ "study": {
+  "doi": "10.1111/jnc.13756",
+  "first_author": "Katnik",
+  "year": 2016,
+  "country": "USA",
+  "journal": "Journal of Neurochemistry",
+  "funding_source": "Grants from IBC Generium",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,16 @@
+{
+ "source": "Europe PMC REST search (resultType=core)",
+ "run_date": "2026-11-17",
+ "query": "(TITLE_ABS:(\"middle cerebral artery occlusion\" OR MCAO OR tMCAO OR pMCAO OR \"focal cerebral ischemia\" OR \"focal cerebral ischaemia\" OR \"intraluminal filament\" OR \"intraluminal suture\")) AND (TITLE_ABS:(rat OR rats OR mouse OR mice OR rodent*)) AND PUB_YEAR:[2000 TO 2025] AND NOT PUB_TYPE:\"review\"",
+ "hits": 15883,
+ "records_parsed": 15883,
+ "by_source": {
+  "AGR": 31,
+  "CBA": 102,
+  "ETH": 34,
+  "MED": 15214,
+  "PAT": 15,
+  "PMC": 9,
+  "PPR": 478
+ }
+}

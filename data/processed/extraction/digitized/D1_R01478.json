@@ -1,0 +1,130 @@
+{
+ "screen_id": "R01478",
+ "groups": [
+  {
+   "group_id": "R01478_g01",
+   "figure_id": "Fig 1B",
+   "panel": "infarct volume I/R 24 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01478_1B_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 136,
+    "v0": 0,
+    "p1": 22,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 47,
+   "err_px": 36,
+   "mean": 39.04,
+   "dispersion_value": 4.82,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume/slice",
+   "confidence_0_to_1": 0.65,
+   "note": "Source figure image NDT-17-1989-g0001.jpg."
+  },
+  {
+   "group_id": "R01478_g02",
+   "figure_id": "Fig 1B",
+   "panel": "infarct volume I/R 12 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01478_1B_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 136,
+    "v0": 0,
+    "p1": 22,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 70,
+   "err_px": 63,
+   "mean": 28.95,
+   "dispersion_value": 3.07,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume/slice",
+   "confidence_0_to_1": 0.65,
+   "note": "Source figure image NDT-17-1989-g0001.jpg."
+  },
+  {
+   "group_id": "R01478_g03",
+   "figure_id": "Fig 1B",
+   "panel": "infarct volume I/R 6 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01478_1B_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 136,
+    "v0": 0,
+    "p1": 22,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 104,
+   "err_px": 98,
+   "mean": 14.04,
+   "dispersion_value": 2.63,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume/slice",
+   "confidence_0_to_1": 0.65,
+   "note": "Source figure image NDT-17-1989-g0001.jpg."
+  },
+  {
+   "group_id": "R01478_g04",
+   "figure_id": "Fig 1E",
+   "panel": "infarct volume NC",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01478_1E_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 140,
+    "v0": 0,
+    "p1": 30,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 72,
+   "err_px": 64,
+   "mean": 37.09,
+   "dispersion_value": 4.36,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume/slice",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar labelled NC (miR-NC); source NDT-17-1989-g0001.jpg."
+  },
+  {
+   "group_id": "R01478_g05",
+   "figure_id": "Fig 1E",
+   "panel": "infarct volume NC inhibitor",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01478_1E_D1.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 140,
+    "v0": 0,
+    "p1": 30,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 75,
+   "err_px": 65,
+   "mean": 35.45,
+   "dispersion_value": 5.46,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume/slice",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar labelled NC inhibitor; source NDT-17-1989-g0001.jpg."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01056",
+ "groups": [
+  {
+   "group_id": "R01056_g01",
+   "figure_id": "Fig 1C (MCAO bar, n=4)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01056_g01_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 598,
+    "v0": 0,
+    "p1": 75.5,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 135.3,
+   "err_px": 124.2,
+   "mean": 141.7,
+   "dispersion_value": 3.4,
+   "dispersion_type": "error bar as reported (SEM/SD per paper), upper arm",
+   "px_per_errorbar": 11.1,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Raster figure embedded in PDF (blurry). Convention: centre of cap line (rows 122-126) vs bar top edge (135.3, half intensity)."
+  }
+ ]
+}

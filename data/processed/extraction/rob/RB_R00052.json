@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00052",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Pre-MCAO temperature and blood gases 'not different between the groups'; males about 330 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'investigator performing the experimental paradigm was blinded to the identity of the test compound'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Automated MRI thresholding, but blinding of the analyst not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "16 rats; 2 excluded with reasons (one per group); 7 per group analysed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Lesion volume, neurological score, temperature, weight and immunofluorescence reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Authors designed the tested peptide; compound provided by NeoRx."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Post-reperfusion hyperthermia in both groups. Only rats with neurological score 3 were kept."
+}

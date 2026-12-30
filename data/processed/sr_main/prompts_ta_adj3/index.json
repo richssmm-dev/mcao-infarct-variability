@@ -1,0 +1,19 @@
+[
+ {
+  "label": "ADJ:b024@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+  "context": {
+   "review_id": "f0284cc7-2794-4a3b-912e-509f87ce7962",
+   "dataset": "147b5430b2d4f7806d224ab80f92d890584977145036c90f007c846d5b27643d",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "5692f2c2ab85ec84a3bf9409e299aed3f10fa4f958cc0ce859bcd8192e4a8e38",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_main/prompts_ta_adj3/ADJ_b024.txt",
+  "model": "sonnet"
+ }
+]

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00152",
+ "groups": [
+  {
+   "group_id": "R00152_g03",
+   "figure_id": "Fig 3A",
+   "image": "fig_R00152_g03_V.png",
+   "calibration": {
+    "p0": 762,
+    "v0": 0,
+    "p1": 186,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 335,
+   "err_px": 283,
+   "mean": 29.65,
+   "dispersion_value": 3.6,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.8,
+   "note": "DMEM white bar, Day 14 (final time point). Also Day 2: 38.7 (err top 43.7, d=5.0); Day 7: 32.7 (err top 36.4, d=3.7)."
+  }
+ ]
+}

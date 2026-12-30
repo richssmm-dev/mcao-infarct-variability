@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01896",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse MCAO TTC infarct shown only as representative image (Fig 6A) with qualitative description; no infarct volume quantified or reported for MCAO group.",
+ "ft_where": "Results 2.6; Fig 6A legend",
+ "study": {
+  "doi": "10.1002/adbi.202400501",
+  "first_author": "Yang",
+  "year": 2025,
+  "country": "China",
+  "journal": "Advanced Biology",
+  "funding_source": "National Natural Science Foundation (grants; details truncated in text)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

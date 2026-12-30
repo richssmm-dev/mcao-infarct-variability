@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00972",
+ "groups": [
+  {
+   "group_id": "R00972_g01",
+   "figure_id": "Fig 1B vehicle",
+   "image": "data/raw/pdf_pages/fig_R00972_g01_V.png",
+   "calibration": {
+    "p0": 655,
+    "v0": 0,
+    "p1": 122,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 387,
+   "err_px": 354,
+   "mean": 15.08,
+   "dispersion_value": 1.86,
+   "unit": "% of brain",
+   "confidence_0_to_1": 0.85,
+   "note": "Pixels refer to 4x upscaled crop (scratchpad b.png). Mean line with SEM bars; dispersion = upper SEM bar minus mean. Per-slice percentages printed under Fig 1A brain images were visible in the figure file, not used."
+  },
+  {
+   "group_id": "R00972_g02",
+   "figure_id": "Fig 1E vehicle",
+   "image": "data/raw/pdf_pages/fig_R00972_g02_V.png",
+   "calibration": {
+    "p0": 647,
+    "v0": 0,
+    "p1": 91,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 353,
+   "err_px": 330,
+   "mean": 15.86,
+   "dispersion_value": 1.24,
+   "unit": "% of brain",
+   "confidence_0_to_1": 0.85,
+   "note": "Pixels refer to 4x upscaled crop (scratchpad e.png). Dispersion = upper SEM bar minus mean."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00079",
+ "groups": [
+  {
+   "group_id": "R00079_g01",
+   "figure_id": "Fig 2A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00079_g01_V.png",
+   "calibration": {
+    "p0": 77,
+    "v0": 60,
+    "p1": 654,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 381,
+   "err_px": 130,
+   "mean": 44.19,
+   "dispersion_value": 13.05,
+   "unit": "% of contralateral hemispheric volume",
+   "confidence_0_to_1": 0.9,
+   "note": ""
+  },
+  {
+   "group_id": "R00079_g02",
+   "figure_id": "Fig 2B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00079_g02_V.png",
+   "calibration": {
+    "p0": 366,
+    "v0": 50,
+    "p1": 1126,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 710,
+   "err_px": 397,
+   "mean": 31.89,
+   "dispersion_value": 16.48,
+   "unit": "% of contralateral hemispheric volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Page text with the vehicle value was visible in the rendered page."
+  }
+ ]
+}

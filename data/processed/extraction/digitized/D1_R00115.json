@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00115",
+ "groups": [
+  {
+   "group_id": "R00115_g02",
+   "figure_id": "Fig 4 (Group I)",
+   "panel": "Infarct size, Group I saline (Before reperfusion)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00115_F4_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 401,
+    "v0": 0,
+    "p1": 19,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 146,
+   "err_px": 46,
+   "mean": 233.6,
+   "dispersion_value": 91.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; upper error bar only."
+  }
+ ]
+}

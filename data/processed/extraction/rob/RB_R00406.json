@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00406",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly divided into two transplantation groups\"; generation method not specified. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Females, 8-10 weeks, 250-300 g; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing arrangement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding during surgery or care not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for outcome assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only behavioural testers blinded; tissue loss measurement blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No statement on deaths or exclusions; analysed n for tissue loss not given."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described behavioural and histological outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Figure legends give n=12 and n=16, but groups had 8 rats each."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Stroke-surgery anaesthetic not stated (chloral hydrate only for marrow donors). Outcome is cortical tissue loss at 14 days."
+}

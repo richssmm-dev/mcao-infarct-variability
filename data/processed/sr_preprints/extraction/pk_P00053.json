@@ -1,0 +1,231 @@
+{
+ "batch": "pk_P00053",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00053",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "chloral hydrate",
+   "groups": [
+    {
+     "group_label": "MCAO model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "unit_reported": "cerebral infarction rate (%)",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00054",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "pentobarbital sodium",
+   "groups": [
+    {
+     "group_label": "MCAO model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 15,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "TTC at 24 h; n = 15 per group"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00055",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "silicone-coated suture",
+   "groups": [
+    {
+     "group_label": "MCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "infarct_mean": 23.3,
+     "dispersion_value": 4.1,
+     "dispersion_type": "SEM",
+     "unit_reported": "infarct area (unit not stated)",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 2B,C",
+     "table_or_figure_id": "Fig 2B,C",
+     "ambiguity_flag": "unit not stated beside the value"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00057",
+   "eligible": true,
+   "species": "mouse",
+   "comorbidity_model": "type 2 diabetes (db/db)",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 60,
+   "anesthetic_agent": "pentobarbital",
+   "groups": [
+    {
+     "group_label": "NaCl-treated diabetic, MCAO",
+     "control_type": "vehicle",
+     "unit_reported": "infarct area x thickness (mm3)",
+     "value_source": "figure",
+     "figure_id": "Fig 4",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00058",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "groups": [
+    {
+     "group_label": "MCAO model",
+     "control_type": "untreated MCAO",
+     "unit_reported": "% (infarct volume / total slice volume)",
+     "value_source": "figure",
+     "figure_id": "Fig 1",
+     "dispersion_type": "SEM"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00059",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "pentobarbital sodium",
+   "groups": [
+    {
+     "group_label": "tMCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "brain infarct size by TTC 24 h after I/R"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00060",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "groups": [
+    {
+     "group_label": "MCAO/R model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 15,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "15 rats per group allocated; captions give n >= 5 for the figures"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00061",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Primarily a phase II clinical trial in patients. The 18-rat MCAO sub-experiment reports no infarct volume, size or area anywhere in the text"
+  },
+  {
+   "screen_id": "P00063",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "nylon monofilament",
+   "anesthetic_agent": "ketamine + xylazine",
+   "groups": [
+    {
+     "group_label": "IR",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarct volume percentage (%)",
+     "value_source": "figure",
+     "figure_id": "TTC figure, panel A",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00064",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Wistar",
+   "sex": "male",
+   "permanence": "transient",
+   "occlusion_method": "nylon monofilament (Doccol)",
+   "occlusion_duration_min": 60,
+   "anesthetic_agent": "isoflurane",
+   "groups": [
+    {
+     "group_label": "group D (intracerebroventricular DMSO)",
+     "control_type": "vehicle",
+     "n_analyzed": 6,
+     "infarct_mean": 31.3,
+     "dispersion_value": 4.9,
+     "dispersion_type": "SEM",
+     "unit_reported": "% of ipsilateral hemisphere volume",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 4B",
+     "table_or_figure_id": "Fig 4B",
+     "ambiguity_flag": "abstract calls 31.3% a median, results report it as 31.3 +/- 4.9 with SEM error bars"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00067",
+   "eligible": true,
+   "species": "rat",
+   "age_weeks": "neonatal",
+   "permanence": "transient",
+   "occlusion_method": "silicone-coated 6-0 nylon filament",
+   "groups": [
+    {
+     "group_label": "tMCAO + vehicle",
+     "control_type": "vehicle",
+     "n_analyzed": 8,
+     "infarct_mean": 0.61,
+     "dispersion_value": 0.04,
+     "dispersion_type": "SEM",
+     "unit_reported": "hemispheric volume ratio (ipsi/contra)",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 1B,C",
+     "table_or_figure_id": "Fig 1B,C",
+     "ambiguity_flag": "measure is hemispheric volume preserved at 2 weeks, not a direct infarct volume; neonatal model. Keep separable for a sensitivity check"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00068",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture, ECA cauterised",
+   "groups": [
+    {
+     "group_label": "MCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "unit_reported": "% infarction volume",
+     "value_source": "figure",
+     "figure_id": "Fig 1c",
+     "dispersion_type": "SD",
+     "note": "text gives 45.6% infarcted after MCAO without a dispersion; read mean and error from Fig 1c"
+    }
+   ]
+  }
+ ]
+}

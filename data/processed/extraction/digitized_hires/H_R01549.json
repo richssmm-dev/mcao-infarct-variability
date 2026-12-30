@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01549",
+ "groups": [
+  {
+   "group_id": "R01549_g01",
+   "figure_id": "Figure 2b",
+   "image": "data/raw/figures/R01549/biomolecules-12-00428-g002.jpg",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 226,
+    "v0": 0,
+    "p1": 21.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 89.3,
+   "err_px": 83,
+   "mean": 40.11,
+   "dispersion_value": 1.83,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 6.3,
+   "confidence_0_to_1": 0.65,
+   "agrees_with_previous": true,
+   "note": "Embedded JPG, native resolution. Mean taken at midpoint of symmetric SEM caps (83.0 / 95.5), bar top edge 89.5; cap centres used. Only about 6 px; dispersion 1.83 vs previous 2.05."
+  }
+ ]
+}

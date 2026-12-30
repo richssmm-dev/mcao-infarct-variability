@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00375",
+ "groups": [
+  {
+   "group_id": "R00375_g02",
+   "figure_id": "Fig 2",
+   "image": "fig_V375_R.png",
+   "calibration": {
+    "p0": 609,
+    "v0": 0,
+    "p1": 54,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 341,
+   "err_px": 311,
+   "mean": 120.7,
+   "dispersion_value": 13.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "group_label empty; panel has Cortex and Striatum clusters of Groups II/III/IV; assumed g02 = Group III, cortex. Striatum Group III would be ~34 +/-4."
+  }
+ ]
+}

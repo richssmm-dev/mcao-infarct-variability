@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00893",
+ "groups": [
+  {
+   "group_id": "R00893_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00893_f4b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 314,
+    "v0": 0,
+    "p1": 25,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 112,
+   "err_px": 103,
+   "mean": 6.99,
+   "dispersion_value": 0.31,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 13,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Legend/text: KO vs WT; WT bar is control. Bar from zero baseline."
+  }
+ ]
+}

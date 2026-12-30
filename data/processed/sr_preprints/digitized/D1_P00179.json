@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00179",
+ "groups": [
+  {
+   "group_id": "P00179_g01",
+   "figure_id": "Fig 1H",
+   "panel": "dMCAO",
+   "image": "data/raw/preprint_figures/P00179_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 1779,
+    "v0": 0,
+    "p1": 1392,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 1575,
+   "err_px": 20,
+   "dispersion_type": "SEM",
+   "n": 12,
+   "unit": "mm3 (infarct volume)",
+   "confidence_0_to_1": 0.9,
+   "note": "Twelve points drawn for the dMCAO group. The paper states results as mean +/- SEM or mean +/- SD without saying which applies where; the whisker read here is about a twelfth of the point spread, which identifies it as SEM. Cross-check: the text gives an average infarct volume of 10.56 mm3 and the bar reads 10.5."
+  }
+ ]
+}

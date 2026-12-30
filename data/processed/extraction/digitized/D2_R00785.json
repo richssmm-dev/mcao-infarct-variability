@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00785",
+ "groups": [
+  {
+   "group_id": "R00785_g01",
+   "figure_id": "Fig 4C",
+   "panel": "C (bottom, Total)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00785_f4c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 253,
+    "v0": 10,
+    "p1": 42,
+    "v1": 90,
+    "scale": "linear"
+   },
+   "mean_px": 81,
+   "err_px": 57,
+   "mean": 75.21,
+   "dispersion_value": 9.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Y-axis starts at 10 (bar drawn from non-zero baseline). n not stated for histology; 8 saline treated, 3 saline died. Small image, ticks read on tight crop."
+  },
+  {
+   "group_id": "R00785_g02",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00785_f3_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 865,
+    "v0": 0,
+    "p1": 522,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 579,
+   "err_px": 561,
+   "mean": 133.4,
+   "dispersion_value": 8.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

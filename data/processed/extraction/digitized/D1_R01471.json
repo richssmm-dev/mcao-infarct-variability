@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01471",
+ "groups": [
+  {
+   "group_id": "R01471_g01",
+   "figure_id": "Fig 1D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01471_Fig1D_D1.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 217,
+    "v0": 0,
+    "p1": 20,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 66,
+   "err_px": 43,
+   "mean": 0.3066,
+   "dispersion_value": 0.0467,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "ratio (infarction volume rate; legend says % of total slice volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "bar from zero baseline; CI/R bar used as saline control"
+  }
+ ]
+}

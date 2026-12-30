@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00177",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00177_g01",
+   "figure_id": "Fig 5B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00177_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 2025,
+    "v0": 0,
+    "p1": 1780,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 1809.0,
+   "err_px": 11.5,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "infarct volume ratio, a fraction (the caption calls it a percentage of brain, so 0.263 means 26.3%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Programmatic re-reading of the whisker. The first reading of this group was made by eye on an enlarged crop and the D1/D2 comparison showed that method runs long, because the bar's own top outline gets read as part of the whisker. The panel, the control group and the calibration are unchanged from the first reading; only the whisker was measured again, by analysis/93_reread_dispersion.py. Bar x 336 to 394, width 59; bar top 1809; cap centred on 1797.5, 31 px wide over a 7 px stem. Whisker 11.5 px against the 14.0 px of the first reading, 0.01408 against 0.01714 in the panel's own units."
+  }
+ ]
+}

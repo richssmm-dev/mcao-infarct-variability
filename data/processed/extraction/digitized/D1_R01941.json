@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01941",
+ "groups": [
+  {
+   "group_id": "R01941_g01",
+   "figure_id": "Fig 2D",
+   "panel": "Infarction rate (%)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01941_2D_D1.png",
+   "page": "BRB3-15-e70740-g009.jpg",
+   "calibration": {
+    "axis": "y",
+    "p0": 957,
+    "v0": 0,
+    "p1": 334,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 487,
+   "err_px": 463,
+   "mean": 30.18,
+   "dispersion_value": 1.54,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "note": "MCAO bar; image upscaled 3x (low-res source); bar from zero baseline"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00086",
+ "groups": [
+  {
+   "group_id": "P00086_g01",
+   "figure_id": "Fig 4H",
+   "panel": "tMCAO",
+   "image": "data/raw/preprint_figures/P00086_p24.png",
+   "page": 24,
+   "calibration": {
+    "axis": "y",
+    "p0": 2262,
+    "v0": 0,
+    "p1": 1863,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 1981,
+   "err_px": 18,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Panel H omits the sham bar and starts at tMCAO, which is the untreated control. The paper declares mean +/- SEM for all but one panel; caption gives n = 5 for the infarct quantification."
+  }
+ ]
+}

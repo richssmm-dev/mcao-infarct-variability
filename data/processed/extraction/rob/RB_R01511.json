@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01511",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Therapeutic groups: no random method stated; only the imaging experiment was \"randomly divided\"."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Weight 280-300 g, male and female; no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Group-housed; random order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Only Zea-Longa 1-3 rats included; deaths and exclusion numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes all reported (neuroscores, MRI, TUNEL, water, EB, cytokines)."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Model and neuroscore methods in supplement; sex distribution per group not reported."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 3,
+ "notes": "MCAO details and model anaesthetic in supplement, not available; isoflurane stated only for imaging."
+}

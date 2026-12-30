@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00122",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00122_g01",
+   "figure_id": "Fig 1B",
+   "panel": "tMCAO",
+   "image": "data/raw/preprint_figures/P00122_p12.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 2906.5,
+    "v0": 0,
+    "p1": 2550.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 2745,
+   "err_px": 29,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Five arms: sham, tMCAO and three vanillin doses; the plain tMCAO column is the control. Every animal is plotted, but the markers sit across the mean and cap lines, so the reading comes from the three drawn lines: the mean is the 72-pixel run at 2745 and the caps are the 36-pixel runs at 2716 and 2774, symmetric to within a pixel. Ticks at 2550.5, 2639.5, 2728.5, 2817.5 and 2906.5, 89 pixels per twenty per cent."
+  }
+ ]
+}

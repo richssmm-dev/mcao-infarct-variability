@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01815",
+ "groups": [
+  {
+   "group_id": "R01815_g01",
+   "figure_id": "Fig 1c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01815_g01_H.png",
+   "page": 5,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 409,
+    "v0": 30,
+    "p1": 46,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 143,
+   "err_px": 130.5,
+   "mean": 44.66,
+   "dispersion_value": 0.68,
+   "dispersion_type": "SD (assumed)",
+   "px_per_errorbar": 12.5,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Rendered 1200 dpi (figure is a small raster, 600 dpi too coarse). Bar-top line centre and cap line centre; MCAO bar; SD assumed."
+  },
+  {
+   "group_id": "R01815_g02",
+   "figure_id": "Fig 2a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01815_g02_H.png",
+   "page": 6,
+   "dpi": 1200,
+   "calibration": {
+    "p0": 321,
+    "v0": 40,
+    "p1": 80,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 325.5,
+   "err_px": 296,
+   "mean": 39.81,
+   "dispersion_value": 1.23,
+   "dispersion_type": "SD (assumed)",
+   "px_per_errorbar": 29.5,
+   "confidence_0_to_1": 0.88,
+   "agrees_with_previous": true,
+   "note": "Rendered 1200 dpi. Bar-top line centre and cap line centre; MCAO bar (GPR30-KO); SD assumed."
+  }
+ ]
+}

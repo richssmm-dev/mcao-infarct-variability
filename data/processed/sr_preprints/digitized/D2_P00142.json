@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00142",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00142_g01",
+   "figure_id": "Fig 4B left",
+   "panel": "VC",
+   "image": "data/raw/preprint_figures/P00142_p19.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 808,
+    "v0": 0,
+    "p1": 546.5,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 656,
+   "err_px": 35,
+   "dispersion_type": "SD",
+   "n": 7,
+   "unit": "% cortical infarct area of the contralateral hemisphere, day 14",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Four arms: vehicle control, GcMAF, clodronate liposome and the combination; the VC bar is the control. Caption gives mean plus or minus SD with n = 7 per group. Ticks at 546.5, 634, 720.5 and 808, 87.2 pixels per ten per cent. Cap at 621 over a six-pixel stem and bar top at 656. Corrected after the programmatic re-reader disagreed: this pass first put the cap at 613.5, which falls in the white gap between the significance glyph at 590 to 602 and the real cap at 619 to 623. The pixels decide it, and they put nothing at all between rows 603 and 618. The sibling panel to its right is phagocytosed area, a different outcome on the same arms."
+  }
+ ]
+}

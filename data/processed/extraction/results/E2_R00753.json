@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00753",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "tMCAO mice used only for PET glucose uptake and western blots; no infarct volume or size reported anywhere in the article.",
+ "ft_where": "Methods (tMCAO, PET); Results; Fig 5-6 legends",
+ "study": {
+  "doi": "10.1038/jcbfm.2013.124",
+  "first_author": "Wu",
+  "year": 2013,
+  "country": "USA",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "NIH NS-079331; VA MERIT BX000474; Bracco Diagnostics/RSNA RR1230; P30NS055077",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

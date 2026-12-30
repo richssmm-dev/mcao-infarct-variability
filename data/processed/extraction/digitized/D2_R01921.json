@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01921",
+ "groups": [
+  {
+   "group_id": "R01921_g01",
+   "figure_id": "Fig 2",
+   "panel": "TTC infarct %, model bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01921_fig2_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 357,
+    "v0": 0,
+    "p1": 26,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 116,
+   "err_px": 107,
+   "mean": 58.25,
+   "dispersion_value": 2.17,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 4,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero; small error bar."
+  }
+ ]
+}

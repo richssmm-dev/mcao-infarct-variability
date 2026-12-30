@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00078",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No allocation method described for the in vivo experiments."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male NMRI mice, 25-29 g; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Controlled light, temperature and humidity; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described for animal experiments."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described in vivo; randomised subfields apply only to cultures."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blind counting stated only for cultures, not for infarct area."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "'12-17 animals per group'; legends give 15 and 16; deaths and exclusions not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported in Results."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis or conflict problem apparent for the in vivo infarct data."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Outcome is infarcted surface area (mm2), not volume. Tribromoethanol anaesthesia."
+}

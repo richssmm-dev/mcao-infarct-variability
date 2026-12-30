@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01920",
+ "groups": [
+  {
+   "group_id": "R01920_g01",
+   "figure_id": "Fig 2c",
+   "panel": "Group II",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01920_2c_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 1265,
+    "v0": 0,
+    "p1": 409,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 598,
+   "err_px": 541,
+   "mean": 194.8,
+   "dispersion_value": 16.6,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Upper cap used; lower cap gives 14.0. Dispersion type per batch (SEM); legend does not state it."
+  }
+ ]
+}

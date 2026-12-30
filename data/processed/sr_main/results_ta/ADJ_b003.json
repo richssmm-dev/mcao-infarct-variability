@@ -1,0 +1,11 @@
+{
+ "label": "ADJ:b003@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00101",
+   "d": "exclude",
+   "code": "E3",
+   "why": "MCA occlusion induced photochemically (photothrombosis), not filament/ligation/embolic MCAO"
+  }
+ ]
+}

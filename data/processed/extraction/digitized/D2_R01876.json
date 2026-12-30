@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01876",
+ "groups": [
+  {
+   "group_id": "R01876_g01",
+   "figure_id": "Figure 1B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01876_1B_D2t.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 258,
+    "v0": 0,
+    "p1": 49,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": 102,
+   "mean": 27.37,
+   "dispersion_value": 2.49,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of non-ischemic hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-res crop; legend n=10-12; error bar upper end read"
+  }
+ ]
+}

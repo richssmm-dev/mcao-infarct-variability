@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00989",
+ "groups": [
+  {
+   "group_id": "R00989_g01",
+   "figure_id": "Fig 1C",
+   "image": "fig_R00989_g01_H.png",
+   "page": 2,
+   "dpi": 600,
+   "calibration": {
+    "p0": 949.5,
+    "v0": 0,
+    "p1": 85.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 186.5,
+   "err_px": 157.5,
+   "mean": 35.32,
+   "dispersion_value": 1.35,
+   "dispersion_type": "upper error bar (type not stated in figure)",
+   "px_per_errorbar": 29,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap centre convention; bar-top outline centre used for the mean."
+  }
+ ]
+}

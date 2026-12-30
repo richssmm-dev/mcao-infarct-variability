@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01745",
+ "groups": [
+  {
+   "group_id": "R01745_g01",
+   "figure_id": "Fig 1E (MCAO/R)",
+   "image": "fig_R01745_g01_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 858,
+    "v0": 0,
+    "p1": 32,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 241,
+   "err_px": 202,
+   "mean": 37.35,
+   "dispersion_value": 2.27,
+   "dispersion_type": "SD (not stated in read; error bar caps)",
+   "px_per_errorbar": 39,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Caps at 202 px (39.71) and 277 px (35.17), half-span 2.27 used; upper cap alone gives 2.36. Mean from bar-top line centre. Dense overlapping data points around bar top."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "screen_id": "R01982",
+ "groups": [
+  {
+   "group_id": "R01982_g01",
+   "figure_id": "Fig 1C (+Vehicle)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01982_1C_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 906,
+    "v0": 0,
+    "p1": 317,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 598,
+   "err_px": 550,
+   "mean": 15.69,
+   "dispersion_value": 2.44,
+   "dispersion_type": "SEM",
+   "points": [
+    22.46,
+    20.32,
+    14.31,
+    11.46,
+    9.53
+   ],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean marker with bar spanning mean±SEM (legend: mean ± SEM); fifth point partly hidden behind mean marker (value approximate)."
+  },
+  {
+   "group_id": "R01982_g02",
+   "figure_id": "Fig 1C (MCAO)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01982_1C_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 906,
+    "v0": 0,
+    "p1": 317,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 580,
+   "err_px": 528,
+   "mean": 16.6,
+   "dispersion_value": 2.65,
+   "dispersion_type": "SEM",
+   "points": [
+    24.8,
+    20.93,
+    14.97,
+    12.02,
+    10.75
+   ],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean marker with bar spanning mean±SEM."
+  }
+ ]
+}

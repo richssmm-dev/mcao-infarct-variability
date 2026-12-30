@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00039",
+ "groups": [
+  {
+   "group_id": "R00039_g01",
+   "figure_id": "Fig 3",
+   "panel": "vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00039_fig3_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 559,
+    "v0": 0,
+    "p1": 27,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 183,
+   "err_px": 107,
+   "mean": 42.41,
+   "dispersion_value": 8.57,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralateral hemispheric volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero; upper error bar only."
+  }
+ ]
+}

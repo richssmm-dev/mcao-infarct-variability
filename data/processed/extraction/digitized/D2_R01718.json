@@ -1,0 +1,130 @@
+{
+ "screen_id": "R01718",
+ "groups": [
+  {
+   "group_id": "R01718_g01",
+   "figure_id": "Fig 4d",
+   "panel": "d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01718_4d_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 555,
+    "v0": 0,
+    "p1": 50,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 147,
+   "err_px": 131,
+   "mean": 48.48,
+   "dispersion_value": 1.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Source JPG low-res (upscaled 5x for reading); bar from zero; error bar drawn upward only; control = Vehicle+MCAO bar; SD per legend/batch."
+  },
+  {
+   "group_id": "R01718_g02",
+   "figure_id": "Fig 4e",
+   "panel": "e",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01718_4e_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 664,
+    "v0": 0,
+    "p1": 153,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 253,
+   "err_px": 237,
+   "mean": 40.22,
+   "dispersion_value": 1.56,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Source JPG low-res (upscaled 5x for reading); bar from zero; error bar drawn upward only; control = Vehicle+MCAO bar; SD per legend/batch."
+  },
+  {
+   "group_id": "R01718_g03",
+   "figure_id": "Fig 4f",
+   "panel": "f",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01718_4f_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 619,
+    "v0": 0,
+    "p1": 110,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 222,
+   "err_px": 207,
+   "mean": 39.0,
+   "dispersion_value": 1.47,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Source JPG low-res (upscaled 5x for reading); bar from zero; error bar drawn upward only; control = Vehicle+MCAO bar; SD per legend/batch."
+  },
+  {
+   "group_id": "R01718_g04",
+   "figure_id": "Fig 6k",
+   "panel": "k",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01718_6k_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 719,
+    "v0": 0,
+    "p1": 147,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 161,
+   "err_px": 137,
+   "mean": 39.02,
+   "dispersion_value": 1.68,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Source JPG low-res (upscaled 5x for reading); bar from zero; error bar drawn upward only; control = Vehicle+MCAO bar; SD per legend/batch."
+  },
+  {
+   "group_id": "R01718_g05",
+   "figure_id": "Fig 6m",
+   "panel": "m",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01718_6m_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 943,
+    "v0": 0,
+    "p1": 203,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 365,
+   "err_px": 350,
+   "mean": 39.05,
+   "dispersion_value": 1.02,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Source JPG low-res (upscaled 5x for reading); bar from zero; error bar drawn upward only; control = Vehicle+MCAO bar; SD per legend/batch."
+  }
+ ]
+}

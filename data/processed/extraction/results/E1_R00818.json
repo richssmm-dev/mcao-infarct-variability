@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00818",
+ "ft_decision": "exclude",
+ "ft_code": "E4",
+ "ft_why": "Pair housing vs social isolation after MCAO: every ischaemic group received a housing manipulation; only 6-week tissue atrophy reported, abstract/text values conflict (17.5 vs 7.5).",
+ "ft_where": "Methods 2.1; Results 3.4; Fig 6a",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": 2014,
+  "country": "USA",
+  "journal": "",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

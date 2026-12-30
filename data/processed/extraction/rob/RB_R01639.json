@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01639",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "按照随机数字表法 (random number table) for allocation."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Weight/age ranges only; baseline glucose given for diabetic groups, no comparison of groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "low",
+   "support": "\"按照随机数字表法分笼\" (cages assigned by random number table)."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Non-diabetic or dead rats removed and randomly replaced; numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Score, infarct, polarisation markers and Western outcomes all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "ICV DMSO vs saline vehicle differs between CI and DCI; infarct data only in graph."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Chinese article; permanent MCAO; diabetic (STZ+high-fat diet) comparators. Only cage temperature reported, not body temperature. No ethics statement found."
+}

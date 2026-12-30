@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00209",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00209_g01",
+   "figure_id": "Fig 2A (day 1)",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00209_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 868,
+    "v0": 0,
+    "p1": 630,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 685,
+   "err_px": 13.5,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% cerebral infarction volume",
+   "confidence_0_to_1": 0.65,
+   "note": "D3 adjudication, from the D2 reading. Three different group sizes appear: the methods allocate 48 rats to four groups of 12, the figure caption says 8 rats per group, and the TTC procedure says 6. Six is taken. The value read comes from the TTC panel, and the methods are specific about that panel: after the neurological score was completed, six rats in each group were randomly selected and sacrificed for TTC. The caption's eight is a blanket figure across panels that also carry behavioural measures, and twelve is the allocation, not what was stained."
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00888",
+ "groups": [
+  {
+   "group_id": "R00888_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B ABCA1fl/fl",
+   "image": "data/raw/pdf_pages/fig_R00888_1B_D3y.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1201,
+    "v0": 0,
+    "p1": 271,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 847,
+   "err_px": 801,
+   "mean": 11.42,
+   "dispersion_value": 1.48,
+   "dispersion_type": "unclear",
+   "n": 9,
+   "unit": "% lesion volume",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D2",
+   "why_they_differed": "Dispersion cap and bar top read at slightly different pixels",
+   "note": "8x-style upscale of nihms-651299-f0001.jpg; panel C axis says mean+-SE so SEM likely."
+  }
+ ]
+}

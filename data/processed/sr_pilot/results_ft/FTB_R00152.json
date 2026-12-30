@@ -1,0 +1,12 @@
+{
+ "label": "FTB:R00152@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00152",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Bioinformatic re-analysis of public scRNA-seq datasets (GSE208222, GSE61616); no original animal experiments, no infarct volume reported.",
+   "where": "Methods, scRNA-seq analysis; Results, Figures 1-5"
+  }
+ ]
+}

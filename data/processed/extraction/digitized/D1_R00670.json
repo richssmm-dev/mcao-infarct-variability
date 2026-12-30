@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00670",
+ "groups": [
+  {
+   "group_id": "R00670_g01",
+   "figure_id": "Fig 6A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00670_6a_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 190,
+    "v0": 0,
+    "p1": 47,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 60,
+   "err_px": 49,
+   "mean": 54.55,
+   "dispersion_value": 4.61,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 12,
+   "unit": "% contralateral",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-resolution JPG; calibration uses tick-label centres (60 and baseline 0); NSC(-) bar (first); error bar upward only."
+  }
+ ]
+}

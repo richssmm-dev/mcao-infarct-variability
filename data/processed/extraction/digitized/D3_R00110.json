@@ -1,0 +1,57 @@
+{
+ "screen_id": "R00110",
+ "groups": [
+  {
+   "group_id": "R00110_g02",
+   "figure_id": "Fig 2",
+   "panel": "HR saline, 4 h reperfusion point",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00110_D3.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 682,
+    "v0": 0,
+    "p1": 158,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 148,
+   "err_px": 295,
+   "mean": 407.6,
+   "dispersion_value": 112.2,
+   "dispersion_type": "SD",
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D1",
+   "why_they_differed": "D2 read the 24 h point, not 4 h.",
+   "note": "4 h point is x of 6th marker; lower bar end used (upper end beyond marker); matches text 406.89+/-112.17."
+  },
+  {
+   "group_id": "R00110_g04",
+   "figure_id": "Fig 2",
+   "panel": "NR saline, 4 h reperfusion point",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00110_D3.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 682,
+    "v0": 0,
+    "p1": 158,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 495,
+   "err_px": 582,
+   "mean": 142.7,
+   "dispersion_value": 66.4,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D2 read the 24 h point, not 4 h.",
+   "note": "Lower bar end used; matches text 140.95+/-65.49."
+  }
+ ]
+}

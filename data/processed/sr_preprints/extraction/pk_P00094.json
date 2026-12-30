@@ -1,0 +1,194 @@
+{
+ "batch": "pk_P00094",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00094",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "vehicle",
+     "control_type": "vehicle",
+     "n_analyzed": 5,
+     "unit_reported": "% of contralateral hemisphere",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "infarct size as a percentage of the contralateral hemisphere, 3 days after stroke; caption gives mean +/- SD, n = 5 per group"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00095",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "silicone-coated intraluminal filament",
+   "occlusion_duration_min": 120,
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 6,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00096",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal monofilament (Longa)",
+   "occlusion_duration_min": 120,
+   "anesthetic_agent": "chloral hydrate",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 24,
+     "unit_reported": "infarction volume",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "24 rats per group"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00097",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Only peri-infarct TUNEL-positive neuron counts; no infarct volume, size or area measured for any group"
+  },
+  {
+   "screen_id": "P00098",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 72,
+   "groups": [
+    {
+     "group_label": "Model group",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 8,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "figure_id": "Fig 2A,B",
+     "dispersion_type": "SEM"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00099",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "anesthetic_agent": "chloral hydrate",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO control",
+     "control_type": "vehicle",
+     "n_analyzed": 8,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "captions give n = 12, n = 8 and n = 3 for different panels; confirm which applies to the TTC panel at digitisation"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00100",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "ICR",
+   "sex": "male",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "occlusion_duration_min": 90,
+   "anesthetic_agent": "isoflurane",
+   "groups": [
+    {
+     "group_label": "tMCAO + vehicle",
+     "control_type": "vehicle",
+     "n_analyzed": "4-5",
+     "unit_reported": "infarct area summed over sections",
+     "value_source": "figure",
+     "dispersion_type": "SEM",
+     "note": "infarct at 3 days and atrophy at 28 days; take the 3-day panel"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00102",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "I/R + DMSO",
+     "control_type": "vehicle",
+     "n_analyzed": 5,
+     "unit_reported": "infarct area ratio",
+     "value_source": "figure",
+     "dispersion_type": "SEM"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00103",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Whole-genome mRNA chip study; infarct volume appears only in a reference title"
+  },
+  {
+   "screen_id": "P00105",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Outcomes are MRI diffusion metrics (MK, Ka, Kr) and immunoreactivity in the ischaemic area; no infarct volume, size or area quantified"
+  },
+  {
+   "screen_id": "P00106",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "silicone-rubber-coated nylon suture",
+   "occlusion_duration_min": 120,
+   "anesthetic_agent": "chloral hydrate",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 6,
+   "groups": [
+    {
+     "group_label": "MCAO model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00107",
+   "eligible": false,
+   "duplicate_of": "P00102",
+   "why": "Same study as P00102: same author (Zhang Q), same year, same findings, two Research Square postings (rs-538353 and rs-687096). The earlier DOI is kept"
+  }
+ ]
+}

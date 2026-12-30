@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01591",
+ "groups": [
+  {
+   "group_id": "R01591_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01591_Fig2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 634,
+    "v0": 0,
+    "p1": 156,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 293,
+   "err_px": 249,
+   "mean": 43.5,
+   "dispersion_value": 5.5,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% hemispheric infarct",
+   "confidence_0_to_1": 0.6,
+   "note": "Group M (diabetic MCAO). Dot plot, mean line with both error caps (top 48.3, bottom 37.4; asymmetric, avg half-width ~5.5). Bar width relative to n=6 dots looks like SD rather than SEM; legend says SEM, type as per protocol."
+  },
+  {
+   "group_id": "R01591_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01591_Fig2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 634,
+    "v0": 0,
+    "p1": 156,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 323,
+   "err_px": 293,
+   "mean": 39.0,
+   "dispersion_value": 3.75,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% hemispheric infarct",
+   "confidence_0_to_1": 0.6,
+   "note": "Group N (non-diabetic MCAO). Dot plot, caps top 42.8, bottom 35.3 (half-width ~3.75). Bar width relative to dots looks like SD rather than SEM."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "screen_id": "R01908",
+ "groups": [
+  {
+   "group_id": "R01908_g01",
+   "figure_id": "Fig 1D",
+   "panel": "I/R",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01908_1D_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 346,
+    "v0": 0,
+    "p1": 47,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 148,
+   "err_px": 125,
+   "mean": 26.5,
+   "dispersion_value": 3.1,
+   "dispersion_type": "individual_points",
+   "points": [
+    29.6,
+    31.3,
+    28.6,
+    25.7,
+    26.2,
+    24.5,
+    23.3,
+    21.8
+   ],
+   "n": 8,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.75,
+   "note": "Mean = horizontal line; 8 points read individually (mean of points 26.5); error bar read as SD"
+  }
+ ]
+}

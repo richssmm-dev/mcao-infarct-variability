@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01282",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Mice were randomly divided into four groups\"; method not specified. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All six-week-old male C57BL/6J mice."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described for infarct volume."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only histopathology stated blind; infarct measurement not."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "R-MCAO survival 6/10 at day 14, yet n=10 reported for outcomes; unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "SD and n inconsistent with mortality; control had two MCAO surgeries."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Recurrent-stroke model (two MCAOs). Blinded assessment credited for histopathology only."
+}

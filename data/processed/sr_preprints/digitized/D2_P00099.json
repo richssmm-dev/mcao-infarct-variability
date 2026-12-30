@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00099",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00099_g01",
+   "figure_id": "Fig 3d",
+   "panel": "MCAO, day 3",
+   "image": "data/raw/preprint_figures/P00099_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 1773,
+    "v0": 0,
+    "p1": 1365.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 1475,
+   "err_px": 19.5,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Four arms, each drawn twice for day 3 and day 14; the plain MCAO arm is the control and the day 3 bar is read, matching the convention used elsewhere in this stratum. Caption gives mean plus or minus SD with n = 8 for the TTC panel. Ticks at 1365.5, 1501.5, 1637 and 1773, 135.8 pixels per twenty per cent. Blue day-3 bar top at 1475 with its cap at 1455.5."
+  }
+ ]
+}

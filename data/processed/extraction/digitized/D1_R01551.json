@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01551",
+ "groups": [
+  {
+   "group_id": "R01551_g01",
+   "figure_id": "Figure 1f",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01551_f1f_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 194,
+    "v0": 30,
+    "p1": 12,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 113,
+   "err_px": 96,
+   "mean": 43.35,
+   "dispersion_value": 2.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct area of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "Y axis starts at 30 (bar baseline non-zero); low-resolution image; error bar type per batch list."
+  }
+ ]
+}

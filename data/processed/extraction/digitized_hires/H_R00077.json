@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00077",
+ "groups": [
+  {
+   "group_id": "R00077_g04",
+   "figure_id": "Fig 6 (section -0.3 mm), saline",
+   "image": "fig_R00077_g04_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 127,
+    "v0": 40,
+    "p1": 936,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 134,
+   "err_px": 175.5,
+   "mean": 39.74,
+   "dispersion_value": 1.54,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 41.5,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Half distance between cap centres (166 px at 1200 dpi = 83 -> 41.5 px at 600 dpi); symmetric bars; mean at circle centre."
+  }
+ ]
+}

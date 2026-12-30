@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00684",
+ "groups": [
+  {
+   "group_id": "R00684_g01",
+   "figure_id": "Fig. 2a",
+   "image": "fig_R00684_g01_V.png",
+   "calibration": {
+    "p0": 801,
+    "v0": 0,
+    "p1": 104,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 315,
+   "err_px": 175,
+   "mean": 41.84,
+   "dispersion_value": 12.04,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Saline scatter with mean line and symmetric error bar (upper 175 px=53.9, lower 455 px=29.8); dispersion type not seen from figure (likely SD). Printed value incidentally visible in page text."
+  }
+ ]
+}

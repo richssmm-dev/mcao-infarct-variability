@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00914",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animal division into groups was randomized\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Age 9–16 weeks; no between-group comparison of age or weight."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"experiments were performed in a blinded manner\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"experiments were performed in a blinded manner\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Survival n=64 vehicle versus 24 h infarct n=56; difference and exclusions unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes (infarct, CBF, survival, immune, gait, conduction) are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct n apparently pooled across experiments; prophylactic antibiotic in all groups."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Vehicle mortality high (52% survival at 30 d in 2D2). Blinding stated only globally."
+}

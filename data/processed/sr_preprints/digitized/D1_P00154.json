@@ -1,0 +1,31 @@
+{
+ "screen_id": "P00154",
+ "groups": [
+  {
+   "group_id": "P00154_g01",
+   "figure_id": "Fig 7b",
+   "panel": "Model",
+   "image": "data/raw/preprint_figures/P00154_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 612,
+    "v0": 0,
+    "p1": 265,
+    "v1": 90,
+    "scale": "linear"
+   },
+   "points_px": [
+    323,
+    389,
+    397,
+    401
+   ],
+   "dispersion_type": "SD",
+   "n": 4,
+   "unit": "% cerebral infarction volume (white volume over total volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "Model is the untreated MCAO control. All four animals are plotted - three clustered near 55 and one at 75 - so the SD comes from the points; it agrees with the drawn whisker (9.5 against 9.6). Caption gives mean +/- SD. Read from an 8x crop."
+  }
+ ]
+}

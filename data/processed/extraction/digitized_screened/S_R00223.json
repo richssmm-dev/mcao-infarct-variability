@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00223",
+ "groups": [
+  {
+   "group_id": "R00223_g01",
+   "figure_id": "Fig 1",
+   "panel": "Fig 1 open control bar, 30 min",
+   "image": "fig_R00223_S.png",
+   "page": 3,
+   "calibration": {
+    "p0": 592,
+    "v0": 0,
+    "p1": 124,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean": 107.7,
+   "dispersion_value": 14.7,
+   "dispersion_type": "SEM",
+   "unit": "Area of infarct (mm2)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Cumulative infarct area of 3 slices; consistent with text reductions (47%, 49%). At 180 min a second open control bar (~112.5, SEM ~16.5) exists, paired with the 6x4 mg/kg group; check it is captured."
+  },
+  {
+   "group_id": "R00223_g02",
+   "figure_id": "Fig 1",
+   "panel": "Fig 1 open control bar, 120 min",
+   "image": "fig_R00223_S.png",
+   "page": 3,
+   "calibration": {
+    "p0": 592,
+    "v0": 0,
+    "p1": 124,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean": 131.6,
+   "dispersion_value": 15.4,
+   "dispersion_type": "SEM",
+   "unit": "Area of infarct (mm2)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Cumulative infarct area of 3 slices; consistent with text reductions (47%, 49%). At 180 min a second open control bar (~112.5, SEM ~16.5) exists, paired with the 6x4 mg/kg group; check it is captured."
+  },
+  {
+   "group_id": "R00223_g03",
+   "figure_id": "Fig 1",
+   "panel": "Fig 1 open control bar, 180 min",
+   "image": "fig_R00223_S.png",
+   "page": 3,
+   "calibration": {
+    "p0": 592,
+    "v0": 0,
+    "p1": 124,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean": 132.3,
+   "dispersion_value": 14.4,
+   "dispersion_type": "SEM",
+   "unit": "Area of infarct (mm2)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Cumulative infarct area of 3 slices; consistent with text reductions (47%, 49%). At 180 min a second open control bar (~112.5, SEM ~16.5) exists, paired with the 6x4 mg/kg group; check it is captured."
+  }
+ ]
+}

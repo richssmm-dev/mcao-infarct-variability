@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00899",
+ "groups": [
+  {
+   "group_id": "R00899_g01",
+   "figure_id": "Fig 4B",
+   "image": "fig_R00899_g01_H2.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 120,
+    "v0": 40,
+    "p1": 1197,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 403,
+   "err_px": null,
+   "mean": 29.49,
+   "dispersion_value": null,
+   "dispersion_type": "error bar (upward only)",
+   "px_per_errorbar": null,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": true,
+   "note": "M/R+veh black bar. Source jpg native 725 px wide, upscaled 8x; the cap sits only ~10-15 upscaled px (~1.3-1.9 native px) above the bar top, below the 4 px threshold, so dispersion unresolved. Rough bound 0.4-0.6 (cap centre 29.86, cap outer edge 30.05 vs bar top 29.49); previous 0.6 not contradicted."
+  }
+ ]
+}

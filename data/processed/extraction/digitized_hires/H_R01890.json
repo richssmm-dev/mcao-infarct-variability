@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01890",
+ "groups": [
+  {
+   "group_id": "R01890_g01",
+   "figure_id": "Fig 2B (panel B of g003 jpg)",
+   "image": "data/raw/pdf_pages/fig_R01890_zoomB.png",
+   "page": null,
+   "dpi": "native 800x387 jpg, 7x upscaled",
+   "calibration": {
+    "p0": 175.8,
+    "v0": 0,
+    "p1": 79.4,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 80.3,
+   "err_px": 76.0,
+   "mean": 0.2972,
+   "dispersion_value": 0.0134,
+   "dispersion_type": "SEM (assumed)",
+   "px_per_errorbar": 4.3,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "M group. Panel B is only about 130 px tall in the source jpg (g003, not g002); sub-pixel centres read from grey levels. Bar only ~4 px, at the resolution limit."
+  },
+  {
+   "group_id": "R01890_g02",
+   "figure_id": "Fig 2B (panel B of g003 jpg)",
+   "image": "data/raw/pdf_pages/fig_R01890_zoomB.png",
+   "page": null,
+   "dpi": "native 800x387 jpg, 7x upscaled",
+   "calibration": {
+    "p0": 175.8,
+    "v0": 0,
+    "p1": 79.4,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 77.2,
+   "err_px": 73.5,
+   "mean": 0.3068,
+   "dispersion_value": 0.0116,
+   "dispersion_type": "SEM (assumed)",
+   "px_per_errorbar": 3.7,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": true,
+   "note": "mimic NC group. Error bar ~3.7 px, at the resolution limit of the source jpg; treat as low precision."
+  }
+ ]
+}

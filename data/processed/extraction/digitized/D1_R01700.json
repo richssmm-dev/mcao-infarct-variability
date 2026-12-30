@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01700",
+ "groups": [
+  {
+   "group_id": "R01700_g01",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01700_2D_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 340,
+    "v0": 0,
+    "p1": 37,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 98,
+   "err_px": 67,
+   "mean": 199.7,
+   "dispersion_value": 25.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle (0 mg/kg) bar; bar from zero."
+  },
+  {
+   "group_id": "R01700_g02",
+   "figure_id": "Fig 3D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01700_3D_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 324,
+    "v0": 0,
+    "p1": 43,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 99,
+   "err_px": 70,
+   "mean": 200.2,
+   "dispersion_value": 25.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Control = MCAO (vehicle) bar, first bar; label 'vehicle at 5 h' not matched to a separate bar. Bar from zero."
+  },
+  {
+   "group_id": "R01700_g03",
+   "figure_id": "Fig 8B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01700_8B_D1.png",
+   "page": 13,
+   "calibration": {
+    "axis": "y",
+    "p0": 280,
+    "v0": 0,
+    "p1": 30,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 80,
+   "err_px": 69,
+   "mean": 200.0,
+   "dispersion_value": 11.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Vehicle bar from zero. Legend says SD but error bars (about 11) are much smaller than point spread (about 24 SD), consistent with SEM; 6 points visible (batch said n=5)."
+  }
+ ]
+}

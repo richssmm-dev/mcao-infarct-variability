@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00082",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00082_g01",
+   "figure_id": "Fig 2C",
+   "panel": "MCAO (wild type)",
+   "image": "data/raw/preprint_figures/P00082_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 1181,
+    "v0": 0,
+    "p1": 894,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 994.5,
+   "err_px": 5.0,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% brain infarction volume",
+   "confidence_0_to_1": 0.45,
+   "note": "Hand re-reading of the whisker, and the weakest of the set. Panel C's chart has checkerboard-filled bars, so the fill test the automatic pass uses finds no bar. The MCAO bar runs x 1508 to 1636 and the structure above it is almost collapsed: rows 987 to 988 grey, 989 to 990 the cap's dark core, 991 to 992 a lighter gap, 993 to 996 the bar's own top line. That puts the cap at 989.5 and the bar's value at 994.5, a whisker of five pixels, where one pixel is a fifth of the answer. A 10x crop confirms the shape, a short dark cap on a stem barely longer than itself, but not the exact rows. The first reading had eleven pixels, which reaches into the hash glyphs. The caption gives n = 5 for this panel. This group should go to adjudication rather than be trusted as it stands. Calibration unchanged."
+  }
+ ]
+}

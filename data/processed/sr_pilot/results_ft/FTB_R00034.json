@@ -1,0 +1,12 @@
+{
+ "label": "FTB:R00034@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00034",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 1-h filament MCAO; IS/R and IS/R+shRNA-NEG control groups with TTC infarct %, n=6, mean ± SD.",
+   "where": "Results Fig 1A-B and Fig 2C-D legends; Methods MCAO, TTC"
+  }
+ ]
+}

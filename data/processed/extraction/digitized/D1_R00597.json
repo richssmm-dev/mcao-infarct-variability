@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00597",
+ "groups": [
+  {
+   "group_id": "R00597_g02",
+   "figure_id": "Fig 5A",
+   "panel": "A Air-WT",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00597_Fig5A_D1z.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 224,
+    "v0": 0,
+    "p1": 19,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 95,
+   "err_px": 70,
+   "mean": 25.17,
+   "dispersion_value": 4.88,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralateral cortex",
+   "confidence_0_to_1": 0.7,
+   "note": ""
+  },
+  {
+   "group_id": "R00597_g03",
+   "figure_id": "Fig 5A",
+   "panel": "A Air-Nrf2-/-",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00597_Fig5A_D1z.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 224,
+    "v0": 0,
+    "p1": 19,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 64,
+   "err_px": 33,
+   "mean": 31.22,
+   "dispersion_value": 6.05,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralateral cortex",
+   "confidence_0_to_1": 0.7,
+   "note": ""
+  }
+ ]
+}

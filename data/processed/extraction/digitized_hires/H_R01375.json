@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01375",
+ "groups": [
+  {
+   "group_id": "R01375_g01",
+   "figure_id": "Fig. 1d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01375_g01_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 533,
+    "v0": 25,
+    "p1": 45,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 169,
+   "err_px": 60.3,
+   "mean": 43.65,
+   "dispersion_value": 3.09,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 60.3,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "T2DM-MCAo (black) bar. Bar top edge 169, cap centre 108.7 (outer cap edge 105.5 would give 3.25). Cap centre convention."
+  }
+ ]
+}

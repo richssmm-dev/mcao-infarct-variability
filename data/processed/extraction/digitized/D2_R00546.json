@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00546",
+ "groups": [
+  {
+   "group_id": "R00546_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B saline bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00546_4B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 208,
+    "v0": 0,
+    "p1": 38,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 87,
+   "err_px": 72,
+   "mean": 71.18,
+   "dispersion_value": 8.82,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; upper error bar only."
+  }
+ ]
+}

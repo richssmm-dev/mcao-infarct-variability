@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00938",
+ "groups": [
+  {
+   "group_id": "R00938_g01",
+   "figure_id": "Fig 2A",
+   "image": "data/raw/pdf_pages/fig_R00938_g01_V.png",
+   "calibration": {
+    "p0": 880,
+    "v0": 0,
+    "p1": 75,
+    "v1": 440,
+    "scale": "linear"
+   },
+   "mean_px": 258,
+   "err_px": 222,
+   "mean": 340.0,
+   "dispersion_value": 19.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Results text with infarct values was visible on the adjacent page thumbnail; measured from figure."
+  }
+ ]
+}

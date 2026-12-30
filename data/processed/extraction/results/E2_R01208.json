@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01208",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO ozone autohemotherapy study with autologous-blood control; outcomes are neuro score, apoptosis, SOD/MDA; no infarct volume or size reported.",
+ "ft_where": "Results 3.1-3.4",
+ "study": {
+  "doi": "10.1002/jcb.27978",
+  "first_author": "Wu",
+  "year": 2019,
+  "country": "China",
+  "journal": "Journal of Cellular Biochemistry",
+  "funding_source": "NSFC 81601884; Guangdong Provincial Science and Technology Project; Guangzhou Planning Project",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

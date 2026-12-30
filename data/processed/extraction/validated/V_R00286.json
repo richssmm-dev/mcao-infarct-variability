@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00286",
+ "groups": [
+  {
+   "group_id": "R00286_g01",
+   "figure_id": "Fig 3",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00286_g01_V.png",
+   "calibration": {
+    "p0": 829,
+    "v0": 0,
+    "p1": 105,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 280,
+   "err_px": 248,
+   "mean": 75.8,
+   "dispersion_value": 4.4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": ""
+  },
+  {
+   "group_id": "R00286_g05",
+   "figure_id": "Fig 4",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00286_g05_V.png",
+   "calibration": {
+    "p0": 1014,
+    "v0": 100,
+    "p1": 284,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 384,
+   "err_px": 316,
+   "mean": 358.9,
+   "dispersion_value": 27.9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Core (necrosis, cross-hatched) vehicle bar in 120 min panel; error bar is upper cap."
+  }
+ ]
+}

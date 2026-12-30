@@ -1,0 +1,12 @@
+{
+ "label": "FTB:R00026@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00026",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 60-min filament MCAO, vehicle group TTC infarct volume in Fig 1C, n=5, mean ± SD stated.",
+   "where": "Methods (MCAO, TTC, Statistical analysis); Results 1, Fig 1C legend"
+  }
+ ]
+}

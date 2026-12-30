@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01133",
+ "groups": [
+  {
+   "group_id": "R01133_g01",
+   "figure_id": "Fig 4 right",
+   "panel": "vehicle control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01133_fig4_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 1061,
+    "v0": 0,
+    "p1": 736,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 788,
+   "err_px": 768,
+   "mean": 33.6,
+   "dispersion_value": 2.46,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero."
+  }
+ ]
+}

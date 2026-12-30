@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01968",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Animals were randomly assigned to experimental groups'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 2 months, 20-25 g; no group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Surgeons blinded, but concealment of assignment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'All surgeries, drug administrations, and outcome assessments were performed by investigators blinded'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Outcome assessments performed by investigators blinded to group allocation."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "3-day survival 10/12 per tMCAO group; other exclusions and infarct n not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have reported results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct n not stated; Fluoro-Jade C in Methods but B in Results."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Avertin anaesthesia; temperature control is a heating pad during recovery."
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01588",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO vs sham for lncRNA/ROS/apoptosis markers; TTC mentioned in methods but no infarct volume reported anywhere.",
+ "ft_where": "Methods 2.1; Results 3.1-3.6; Fig 1-7 legends",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

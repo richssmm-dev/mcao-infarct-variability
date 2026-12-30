@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01182",
+ "groups": [
+  {
+   "group_id": "R01182_g01",
+   "figure_id": "Fig 3D",
+   "panel": "D (MCAO, red)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01182_3D_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 639,
+    "v0": 0,
+    "p1": 75,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 178,
+   "err_px": 123,
+   "mean": 408.7,
+   "dispersion_value": 48.7,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "3x upscale of crop"
+  },
+  {
+   "group_id": "R01182_g02",
+   "figure_id": "Fig 3F",
+   "panel": "F (MCAO, red)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01182_3F_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 698,
+    "v0": 0,
+    "p1": 104,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 267,
+   "err_px": 224,
+   "mean": 290.2,
+   "dispersion_value": 29.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "3x upscale of crop"
+  },
+  {
+   "group_id": "R01182_g03",
+   "figure_id": "Fig 1F",
+   "panel": "F (MCAO, red)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01182_1F_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 650,
+    "v0": 0,
+    "p1": 104,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 288,
+   "err_px": 227,
+   "mean": 331.5,
+   "dispersion_value": 55.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-resolution source, 5x upscale"
+  },
+  {
+   "group_id": "R01182_g04",
+   "figure_id": "Fig 1H",
+   "panel": "H (MCAO, red)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01182_1H_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 652,
+    "v0": 0,
+    "p1": 112,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 250,
+   "err_px": 233,
+   "mean": 297.8,
+   "dispersion_value": 12.6,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-resolution source, 5x upscale"
+  }
+ ]
+}

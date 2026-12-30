@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00132",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No allocation method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male mice, 18-20 g; no comparison between groups reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housed in groups of 4 to 5; order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded observer stated for neurological score only, not lesion volumetry."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "\"One animal died after MCA occlusion\"; 9 operated, 8 analysed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological, Rota-rod, water maze and lesion results all reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other problem apparent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Temperature only said to be monitored \"as described\" elsewhere. Lesion measured at 6 weeks on NeuN sections; blinded assessment refers to neurological score."
+}

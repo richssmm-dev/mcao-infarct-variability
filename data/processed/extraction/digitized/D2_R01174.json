@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01174",
+ "groups": [
+  {
+   "group_id": "R01174_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01174_Fig1_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 183,
+    "v0": 0,
+    "p1": 39,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 43.3,
+   "err_px": 32,
+   "mean": 38.81,
+   "dispersion_value": 3.13,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 4,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.7,
+   "note": "IRI bar (no ILA); only upper error bar drawn; low-resolution image; legend states SD."
+  }
+ ]
+}

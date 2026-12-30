@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00619",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Seventy rats were divided into 7 experimental groups\"; no randomisation mentioned"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "7 weeks, 260-280 g; no between-group baseline comparison"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct tracing not described"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Rats without deficit or dying were rejected and replaced; numbers per group unreported"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, infarct size and water content all reported"
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other problem identified"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Anaesthetic: chloral hydrate. Variability reported as SEM, n=10 per group."
+}

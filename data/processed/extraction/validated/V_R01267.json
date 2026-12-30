@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01267",
+ "groups": [
+  {
+   "group_id": "R01267_g01",
+   "figure_id": "Fig 1b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01267_g01_V.png",
+   "calibration": {
+    "p0": 710,
+    "v0": 30,
+    "p1": 620,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 684,
+   "err_px": 643,
+   "mean": 32.9,
+   "dispersion_value": 4.5,
+   "unit": "% of total volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Right (MCAO) bar; sham bar near zero."
+  }
+ ]
+}

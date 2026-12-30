@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01694",
+ "groups": [
+  {
+   "group_id": "R01694_g01",
+   "figure_id": "Fig 5B (Hemisphere)",
+   "panel": "hemisphere, white bar",
+   "image": "data/raw/pdf_pages/fig_R01694_5B_D2.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 120,
+    "v0": 0,
+    "p1": 34,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 73,
+   "err_px": 66,
+   "mean": 54.65,
+   "dispersion_value": 8.14,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.45,
+   "note": "low-resolution source image; tiny panel, +/-5 percent pixel uncertainty"
+  },
+  {
+   "group_id": "R01694_g02",
+   "figure_id": "Fig 5G (Hemisphere)",
+   "panel": "hemisphere, white bar",
+   "image": "data/raw/pdf_pages/fig_R01694_5G_D2.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 119,
+    "v0": 0,
+    "p1": 33,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 64,
+   "err_px": 55,
+   "mean": 63.95,
+   "dispersion_value": 10.47,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.45,
+   "note": "low-resolution source image; tiny panel"
+  },
+  {
+   "group_id": "R01694_g03",
+   "figure_id": "Fig 6B (Hemisphere)",
+   "panel": "hemisphere, white bar",
+   "image": "data/raw/pdf_pages/fig_R01694_6B_D2.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 97,
+    "v0": 0,
+    "p1": 13,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 40,
+   "err_px": 33,
+   "mean": 67.86,
+   "dispersion_value": 8.33,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.45,
+   "note": "low-resolution source image; tiny panel"
+  },
+  {
+   "group_id": "R01694_g04",
+   "figure_id": "Fig 6G (Hemisphere)",
+   "panel": "hemisphere, white bar",
+   "image": "data/raw/pdf_pages/fig_R01694_6G_D2.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 110,
+    "v0": 0,
+    "p1": 28,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 64,
+   "err_px": 58,
+   "mean": 56.1,
+   "dispersion_value": 7.31,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.4,
+   "note": "low-resolution source image; tiny panel; calibration from full-page pixels rescaled"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00908",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Rats were divided into the 6 groups'; no random method."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 200±20 g; group comparison at baseline not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Standard conditions; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only representative TTC images were randomly selected."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Rats without deficit excluded; number not reported, yet all 39 appear analysed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, weight, infarct and amino acid results all reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Authors affiliated with Xi'an Buchang Pharmaceutical (apparent product interest); inconsistent sacrifice timing."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "TTC timing given as both 24 h and 72 h."
+}

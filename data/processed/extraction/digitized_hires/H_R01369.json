@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01369",
+ "groups": [
+  {
+   "group_id": "R01369_g01",
+   "figure_id": "Fig. 4B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01369_g01_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 888,
+    "v0": 0,
+    "p1": 211,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 517,
+   "err_px": 7.5,
+   "mean": 54.8,
+   "dispersion_value": 1.11,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 7.5,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "MCAO bar. Embedded low-resolution raster; bar top edge 517, outer edge of error-bar cap 509.5 (7.5 px at 600 dpi render, roughly 2-3 native px). Previous dispersion 1.45 vs 1.11 now: small absolute difference (0.3 percentage points) at the limit of resolution."
+  }
+ ]
+}

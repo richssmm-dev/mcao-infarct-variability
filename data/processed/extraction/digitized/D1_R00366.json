@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00366",
+ "groups": [
+  {
+   "group_id": "R00366_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B (isoflurane bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00366_fig2B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 401,
+    "v0": 0,
+    "p1": 36,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 140,
+   "err_px": 125,
+   "mean": 50.05,
+   "dispersion_value": 2.88,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of non-ischemic cortex",
+   "confidence_0_to_1": 0.85,
+   "note": "Isoflurane control bar (white, 2nd); error bar upper end only"
+  },
+  {
+   "group_id": "R00366_g03",
+   "figure_id": "Fig 4",
+   "panel": "B (12h Isoflurane bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00366_fig4B_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 406,
+    "v0": 0,
+    "p1": 32,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 124,
+   "err_px": 109,
+   "mean": 52.78,
+   "dispersion_value": 2.81,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of non-ischemic cortex",
+   "confidence_0_to_1": 0.85,
+   "note": "Page 4 in PDF; upper error bar only"
+  },
+  {
+   "group_id": "R00366_g04",
+   "figure_id": "Fig 3B",
+   "panel": "B (48h Isoflurane bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00366_fig3B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 401,
+    "v0": 0,
+    "p1": 32,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 191,
+   "err_px": 184,
+   "mean": 39.84,
+   "dispersion_value": 1.33,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% of non-ischemic cortex",
+   "confidence_0_to_1": 0.8,
+   "note": "Upper error bar only; small bar"
+  }
+ ]
+}

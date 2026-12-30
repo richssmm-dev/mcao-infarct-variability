@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00873",
+ "groups": [
+  {
+   "group_id": "R00873_g01",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00873_1b_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 894,
+    "v0": 0,
+    "p1": 95,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 781,
+   "err_px": 748,
+   "mean": 11.3,
+   "dispersion_value": 3.3,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar 1 (1h MCAO, PSD1); error bar drawn both sides, upper used. Zero baseline."
+  },
+  {
+   "group_id": "R00873_g02",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00873_1b_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 894,
+    "v0": 0,
+    "p1": 95,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 253,
+   "err_px": 169,
+   "mean": 64.2,
+   "dispersion_value": 8.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar 2 (2h MCAO, PSD1)."
+  },
+  {
+   "group_id": "R00873_g03",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00873_1b_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 894,
+    "v0": 0,
+    "p1": 95,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 299,
+   "err_px": 218,
+   "mean": 59.6,
+   "dispersion_value": 8.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar 3 (2h MCAO, PSD7)."
+  }
+ ]
+}

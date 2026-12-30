@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00106",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00106_g01",
+   "figure_id": "Fig 1e",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00106_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 2128.5,
+    "v0": 0,
+    "p1": 1758.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 1799,
+   "err_px": 21.5,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct volume (axis reads volunmes, a typo)",
+   "confidence_0_to_1": 0.9,
+   "note": "Second reading. Four arms: sham, MCAO, electroacupuncture before MCAO and non-acupoint stimulation before MCAO; the plain MCAO bar is the control and the non-acupoint arm is a separate sham-stimulation group. Ticks at 1758.5, 1851.5, 1944.5, 2035.5 and 2128.5, 92.5 pixels per twenty per cent. Purple bar top at 1799 with its cap at 1777.5."
+  }
+ ]
+}

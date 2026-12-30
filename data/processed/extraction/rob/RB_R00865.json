@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00865",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'OVX mice were divided randomly into vehicle and resveratrol treatment groups.' | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Body weights not different before MCAO; all female, 10-11 weeks."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "CBF inclusion criteria stated; number excluded or dead not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have reported results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct n given only as a range (10-11)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Anaesthetic not named. Control group for infarct is vehicle-treated ovariectomised female mice."
+}

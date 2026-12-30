@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01368",
+ "groups": [
+  {
+   "group_id": "R01368_g01",
+   "figure_id": "Fig 2B",
+   "panel": "Fig 2B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01368_Fig2B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 872,
+    "v0": 0,
+    "p1": 158,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 262,
+   "err_px": 245,
+   "mean": 34.17,
+   "dispersion_value": 0.96,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.55,
+   "note": "Low-resolution JPG upscaled 6x before gridding; vehicle group shows ~6 points but text says n=3; error bar caps hard to resolve (+/-1 px uncertainty ~0.3)."
+  }
+ ]
+}

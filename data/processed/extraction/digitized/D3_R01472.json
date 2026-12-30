@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01472",
+ "groups": [
+  {
+   "group_id": "R01472_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01472_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 232.2,
+    "v0": 0,
+    "p1": 49.4,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 104.6,
+   "err_px": null,
+   "mean": 174.5,
+   "dispersion_value": 56.9,
+   "dispersion_type": "IQR (box plot; mean not shown)",
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "neither",
+   "why_they_differed": "Box plot: median not mean; D1 dispersion was whisker minus median, D2 none",
+   "note": "Model box: median 174.5, Q1 129.4 (px137.6), Q3 186.3 (px96.0), whiskers 123.1-187.1. Values are median/quartiles in mm3, text says ratio to whole brain (not matching figure). Use IQR (or range 64.0) for SD conversion."
+  }
+ ]
+}

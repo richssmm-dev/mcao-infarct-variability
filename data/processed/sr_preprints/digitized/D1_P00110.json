@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00110",
+ "groups": [
+  {
+   "group_id": "P00110_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO/R 24 h",
+   "image": "data/raw/preprint_figures/P00110_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 1255,
+    "v0": 0,
+    "p1": 800,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 915,
+   "err_px": 39,
+   "dispersion_type": "SD",
+   "n": 4,
+   "unit": "% relative infarction volume",
+   "confidence_0_to_1": 0.85,
+   "note": "No treatment arm: the study follows MCAO/R rats at 24, 48 and 72 h of reperfusion against time-matched shams, so the MCAO animals are themselves the control group and 24 h is taken as the earliest point. Caption gives mean +/- standard deviation, n = 4. Read from a 5x crop."
+  }
+ ]
+}

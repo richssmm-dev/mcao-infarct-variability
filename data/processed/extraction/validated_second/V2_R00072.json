@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00072",
+ "groups": [
+  {
+   "group_id": "R00072_g01",
+   "figure_id": "Fig. 2 (per-slice)",
+   "image": "fig_R00072_g01_V.png",
+   "calibration": {
+    "p0": 516,
+    "v0": 0,
+    "p1": 66,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": 319.2,
+   "dispersion_value": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.35,
+   "note": "Per-slice figure; non-treated (open squares) read for slices 1-8: ~4,30.7,46,65.6,65.1,46.9,28.9,32 mm3; mean = SUM of slices (total volume); per-slice mean 39.9. Several non-treated error bars hidden behind HBO-treated markers, so dispersion not derived."
+  }
+ ]
+}

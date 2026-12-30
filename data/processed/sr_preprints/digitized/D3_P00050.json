@@ -1,0 +1,32 @@
+{
+ "screen_id": "P00050",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00050_g01",
+   "figure_id": "NA",
+   "panel": "WT MCAO, male",
+   "mean_value": 26.9,
+   "dispersion_value": 4.0,
+   "dispersion_type": "SEM",
+   "n": 10,
+   "unit": "mm3",
+   "value_source": "text",
+   "confidence_0_to_1": 0.95,
+   "note": "D3 adjudication, from the text reading. The text gives the WT male MCAO control as 26.9 plus or minus 4.0 and never says what the number is in. The unit is cubic millimetres. Figure 1B's y axis, rendered from the PDF at 300 dpi, is labelled Infarct Volume (mm3), its ten grey points for the WT group scatter between about 11 and 53 around a bar at 27, and the drawn whisker of about 4 matches the text's 4.0 read as the SEM, which is what n = 10 per group and that scatter imply."
+  },
+  {
+   "group_id": "P00050_g02",
+   "figure_id": "NA",
+   "panel": "WT MCAO, female",
+   "mean_value": 26.4,
+   "dispersion_value": 4.1,
+   "dispersion_type": "SEM",
+   "n": 10,
+   "unit": "mm3",
+   "value_source": "text",
+   "confidence_0_to_1": 0.9,
+   "note": "D3 adjudication, from the text reading. Same as the male group: the female WT MCAO control is given as 26.4 plus or minus 4.1 with no unit. Cubic millimetres, on the same grounds. The female comparison is in supplementary Figure S3, which is not in the posted file, but it is the same measurement in the same paper with the same axis."
+  }
+ ]
+}

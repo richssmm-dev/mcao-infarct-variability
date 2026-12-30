@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01790",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "Block randomisation by neurological score (区组随机法) after modelling."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 200±20 g; groups block-randomised on post-MCAO neurological deficit score."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Single-caged after surgery; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "low",
+   "support": "Five rats per group randomly selected for TTC (每组随机抽取5只大鼠)."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Image-software infarct measurement; blinding not mentioned."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No deaths or number failing score 1-3 inclusion reported; 45 modelled rats analysed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct volumes about 1-2 mm3 implausibly small; per-assay subsamples may exceed group size."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Chinese article; pentobarbital anaesthesia; MCAO rats included only if Zea Longa score 1-3."
+}

@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01660",
+ "groups": [
+  {
+   "group_id": "R01660_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01660_4B_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 1080,
+    "v0": 0,
+    "p1": 75,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 366,
+   "err_px": 276,
+   "mean": 35.52,
+   "dispersion_value": 4.48,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO bar (checkered); sham not drawn in this panel."
+  },
+  {
+   "group_id": "R01660_g02",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01660_4B_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 1080,
+    "v0": 0,
+    "p1": 75,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 436,
+   "err_px": 366,
+   "mean": 32.04,
+   "dispersion_value": 3.48,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "note": "RVG-vector-EVs bar (horizontal stripes)."
+  }
+ ]
+}

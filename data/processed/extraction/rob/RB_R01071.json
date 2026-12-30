@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01071",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly divided into 3 groups\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "\"Male Sprague-Dawley (SD) rats weighing 200-240g\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Cage conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "n=6 subsets per assay; selection method not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for behaviour and cell counts, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "60 rats; 7 surgical deaths, 5 score exclusions, 6 later deaths, 42 analysed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Post-operative exclusion of scores 0 or 4 may narrow control-group infarct variability."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Isoflurane. Only room temperature reported. Blinding applied to behaviour and cell counts, so blinded_assessment scored 0 for infarct."
+}

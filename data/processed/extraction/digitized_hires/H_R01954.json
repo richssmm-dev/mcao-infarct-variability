@@ -1,0 +1,97 @@
+{
+ "screen_id": "R01954",
+ "groups": [
+  {
+   "group_id": "R01954_g01",
+   "figure_id": "Fig 3B",
+   "image": "fig_R01954_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 240.5,
+    "v0": 0,
+    "p1": 64.0,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 82,
+   "err_px": 75,
+   "mean": 359.2,
+   "dispersion_value": 15.9,
+   "dispersion_type": "error bar as drawn (SEM presumed)",
+   "px_per_errorbar": 7,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source JPG 737x336; read at native-pixel level (stem/caps located by pixel profile, 1 px ~ 2.3 mm3). Value is the plotted mean point (square marker with SEM-like bar joined by the line), NOT the horizontal bar of the individual-point cluster. Converted cm3 to mm3 (x1000). Calibration in native px. Convention: cap centre. Vehicle 1d; caps symmetric (rows 75 and 89)."
+  },
+  {
+   "group_id": "R01954_g02",
+   "figure_id": "Fig 3B",
+   "image": "fig_R01954_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 240.5,
+    "v0": 0,
+    "p1": 64.0,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 100,
+   "err_px": 93,
+   "mean": 318.4,
+   "dispersion_value": 15.9,
+   "dispersion_type": "error bar as drawn (SEM presumed)",
+   "px_per_errorbar": 7,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source JPG 737x336; read at native-pixel level (stem/caps located by pixel profile, 1 px ~ 2.3 mm3). Value is the plotted mean point (square marker with SEM-like bar joined by the line), NOT the horizontal bar of the individual-point cluster. Converted cm3 to mm3 (x1000). Calibration in native px. Convention: cap centre. Vehicle 7d; caps symmetric (93 and 107)."
+  },
+  {
+   "group_id": "R01954_g03",
+   "figure_id": "Fig 3B",
+   "image": "fig_R01954_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 240.5,
+    "v0": 0,
+    "p1": 64.0,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 117.2,
+   "err_px": 112.5,
+   "mean": 279.4,
+   "dispersion_value": 10.7,
+   "dispersion_type": "error bar as drawn (SEM presumed)",
+   "px_per_errorbar": 4.7,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": false,
+   "note": "Source JPG 737x336; read at native-pixel level (stem/caps located by pixel profile, 1 px ~ 2.3 mm3). Value is the plotted mean point (square marker with SEM-like bar joined by the line), NOT the horizontal bar of the individual-point cluster. Converted cm3 to mm3 (x1000). Calibration in native px. Convention: cap centre. Vehicle 14d; marker mostly hides the bar, only top cap (row 112.5) and a faint bottom cap resolved. Dispersion 10.7 vs previous 8.5 (+26%)."
+  },
+  {
+   "group_id": "R01954_g04",
+   "figure_id": "Fig 3B",
+   "image": "fig_R01954_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 240.5,
+    "v0": 0,
+    "p1": 64.0,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 129.7,
+   "err_px": null,
+   "mean": 251.4,
+   "dispersion_value": null,
+   "dispersion_type": "error bar as drawn",
+   "px_per_errorbar": null,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": true,
+   "note": "Source JPG 737x336; read at native-pixel level (stem/caps located by pixel profile, 1 px ~ 2.3 mm3). Value is the plotted mean point (square marker with SEM-like bar joined by the line), NOT the horizontal bar of the individual-point cluster. Converted cm3 to mm3 (x1000). Calibration in native px. Convention: cap centre. Vehicle 21d; bar hidden behind the marker and overlapping individual points (<4 px visible); dispersion unresolved."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01182",
+ "groups": [
+  {
+   "group_id": "R01182_g04",
+   "figure_id": "Fig 1H",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01182_g04_full0.png",
+   "page": null,
+   "dpi": "native (source JPG 706 px wide)",
+   "calibration": {
+    "p0": 385.2,
+    "v0": 0,
+    "p1": 277.3,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 304.8,
+   "err_px": 301.5,
+   "mean": 298.1,
+   "dispersion_value": 12.2,
+   "dispersion_type": "SD or SEM not stated in reading; upper error bar end minus bar top",
+   "px_per_errorbar": 3.3,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": true,
+   "note": "MCAO bar (red); cap 2 px thick, centre used; bar top = centre of dark outline. Only ~3.3 px: resolution of the source JPG limits precision; error type not stated."
+  }
+ ]
+}

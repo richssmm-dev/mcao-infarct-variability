@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00482",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male C57Bl/6 mice; weight, age and group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Group sizes given; deaths, exclusions and allocated numbers not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described are reported, some as not shown."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Same 273 mm3 wild-type value appears reused for the knockout comparison."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 2,
+ "notes": "Brief report; anaesthetic agent and temperature control not stated."
+}

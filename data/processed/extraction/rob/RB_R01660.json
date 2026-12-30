@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01660",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation is not mentioned."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Adult male C57BL/6J, 8-10 weeks, 22-25 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Temperature-controlled room; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "'Quantitative analysis was performed by a blind method' under histology; TTC not specified."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "'ten mice per treatment' but outcomes reported with n = 8; no explanation."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes, including TTC infarct volume, are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Same n = 8 for TTC, water content and histology; tissue allocation not described."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment credited from the histology blind-analysis statement; not explicit for infarct volume."
+}

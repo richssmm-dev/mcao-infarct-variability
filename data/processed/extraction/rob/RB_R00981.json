@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00981",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Rats 'were randomly assigned to one of the four following groups'. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD, 250-350 g overall; no per-group comparison of weight."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for beam-walking test only, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "90 deaths, 32 method-change and 22 flow exclusions reported, but not by group."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported; physiology only as 'within normal ranges'."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Direct infarct volume at 24 h without edema correction; 32 exclusions for method changes."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Chloral hydrate anaesthesia. Blinded assessment credited for beam-walking only. High attrition (144 of 368)."
+}

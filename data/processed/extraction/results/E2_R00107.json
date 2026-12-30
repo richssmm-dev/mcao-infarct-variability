@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00107",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Permanent filament MCAO groups in rats and mice without therapy, but infarct volume or size never quantified; only H&E description and success rates.",
+ "ft_where": "Results; Histological features",
+ "study": {
+  "doi": "10.1034/j.1600-0404.2003.00010.x",
+  "first_author": "Ardehali",
+  "year": 2003,
+  "country": "France",
+  "journal": "Acta Neurologica Scandinavica",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

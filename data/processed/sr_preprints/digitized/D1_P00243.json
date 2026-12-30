@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00243",
+ "groups": [
+  {
+   "group_id": "P00243_g01",
+   "figure_id": "Fig 1B",
+   "panel": "Stroke Uninjected (24 hr)",
+   "image": "data/raw/preprint_figures/P00243_p13.png",
+   "page": 13,
+   "calibration": {
+    "axis": "y",
+    "p0": 933,
+    "v0": 0,
+    "p1": 568,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 794,
+   "err_px": 61,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct volume by MRI",
+   "confidence_0_to_1": 0.85,
+   "note": "Stroke Uninjected at 24 h is the control; the other three bars are the FITC-HPbCD tracer arms and a one-week cohort. Five plotted points, counted from the panel, against a caption range of n = 3-8; the methods say mean +/- SD. The points run from about 2 to about 7.7 per cent, so the CV comes out near 0.44, the widest reading in this stratum so far. Averaging the five points gives 5.78 against 5.71 from the bar top, which agrees within the reading error. Fifteen-month-old mice, distal MCA electrocoagulation plus hypoxia. Read from a 14x crop."
+  }
+ ]
+}

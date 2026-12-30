@@ -1,0 +1,5 @@
+check,detail,severity
+possible duplicate publications,45 keys; see possible_duplicates_for_review.csv,medium
+n <= 2,"R00241_g01, R00241_g02, R01504_g04",medium
+one study dominates a unit,R00077 in area_slice (20%); R00403 in other (15%); R00090 in pct_hemisphere_ipsi (20%),medium
+tiny fitted level,infarct_method: other,low

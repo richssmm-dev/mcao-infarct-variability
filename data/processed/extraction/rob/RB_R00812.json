@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00812",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Rats were divided into 2 groups'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Wistar, 240–340 g; no per-group baseline comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described for surgery or care."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "8 of 14 per group used for TTC; selection method not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'A single observer blinded to the individual treatment performed the analysis'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Rats failing CBF criteria 'excluded and replaced'; number and group not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes all reported; p-Akt immunohistochemistry as 'data not shown'."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "NSE analysed with unequal n (8 control, 13 treated), unexplained."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Ketamine/xylazine anaesthesia. Deaths not reported."
+}

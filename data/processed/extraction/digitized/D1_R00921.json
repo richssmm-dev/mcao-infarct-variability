@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00921",
+ "groups": [
+  {
+   "group_id": "R00921_g01",
+   "figure_id": "Fig 1A",
+   "panel": "Ctl bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00921_f1A_D1.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 860,
+    "v0": 0,
+    "p1": 139,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 258,
+   "err_px": 198,
+   "mean": 29.22,
+   "dispersion_value": 2.92,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 9,
+   "unit": "% of ipsilateral hemisphere volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Error bar type not stated in legend; upper whisker only; baseline zero."
+  },
+  {
+   "group_id": "R00921_g02",
+   "figure_id": "Fig 5A",
+   "panel": "control bar (0 dose)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00921_f5A_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 770,
+    "v0": 0,
+    "p1": 89,
+    "v1": 75,
+    "scale": "linear"
+   },
+   "mean_px": 299,
+   "err_px": 264,
+   "mean": 51.87,
+   "dispersion_value": 3.86,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% of ipsilateral hemisphere volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Legend: mean+SEM, n=5 controls; baseline zero."
+  },
+  {
+   "group_id": "R00921_g03",
+   "figure_id": "Fig 7A",
+   "panel": "Ctl bar, 3 days",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00921_f7A_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 1041,
+    "v0": 0,
+    "p1": 158,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 295,
+   "err_px": 225,
+   "mean": 29.57,
+   "dispersion_value": 2.77,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 7,
+   "unit": "% of ipsilateral hemisphere volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Error bar type not stated; baseline zero."
+  },
+  {
+   "group_id": "R00921_g04",
+   "figure_id": "Fig 7A",
+   "panel": "Ctl bar, 7 days",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00921_f7A_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 1041,
+    "v0": 0,
+    "p1": 158,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 303,
+   "err_px": 225,
+   "mean": 29.25,
+   "dispersion_value": 3.09,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 7,
+   "unit": "% of ipsilateral hemisphere volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Error bar type not stated; baseline zero."
+  }
+ ]
+}

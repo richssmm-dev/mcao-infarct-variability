@@ -1,0 +1,29 @@
+{
+ "screen_id": "P00115",
+ "pass": "D2",
+ "blind": false,
+ "groups": [
+  {
+   "group_id": "P00115_g02",
+   "figure_id": "Fig 5C",
+   "panel": "Vehicle group",
+   "image": "data/raw/preprint_figures/P00115_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 551.5,
+    "v0": 0,
+    "p1": 217.5,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 255,
+   "err_px": 14,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% cerebral infarction rate by weight",
+   "confidence_0_to_1": 0.9,
+   "note": "Second reading, not blind: this group was read for D1 in the same session, and indeed only after the D2 sample had been drawn, since the first pass had set the solvent arm aside. Re-measured by colour threshold on the dark red fill: ticks at 217.5, 284, 350.5, 418, 484.5 and 551.5, the error cap at 241 over a three-pixel stem and the bar top at 255."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01315",
+ "groups": [
+  {
+   "group_id": "R01315_g01",
+   "figure_id": "Fig 1C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01315_g01_V.png",
+   "calibration": {
+    "p0": 473,
+    "v0": 0,
+    "p1": 122,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 211,
+   "err_px": 195,
+   "mean": 44.79,
+   "dispersion_value": 2.73,
+   "unit": "% infarcted area",
+   "confidence_0_to_1": 0.85,
+   "note": "Saw printed value in Results text while locating the figure page; measurement is from the figure."
+  }
+ ]
+}

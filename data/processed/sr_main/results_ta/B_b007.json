@@ -1,0 +1,251 @@
+{
+ "label": "B:b007@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00300",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat thread MCAO, normothermic vs hypothermia groups"
+  },
+  {
+   "id": "R00301",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, training vs control groups"
+  },
+  {
+   "id": "R00302",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, ischemia vs Angelica treatment groups"
+  },
+  {
+   "id": "R00303",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO model characterisation with TTC"
+  },
+  {
+   "id": "R00304",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO preconditioning, infarct volume by TTC"
+  },
+  {
+   "id": "R00305",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model group vs hypoxic preconditioning"
+  },
+  {
+   "id": "R00306",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, hypothermia vs normothermia, infarct volume"
+  },
+  {
+   "id": "R00307",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with vehicle and interleukin-10 groups"
+  },
+  {
+   "id": "R00308",
+   "d": "include",
+   "code": "INC",
+   "why": "Hypertensive rat intraluminal MCAO, model vs electroacupuncture, infarct volume"
+  },
+  {
+   "id": "R00309",
+   "d": "include",
+   "code": "INC",
+   "why": "Aged rat MCAO vs sham, neurogenesis time course"
+  },
+  {
+   "id": "R00310",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO focal ischemia, ginsenoside treatment"
+  },
+  {
+   "id": "R00311",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO group with saline control, TTC infarct"
+  },
+  {
+   "id": "R00312",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolization MCAO, IR group vs clozapine"
+  },
+  {
+   "id": "R00313",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat thread MCAO, ischemia vs salvia groups"
+  },
+  {
+   "id": "R00314",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO vs sham, expression time course"
+  },
+  {
+   "id": "R00315",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO, ischemic model vs ligustrazine"
+  },
+  {
+   "id": "R00316",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO, placebo vs calcitriol, infarct size"
+  },
+  {
+   "id": "R00317",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCA occlusion, vehicle control, infarct volume"
+  },
+  {
+   "id": "R00318",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Fetal sheep umbilical cord occlusion"
+  },
+  {
+   "id": "R00319",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, EP3 agonist, infarct size"
+  },
+  {
+   "id": "R00320",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, THC, infarct volume"
+  },
+  {
+   "id": "R00321",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, HBO vs control, infarct volume"
+  },
+  {
+   "id": "R00322",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with LPS preconditioning and knockouts"
+  },
+  {
+   "id": "R00323",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO in vivo with aminoguanidine treatment, brain expression"
+  },
+  {
+   "id": "R00324",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, saline vs antihypertensives, infarct size"
+  },
+  {
+   "id": "R00325",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAo with or without MSC treatment"
+  },
+  {
+   "id": "R00326",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse photochemical carotid thromboembolic model; MCA occlusion not explicit"
+  },
+  {
+   "id": "R00327",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAO MRI characterisation, TTC infarct"
+  },
+  {
+   "id": "R00328",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, saline vs gastrodin, infarct volume"
+  },
+  {
+   "id": "R00329",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCA occlusion SHR vs WKY, infarct volume"
+  },
+  {
+   "id": "R00330",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, saline vs estrogen, infarct volume"
+  },
+  {
+   "id": "R00331",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO preconditioning, infarct volume"
+  },
+  {
+   "id": "R00332",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO, saline vs EPO, TTC infarct"
+  },
+  {
+   "id": "R00333",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat/mouse MCAo with LPS or IL-1, brain damage"
+  },
+  {
+   "id": "R00334",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischemia model"
+  },
+  {
+   "id": "R00335",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, Hsp70 transgenic vs wild-type, infarct size"
+  },
+  {
+   "id": "R00336",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO characterisation of recovery"
+  },
+  {
+   "id": "R00337",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombosis model in mice"
+  },
+  {
+   "id": "R00338",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, DMSO vs drugs, infarct volume"
+  },
+  {
+   "id": "R00339",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient focal ischemia, HIF-1 knockdown vs wild-type"
+  },
+  {
+   "id": "R00340",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, model group vs CVB-D, infarct area"
+  }
+ ]
+}

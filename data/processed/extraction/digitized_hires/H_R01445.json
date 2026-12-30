@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01445",
+ "groups": [
+  {
+   "group_id": "R01445_g01",
+   "figure_id": "Fig 5B (I/R bar)",
+   "image": "fig_R01445_g01_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1090,
+    "v0": 0,
+    "p1": 352,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 244,
+   "err_px": 210,
+   "mean": 45.85,
+   "dispersion_value": 1.85,
+   "dispersion_type": "error bar (SD/SEM as reported)",
+   "px_per_errorbar": 34,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": true,
+   "note": "Cap centre used; low-res raster source (blurry edges). Upper whisker only."
+  },
+  {
+   "group_id": "R01445_g02",
+   "figure_id": "Fig 9B (I/R bar)",
+   "image": "fig_R01445_g02_H.png",
+   "page": 10,
+   "dpi": 600,
+   "calibration": {
+    "p0": 503,
+    "v0": 0,
+    "p1": 102,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 63,
+   "err_px": 47,
+   "mean": 43.89,
+   "dispersion_value": 1.6,
+   "dispersion_type": "error bar (SD/SEM as reported)",
+   "px_per_errorbar": 16,
+   "confidence_0_to_1": 0.45,
+   "agrees_with_previous": true,
+   "note": "Cap centre used; low-res raster source, whisker thin (~16 px) so +-2 px uncertainty (~0.2 units)."
+  }
+ ]
+}

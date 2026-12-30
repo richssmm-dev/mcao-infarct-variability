@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01339",
+ "groups": [
+  {
+   "group_id": "R01339_g01",
+   "figure_id": "Fig 3I",
+   "image": "fig_R01339_g01_H_up.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 505.3,
+    "v0": 25,
+    "p1": 620.2,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 525.8,
+   "err_px": 521.7,
+   "mean": 20.54,
+   "dispersion_value": 0.89,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 4.1,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Source raster gr3.jpg is only 789 px wide, so 600 dpi gives no extra detail; measured on native pixels via intensity profile. tMCAO bar. Cap outer edge used; cap merges with bar top, so +/-1 px uncertainty (about +/-0.2). Image file is a 6x upscale of the crop for viewing."
+  }
+ ]
+}

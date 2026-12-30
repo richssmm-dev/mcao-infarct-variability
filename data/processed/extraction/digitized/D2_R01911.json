@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01911",
+ "groups": [
+  {
+   "group_id": "R01911_g01",
+   "figure_id": "Fig 2C",
+   "panel": "Fig 2C",
+   "image": "fig_R01911_Fig2C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 145,
+    "v0": 0,
+    "p1": 37.4,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 48.6,
+   "err_px": 43.6,
+   "mean": 44.8,
+   "dispersion_value": 2.32,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume ratio (%)",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-resolution image; control taken as the 24h MCAO bar (untreated MCAO). Error-bar type from text (SD)."
+  }
+ ]
+}

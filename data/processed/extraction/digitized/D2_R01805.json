@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01805",
+ "groups": [
+  {
+   "group_id": "R01805_g01",
+   "figure_id": "Fig 1D",
+   "panel": "D (bar, MCAO/R)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01805_Fig1D_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 171,
+    "v0": 0,
+    "p1": 33,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 80,
+   "err_px": 55,
+   "mean": 0.1978,
+   "dispersion_value": 0.0544,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "fraction of intact hemisphere (axis 0-0.3; label 'area percentage of cerebral infarction')",
+   "confidence_0_to_1": 0.7,
+   "note": "Axis is in fractions (0.2 = ~20%) with no % label; may be a percentage axis mislabelled. Legend n=6 for all rats."
+  },
+  {
+   "group_id": "R01805_g02",
+   "figure_id": "Fig 3D",
+   "panel": "D (bar, LV-NC)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01805_Fig3D_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 171,
+    "v0": 0,
+    "p1": 35,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 118,
+   "err_px": 107,
+   "mean": 0.3118,
+   "dispersion_value": 0.0647,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "axis label 'Infarct Volume (%)', values 0-0.8",
+   "confidence_0_to_1": 0.6,
+   "note": "Axis 0-0.8 labelled %; legend says percentage of intact hemisphere. Unit ambiguity as g01. Error bar read approx."
+  },
+  {
+   "group_id": "R01805_g03",
+   "figure_id": "Fig 4E",
+   "panel": "E (bar, MCAO/R)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01805_Fig4E_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 197,
+    "v0": 0,
+    "p1": 19,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 119,
+   "err_px": 102,
+   "mean": 0.3506,
+   "dispersion_value": 0.0764,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "axis label 'Infarct Volume (%)', values 0-0.8",
+   "confidence_0_to_1": 0.7,
+   "note": "Fig 4 legend n=3 for TTC."
+  }
+ ]
+}

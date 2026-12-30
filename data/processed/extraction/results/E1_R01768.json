@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01768",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat filament MCAO with PBS control, but no infarct volume reported; infarction was in a previous paper. Outcomes are PP2A subunit B expression.",
+ "ft_where": "Methods, Results, Discussion",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": 2024,
+  "country": "South Korea",
+  "journal": "",
+  "funding_source": "National Research Foundation of Korea",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,74 @@
+{
+ "screen_id": "R01252",
+ "groups": [
+  {
+   "group_id": "R01252_g01",
+   "figure_id": "Fig 2b",
+   "image": "fig_R01252_g01_H.png",
+   "page": 25,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1028,
+    "v0": 0,
+    "p1": 158,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 447,
+   "err_px": 418,
+   "mean": 26.71,
+   "dispersion_value": 1.34,
+   "dispersion_type": "SEM (assumed from caption/figure; cap-outer-edge convention)",
+   "px_per_errorbar": 29,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Embedded raster is low-res; cap centre; agrees."
+  },
+  {
+   "group_id": "R01252_g02",
+   "figure_id": "Fig 3b",
+   "image": "fig_R01252_g02_H.png",
+   "page": 26,
+   "dpi": 600,
+   "calibration": {
+    "p0": 845,
+    "v0": 0,
+    "p1": 93,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 316,
+   "err_px": 291,
+   "mean": 28.14,
+   "dispersion_value": 1.33,
+   "dispersion_type": "SEM (assumed from caption/figure; cap-outer-edge convention)",
+   "px_per_errorbar": 25,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Control bar; cap centre; agrees."
+  },
+  {
+   "group_id": "R01252_g03",
+   "figure_id": "Fig 3d",
+   "image": "fig_R01252_g03_H.png",
+   "page": 26,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1068,
+    "v0": 0,
+    "p1": 90,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 345,
+   "err_px": 303,
+   "mean": 18.48,
+   "dispersion_value": 1.08,
+   "dispersion_type": "SEM (assumed from caption/figure; cap-outer-edge convention)",
+   "px_per_errorbar": 42,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Control bar day 7; cap centre; agrees."
+  }
+ ]
+}

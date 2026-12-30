@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00444",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No randomisation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SHR, 290-310 g; physiology 'at normal ranges', no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Cage placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon and caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Masking stated only for behavioural tests, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "24 rats match group totals; deaths and exclusions during the study never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Behaviour, infarct volume and cell results presented."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "All rats, controls included, received daily cyclosporine A, which may alter infarct size."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Hypertensive rats. blinded_assessment counted from masked behavioural testing."
+}

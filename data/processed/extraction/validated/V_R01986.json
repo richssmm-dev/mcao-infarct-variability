@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01986",
+ "groups": [
+  {
+   "group_id": "R01986_g02",
+   "figure_id": "Fig 1c'",
+   "image": "data/raw/pdf_pages/fig_R01986_g02_V.png",
+   "calibration": {
+    "p0": 480,
+    "v0": 0,
+    "p1": 170,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 340,
+   "err_px": 308,
+   "mean": 6.76,
+   "dispersion_value": 1.55,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Panel is a box-and-whisker plot with 8 points; centre taken as median line (mean not shown); dispersion = half range of whiskers (min 5.07 to max 8.31), not SEM."
+  }
+ ]
+}

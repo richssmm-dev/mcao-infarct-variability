@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01953",
+ "groups": [
+  {
+   "group_id": "R01953_g01",
+   "figure_id": "Fig 1C",
+   "panel": "Infarction size (%), MCAO/R bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01953_fig1C_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 745,
+    "v0": 0,
+    "p1": 77,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 260,
+   "err_px": 194,
+   "mean": 29.04,
+   "dispersion_value": 3.95,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero; upper error cap only. Dispersion type from batch metadata."
+  }
+ ]
+}

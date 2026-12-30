@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00171",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 60 min filament MCAO with vehicle group, but TTC infarct difference stated only as 'data not shown'; no infarct volume reported.",
+ "ft_where": "Results, Selective inhibition of JNK activity; Discussion",
+ "study": {
+  "doi": "10.1523/JNEUROSCI.1745-04.2004",
+  "first_author": "Okuno",
+  "year": 2004,
+  "country": "USA",
+  "journal": "J Neurosci",
+  "funding_source": "NIH; American Heart Association",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

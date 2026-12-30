@@ -1,0 +1,287 @@
+{
+ "label": "B:b031@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01425",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model versus Rg1 groups, TTC infarct percentage"
+  },
+  {
+   "id": "R01426",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO post-stroke depression, extract doses comparison"
+  },
+  {
+   "id": "R01427",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, miR-424 mimic/inhibitor, TTC infarct area"
+  },
+  {
+   "id": "R01428",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, lncRNA silencing, infarct size"
+  },
+  {
+   "id": "R01429",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, oxygen therapy versus room air, infarct volume"
+  },
+  {
+   "id": "R01430",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, apelin-13 treatment, plus cell model"
+  },
+  {
+   "id": "R01431",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, DEX treatment, TTC infarct volume"
+  },
+  {
+   "id": "R01432",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2-h MCAO, phenothiazine and 3-MPA treatments"
+  },
+  {
+   "id": "R01433",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, astragaloside IV with antagonist comparisons"
+  },
+  {
+   "id": "R01434",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAo, C1INH treatments versus controls"
+  },
+  {
+   "id": "R01435",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO group versus PSD and treated groups"
+  },
+  {
+   "id": "R01436",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAO, tPA with or without ML351, infarct volume"
+  },
+  {
+   "id": "R01437",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, exercise and CYFIP1 shRNA, infarct volume"
+  },
+  {
+   "id": "R01438",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90-min MCAO, hyperglycemia and treatments, infarct volume"
+  },
+  {
+   "id": "R01439",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, TMEM59 knockout versus wild type, infarct volume"
+  },
+  {
+   "id": "R01440",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, INT777 and siRNA, infarct volumes"
+  },
+  {
+   "id": "R01441",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, DDAH-1 knockout versus wild type, TTC"
+  },
+  {
+   "id": "R01442",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO versus control, MRI model characterisation"
+  },
+  {
+   "id": "R01443",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R versus sham, TTC model evaluation, proteomics"
+  },
+  {
+   "id": "R01444",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, LXA4 treatment, TTC staining"
+  },
+  {
+   "id": "R01445",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, tanshinone I dose-dependent infarct volume"
+  },
+  {
+   "id": "R01446",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO/tMCAO with vehicle versus MSC groups, lesion volume"
+  },
+  {
+   "id": "R01447",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, RIP1K knockdown or Nec-1 versus control"
+  },
+  {
+   "id": "R01448",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "MCAO mouse used for probe imaging; comparison and outcome unclear"
+  },
+  {
+   "id": "R01449",
+   "d": "include",
+   "code": "INC",
+   "why": "Neonatal rat tMCAO explicitly, SAG versus vehicle, brain volume"
+  },
+  {
+   "id": "R01450",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, EA pretreatment, mutant mice comparisons"
+  },
+  {
+   "id": "R01451",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, RIPC versus control, infarct size"
+  },
+  {
+   "id": "R01452",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO plus stress PSD model, MCAO comparison implied"
+  },
+  {
+   "id": "R01453",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, PNGL pretreatment versus model"
+  },
+  {
+   "id": "R01454",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse tMCAO; renal outcomes focus, brain outcome unclear"
+  },
+  {
+   "id": "R01455",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, Smurf2 manipulation, cerebral infarction volume"
+  },
+  {
+   "id": "R01456",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO in vivo, PKM2 knockdown alleviated infarction, TTC"
+  },
+  {
+   "id": "R01457",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, hTPC transplantation versus control"
+  },
+  {
+   "id": "R01458",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R versus sham, m6A transcriptome characterisation"
+  },
+  {
+   "id": "R01459",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 30-min versus 1-h MCAO, infarct volume compared"
+  },
+  {
+   "id": "R01460",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO I/R, miR-499a-5p mimic, infarct volumes"
+  },
+  {
+   "id": "R01461",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rodents, EGCG versus vehicle, neurological damage"
+  },
+  {
+   "id": "R01462",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mainly in vitro; MCAO mouse only shows FPP accumulation"
+  },
+  {
+   "id": "R01463",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO model, anti-IL-23 treatment, infarct volume"
+  },
+  {
+   "id": "R01464",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2-h MCAO, DSS extracts, infarct sizes"
+  },
+  {
+   "id": "R01465",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO, hypoxic preconditioning versus normoxic controls, infarct volume"
+  },
+  {
+   "id": "R01466",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO versus sham, MRI volumetric characterisation"
+  },
+  {
+   "id": "R01467",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO antibody evaluation in wild-type rats"
+  },
+  {
+   "id": "R01468",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, dexmedetomidine treatment, Sigma-1R antagonist"
+  },
+  {
+   "id": "R01469",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, pc-ARPP21 effects on infarct, plus in vitro"
+  },
+  {
+   "id": "R01470",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, L1 antibody versus control IgG, infarct"
+  },
+  {
+   "id": "R01471",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 60-min MCAO, DHI versus no DHI, cerebral infarction"
+  }
+ ]
+}

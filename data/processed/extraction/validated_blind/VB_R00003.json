@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00003",
+ "groups": [
+  {
+   "group_id": "R00003_g01",
+   "figure_id": "Fig. 3 / text",
+   "image": "fig_R00003_g01_V.png",
+   "calibration": {
+    "p0": 655,
+    "v0": 0,
+    "p1": 66,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 267,
+   "err_px": 143,
+   "mean": 65.9,
+   "dispersion_value": 21.1,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle, Total (black) bar of Infarct Volume panel; error = upper cap 86.9 minus mean."
+  }
+ ]
+}

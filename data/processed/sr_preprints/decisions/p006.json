@@ -1,0 +1,252 @@
+{
+ "batch": "p006",
+ "reviewer": "single",
+ "decisions": [
+  {
+   "id": "P00211",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Bioinformatics risk model; rat MCAO used only to validate gene expression"
+  },
+  {
+   "id": "P00212",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, ampelopsin, cerebral infarction area and brain oedema"
+  },
+  {
+   "id": "P00213",
+   "d": "include",
+   "code": "INC",
+   "why": "Ovariectomised rat MCAO/R, Rhodiola glycosides, TTC infarct volume"
+  },
+  {
+   "id": "P00214",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Withdrawn preprint; same rule applied to the retracted record in the main sample"
+  },
+  {
+   "id": "P00215",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, MSC exosomes with anti-miR-128-3p, infarct area"
+  },
+  {
+   "id": "P00216",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO vs sham, FAPI PET and collagen histology"
+  },
+  {
+   "id": "P00217",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, minocycline, TTC staining"
+  },
+  {
+   "id": "P00218",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, anti-CD19 antibody, infarct size and brain oedema"
+  },
+  {
+   "id": "P00219",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, 6-shogaol, TTC cerebral infarct area"
+  },
+  {
+   "id": "P00220",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO plus chronic restraint stress, hippocampal pyroptosis markers"
+  },
+  {
+   "id": "P00221",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient focal ischaemia, piperine nanoparticles, percent infarction"
+  },
+  {
+   "id": "P00222",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, niosome antioxidant, stroke volume and oedema"
+  },
+  {
+   "id": "P00223",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, BMSCs and exosomes, angiogenesis and neurogenesis"
+  },
+  {
+   "id": "P00224",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, Ligusticum-borneol pair, TTC and Nissl staining"
+  },
+  {
+   "id": "P00225",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, C5aR1 blockade with PMX53, brain injury"
+  },
+  {
+   "id": "P00226",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, ginsenoside CK, neuronal apoptosis and neurological impairment"
+  },
+  {
+   "id": "P00227",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, lncRNA H19 axis, blood-brain barrier disruption"
+  },
+  {
+   "id": "P00228",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, exercise preconditioning, infarction size"
+  },
+  {
+   "id": "P00229",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, astrocyte exosomes, cerebral infarction volume"
+  },
+  {
+   "id": "P00230",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, baicalin-liquiritin, cerebral infarction volume"
+  },
+  {
+   "id": "P00231",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAo, VEGF-E, neuronal loss and vascular density"
+  },
+  {
+   "id": "P00232",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, chemogenetic preoptic activation, infarct volume"
+  },
+  {
+   "id": "P00233",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, edaravone, infarct size"
+  },
+  {
+   "id": "P00234",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model establishment vs sham, TTC infarct volume reported with SD"
+  },
+  {
+   "id": "P00235",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAo, chemogenetic and optogenetic hypothermia, ischaemic injury"
+  },
+  {
+   "id": "P00236",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, emodin, TTC infarct volume ratio"
+  },
+  {
+   "id": "P00237",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, TFAM, TTC infarction volume"
+  },
+  {
+   "id": "P00238",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, thonningianin A, TTC infarct volume"
+  },
+  {
+   "id": "P00239",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, environmental enrichment, Nissl staining and Longa score"
+  },
+  {
+   "id": "P00240",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, limonin, peri-infarct neurogenesis"
+  },
+  {
+   "id": "P00241",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, gut-derived T cells, neuroinflammation and neurological deficits"
+  },
+  {
+   "id": "P00242",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, umbilical cord MSCs, infarct size and brain water content"
+  },
+  {
+   "id": "P00243",
+   "d": "include",
+   "code": "INC",
+   "why": "Aged mouse distal MCAO, cyclodextrin penetration into acute and subacute infarcts"
+  },
+  {
+   "id": "P00244",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, sodium tanshinone IIA sulfonate with iPSCs, infarct size on MRI"
+  },
+  {
+   "id": "P00245",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischaemia, transcranial direct current stimulation, TTC infarct volume"
+  },
+  {
+   "id": "P00246",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO on high-fat diet, sage extract, brain water content"
+  },
+  {
+   "id": "P00247",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, Xuesaitong with enriched environment, brain injury"
+  },
+  {
+   "id": "P00248",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, syndecan-4 knockdown, BBB integrity and mitochondrial function"
+  },
+  {
+   "id": "P00249",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, mannosamine, infarct volume on MRI"
+  },
+  {
+   "id": "P00250",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Faecal microbiota transplantation model; no MCAO surgery performed, MCAO data taken from the literature"
+  },
+  {
+   "id": "P00251",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, baicalin-loaded nanozyme, infarct volume and oedema"
+  }
+ ]
+}

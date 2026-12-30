@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01093",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 60-min MCAO with saline I/R control, but outcomes are mNSS, Morris water maze, western blot and chloride imaging; no infarct volume or size reported.",
+ "ft_where": "Methods (Experiments 1-2); Results; Figs 1-7",
+ "study": {
+  "doi": "10.1007/s10571-017-0530-0",
+  "first_author": "Yang",
+  "year": 2018,
+  "country": "China",
+  "journal": "Cellular and Molecular Neurobiology",
+  "funding_source": "NSFC (81071059, 81100984, 81571054); Tianjin Research Program (15JCYBJC25600); Tianjin Municipal Planning Commission (15KG117)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

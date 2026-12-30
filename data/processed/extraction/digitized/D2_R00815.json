@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00815",
+ "groups": [
+  {
+   "group_id": "R00815_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R00815_2B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 305,
+    "v0": 0,
+    "p1": 75,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 132,
+   "err_px": 111,
+   "mean": 225.7,
+   "dispersion_value": 27.3,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Control = I/R bar; upper error bar only; baseline zero."
+  }
+ ]
+}

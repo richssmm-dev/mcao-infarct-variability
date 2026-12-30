@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01505",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned to one of six groups'; no method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "C57BL/6 mice; weight, age and sex not given in main text."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'all the experiments were performed without information of treatment before unblind'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'As blind tests, all the experiments were performed without information of treatment'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Unequal infarct n (15, 11, 12, 9); allocated numbers and deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Caspase-3, Beclin-1, LC3, TLR2, TLR4, HO-1 blots described; no results in main text."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Rotarod exclusion cut-off of 8 min exceeds the 4 min protocol."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Zoletil (tiletamine, NMDA antagonist) scored like ketamine. Two-way ANOVA df suggest fewer behaviour animals than n=16. Supplement not read."
+}

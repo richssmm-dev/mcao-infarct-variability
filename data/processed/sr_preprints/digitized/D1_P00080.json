@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00080",
+ "groups": [
+  {
+   "group_id": "P00080_g01",
+   "figure_id": "Fig 1B",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00080_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 1936,
+    "v0": 0,
+    "p1": 1451,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 1581,
+   "err_px": 45,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.9,
+   "note": "Caption: mean +/- SD, n = 6. Cross-check: the text states the I/R group at approximately 44.23% and the bar reads 43.9%, so the calibration is confirmed against the paper's own number."
+  }
+ ]
+}

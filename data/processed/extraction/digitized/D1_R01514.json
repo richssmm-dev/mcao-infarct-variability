@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01514",
+ "groups": [
+  {
+   "group_id": "R01514_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01514_Fig2B_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 735,
+    "v0": 0,
+    "p1": 179,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 336,
+   "err_px": 313,
+   "mean": 28.71,
+   "dispersion_value": 1.65,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO+sh-NC bar (green); bar top read at centre of thick outline; zero baseline."
+  },
+  {
+   "group_id": "R01514_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01514_Fig2B_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 735,
+    "v0": 0,
+    "p1": 179,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 318,
+   "err_px": 285,
+   "mean": 30.0,
+   "dispersion_value": 2.37,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO bar (dark red) taken as the untreated/transfection-solution-only control; zero baseline."
+  }
+ ]
+}

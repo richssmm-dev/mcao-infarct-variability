@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01814",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Mice 'were grouped'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male C57BL/6 mice, 6-8 weeks, 20-25 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Split into 5 for TTC/H&E and 5 others; random selection not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for mNSS investigators only, not TTC."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Only 'successfully' operated mice grouped; failures, deaths and exclusions not counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have reported results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Timing incoherent: TTC at 24 h reperfusion, yet water maze after 14 days."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment refers to mNSS only. Statistics say n=10 per group; figures show N=5."
+}

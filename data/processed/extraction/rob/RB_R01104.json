@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01104",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Mice were randomly divided\" into treatment and vehicle groups. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 6-8 weeks, 28-32 g; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Controlled environment; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgery or care not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Experimenters \"performing the assessments were blinded to the experimental groups\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "12 of 129 MCAO mice excluded with preset criteria; group and reason not given."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, neurological, CBF and blot outcomes described are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Funded by AstraZeneca (ticagrelor maker) although authors declare no competing interests."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Anaesthesia isoflurane with nitrous oxide (printed as NO2). Exclusions include death before sampling."
+}

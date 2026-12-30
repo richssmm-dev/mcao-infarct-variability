@@ -1,0 +1,87 @@
+{
+ "screen_id": "R01337",
+ "groups": [
+  {
+   "group_id": "R01337_g01",
+   "figure_id": "Fig 1C lower",
+   "panel": "MCAO 24h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01337_g1z_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 236,
+    "v0": 0,
+    "p1": 48,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 83,
+   "err_px": 70,
+   "mean": 24.41,
+   "dispersion_value": 2.08,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (% of whole brain, axis label)",
+   "confidence_0_to_1": 0.75,
+   "note": "bar from zero; individual points visible; unit on axis is % of whole brain, not contralateral hemisphere as in batch label"
+  },
+  {
+   "group_id": "R01337_g02",
+   "figure_id": "Fig 1C lower",
+   "panel": "MCAO 3h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01337_g1z_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 236,
+    "v0": 0,
+    "p1": 48,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 135,
+   "err_px": 111,
+   "mean": 16.12,
+   "dispersion_value": 3.83,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (% of whole brain, axis label)",
+   "confidence_0_to_1": 0.7,
+   "note": "bar from zero; individual points visible; unit on axis is % of whole brain, not contralateral hemisphere as in batch label; error bar looks large for SEM with n=6 (may be SD)"
+  },
+  {
+   "group_id": "R01337_g03",
+   "figure_id": "Fig 1C lower",
+   "panel": "MCAO 5m",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01337_g1z_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 236,
+    "v0": 0,
+    "p1": 48,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 236,
+   "err_px": 236,
+   "mean": 0.0,
+   "dispersion_value": 0.0,
+   "dispersion_type": "SEM",
+   "points": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "n": 6,
+   "unit": "infarct volume (% of whole brain, axis label)",
+   "confidence_0_to_1": 0.8,
+   "note": "all points at 0, no bar/error bar visible"
+  }
+ ]
+}

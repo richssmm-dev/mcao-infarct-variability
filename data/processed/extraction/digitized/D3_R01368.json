@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01368",
+ "groups": [
+  {
+   "group_id": "R01368_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01368_g01_D3c.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1162,
+    "v0": 0,
+    "p1": 210,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 349,
+   "err_px": 323,
+   "mean": 34.16,
+   "dispersion_value": 1.09,
+   "dispersion_type": "SEM",
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "neither",
+   "why_they_differed": "Low-res JPG; SEM caps hidden behind points; 8x upscale",
+   "note": "Mean matches D1, SEM between D1 and D2; text n=3 but ~6 points drawn"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "screen_id": "R01392",
+ "groups": [
+  {
+   "group_id": "R01392_g01",
+   "figure_id": "Fig 1a",
+   "panel": "a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01392_1_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 172,
+    "v0": 0,
+    "p1": 58,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 134,
+   "err_px": null,
+   "mean": 10.0,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [
+    16.8,
+    15.5,
+    12.4,
+    10.0,
+    8.9,
+    6.8,
+    5.5
+   ],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Box plot with points; mean=median (10.0 mm3). Q3~15.2, Q1~7.4 (IQR ~7.8). Overlapping points, n not stated, point list approximate."
+  },
+  {
+   "group_id": "R01392_g02",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01392_1b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 135,
+    "v0": 0,
+    "p1": 33,
+    "v1": 3000,
+    "scale": "linear"
+   },
+   "mean_px": 91,
+   "err_px": null,
+   "mean": 1294,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [
+    1676,
+    1618,
+    1294,
+    1147,
+    912,
+    794,
+    706
+   ],
+   "n": null,
+   "unit": "um3",
+   "confidence_0_to_1": 0.4,
+   "note": "Box plot with points; mean=median (~1290 um3). Q3~1735, Q1~820 (IQR ~910). n not stated, point list approximate."
+  },
+  {
+   "group_id": "R01392_g03",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01392_1c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 146,
+    "v0": 0,
+    "p1": 28,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 84,
+   "err_px": null,
+   "mean": 15.76,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [
+    21.9,
+    15.8,
+    15.8,
+    15.8,
+    10.4
+   ],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Control IgG box plot; mean=median (15.8 mm3). Q3~18.8, Q1~13.7 (IQR ~5.1). Overlapping points, n not stated, point list approximate."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "screen_id": "R00015",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"rats were randomly assigned to 1 of 4 treatment groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Physiological variables within normal ranges in all groups at baseline; residual LDF similar."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "\"randomly assigned in a blinded fashion\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinded assignment stated; blinding of surgeons and carers thereafter not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random order stated only for locomotor testing, not infarct assessment."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Uninformed observer for behavioural trials; blinding of infarct measurement not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Deaths and LDF exclusions reported per group; 15 per group completed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volumes and behavioural outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No problem apparent for infarct volume; outliers over 3 SD removed from behaviour only."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Blinded assessment scored 0: stated for behaviour only, not infarct. Control attrition: 4 of 26 died, 7 excluded."
+}

@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01273",
+ "groups": [
+  {
+   "group_id": "R01273_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01273/fnins-13-00781-g001.jpg",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 319,
+    "v0": 0,
+    "p1": 194.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 213.7,
+   "err_px": 206.8,
+   "mean": 33.83,
+   "dispersion_value": 2.23,
+   "dispersion_type": "SEM",
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D1",
+   "why_they_differed": "Low-res image; D2 bar top/err cap read too high-resolution-poor",
+   "note": ""
+  },
+  {
+   "group_id": "R01273_g02",
+   "figure_id": "Fig 1E",
+   "panel": "E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01273/fnins-13-00781-g001.jpg",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 318,
+    "v0": 0,
+    "p1": 196,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 240.7,
+   "err_px": 235.2,
+   "mean": 25.34,
+   "dispersion_value": 1.81,
+   "dispersion_type": "SEM",
+   "n": 12,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D2",
+   "why_they_differed": "D1 calibration offset on low-res panel; SEM read differently",
+   "note": ""
+  }
+ ]
+}

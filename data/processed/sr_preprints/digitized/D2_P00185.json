@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00185",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00185_g01",
+   "figure_id": "Fig 3b",
+   "panel": "Ctr",
+   "image": "data/raw/preprint_figures/P00185_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 1187.5,
+    "v0": 0,
+    "p1": 225.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 473,
+   "err_px": 38,
+   "dispersion_type": "unclear",
+   "n": 5,
+   "unit": "% total infarct area over total brain area",
+   "confidence_0_to_1": 0.9,
+   "note": "Second reading. Five arms: sham, Ctr, piperine, AG490 and the combination; Ctr is the untreated ischaemic control. Caption says n = 5 per group, and calls them mice although the model is rat tMCAO. A large, clean panel, 240 pixels per ten per cent. The row profile separates the three parts cleanly: cap 430 to 440 centred at 435, stem 441 to 472 eleven pixels wide, bar top at 473. The caption never says whether the bars are SD or SEM, so the type is left unclear. The axis reads total infarct area over total brain area, not the per cent of the ipsilateral hemisphere the queue records."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01319",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'rats were randomly divided into 5 groups'; method not specified. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD, 250-280 g; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct subset (n=3 of 7) selection method not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Image-Pro analysis; blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "7 rats per group, infarct volume n=3, unexplained; deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, infarct volume and protein outcomes all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct based on three animals per group; SP600125 route and timing unclear."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Chloral hydrate anaesthesia."
+}

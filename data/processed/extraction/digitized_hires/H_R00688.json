@@ -1,0 +1,97 @@
+{
+ "screen_id": "R00688",
+ "groups": [
+  {
+   "group_id": "R00688_g02",
+   "figure_id": "Fig 2A (bottom)",
+   "image": "fig_R00688_g02_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 815,
+    "v0": 0,
+    "p1": 62,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 327,
+   "err_px": 301,
+   "mean": 129.6,
+   "dispersion_value": 6.9,
+   "dispersion_type": "SEM (as reported in legend; unverified here)",
+   "px_per_errorbar": 26,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source is a native-resolution journal JPG (no extra detail at 600 dpi; 4x Lanczos upscale of figure). Error bar end read at outer edge of cap."
+  },
+  {
+   "group_id": "R00688_g03",
+   "figure_id": "Fig 2A (bottom)",
+   "image": "fig_R00688_g0345_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 815,
+    "v0": 0,
+    "p1": 62,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 364,
+   "err_px": 357,
+   "mean": 119.8,
+   "dispersion_value": 1.8,
+   "dispersion_type": "SEM (as reported in legend; unverified here)",
+   "px_per_errorbar": 7,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source is a native-resolution journal JPG (no extra detail at 600 dpi; 4x Lanczos upscale of figure). Error bar end read at outer edge of cap. Bar read at left/right image seam; calibration shared with g02 crop (same rows)."
+  },
+  {
+   "group_id": "R00688_g04",
+   "figure_id": "Fig 2A (bottom)",
+   "image": "fig_R00688_g0345_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 815,
+    "v0": 0,
+    "p1": 62,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 373,
+   "err_px": 348,
+   "mean": 117.4,
+   "dispersion_value": 6.6,
+   "dispersion_type": "SEM (as reported in legend; unverified here)",
+   "px_per_errorbar": 25,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source is a native-resolution journal JPG (no extra detail at 600 dpi; 4x Lanczos upscale of figure). Error bar end read at outer edge of cap."
+  },
+  {
+   "group_id": "R00688_g05",
+   "figure_id": "Fig 2A (bottom)",
+   "image": "fig_R00688_g0345_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 815,
+    "v0": 0,
+    "p1": 62,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 307,
+   "err_px": 291,
+   "mean": 134.9,
+   "dispersion_value": 4.3,
+   "dispersion_type": "SEM (as reported in legend; unverified here)",
+   "px_per_errorbar": 16,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source is a native-resolution journal JPG (no extra detail at 600 dpi; 4x Lanczos upscale of figure). Error bar end read at outer edge of cap."
+  }
+ ]
+}

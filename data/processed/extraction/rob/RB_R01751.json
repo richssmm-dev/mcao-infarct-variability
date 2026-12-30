@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01751",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly assigned\" at day 3 after MCAO; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats ~250 g, 8 weeks; baseline deficit comparison between groups not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions described; random placement not mentioned."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "\"All investigators were blinded\" for behavioural testing; blinding during surgery/transplantation not stated."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Every 6th section \"chosen at random\"; animal selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for behaviour and cell counting; not for Nissl infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "3 rats died at day 7; analysed n per group not given; group sizes unreconciled."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Behavioural tests and infarct/peri-infarct outcomes described and reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Stats df (F5,196) imply sections as unit of analysis; authors employed by and hold stock in CellProthera."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Vehicle controls (n=30) split across IA/IC/IN routes with unclear separate analysis; infarct 'area ratio' with 2 mm slice volume formula. Isoflurane, 37 °C."
+}

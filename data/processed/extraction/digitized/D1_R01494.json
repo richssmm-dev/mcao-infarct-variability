@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01494",
+ "groups": [
+  {
+   "group_id": "R01494_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B, Vehicle bar",
+   "image": "data/raw/pdf_pages/fig_R01494_fig1B_up_D1.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 908,
+    "v0": 0,
+    "p1": 127,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 409,
+   "err_px": 323,
+   "mean": 25.56,
+   "dispersion_value": 4.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 4,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.85,
+   "note": "Image file g00 holds Fig 1; error bar drawn upward only; zero baseline."
+  }
+ ]
+}

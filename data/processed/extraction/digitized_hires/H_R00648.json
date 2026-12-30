@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00648",
+ "groups": [
+  {
+   "group_id": "R00648_g01",
+   "figure_id": "Fig 1B (control ischemia 30 min)",
+   "image": "fig_R00648_g01_H.png",
+   "page": 1,
+   "dpi": 600,
+   "calibration": {
+    "p0": 403.5,
+    "v0": 0,
+    "p1": 73.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 145.0,
+   "err_px": 133.2,
+   "mean": 47.0,
+   "dispersion_value": 2.15,
+   "dispersion_type": "SE (assumed, error bar upper arm)",
+   "px_per_errorbar": 11.8,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source is a 1050x484 JPG, no higher resolution exists; upscaled 6x for viewing, pixels read on native image (sub-pixel via intensity). Bar-top edge to outer edge of cap; cap centre gives 1.9."
+  }
+ ]
+}

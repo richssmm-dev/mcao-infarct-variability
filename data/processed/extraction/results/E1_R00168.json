@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00168",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat transient MCAO time course of MSP expression; no infarct volume reported, only mRNA optical density and positive cell counts.",
+ "ft_where": "Results 3.1-3.3; Figs 2, 4",
+ "study": {
+  "doi": "10.1016/j.molbrainres.2004.04.009",
+  "first_author": "Uchida",
+  "year": 2004,
+  "country": "Japan",
+  "journal": "Mol Brain Res",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

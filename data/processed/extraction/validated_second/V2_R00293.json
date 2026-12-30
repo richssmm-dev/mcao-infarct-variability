@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00293",
+ "groups": [
+  {
+   "group_id": "R00293_g02",
+   "figure_id": "Fig 1",
+   "image": "fig_V2_R00293_a.png",
+   "calibration": {
+    "p0": 824,
+    "v0": 0,
+    "p1": 201,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 224,
+   "err_px": 217,
+   "mean": 65.9,
+   "dispersion_value": 1.35,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Figure is a stacked bar in mm3 (not %); NE<12 ischemic cortex = white segment: stack top 224px (115.6) minus non-ischemic gray top 566px (49.7). Dispersion = cap whisker above stack top; whisker on gray segment ~1.2. Hint asked for % area; not shown in figure."
+  }
+ ]
+}

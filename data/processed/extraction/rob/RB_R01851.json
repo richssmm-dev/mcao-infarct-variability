@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01851",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"generated a random number for each number, and sorted all rats according to the generated random number\""
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Inclusion range given (240-280 g, 3-4 months, male); group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding of surgeons or caregivers described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of animals for outcome assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "\"no rats were excluded in this study\"; 5 allocated and N = 5 analysed per group."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results presented for the described methods, including TTC, water content and neurological score."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Five rats per group apparently serve incompatible assays; MCAO controls received no vehicle described."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Infarct volume divided by (1 + water content) as oedema correction, an unusual formula. Temperature only observed postoperatively."
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00971",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse filament MCAO with Ctrl siRNA control, but TTC shown only as representative images (Fig 1a); no infarct volume quantified. Outcomes: apoptosis, caspase-3, neuro score.",
+ "ft_where": "Results; Fig 1a, Fig 4",
+ "study": {
+  "doi": "10.1007/s00441-015-2347-9",
+  "first_author": "Guo",
+  "year": 2016,
+  "country": "China",
+  "journal": "Cell and Tissue Research",
+  "funding_source": "National Natural Science Foundation of China (81200902, 31271248)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

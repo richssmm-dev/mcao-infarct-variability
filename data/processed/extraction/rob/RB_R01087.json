@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01087",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into three groups'; method not described; genotype not randomisable."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male mice, 6-8 weeks, 18-22 g; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "low",
+   "support": "'half of them were randomly chosen to measure the infarct volume by TTC'."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded observer stated for neurological score only, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "12 per group analysed; deaths, exclusions and replacements never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No mortality reported; infarct measured in only 6 per group."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Blinded assessment credited for neurological score only. Sodium pentobarbital anaesthesia."
+}

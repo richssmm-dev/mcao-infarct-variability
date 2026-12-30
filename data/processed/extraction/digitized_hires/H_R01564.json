@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01564",
+ "groups": [
+  {
+   "group_id": "R01564_g01",
+   "figure_id": "Fig 6G (Model, Day 3)",
+   "image": "fig_R01564_G2_H.png",
+   "page": 12,
+   "dpi": 600,
+   "calibration": {
+    "p0": 3454.4,
+    "v0": 60,
+    "p1": 3996.8,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 3471.9,
+   "err_px": 13.0,
+   "mean": 58.06,
+   "dispersion_value": 1.44,
+   "dispersion_type": "SD (per legend)",
+   "px_per_errorbar": 13.0,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Vector PDF: coordinates taken from the exact path geometry (page units converted to 600 dpi px). Cap-centre convention; error bar half-range = (lower cap centre - upper cap centre)/2; bar top = outline centre line. Previous 1.67 differs by 14%."
+  },
+  {
+   "group_id": "R01564_g02",
+   "figure_id": "Fig 6G (Model, Day 5)",
+   "image": "fig_R01564_G2_H.png",
+   "page": 12,
+   "dpi": 600,
+   "calibration": {
+    "p0": 3454.4,
+    "v0": 60,
+    "p1": 3996.8,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 3541.3,
+   "err_px": 5.4,
+   "mean": 50.38,
+   "dispersion_value": 0.6,
+   "dispersion_type": "SD (per legend)",
+   "px_per_errorbar": 5.4,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Vector PDF: coordinates taken from the exact path geometry (page units converted to 600 dpi px). Cap-centre convention; error bar half-range = (lower cap centre - upper cap centre)/2; bar top = outline centre line. Previous 0.74; re-reading gives 0.60."
+  }
+ ]
+}

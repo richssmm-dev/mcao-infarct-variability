@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01620",
+ "groups": [
+  {
+   "group_id": "R01620_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C (agomir-NC bar, third column after Sham and MCAO)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01620_Fig1_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 469,
+    "v0": 0,
+    "p1": 340,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 364,
+   "err_px": 359,
+   "mean": 32.56,
+   "dispersion_value": 1.55,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume %",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution image (762x543); bar tops read by eye on grid, +/-1 unit uncertainty."
+  },
+  {
+   "group_id": "R01620_g02",
+   "figure_id": "Fig 1C",
+   "panel": "C (MCAO untreated bar, '-')",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01620_Fig1_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 469,
+    "v0": 0,
+    "p1": 340,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 364,
+   "err_px": 357,
+   "mean": 32.56,
+   "dispersion_value": 2.17,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume %",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution image; bars start at zero."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01094",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO-R model group (untreated) exists and TTC was done, but infarct volume is described only qualitatively; no numeric values, table or figure for infarct volume.",
+ "ft_where": "Results 2.2 (infarct volume); Tables 1-6",
+ "study": {
+  "doi": "10.3969/j.issn.1673-4254.2017.08.08",
+  "first_author": "Tan",
+  "year": 2017,
+  "country": "China",
+  "journal": "Journal of Southern Medical University",
+  "funding_source": "NSFC 81603523; Anhui University Natural Science Key Project KJ2016A404; National Science and Technology Support Program 2012BAI26B00",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "random number table",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes (model success criteria)",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

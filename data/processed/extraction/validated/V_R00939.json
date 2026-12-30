@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00939",
+ "groups": [
+  {
+   "group_id": "R00939_g01",
+   "figure_id": "Fig. 3A",
+   "image": "data/raw/pdf_pages/fig_R00939_g01_V.png",
+   "calibration": {
+    "p0": 749,
+    "v0": 0,
+    "p1": 41,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 143,
+   "err_px": 101,
+   "mean": 342.4,
+   "dispersion_value": 23.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Page thumbnails showed legend/text incidentally; measured from figure. Bar A (EP-, MCAO+)."
+  }
+ ]
+}

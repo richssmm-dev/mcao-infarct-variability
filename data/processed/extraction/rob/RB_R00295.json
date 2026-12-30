@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00295",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation method stated"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male SD rats 298±24.2 g, 8-9 weeks; physiology not significantly different"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Allocation concealment not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing arrangement not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"Operators were blinded to the drug identity\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for outcome assessment not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All measurements were carried out in a condition-blinded manner\" (stated in motor test section)"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "402 rats; group n given as ranges; no deaths or exclusions reported"
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "H&E infarct analysis at 14 days described in Methods, result not reported"
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Many dose experiments with small, variable groups (n=3-11)"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Zoletil (tiletamine, NMDA antagonist) scored like ketamine. Blinded induction inferred from operators blinded to drug identity."
+}

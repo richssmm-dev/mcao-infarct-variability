@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01446",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomized into 4 experimental groups at day 7\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "No baseline differences in lesion volume (P=0.705) or treadmill velocity (P=0.475)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "\"Selected animals\" used for ASL and histology; selection method not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described; lesions traced manually."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Inclusion rate about 40%, yet excluded numbers not reported and counts do not reconcile."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Treadmill, MRI volume, ASL and capillary results reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Only lesions 300±60 mm3 at day 7 included, artificially narrowing control variability."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Ketamine/xylazine; all rats on daily cyclosporine A. Infarct volume first measured at day 7."
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01106",
+ "groups": [
+  {
+   "group_id": "R01106_g01",
+   "figure_id": "Fig 3B",
+   "image": "fig_R01106_g01_V.png",
+   "calibration": {
+    "p0": 458,
+    "v0": 0,
+    "p1": 196,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 245,
+   "err_px": 223,
+   "mean": 20.3,
+   "dispersion_value": 22.4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "dispersion_value is the error-bar end (upper cap), not SEM width; SEM about 2.1"
+  }
+ ]
+}

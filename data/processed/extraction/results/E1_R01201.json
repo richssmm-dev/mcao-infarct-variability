@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01201",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO with PBS control, but no infarct volume or size reported; outcomes are angiogenesis immunostaining, mRNA and protein levels.",
+ "ft_where": "Methods, Results, figure legends (full text)",
+ "study": {
+  "doi": "",
+  "first_author": "Sheikh",
+  "year": null,
+  "country": "Japan",
+  "journal": "",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

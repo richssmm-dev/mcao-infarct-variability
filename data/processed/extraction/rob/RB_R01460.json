@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01460",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"All rats were randomly assigned\" to groups; method not specified. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats, 220-250 g; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Standard environment only; no random housing."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons/caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"infarct volume calculation was performed blindly with Image-Pro Plus\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Six rats per group stated; deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "TTC, TUNEL and caspase-3 described and reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Text says three groups but lists five; results \"mean ± SD of three independent experiments\" with n=6 rats."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Source PDF. Ethics approval stated only for human blood samples, none for rats. Isoflurane. 2 h MCAO, TTC at 24 h; control = I/R and I/R+siNC."
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01010",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation not mentioned."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Sex and 9-13 weeks given; weight and comparability not reported; mice from different breeders."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'surgery, behavioral tests... performed by investigators blinded to the experimental conditions'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'infarct-volume quantification... performed by investigators blinded'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Surgical mortality 7-8%, but deaths per group not given; group n varies 7-12."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Authors hold shares in Omeros, which co-funded and markets the MASP-2 inhibitor."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Temperature and anaesthetic not in main text; surgical details deferred to an additional file not available here."
+}

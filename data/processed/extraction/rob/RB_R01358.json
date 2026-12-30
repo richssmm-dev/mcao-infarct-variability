@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01358",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animals were randomly assigned to vehicle or GC7 groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8-10 weeks, 25-30 g; no between-group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random cage or rack placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"treatments and all outcome assessments... performed by investigators blinded\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"all outcome assessments that were performed by investigators blinded\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "CBF exclusion criteria stated, numbers excluded not reported; group n varies 7-14."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, rotarod, survival and water maze results all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear additional problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Anaesthetic and intraoperative temperature control not reported. Two occlusion durations (30 and 60 min)."
+}

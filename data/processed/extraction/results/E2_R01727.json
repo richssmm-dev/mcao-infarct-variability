@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01727",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Permanent MCAO mice, but infarct size appears only in Supplemental Fig. 3 (not provided); main text reports gut outcomes. Control infarct data and n unverifiable.",
+ "ft_where": "Results (Sympathetic denervation section) mentions infarct size in Supplemental Fig. 3",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": 2023,
+  "country": "Australia",
+  "journal": "Translational Stroke Research",
+  "funding_source": "NHMRC (GNT1184517), National Heart Foundation (102796), CSL Centenary Fellowship",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "yes",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

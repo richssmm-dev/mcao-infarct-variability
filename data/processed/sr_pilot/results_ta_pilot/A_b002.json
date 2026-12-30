@@ -1,0 +1,233 @@
+{
+ "label": "A:b002@71e8c97f9e9574febcc8d1a48a36894e587258a9bc300563c5180fb38864b76d",
+ "decisions": [
+  {
+   "id": "R00040",
+   "d": "include",
+   "code": "INC",
+   "why": "Permanent MCAO mice, knockout and ABL treatment, infarct volume"
+  },
+  {
+   "id": "R00041",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAo with MCAo control group, infarct by MRI"
+  },
+  {
+   "id": "R00042",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with intervention groups, infarct volume"
+  },
+  {
+   "id": "R00043",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, ROCK2 mutant versus wild-type, infarct size"
+  },
+  {
+   "id": "R00044",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with no-exercise control, infarct volume"
+  },
+  {
+   "id": "R00045",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, I/R group comparison, infarct volume"
+  },
+  {
+   "id": "R00046",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse thrombin-embolic MCAO with non-treated MCAO comparison"
+  },
+  {
+   "id": "R00047",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with MCAO group and treatment, infarct volume"
+  },
+  {
+   "id": "R00048",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO atorvastatin, lesion volume measured"
+  },
+  {
+   "id": "R00049",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO model characterisation, infarct variability, MRI"
+  },
+  {
+   "id": "R00050",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 1-h MCAo fenofibrate, infarct size"
+  },
+  {
+   "id": "R00051",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO with MCAO group, infarct size"
+  },
+  {
+   "id": "R00052",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat MCAO TTC analysis software; unclear whether control groups exist"
+  },
+  {
+   "id": "R00053",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with vehicle group, infarct volume"
+  },
+  {
+   "id": "R00054",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO and saline+MCAO groups, TTC infarct area"
+  },
+  {
+   "id": "R00055",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model group, TTC infarct areas"
+  },
+  {
+   "id": "R00056",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAO with saline group, infarct volume"
+  },
+  {
+   "id": "R00057",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia model"
+  },
+  {
+   "id": "R00058",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with vehicle-treated controls, infarct volume"
+  },
+  {
+   "id": "R00059",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, two anaesthesia groups compared, infarct size"
+  },
+  {
+   "id": "R00060",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO infarct volume with amiloride analogs"
+  },
+  {
+   "id": "R00061",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat MCAO, all groups appear treated; control group unclear"
+  },
+  {
+   "id": "R00062",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO with infarct volume, treatment comparison"
+  },
+  {
+   "id": "R00063",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, dose groups, infarct volume"
+  },
+  {
+   "id": "R00064",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO, knockout versus wild-type, lesion volume"
+  },
+  {
+   "id": "R00065",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAO with control group, TTC infarct"
+  },
+  {
+   "id": "R00066",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R treatment study, infarct area"
+  },
+  {
+   "id": "R00067",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R saline-treated control, MRI lesion volume"
+  },
+  {
+   "id": "R00068",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, lipoic acid, infarct volume"
+  },
+  {
+   "id": "R00069",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCA ligation model comparison, infarct size"
+  },
+  {
+   "id": "R00070",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R with MCAO group, infarct volume"
+  },
+  {
+   "id": "R00071",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with vehicle group, infarction measured"
+  },
+  {
+   "id": "R00072",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, ischemic control, TTC infarct volume"
+  },
+  {
+   "id": "R00073",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO atorvastatin versus nontreated, infarct volume"
+  },
+  {
+   "id": "R00074",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO TXNIP knockdown, TTC infarct"
+  },
+  {
+   "id": "R00075",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombotic mouse model, not MCAO"
+  },
+  {
+   "id": "R00076",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO ATRA treatment, infarct volume"
+  },
+  {
+   "id": "R00077",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with TREM2 manipulation, infarct volume"
+  }
+ ]
+}

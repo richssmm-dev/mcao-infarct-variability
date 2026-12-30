@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01945",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Rat 2 h MCAO, saline I/R control infarct 43.42% in text (n=5, SD stated), but per-group SD not given in text; likely only in Fig 5B (not available); unit 'relative to sham' odd.",
+ "ft_where": "Methods 2.9; Results 3.7; Fig 5A,B",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

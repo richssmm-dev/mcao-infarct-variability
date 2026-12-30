@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01227",
+ "groups": [
+  {
+   "group_id": "R01227_g01",
+   "figure_id": "Fig 6B",
+   "image": "fig_R01227_g01_H.png",
+   "page": 18,
+   "dpi": 600,
+   "calibration": {
+    "p0": 576.5,
+    "v0": 0,
+    "p1": 12.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 210.5,
+   "err_px": 186.5,
+   "mean": 32.45,
+   "dispersion_value": 2.12,
+   "dispersion_type": "SEM (assumed bar error)",
+   "px_per_errorbar": 24,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Vehicle bar; centre of bar-top outline to centre of cap line (cap 4 px thick). Outer edge of cap would give 2.6."
+  }
+ ]
+}

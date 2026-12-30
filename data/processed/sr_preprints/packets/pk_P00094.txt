@@ -1,0 +1,291 @@
+EXTRACTION BATCH pk_P00094 -- 12 preprints: P00094 .. P00107
+
+### P00094 | 2021 | Research Square | 10.21203/rs.3.rs-239267/v1
+TI: Janus Kinase Inhibition Ameliorates Cerebral Ischemic Injury and Neuroinflammation through Reducing NLRP3 Inflammasome Activation via JAK2/STAT3 Pathway Inhibition
+
+[species]
+  @1562 Rux was applied to MCAO mice.
+  @3670 Rux induced infarct size, neurological deficits and cerebral edema in mice after MCAO.
+  @3776 TTC-stained slices showing infarction in vehicle- and Rux-treated mice.
+[unit]
+  @3881 infarct size was presented as a percentage of the contralateral hemisphere size 3 days after stroke.
+[dispersion]
+  @6544 The data are shown as the fold change compared with the sham.
+  @6992 Mean ± SD, n = 5/group.
+[groups_and_n]
+  @3776 TTC-stained slices showing infarction in vehicle- and Rux-treated mice.
+[infarct_values]
+  @3881 infarct size was presented as a percentage of the contralateral hemisphere size 3 days after stroke.
+
+### P00095 | 2021 | Research Square | 10.21203/rs.3.rs-297082/v1
+TI: Up-regulation of miR-499a-5p decreases cerebral ischemia/reperfusion injury by targeting PDCD4
+
+[species]
+  @6360 in the lower extremities in rats (Chen et al.
+  @9595 depth of anesthesia, the brains of rats from different groups were quickly removed for further analysis.
+  @28228 the rat brain tissues after MCAO.
+[occlusion]
+  @9184 a heparinized intraluminal silicon-coated filament (diameter 0.
+  @9389 After 2 h occlusion, the filament was slowly withdrawn, with subsequent 24 h of reperfusion.
+  @9494 the sham group underwent the same operations with the exception of the filament insertion.
+[duration]
+  @9389 After 2 h occlusion, the filament was slowly withdrawn, with subsequent 24 h of reperfusion.
+[permanence]
+  @9389 After 2 h occlusion, the filament was slowly withdrawn, with subsequent 24 h of reperfusion.
+  @10499 reperfusion, frozen at -20 °C for 30 min and then cut into 1.
+  @29962 pathogenesis of ischemic brain injury and the subsequent reperfusion damage (He et al.
+[dispersion]
+  @18239 All quantitative data were presented as mean ± SD of three independent experiments.
+  @44179 Each value represented mean ± SD of three independent experiments.
+[groups_and_n]
+  @43846 with Sham as control (n = 6 per group).
+  @44609 MCAO treatment, with Sham as control (n = 6 per group).
+  @48487 treatment, with Sham as control (n = 6 per group).
+[infarct_values]
+  @10602 The sections were incubated in 2% TTC solution (Sigma-Aldrich, St.
+  @48292 Knockdown of PDCD4 reduced the infarct damage and cortical neuron apoptosis caused by I/R injury.
+
+### P00096 | 2021 | Research Square | 10.21203/rs.3.rs-34911/v4
+TI: Rosiglitazone Protects Blood-Brain Barrier Integrity Following Ischemic Stroke by Reducing MMP-9 Expression Through a Caveolin-1-Dependent Pathway.
+
+[species]
+  @5370 group (24 rats).
+  @6120 Animal model of MCAO was established in SD rats as Longa et al.
+  @6648 rats should be maintained at 37±0.
+[occlusion]
+  @6537 the monofilament was withdrawn slowly to allow for 22 hours of reperfusion.
+  @6751 the same surgery except for the filament insertion.
+  @27664 craniectomy in rats.
+[duration]
+  @6537 the monofilament was withdrawn slowly to allow for 22 hours of reperfusion.
+  @8901 At 24 hours after MCAO, the brains were removed after perfusion with 0.
+  @10330 After 22 hours of reperfusion, rats in each group were intraperitoneally injected with 10% chloral hydrate.
+[permanence]
+  @6537 the monofilament was withdrawn slowly to allow for 22 hours of reperfusion.
+  @10330 After 22 hours of reperfusion, rats in each group were intraperitoneally injected with 10% chloral hydrate.
+  @15127 ischemia-reperfusion injury.
+[anaesthesia]
+  @10330 After 22 hours of reperfusion, rats in each group were intraperitoneally injected with 10% chloral hydrate.
+[dispersion]
+  @11888 Data were presented as mean ± SD.
+  @33241 Data are presented as the mean ± SD.
+[groups_and_n]
+  @32815 (n = 24;*Compared with the sham group, P<0.
+[infarct_values]
+  @1482 infarction volume was observed by staining with 2, 3, 5-triphenyltetrazolium chloride.
+  @33000 Effects of RSG and RSG + Daidzin (caveolin-1 antagonists) on the infarct volume of rats.
+
+### P00097 | 2021 | Research Square | 10.21203/rs.3.rs-375724/v1
+TI: Inflammasome Regulation at the Level of Cellular and Molecular Function affect by Recombinant Tissue Plasminogen Activator and Exosomes Treatment in Ischemic Stroke Animal Model
+
+[species]
+  @907 induced in 25 adult male Wistar rats.
+  @8815 After separating the rats' brains from the skull, they were fixed overnight.
+  @14599 MCAO induced rats after 1 week of model induction.
+[occlusion]
+  @7353 external carotid artery into the right internal carotid artery (Doccol Corp.
+[permanence]
+  @28601 transient focal cerebral ischemia in Wistar rats.
+[dispersion]
+  @30157 means and standard error of the mean (mean ± SEM).
+  @30540 represented as the means and standard error of the mean (mean ± SEM).
+  @31293 data are represented as the means and standard error of the mean (mean ± SEM).
+[infarct_values]
+  @9425 the cells around the peri-infarct were counted by the ImageJ software (version 1.
+  @22555 competent therapy to reduce inflammation in rats after the onset of infarction (13).
+
+### P00098 | 2021 | Research Square | 10.21203/rs.3.rs-412365/v1
+TI: Celastrol Exerts Neuroprotective Effect via Directly Binding to Hmgb1 Protein in Cerebral Ischemic Reperfusion
+
+[species]
+  @9030 Rat primary cortical neurons isolation and RAW 264.
+  @17155 mouse, 1:5000) for 2 h at room temperature.
+  @24466 volume in rat permanent cerebral ischemic model [6, 7].
+[occlusion]
+  @21947 The Sham group did the same steps without inserting the filament.
+[permanence]
+  @2843 NF-κB and directly binding to HMGB1 in cerebral ischemic reperfusion injury.
+  @4069 ischemic-reperfusion (I/R) injury and specific binding protein targets.
+  @24466 volume in rat permanent cerebral ischemic model [6, 7].
+[anaesthesia]
+  @21621 overnight were anesthetized with continuous supply of 3% isoflurane + 95% oxygen mixture.
+[dispersion]
+  @22833 Data were presented as the mean ± SEM.
+  @59019 Error bars represent SEM.
+[groups_and_n]
+  @59106 Model group, One-way analysis of variance was used (n=8, Nissl staining n=3).
+[infarct_values]
+  @2660 in vitro and decreased cerebral infarction in vivo by targeting HSP70 and NF-κB.
+
+### P00099 | 2021 | Research Square | 10.21203/rs.3.rs-421529/v1
+TI: Exosomes derived from bone marrow mesenchymal stem cells promote angiogenesis via transfer of miR-21-5p after cerebral ischemia in mice
+
+[species]
+  @7142 Technology, Hangzhou, China) from the femurs and tibias of rats.
+  @19701 and the corner test were performed at 1, 3, 7 and 14 days after MCAO in mice.
+  @20105 observed in all groups of mice, except the sham-operated group.
+[occlusion]
+  @9850 of ischemia, the suture was carefully and slowly withdrawn.
+  @9948 surgery without inserting a suture.
+[permanence]
+  @4341 level and transient [11, 12].
+  @25276 endothelial cells and played an antiapoptotic role in cerebral ischemia/reperfusion injury [39].
+  @25386 BMSC-Exos could protect against myocardial ischemia reperfusion injury [40, 41].
+[dispersion]
+  @43617 Values are presented as mean ±SD (n=12).
+  @43818 Values are presented as mean ±SD (n=8).
+  @44438 Values are presented as mean ±SD (n=3).
+[infarct_values]
+  @5516 MiR-21-5p notably promoted local neovascularization in myocardial infarction model [25].
+
+### P00100 | 2021 | Research Square | 10.21203/rs.3.rs-434590/v1
+TI: Blocking A1 astrocyte conversion with semaglutide attenuates blood-brain barrier disruption in mice after middle cerebral artery occlusion
+
+[species]
+  @1268 Adult male ICR mice (n = 78) were subjected to 90-minute transient middle cerebral artery occlusion.
+  @1570 intraperitoneally injected into the mice to inhibit A1 astrocyte.
+  @2154 neuroinflammation were reduced in the semaglutide treated mice.
+[occlusion]
+  @8428 The inserted suture length was about 0.
+  @8695 performed by withdrawing the suture 90 minutes after occlusion.
+[duration]
+  @8695 performed by withdrawing the suture 90 minutes after occlusion.
+[permanence]
+  @1268 Adult male ICR mice (n = 78) were subjected to 90-minute transient middle cerebral artery occlusion.
+  @7735 tMCAO with semaglutide treated group (n=26).
+  @7880 The mouse model of tMCAO was established using a method described previously [18].
+[anaesthesia]
+  @8002 5-2% isoflurane in a mixture of oxygen/nitrous oxide (30%/70%).
+[dispersion]
+  @20240 All data were expressed as mean±standard error of the mean (SEM), and two-tail p<0.
+  @47147 Data are mean±SEM, n=4-5 per group.
+  @48131 Data are mean±SEM, n=4 per group, *p<0.
+[infarct_values]
+  @13255 ΔSn and ΔSn+1 represent the infarct areas of two adjacent sections.
+  @49231 semaglutide treated tMCAO mice following 3 (a, infarct) and 28 days (b, atrophy) of tMCAO.
+
+### P00102 | 2021 | Research Square | 10.21203/rs.3.rs-538353/v1
+TI: Blocking PSD-93-CX3CL1 Interaction Promotes Phenotypic Polarization Transformation of Microglia During Acute Ischemic Stroke Injury
+
+[species]
+  @8918 9070001201, RWD company, Shenzhen, China) was inserted into the right middle cerebral artery of mice.
+  @9334 During the surgery, mice rectal temperature was maintained at 37 ± 0.
+  @9432 group, mice received the same surgical procedures without occluding the carotid arteries.
+[duration]
+  @2261 increased from beginning at 6 hours after reperfusion and most peaked at 24 h after reperfusion.
+  @11579 assigned to receive DMSO or GW280264x nanoparticle treatment 30 min before MCAO surgery.
+[permanence]
+  @1747 different time points in transient MCAO model.
+  @2261 increased from beginning at 6 hours after reperfusion and most peaked at 24 h after reperfusion.
+  @2462 after reperfusion.
+[anaesthesia]
+  @8520 isoflurane in a 30% O2/68.
+[dispersion]
+  @20138 Data were presented as mean ± standard error of the mean (SEM).
+[groups_and_n]
+  @47638 Tat-CX3CL1(357-395aa) group versus DMSO group, n=5.
+  @47828 Tat-CX3CL1 (357-395aa) group versus DMSO group, n=8-17.
+  @48129 versus DMSO group, n=5.
+  @48318 versus DMSO group, n=5.
+  @50212 0001, Tat-CX3CL1 (357-395aa) group versus I/R group, n=5.
+[infarct_values]
+  @3373 Inflammatory responses induced by microglia polarization exacerbate the cerebral infarction[5].
+  @11886 TTC staining was performed as described previously[15] .
+  @12299 stained with 2% TTC (2,3,5-triphenyltetrazolium chloride) (Catalog No.
+  @12623 The infarct area ratio was analyzed by image pro Plus6.
+  @47723 improvement in neurological function after cerebral infarction in Tat-CX3CL1 (357-395aa) group.
+  @47937 (E) Tat-CX3CL1 (357-395aa) reduced the water content of brain tissue after infarction.
+  @49328 Iba1+ CD68+ cells in the peri-infarct areas of cortex and striatum respectively.
+
+### P00103 | 2021 | Research Square | 10.21203/rs.3.rs-583166/v1
+TI: The Network Regulation of Yiqi Jiedu Formulae Against Cerebral Ischemia Based on Central-periphery Inflammation System
+
+[species]
+  @1019 Results:Herein, Message RNA chips were used to scan whole genome of stroke-model rats.
+  @2695 occlusion (MCAO) model rats[1].
+  @6221 rats, were profiled using gene chip.
+[permanence]
+  @14061 Stroke is the leading cause of death and permanent disability worldwide[12].
+  @31169 transient global cerebral ischemia.
+  @34752 core and penumbra after transient focal cerebral ischemia in rats.
+[infarct_values]
+  @32136 Group EAIS: Effect of a novel free radical scavenger, edaravone (MCI-186), on acute brain infarction.
+
+### P00105 | 2021 | Research Square | 10.21203/rs.3.rs-651228/v1
+TI: Inhibition of Notch1 Signal Promotes Brain Recovery by Modulating Glial Activity
+
+[species]
+  @1829 Compared with control rats, MRI data showed brain recovery in ipsilateral STR but not CTX.
+  @2229 that in control rats but shows no difference in cortical peri-lesions between control and treated rats.
+  @8038 stage, rats were subjected to MCAO, treated by i.
+[occlusion]
+  @8966 filament was withdrawn from the ICA to allow reperfusion.
+[permanence]
+  @8966 filament was withdrawn from the ICA to allow reperfusion.
+[dispersion]
+  @16521 05 and data were presented as mean ± SD.
+[groups_and_n]
+  @1607 were treated with DAPT (n=5) or act as control with no treatment (n=5).
+  @39197 and NeuN(+) cells in the ischemia area of CTX in control (C, C1, C2) and DAPT treated rats (D, D1, D2).
+[infarct_values]
+  @6781 function after cerebral cortical infarction with reduced astrocytic activation [31].
+  @21350 H1) and ischemic core (Fig.
+  @21589 6A, B) and ischemic core (Fig.
+  @25115 roles within ischemic core and boundary [38].
+  @25779 infarct and that regulate the peri-infarct area after stroke [2].
+  @30696 Notch-1 in the Peri-Infarct Area After Stroke.
+  @39197 and NeuN(+) cells in the ischemia area of CTX in control (C, C1, C2) and DAPT treated rats (D, D1, D2).
+
+### P00106 | 2021 | Research Square | 10.21203/rs.3.rs-657177/v1
+TI: Electroacupuncture Pretreatment Attenuates Cerebral Ischemia-Reperfusion Injury through Transient Receptor Potential Vanilloid 1-Mediated Anti-Apoptosis via Inhibiting NF-kB Signaling Pathway
+
+[species]
+  @1545 2 h followed by reperfusion for 6 h in rats.
+  @2163 curbed TRPV1 expression in MCAO rats.
+  @2462 pretreatment-evoked neuroprotective effect in MCAO rats.
+[occlusion]
+  @8355 nylon suture with a rounded tip coated with silicone rubber (2032/2432A5, Beijing Cinontech Co.
+[duration]
+  @1545 2 h followed by reperfusion for 6 h in rats.
+  @10185 and SP6 acupoints for 1 h prior to MCAO model.
+  @40692 tissue section in the different groups at 6 h after reperfusion.
+[permanence]
+  @1545 2 h followed by reperfusion for 6 h in rats.
+  @2659 NF-κB signaling pathway, thereby protecting MCAO rats from cerebral ischemia-reperfusion injury.
+  @3573 reperfusion injury (CIRI) [3].
+[anaesthesia]
+  @8250 Briefly, rats received intraperitoneal anesthesia with 5% chloral hydrate (0.
+[dispersion]
+  @15057 Results were presented as the mean ± SD.
+  @41989 expressed as mean ± SD).
+  @43509 MCAO; n = 5/group, data were expressed as mean ± SD).
+[infarct_values]
+  @25867 capsaicin (a TRPV1 agonist) increased the infarct volume after the induction of permanent MCAO [39].
+
+### P00107 | 2021 | Research Square | 10.21203/rs.3.rs-687096/v1
+TI: Blocking PSD-93-CX3CL1 Interaction Promotes the Phenotypic Transformation of Microglia During Acute Ischemic Stroke
+
+[species]
+  @1498 Middle cerebral artery occlusion (MCAO) model was established in male C57BL/6 mice.
+  @6194 mouse anti-Neurofilament H (NF-H) (SMI32; catalog number: 801701, BioLegend, San Diego, CA, USA).
+  @6497 Alexa Flour 488 goat anti-mouse IgG (catalog number: ab150113, Abcam company, Cambridge, UK).
+[permanence]
+  @3538 reperfusion [7, 8].
+  @15272 expression of M1/M2 type inflammatory factors at different time points after ischemia/reperfusion.
+  @24315 I/R, ischemia/reperfusion; BBB, blood-brain barrier.
+[groups_and_n]
+  @35521 Tat-CX3CL1 (357-395aa) group versus DMSO group, n=5.
+  @35812 group versus DMSO group, n=5.
+  @36032 05, Tat-CX3CL1 (357-395aa) group versus DMSO group, n=8-17.
+  @36702 CX3CL1 (357-395aa) group versus DMSO group, n = 5.
+  @37225 0001, Tat-CX3CL1 (357-395aa) group versus DMSO group, n=5.
+  @37624 0001, Tat-CX3CL1 (357-395aa) group versus DMSO group, n=5.
+[infarct_values]
+  @5065 CX3CL1 and attenuate cerebral infarct volume[17], but the underlying mechanism remains elusive.
+  @8562 TTC staining was performed as described previously [15] .
+  @8702 Brain slices were stained with 2% TTC (Catalog No.
+  @14615 infarction at the time point of 7d after cerebral infarction.
+  @17717 edema after infarction (Fig 1C, D).
+  @35627 (D) Tat-CX3CL1 (357-395aa) reduced the water content of brain tissues after infarction.
+  @35903 function after cerebral infarction in Tat-CX3CL1 (357-395aa) group.
+  @37086 Iba1+ CD68+ cells in the peri-infarct areas of cortex and striatum.

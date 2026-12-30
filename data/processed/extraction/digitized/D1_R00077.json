@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00077",
+ "groups": [
+  {
+   "group_id": "R00077_g04",
+   "figure_id": "Fig 6",
+   "panel": "section -0.3 mm, saline marker",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00077_f6_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 485,
+    "v0": 0,
+    "p1": 35,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 126,
+   "err_px": 114,
+   "mean": 39.89,
+   "dispersion_value": 1.33,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.85,
+   "note": "Marker centre; SEM error bar (upper end used). Legend n=10."
+  }
+ ]
+}

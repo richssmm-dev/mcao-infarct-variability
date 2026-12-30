@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00282",
+ "groups": [
+  {
+   "group_id": "R00282_g01",
+   "figure_id": "Fig 2D",
+   "panel": "D (DWI, 1 day, control)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00282_g01_S.png",
+   "page": 5,
+   "calibration": {
+    "p0": 1250,
+    "v0": 0,
+    "p1": 93,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 381.3,
+   "dispersion_value": 9.7,
+   "dispersion_type": "SEM (not stated)",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Axis mm3; control bar 1 d ~381, matches prior"
+  }
+ ]
+}

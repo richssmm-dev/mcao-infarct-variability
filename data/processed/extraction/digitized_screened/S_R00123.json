@@ -1,0 +1,212 @@
+{
+ "screen_id": "R00123",
+ "groups": [
+  {
+   "group_id": "R00123_g03",
+   "figure_id": "Fig 4a total lesion volume",
+   "panel": "a Total, Vehicle bar",
+   "image": "fig_R00123_p4.png",
+   "page": 4,
+   "calibration": {
+    "p0": 290,
+    "v0": 0,
+    "p1": 122,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean": 151,
+   "dispersion_value": 21.5,
+   "dispersion_type": "SEM",
+   "unit": "Lesion Volume (mm3)",
+   "value_source": "text",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Text gives 151 mm3 (mislabelled cortical; matches Fig 4a total bar ~153); vehicle groups of three separate delayed-treatment experiments, 24 h"
+  },
+  {
+   "group_id": "R00123_g04",
+   "figure_id": "Fig 4a total lesion volume",
+   "panel": "a Total, Vehicle bar",
+   "image": "fig_R00123_p4.png",
+   "page": 4,
+   "calibration": {
+    "p0": 290,
+    "v0": 0,
+    "p1": 122,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean": 204,
+   "dispersion_value": 23.0,
+   "dispersion_type": "SEM",
+   "unit": "Lesion Volume (mm3)",
+   "value_source": "text",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Text gives 204 mm3 (matches Fig 4a bar ~206); vehicle groups of three separate delayed-treatment experiments, 24 h"
+  },
+  {
+   "group_id": "R00123_g05",
+   "figure_id": "Fig 4a total lesion volume",
+   "panel": "a Total, Vehicle bar",
+   "image": "fig_R00123_p4.png",
+   "page": 4,
+   "calibration": {
+    "p0": 290,
+    "v0": 0,
+    "p1": 122,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean": 213,
+   "dispersion_value": 11.2,
+   "dispersion_type": "SEM",
+   "unit": "Lesion Volume (mm3)",
+   "value_source": "text",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Text gives 213 mm3 (matches Fig 4a bar ~214); vehicle groups of three separate delayed-treatment experiments, 24 h"
+  },
+  {
+   "group_id": "R00123_g06",
+   "figure_id": "Fig 1 total",
+   "panel": "Fig 1 black Total bar, 2 h",
+   "image": "fig_R00123_p3.png",
+   "page": 3,
+   "calibration": {
+    "p0": 270,
+    "v0": 0,
+    "p1": 90,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean": 11.4,
+   "dispersion_value": 4.5,
+   "dispersion_type": "SEM",
+   "unit": "Lesion Volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Correct panel/bar (Total, black). Untreated time-course group killed 2 h after MCAO (study 1), not a 24 h endpoint control; low values are real, not a misread."
+  },
+  {
+   "group_id": "R00123_g07",
+   "figure_id": "Fig 1 total",
+   "panel": "Fig 1 black Total bar, 4 h",
+   "image": "fig_R00123_p3.png",
+   "page": 3,
+   "calibration": {
+    "p0": 270,
+    "v0": 0,
+    "p1": 90,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean": 27.195,
+   "dispersion_value": 5.815,
+   "dispersion_type": "SEM",
+   "unit": "Lesion Volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Correct panel/bar (Total, black). Untreated time-course group killed 4 h after MCAO (study 1), not a 24 h endpoint control; low values are real, not a misread."
+  },
+  {
+   "group_id": "R00123_g08",
+   "figure_id": "Fig 1 total",
+   "panel": "Fig 1 black Total bar, 6 h",
+   "image": "fig_R00123_p3.png",
+   "page": 3,
+   "calibration": {
+    "p0": 270,
+    "v0": 0,
+    "p1": 90,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean": 60.87,
+   "dispersion_value": 9.755,
+   "dispersion_type": "SEM",
+   "unit": "Lesion Volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Correct panel/bar (Total, black). Untreated time-course group killed 6 h after MCAO (study 1), not a 24 h endpoint control; low values are real, not a misread."
+  },
+  {
+   "group_id": "R00123_g09",
+   "figure_id": "Fig 1 total",
+   "panel": "Fig 1 black Total bar, 8 h",
+   "image": "fig_R00123_p3.png",
+   "page": 3,
+   "calibration": {
+    "p0": 270,
+    "v0": 0,
+    "p1": 90,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean": 70.02,
+   "dispersion_value": 7.635,
+   "dispersion_type": "SEM",
+   "unit": "Lesion Volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Correct panel/bar (Total, black). Untreated time-course group killed 8 h after MCAO (study 1), not a 24 h endpoint control; low values are real, not a misread."
+  },
+  {
+   "group_id": "R00123_g10",
+   "figure_id": "Fig 1 total",
+   "panel": "Fig 1 black Total bar, 12 h",
+   "image": "fig_R00123_p3.png",
+   "page": 3,
+   "calibration": {
+    "p0": 270,
+    "v0": 0,
+    "p1": 90,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean": 100.6,
+   "dispersion_value": 12.25,
+   "dispersion_type": "SEM",
+   "unit": "Lesion Volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Correct panel/bar (Total, black). Untreated time-course group killed 12 h after MCAO (study 1), not a 24 h endpoint control; low values are real, not a misread."
+  },
+  {
+   "group_id": "R00123_g11",
+   "figure_id": "Fig 1 total",
+   "panel": "Fig 1 black Total bar, 18 h",
+   "image": "fig_R00123_p3.png",
+   "page": 3,
+   "calibration": {
+    "p0": 270,
+    "v0": 0,
+    "p1": 90,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean": 120.5,
+   "dispersion_value": 22.6,
+   "dispersion_type": "SEM",
+   "unit": "Lesion Volume (mm3)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Correct panel/bar (Total, black). Untreated time-course group killed 18 h after MCAO (study 1), not a 24 h endpoint control; low values are real, not a misread."
+  }
+ ]
+}

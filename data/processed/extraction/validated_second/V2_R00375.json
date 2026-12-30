@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00375",
+ "groups": [
+  {
+   "group_id": "R00375_g02",
+   "figure_id": "Fig 2",
+   "image": "fig_V2_R00375_a.png",
+   "calibration": {
+    "p0": 608,
+    "v0": 0,
+    "p1": 222,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 497,
+   "err_px": 481,
+   "mean": 71.9,
+   "dispersion_value": 10.4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Striatum, Group II (solid black dotted bar); upper whisker only."
+  }
+ ]
+}

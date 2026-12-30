@@ -1,0 +1,83 @@
+{
+ "screen_id": "R01847",
+ "groups": [
+  {
+   "group_id": "R01847_g01",
+   "figure_id": "Fig. 1C",
+   "panel": "C day 3",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01847_f1d3_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 665,
+    "v0": 30,
+    "p1": 325,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 420,
+   "err_px": 525,
+   "mean": 37.2,
+   "dispersion_value": 2.9,
+   "dispersion_type": "SEM",
+   "n": 9,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.4,
+   "closer_to": "D1",
+   "why_they_differed": "Mean line and caps blurred by dots; D2 underestimated cap",
+   "note": "Upper cap partly hidden by dot (~2.7), lower cap 3.1; 20x upscale; ticks 40@325, 30@665."
+  },
+  {
+   "group_id": "R01847_g03",
+   "figure_id": "Fig. 1C",
+   "panel": "C day 14",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01847_f1d14_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 665,
+    "v0": 30,
+    "p1": 325,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 495,
+   "err_px": 408,
+   "mean": 35.0,
+   "dispersion_value": 2.7,
+   "dispersion_type": "SEM",
+   "n": 9,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D1",
+   "why_they_differed": "Blurred low-res dots; error cap placement differed",
+   "note": "Mean line 495, caps 408 (2.55) and 590 (2.8); 20x upscale."
+  },
+  {
+   "group_id": "R01847_g06",
+   "figure_id": "Fig. 6C",
+   "panel": "C day 7 tMCAO PBS",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01847_f6C_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 972,
+    "v0": 0,
+    "p1": 65,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 586,
+   "err_px": null,
+   "mean": 21.3,
+   "dispersion_value": 1.05,
+   "dispersion_type": "SEM",
+   "n": 3,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.35,
+   "closer_to": "D1",
+   "why_they_differed": "Three overlapping points, error bar unresolved by D1, D2 narrow",
+   "note": "Error bar not separable; mean and SEM computed from 3 read points (23.4, 20.2, 20.2) with n=3."
+  }
+ ]
+}

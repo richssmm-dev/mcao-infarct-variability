@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00293",
+ "groups": [
+  {
+   "group_id": "R00293_g02",
+   "figure_id": "Fig 1",
+   "image": "fig_R00293_g02_V.png",
+   "calibration": {
+    "p0": 1010,
+    "v0": 0,
+    "p1": 180,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 208,
+   "err_px": 200,
+   "mean": 66.1,
+   "dispersion_value": 1.1,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "stacked bar N.E.<12: total 116.0, non-ischemic (grey) 49.9, ischemic (white segment) 66.1; error bar read on top of the total (1.1)"
+  }
+ ]
+}

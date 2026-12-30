@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00099",
+ "groups": [
+  {
+   "group_id": "P00099_g01",
+   "figure_id": "Fig 3d",
+   "panel": "MCAO, day 3",
+   "image": "data/raw/preprint_figures/P00099_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 1780,
+    "v0": 0,
+    "p1": 1365,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 1479,
+   "err_px": 23,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO is the untreated control. The panel reports two time points for every group; day 3 is taken as the earlier one, following the same rule applied to the other multi-timepoint studies in this stratum. The caption gives n = 12 for the behavioural panels and n = 8 for this quantification, both mean +/- SD. Read from a 5x crop."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01783",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Rats were randomly assigned into 3 groups\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male 220-250 g; pre-treatment ADC lesions showed no significant difference between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "MRI and TTC subsets of 8; random selection not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Lesions delineated by two investigators; blinding not mentioned."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "MB group 20 allocated, 2 died, but only 16 assigned to MRI/TTC; 2 unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described in vivo outcomes."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis or pooling problem identified for infarct volume."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Ketamine/xylazine anaesthesia. 6 SAH deaths excluded (4 vehicle, 2 MB). Histology/IHC animal source unclear."
+}

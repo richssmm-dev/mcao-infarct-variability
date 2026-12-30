@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01140",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "All main-text ischemic groups received rt-PA; vehicle-treated WT infarct volumes appear only in Supplementary Fig 2, not provided.",
+ "ft_where": "Results; Fig 1b; Supplementary Fig 2a,b",
+ "study": {
+  "doi": "10.1007/s12975-017-0606-7",
+  "first_author": "Schuhmann",
+  "year": 2018,
+  "country": "Germany",
+  "journal": "Translational Stroke Research",
+  "funding_source": "public",
+  "conflict_of_interest_stated": "declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "yes",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

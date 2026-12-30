@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00858",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "SHR distal clip 15 vs 45 min MCAO methods study; outcomes are NeuN/OX42 ratios and visual SxA scores; no infarct volume or size reported.",
+ "ft_where": "Results, Table 1, Figs 2-3",
+ "study": {
+  "doi": "10.1038/jcbfm.2014.181",
+  "first_author": "Emmrich",
+  "year": 2015,
+  "country": "France",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "EU Grant (EUSTROKE); Theracur Stiftung; MRC",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "no",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

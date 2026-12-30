@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00592",
+ "groups": [
+  {
+   "group_id": "R00592_g01",
+   "figure_id": "Fig 4g",
+   "panel": "g day 4",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00592_Fig4g_D1z.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 168,
+    "v0": 0,
+    "p1": 9,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 131,
+   "err_px": 114,
+   "mean": 37.23,
+   "dispersion_value": 17.11,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Small low-res image; bars read approximately"
+  },
+  {
+   "group_id": "R00592_g02",
+   "figure_id": "Fig 4g",
+   "panel": "g day 14",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00592_Fig4g_D1z.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 168,
+    "v0": 0,
+    "p1": 9,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 122,
+   "err_px": 107,
+   "mean": 46.29,
+   "dispersion_value": 15.09,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Small low-res image; bars read approximately"
+  },
+  {
+   "group_id": "R00592_g03",
+   "figure_id": "Fig 4g",
+   "panel": "g day 28",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00592_Fig4g_D1z.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 168,
+    "v0": 0,
+    "p1": 9,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 134,
+   "err_px": 125,
+   "mean": 34.21,
+   "dispersion_value": 9.06,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.45,
+   "note": "Small low-res image; bars read approximately"
+  },
+  {
+   "group_id": "R00592_g04",
+   "figure_id": "Fig 6b",
+   "panel": "b DMSO-control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00592_Fig6b_D1z.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 183,
+    "v0": 0,
+    "p1": 5,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 128,
+   "err_px": 118,
+   "mean": 43.26,
+   "dispersion_value": 7.86,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Small low-res image; bars read approximately"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00860",
+ "groups": [
+  {
+   "group_id": "R00860_g01",
+   "figure_id": "Fig 1",
+   "panel": "Veh",
+   "image": "data/raw/pdf_pages/fig_R00860_f1_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 468,
+    "v0": 0,
+    "p1": 47,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 181,
+   "err_px": 151,
+   "mean": 136.3,
+   "dispersion_value": 14.3,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bar symmetric; upper end read."
+  },
+  {
+   "group_id": "R00860_g02",
+   "figure_id": "Fig 2a",
+   "panel": "+/+",
+   "image": "data/raw/pdf_pages/fig_R00860_f2a_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 371,
+    "v0": 0,
+    "p1": 95,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 214,
+   "err_px": 180,
+   "mean": 85.33,
+   "dispersion_value": 18.47,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00860_g03",
+   "figure_id": "Fig 2b",
+   "panel": "Vehicle",
+   "image": "data/raw/pdf_pages/fig_R00860_f2b_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 371,
+    "v0": 0,
+    "p1": 95,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 141,
+   "err_px": 114,
+   "mean": 100.0,
+   "dispersion_value": 11.7,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 13,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

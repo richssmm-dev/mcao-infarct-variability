@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01108",
+ "groups": [
+  {
+   "group_id": "R01108_g01",
+   "figure_id": "Fig 2B (chloral hydrate bar)",
+   "image": "fig_R01108_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 271,
+    "v0": 0,
+    "p1": 126.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 145,
+   "err_px": 138.3,
+   "mean": 34.88,
+   "dispersion_value": 1.85,
+   "dispersion_type": "SEM (upper whisker, cap centre)",
+   "px_per_errorbar": 6.7,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Native raster JPG (677 px wide); no gain from higher dpi. Bar-top and cap measured as line centres; tick centres for calibration."
+  }
+ ]
+}

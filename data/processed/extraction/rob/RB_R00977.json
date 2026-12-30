@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00977",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Mice were randomly assigned to receive vehicle' or INCB3344. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8-12 weeks, 26-31 g overall; no per-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'Investigators were blinded to the groups for which each animal was assigned.'"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'Investigators were blinded to the groups for which each animal was assigned.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "5 excluded: 1 inadequate flow, 4 deaths (2 INCB3344, 2 vehicle)."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, including in supplement."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis problem identified; no conflicts declared."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Ketamine/xylazine anaesthesia. Blinding statement is generic; credited for induction and assessment. Per-experiment animal allocation not fully itemised."
+}

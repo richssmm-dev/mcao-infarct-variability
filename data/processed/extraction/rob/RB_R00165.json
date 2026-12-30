@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00165",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Randomly divided' into sham, model and 3-NPA groups; random method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 250–300 g; no group comparison of baseline values reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for TUNEL cell counts, not for infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Exclusion criteria stated but numbers excluded not reported; infarct n not given."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Blood pressure, glucose and blood gas monitoring described but no results reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Discussion says 'distal MCA occlusion', conflicting with intraluminal suture method."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "blinded_assessment scored 0: blinding covers only TUNEL counts, not infarct measurement. OCR text."
+}

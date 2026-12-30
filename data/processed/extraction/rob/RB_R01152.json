@@ -1,0 +1,61 @@
+{
+ "screen_id": "R01152",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Treatments were randomised\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Physiological parameters before and during MCAO \"did not show significant differences between treatment groups\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "\"all procedures were performed while being blinded to treatments\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"all procedures were performed while being blinded to treatments\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Images analysed \"by an operator blind to treatment status\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "17/46 excluded, including 10 for infarct ≤75 mm3 (4 vehicle); truncates control distribution."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes all have reported results."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 7,
+ "notes": "Predetermined exclusion of small infarcts inflates control mean and reduces variance. No competing-interest statement in supplied text."
+}

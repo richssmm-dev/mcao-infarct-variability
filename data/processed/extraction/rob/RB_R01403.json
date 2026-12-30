@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01403",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Allocation to vehicle or MK-801 not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male mice of two sub-strains; no comparison between treatment groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'ROIs were drawn by an observer blinded to the animal groups.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "dMCAO N=21 JaxC57, 32 CRLC57; fewer analysed; no deaths or exclusions explained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Calcium signal and infarct outcomes described are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Inconsistent n (JaxC57 13 vs 14); all authors employed by funder Biogen."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Temperature control is a heating pad; no body temperature values. Permanent distal MCAO."
+}

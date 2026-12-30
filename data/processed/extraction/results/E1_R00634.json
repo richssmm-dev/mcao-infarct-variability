@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00634",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Filament MCAO model-preparation paper; TTC shown only as representative image (Fig 1), no infarct volume or size quantified; outcome is Longa score counts.",
+ "ft_where": "Results 2.4, Figure 1, Table 1",
+ "study": {
+  "doi": "10.3969/j.issn.1673-8225.2011.50.017",
+  "first_author": "Chen",
+  "year": 2011,
+  "country": "China",
+  "journal": "Journal of Clinical Rehabilitative Tissue Engineering Research",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "yes",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

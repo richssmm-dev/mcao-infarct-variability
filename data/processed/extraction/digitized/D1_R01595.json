@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01595",
+ "groups": [
+  {
+   "group_id": "R01595_g01",
+   "figure_id": "Fig 2C",
+   "panel": "MCAO+LV-shNC (3rd bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01595_Fig2C_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 334,
+    "v0": 0,
+    "p1": 20,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 121,
+   "err_px": 85,
+   "mean": 27.13,
+   "dispersion_value": 4.59,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct size (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Upscaled 4x source JPG (low resolution); upper error bar only; legend gives no error-bar type, SD taken from batch."
+  },
+  {
+   "group_id": "R01595_g02",
+   "figure_id": "Fig 1A",
+   "panel": "MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01595_Fig1A_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 571,
+    "v0": 0,
+    "p1": 78,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 238,
+   "err_px": 196,
+   "mean": 33.77,
+   "dispersion_value": 4.26,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct size (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Upscaled 4x source JPG; upper error bar only; legend gives no error-bar type."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01648",
+ "groups": [
+  {
+   "group_id": "R01648_g01",
+   "figure_id": "Fig 5B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01648_i_V.png",
+   "calibration": {
+    "p0": 768,
+    "v0": 0,
+    "p1": 190,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 435,
+   "err_px": 373,
+   "mean": 23.04,
+   "dispersion_value": 4.29,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.9,
+   "note": "vehicle bar"
+  }
+ ]
+}

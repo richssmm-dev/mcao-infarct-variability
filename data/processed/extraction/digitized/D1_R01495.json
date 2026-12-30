@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01495",
+ "groups": [
+  {
+   "group_id": "R01495_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B, MCAO bar",
+   "image": "data/raw/pdf_pages/fig_R01495_fig3B_up_D1.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 779,
+    "v0": 0,
+    "p1": 244,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 475,
+   "err_px": 437,
+   "mean": 28.41,
+   "dispersion_value": 3.55,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Zero baseline; upward error bar."
+  },
+  {
+   "group_id": "R01495_g02",
+   "figure_id": "Fig 3B",
+   "panel": "B, MCAO + LV-Anti-NC bar",
+   "image": "data/raw/pdf_pages/fig_R01495_fig3B_up_D1.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 779,
+    "v0": 0,
+    "p1": 244,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 379,
+   "err_px": 332,
+   "mean": 37.38,
+   "dispersion_value": 4.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Zero baseline; upward error bar."
+  },
+  {
+   "group_id": "R01495_g03",
+   "figure_id": "Fig 5E",
+   "panel": "E, MCAO + LV-oe-NC + LV-NC (light grey bar)",
+   "image": "data/raw/pdf_pages/fig_R01495_fig5E_up_D1.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 895,
+    "v0": 0,
+    "p1": 415,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 557,
+   "err_px": 519,
+   "mean": 35.21,
+   "dispersion_value": 3.96,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Zero baseline; upward error bar; Sham bar not visible."
+  }
+ ]
+}

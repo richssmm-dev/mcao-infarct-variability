@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00960",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"Using a random number list, the rats were randomly assigned\""
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All male, 3 months; no significant body weight difference before surgery (P > 0.05)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Five per group used for infarct; random selection not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded rater stated only for behavioural tests, not for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No deaths after CIMT in CIMT and sham; model group deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct computed as contralateral minus ipsilateral area; sham shows 1.37±5.60%."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment applies to behaviour only, so scored 0 for infarct. Infarct measured at 22 days."
+}

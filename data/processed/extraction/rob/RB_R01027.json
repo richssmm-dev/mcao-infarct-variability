@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01027",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Rats were randomly divided into nine groups\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male rats 250 ± 20 g; no group comparison of baseline characteristics."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Five rats per cage; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgeon and caregiver blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of the n=6 subsets not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neuroscore and histopathology, not for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "n≥20 per group allocated, infarct n=6; no account of deaths or CBF exclusions."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes appear in results; values shown in figures."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Figure legend gives both n=6 and n > 6."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Blinded assessment credited for neuroscore/histology only. Anaesthetic chloral hydrate. Figure images not available in text version."
+}

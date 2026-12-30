@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01911",
+ "groups": [
+  {
+   "group_id": "R01911_g01",
+   "figure_id": "Fig 2C",
+   "image": "fig_R01911_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 806,
+    "v0": 10,
+    "p1": 116,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 212,
+   "err_px": 171,
+   "mean": 44.43,
+   "dispersion_value": 2.38,
+   "dispersion_type": "error bar upper cap (SD/SEM not stated in panel)",
+   "px_per_errorbar": 41,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source JPG 658x226 px native; read on 8x upsampled crop (41 px = ~5 native px). Group = 24h bar (dark grey). Mean = centre of bar-top outline; error end = centre of upper cap line (upper half only visible). Previous 44.7 / 2.445."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00040",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00040_g01",
+   "figure_id": "Fig 1B",
+   "panel": "ND, 3 d",
+   "image": "data/raw/preprint_figures/P00040_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 519.5,
+    "v0": 0,
+    "p1": 332,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 462,
+   "err_px": 10.5,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "mm3 (infarct volume on NeuN-stained sections)",
+   "confidence_0_to_1": 0.75,
+   "note": "Second reading. Normal diet against high-salt diet, both with 60 minutes of tMCAO; the normal-diet arm is the control. The queue names Figure 1B-C without choosing a timepoint, so the three-day panel is read here, matching the convention used elsewhere in this stratum; the seven-day panel in 1C is a separate measurement on the same arm. The caption gives N = 6 to 8 per group, so no single group size can be fixed, and the methods state mean plus or minus SEM. Ticks every 37.5 pixels per twenty cubic millimetres; the bar top is at 462 and the cap, narrower than the bar, at 451.5."
+  }
+ ]
+}

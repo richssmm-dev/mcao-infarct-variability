@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01463",
+ "groups": [
+  {
+   "group_id": "R01463_g01",
+   "figure_id": "Fig 1B (MCAO bar)",
+   "image": "fig_R01463_g01_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 772.1,
+    "v0": 0,
+    "p1": 71.64,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 176.1,
+   "err_px": 159.87,
+   "mean": 42.54,
+   "dispersion_value": 1.16,
+   "dispersion_type": "error bar (type not stated)",
+   "px_per_errorbar": 16.2,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": false,
+   "note": "Pixel-profile of 600 dpi render. Bar top = centre of outline stroke, cap = centre of cap stroke (cap outer edge ~1.8 px higher). Mean 42.54 vs previous 42.81; dispersion 1.16 vs previous 0.86 (previous under-read)."
+  },
+  {
+   "group_id": "R01463_g02",
+   "figure_id": "Fig 4E (MCAO bar)",
+   "image": "fig_R01463_g02_H.png",
+   "page": 8,
+   "dpi": 600,
+   "calibration": {
+    "p0": 859.17,
+    "v0": 0,
+    "p1": 73.31,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 226.05,
+   "err_px": 203.74,
+   "mean": 40.28,
+   "dispersion_value": 1.42,
+   "dispersion_type": "error bar (type not stated)",
+   "px_per_errorbar": 22.3,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Pixel-profile of 600 dpi render. Bar top = outline stroke centre, cap = cap stroke centre. Agrees with previous (40.345 / 1.525; dispersion -7%)."
+  }
+ ]
+}

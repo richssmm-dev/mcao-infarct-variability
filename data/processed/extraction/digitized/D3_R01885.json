@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01885",
+ "groups": [
+  {
+   "group_id": "R01885_g01",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01885_g01_D3.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 1038,
+    "v0": 0,
+    "p1": 75,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 452,
+   "err_px": 357,
+   "mean": 24.34,
+   "dispersion_value": 3.85,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "infarction volume (%)",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "neither",
+   "why_they_differed": "Error cap partly hidden by dots; SD vs SEM label differed",
+   "note": "Symmetric caps at 357/542 px (upper 28.3, lower 20.6); legend does not state SD/SEM, dot spread (19.5-30, ~10 dots) fits SD"
+  }
+ ]
+}

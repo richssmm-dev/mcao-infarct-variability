@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00781",
+ "groups": [
+  {
+   "group_id": "R00781_g01",
+   "figure_id": "Fig 1G",
+   "panel": "G WT -RSG (vehicle) bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00781_1G_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 262,
+    "v0": 0,
+    "p1": 35,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 60,
+   "err_px": 47,
+   "mean": 17.8,
+   "dispersion_value": 1.14,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "low-res crop; legend says n=16/group, batch says 6; bar from zero"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00838",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"placing labeled tabs ... in a large envelope\" and drawing one at random."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 320-380 g overall; groups not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Envelope draw described; concealment of tabs or sequence not explicitly stated."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated for assessors only, not for surgeons or caregivers."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Lesions traced by associates \"blinded to the dose and functional testing results\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "50 randomised; 10 deaths reported by group (4 control); 40 analysed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Functional tests, lesion volume, MBP, OPC and OL outcomes all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Drug from RegeneRx, no competing-interest statement; only completers analysed, balanced at 10 per group."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Anaesthetic not reported. Sample size of 10 asserted without calculation. mNSS<8 exclusions not counted. Randomisation described alongside 10 deaths, some before randomisation."
+}

@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00005",
+ "groups": [
+  {
+   "group_id": "R00005_g03",
+   "figure_id": "Fig. 2",
+   "panel": "saline (square = group mean, circles = individual animals)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00005_Fig2_D1.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 464,
+    "v0": 5,
+    "p1": 22,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 155,
+   "err_px": 67,
+   "mean": 19.0,
+   "dispersion_value": 4.0,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralateral hemisphere volume (axis label mm3)",
+   "confidence_0_to_1": 0.8,
+   "note": "Mean marker square with bidirectional error bar (15-23); dispersion type not stated in legend; text elsewhere reports 20+/-2 for exp 1 (SEM likely). Individual points drawn but not read."
+  },
+  {
+   "group_id": "R00005_g04",
+   "figure_id": "Fig. 2",
+   "panel": "DMSO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00005_Fig2_D1.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 464,
+    "v0": 5,
+    "p1": 22,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 110,
+   "err_px": 45,
+   "mean": 21.0,
+   "dispersion_value": 3.0,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralateral hemisphere volume (axis label mm3)",
+   "confidence_0_to_1": 0.8,
+   "note": "Square = group mean, error bar 18-24; dispersion type not stated."
+  }
+ ]
+}

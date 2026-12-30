@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01469",
+ "groups": [
+  {
+   "group_id": "R01469_g01",
+   "figure_id": "Fig 7D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01469_Fig7D_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 190,
+    "v0": 0,
+    "p1": 20,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 54,
+   "err_px": 49,
+   "mean": 32.0,
+   "dispersion_value": 1.18,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 18,
+   "unit": "infarcted area %",
+   "confidence_0_to_1": 0.5,
+   "note": "figure file named g006 is Fig 7; tiny panel; legend SD/SEM not verified; ~1px error"
+  },
+  {
+   "group_id": "R01469_g02",
+   "figure_id": "Fig 7D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01469_Fig7D_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 190,
+    "v0": 0,
+    "p1": 20,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 58,
+   "err_px": 52,
+   "mean": 31.06,
+   "dispersion_value": 1.41,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 18,
+   "unit": "infarcted area %",
+   "confidence_0_to_1": 0.5,
+   "note": "same"
+  }
+ ]
+}

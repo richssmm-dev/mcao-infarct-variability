@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00319",
+ "groups": [
+  {
+   "group_id": "R00319_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00319_f2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 463,
+    "v0": 0,
+    "p1": 249,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 337,
+   "err_px": 308,
+   "mean": 29.4,
+   "dispersion_value": 6.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% of contralateral hemisphere (swelling-corrected)",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle (0 nmol) open bar from zero; image is full figure file nihms20747f2.jpg, no PDF page."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01430",
+ "groups": [
+  {
+   "group_id": "R01430_g01",
+   "figure_id": "Fig 2C",
+   "image": "fig_R01430_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 563.63,
+    "v0": 40,
+    "p1": 685.61,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 587.9,
+   "err_px": 581.73,
+   "mean": 32.04,
+   "dispersion_value": 2.02,
+   "dispersion_type": "not stated (SD/SEM unknown)",
+   "px_per_errorbar": 6.17,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source is a native low-resolution raster (NRR-16-1044-g003.jpg, 663 px wide); upscaling adds no information, so pixels were read at native resolution with sub-pixel edge/centroid estimates and px_per_errorbar is in native source pixels. MCAO hatched bar with outlined border: used the CENTRE of the outline stroke for the mean and the CENTRE of the cap stroke for the error end (outer edges would give 31.8 and 2.04 dispersion with a 6.2 px span)."
+  }
+ ]
+}

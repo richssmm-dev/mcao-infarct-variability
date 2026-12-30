@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01343",
+ "groups": [
+  {
+   "group_id": "R01343_g01",
+   "figure_id": "Fig 3J",
+   "panel": "J (WT bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01343_F3J_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 183,
+    "v0": 0,
+    "p1": 30,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 106,
+   "err_px": 85,
+   "mean": 50.33,
+   "dispersion_value": 13.72,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "% of injured hemisphere",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-resolution JPG (230x213 crop); about 15 WT points visible; legend does not state error-bar type and bars look wide (possibly SD); type taken from batch (SEM), unverified. Source image file F003."
+  }
+ ]
+}

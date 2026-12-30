@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01187",
+ "groups": [
+  {
+   "group_id": "R01187_g01",
+   "figure_id": "Fig 3B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01187_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 327,
+    "v0": 40,
+    "p1": 73,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 177,
+   "err_px": 145,
+   "mean": 51.81,
+   "dispersion_value": 2.52,
+   "dispersion_type": "SEM (cap centre minus bar top)",
+   "px_per_errorbar": 32,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Control bar; cap centre used; calibrated on 40 and 60 ticks."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01728",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Figure 1 legend: 'randomized into three groups'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "12-week-old males; weights reported per strain (ZDL about 260 g, ZDF 100 g heavier)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Standard housing conditions; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described how animals were assigned to assays."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mortality given only as percentages; 68 ZDF and 51 ZDL not reconciled with analysed n."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Neurological scoring described; impairment results 'data not shown'."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct volumes differ between TTC (n=5) and H&E (n=7) datasets."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Chloral hydrate anaesthesia. Comorbidity: obese diabetic ZDF rats; lean controls also used. Temperature reported for housing only."
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00736",
+ "groups": [
+  {
+   "group_id": "R00736_g01",
+   "figure_id": "Fig. 7b (vehicle bar, total infarct volume)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00736_g01_H.png",
+   "page": 11,
+   "dpi": 600,
+   "calibration": {
+    "p0": 132.5,
+    "v0": 300,
+    "p1": 564.5,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 221.3,
+   "err_px": 198.3,
+   "mean": 269.2,
+   "dispersion_value": 8.0,
+   "dispersion_type": "SEM (cap centre; upper bar only)",
+   "px_per_errorbar": 23,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Embedded raster is low resolution (anti-aliased, ~4 px blocks); bar top is graded 217-225, ink centroid 221.3. Cap centre 198.3. Dispersion 8.0 vs previous 7.45."
+  }
+ ]
+}

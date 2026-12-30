@@ -1,0 +1,161 @@
+{
+ "label": "QC:q006@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00011",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Gerbils only"
+  },
+  {
+   "id": "R00022",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Gerbils only; endothelin-1 focal model"
+  },
+  {
+   "id": "R00041",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference paper, discussion of methods"
+  },
+  {
+   "id": "R00067",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human patients"
+  },
+  {
+   "id": "R00095",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Review of animal stroke models, no original data"
+  },
+  {
+   "id": "R00108",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Gerbils only"
+  },
+  {
+   "id": "R00210",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Gerbils only"
+  },
+  {
+   "id": "R00242",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Primates only"
+  },
+  {
+   "id": "R00243",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human stroke patients"
+  },
+  {
+   "id": "R00423",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human patients genotyping"
+  },
+  {
+   "id": "R00489",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Book chapter, methods protocols"
+  },
+  {
+   "id": "R00491",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Narrative review"
+  },
+  {
+   "id": "R00492",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Rabbit model only"
+  },
+  {
+   "id": "R00573",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Isolated guinea pig brain in vitro"
+  },
+  {
+   "id": "R00577",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In vitro and guinea pig whole brain preparation"
+  },
+  {
+   "id": "R00649",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Rabbits only"
+  },
+  {
+   "id": "R00698",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In vitro thrombolysis methods only"
+  },
+  {
+   "id": "R00790",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Review"
+  },
+  {
+   "id": "R00886",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Review"
+  },
+  {
+   "id": "R00932",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Nonhuman primates only"
+  },
+  {
+   "id": "R01040",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Systematic review and meta-analysis"
+  },
+  {
+   "id": "R01221",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human trial secondary analysis"
+  },
+  {
+   "id": "R01329",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Review of cannabis components, no MCAO"
+  },
+  {
+   "id": "R01659",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Book chapter, human registry"
+  },
+  {
+   "id": "R01739",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Meta-analysis"
+  },
+  {
+   "id": "R01866",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human clinical trial"
+  }
+ ]
+}

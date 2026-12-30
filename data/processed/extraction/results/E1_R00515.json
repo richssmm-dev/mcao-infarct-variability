@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00515",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO 30/60 min and permanent; ANN prediction paper reports only ROC AUC accuracy; no group infarct volume mean reported.",
+ "ft_where": "Results; Table 1; Figures 5-7",
+ "study": {
+  "doi": "10.1038/jcbfm.2010.56",
+  "first_author": "Huang",
+  "year": 2010,
+  "country": "USA",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "NIH R01-NS45879 and others",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

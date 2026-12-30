@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00384",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male C57Bl/6, 8-10 weeks; no weights or between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Allocation concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing arrangement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Survival \"exceeds 85%\"; deaths and exclusions per group not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported; control ODN result stated as data not shown."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Inventor/licensing conflict of interest; saline groups from different time points pooled."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Saline control n given as ranges or per time point before pooling."
+}

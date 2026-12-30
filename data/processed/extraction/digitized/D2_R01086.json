@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01086",
+ "groups": [
+  {
+   "group_id": "R01086_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01086_2B_D2x.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 557,
+    "v0": 0,
+    "p1": 122,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 203,
+   "err_px": 165,
+   "mean": 24.41,
+   "dispersion_value": 2.62,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Image 5x upscaled copy of the source JPG, so pixels are on the upscaled scale. Vehicle (PBS) bar from zero; only upper error end drawn. Source resolution low. 24 h PBS bar."
+  },
+  {
+   "group_id": "R01086_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01086_2B_D2x.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 557,
+    "v0": 0,
+    "p1": 122,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 293,
+   "err_px": 267,
+   "mean": 18.21,
+   "dispersion_value": 1.79,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Image 5x upscaled copy of the source JPG, so pixels are on the upscaled scale. Vehicle (PBS) bar from zero; only upper error end drawn. Source resolution low. 12 h PBS bar."
+  },
+  {
+   "group_id": "R01086_g03",
+   "figure_id": "Fig 6B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01086_6B_D2x.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 727,
+    "v0": 0,
+    "p1": 117,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 472,
+   "err_px": 435,
+   "mean": 25.08,
+   "dispersion_value": 3.64,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Image 5x upscaled copy of the source JPG, so pixels are on the upscaled scale. Vehicle (PBS) bar from zero; only upper error end drawn. Source resolution low. PBS bar of Fig 6B."
+  }
+ ]
+}

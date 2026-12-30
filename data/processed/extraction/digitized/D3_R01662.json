@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01662",
+ "groups": [
+  {
+   "group_id": "R01662_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01662_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 411,
+    "v0": 300,
+    "p1": 108,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 358.6,
+   "err_px": 303.6,
+   "mean": 317.3,
+   "dispersion_value": 39.6,
+   "dispersion_type": "IQR",
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D1",
+   "why_they_differed": "Median line hidden by checker fill; D1 left dispersion blank, D2 used median-to-whisker",
+   "note": "Box plot; median=mean field; Q1 295.8 (px423.6), Q3 335.4 (px303.6), whiskers 273.3-356.8; px on 4x upscale of upper axis segment (broken axis); IQR=Q3-Q1"
+  }
+ ]
+}

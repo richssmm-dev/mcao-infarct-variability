@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01724",
+ "groups": [
+  {
+   "group_id": "R01724_g01",
+   "figure_id": "Fig 13D",
+   "panel": "Fig 13D MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01724_f13d_D1.png",
+   "page": 13,
+   "calibration": {
+    "axis": "y",
+    "p0": 833,
+    "v0": 0,
+    "p1": 53,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 227,
+   "err_px": 159,
+   "mean": 38.85,
+   "dispersion_value": 4.36,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (% of brain)",
+   "confidence_0_to_1": 0.85,
+   "note": "Figure is on PDF p.13 (batch said p.8). Bar from zero baseline; error bar upward only; legend Mean±SD n=6."
+  }
+ ]
+}

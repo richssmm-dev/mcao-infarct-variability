@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01750",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 60-min MCAO with untreated MCAO/R group, but no infarct volume quantified; only % dead (cresyl violet) cells, behaviour and molecular outcomes reported.",
+ "ft_where": "Methods (Cresyl violet), Results Fig 5",
+ "study": {
+  "doi": "",
+  "first_author": "Safakheil",
+  "year": 2023,
+  "country": "Iran",
+  "journal": "Journal of Cellular Neuroscience and Oxidative Stress",
+  "funding_source": "no supportive fund received",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

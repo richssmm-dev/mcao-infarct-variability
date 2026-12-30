@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00036",
+ "groups": [
+  {
+   "group_id": "P00036_g01",
+   "figure_id": "Fig 2B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00036_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 915,
+    "v0": 0,
+    "p1": 396,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 625,
+   "err_px": 15,
+   "dispersion_type": "SEM",
+   "n": "6-9",
+   "unit": "% of whole brain volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Caption: mean +/- SEM, n = 6-9 per group. Five bars; MCAO is the untreated control. Its error bar is strikingly tighter than the treated groups' - worth keeping in view, since a control group reported with near-zero spread is exactly what this review is measuring."
+  }
+ ]
+}

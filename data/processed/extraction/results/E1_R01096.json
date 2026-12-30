@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01096",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Rat 90 min filament MCAO control group has MRI lesion ratio mean±SD (0.456±0.16 at 24 h), but n for the MRI groups is never stated; n=5/10 given only for histology subsets.",
+ "ft_where": "Results 'Effect of rTMS on lesion volume ratios'; Methods (n statements); Figure 1",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "National Natural Science Foundation of China 81572238",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "rats randomly divided into groups",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "yes (behavior, cell counts, TUNEL blinded)",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "no",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes (Tongji Medical College ethics committee, permit 298)",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

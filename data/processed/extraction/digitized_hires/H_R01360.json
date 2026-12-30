@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01360",
+ "groups": [
+  {
+   "group_id": "R01360_g01",
+   "figure_id": "Fig 3B",
+   "image": "data/raw/pdf_pages/fig_R01360_g01_H.png",
+   "page": 7,
+   "dpi": 600,
+   "calibration": {
+    "p0": 627,
+    "v0": 0,
+    "p1": 92,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 197,
+   "err_px": 172,
+   "mean": 20.09,
+   "dispersion_value": 1.12,
+   "dispersion_type": "SEM, half range of caps (21.26-19.02)",
+   "px_per_errorbar": 25,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Saline group; mean line centre vs symmetric SEM caps."
+  }
+ ]
+}

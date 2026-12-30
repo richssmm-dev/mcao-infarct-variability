@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01611",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation mentioned."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male C57BL/6J, 23 +/- 2 g; group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only 'observers were blinded'; surgeons and caregivers not mentioned."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'observers were blinded to the grouping of all experiments and the assessment'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "16 per group; analysed n 14, 10 or 4 unexplained; score 0/4 exclusions uncounted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have reported results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Dosing stated as 7 days versus every 48 h for 14 days; inconsistent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "No conflict of interest statement in the text version. Infarct measured at 14 days by crystal violet, n=4."
+}

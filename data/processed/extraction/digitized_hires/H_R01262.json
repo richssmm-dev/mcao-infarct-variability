@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01262",
+ "groups": [
+  {
+   "group_id": "R01262_g02",
+   "figure_id": "Fig 2C",
+   "image": "fig_R01262_g02_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 87.5,
+    "v0": 16,
+    "p1": 233.3,
+    "v1": 2,
+    "scale": "linear"
+   },
+   "mean_px": 170.8,
+   "err_px": 164.2,
+   "mean": 8.0,
+   "dispersion_value": 0.64,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 6.6,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Group read as siRNA-NC 72 h (white bar). Source is a 800x278 JPG, so 600 dpi adds no resolution; read in native pixels upscaled for viewing. Error bar spans caps 164.2 to 177.5 (half 6.65 px); centre-line of cap, bar top outline centre."
+  }
+ ]
+}

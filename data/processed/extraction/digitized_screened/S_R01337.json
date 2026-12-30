@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01337",
+ "groups": [
+  {
+   "group_id": "R01337_g03",
+   "figure_id": "Fig 1C lower panel",
+   "panel": "MCAO 5m",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01337/fnins-14-00081-g001.jpg",
+   "page": null,
+   "calibration": {
+    "p0": 1022,
+    "v0": 0,
+    "p1": 692,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean": 0.0,
+   "dispersion_value": 0.0,
+   "dispersion_type": "individual_points",
+   "unit": "infarct volume (% of whole brain)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "All 6 points on zero; text says 5-min MCAO caused no detectable damage"
+  }
+ ]
+}

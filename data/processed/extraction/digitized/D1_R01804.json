@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01804",
+ "groups": [
+  {
+   "group_id": "R01804_g01",
+   "figure_id": "Fig 1F",
+   "panel": "F",
+   "image": "data/raw/pdf_pages/fig_R01804_1F_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 508,
+    "v0": 0,
+    "p1": 355.25,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 404,
+   "err_px": 393.75,
+   "mean": 54.47,
+   "dispersion_value": 5.37,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Model bar from zero baseline; upper error bar only; legend states mean+/-SD, n=3."
+  }
+ ]
+}

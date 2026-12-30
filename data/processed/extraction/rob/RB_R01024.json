@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01024",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomization was performed by SPSS 19.0\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All adult male Sprague-Dawley rats, 250-270 g"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"three rats in each group were randomly selected for euthanization\" for TTC"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded individual stated for neurological scoring only, not infarct volume"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Only rats scoring 1-3 selected; no deaths or exclusions counted"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported"
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Model controls received electric shocks on static treadmill; n=3 for infarct volume"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Pentobarbital anaesthesia. Blinded assessment applies to neurological score only."
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01775",
+ "groups": [
+  {
+   "group_id": "R01775_g04",
+   "figure_id": "Fig 2H",
+   "image": "data/raw/figures/R01775/cells-13-00519-g002.jpg",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 757.9,
+    "v0": 0,
+    "p1": 607.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 637.4,
+   "err_px": 632.2,
+   "mean": 40.06,
+   "dispersion_value": 1.73,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 5.2,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Adult 1-day bar (right bar of Fig 2H). Source is a 736x793 px raster, so the 600 dpi render adds no resolution; pixels are native-jpg coordinates, sub-pixel edge/centroid estimates from grey levels (tick centres 0 and 50). Bar top = outer top edge; error end = outer top edge of the bar's tip (no real cap, 4 px wide); one-sided bar."
+  }
+ ]
+}

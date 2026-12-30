@@ -1,0 +1,287 @@
+{
+ "label": "B:b035@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01600",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, AAV/knockout vs control, infarct volume"
+  },
+  {
+   "id": "R01601",
+   "d": "include",
+   "code": "INC",
+   "why": "Embolic and transient MCAO rats, vehicle comparison, infarct volume"
+  },
+  {
+   "id": "R01602",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO-reperfusion rats, metoprolol treatment, infarct size"
+  },
+  {
+   "id": "R01603",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Corrigendum, no original data"
+  },
+  {
+   "id": "R01604",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice with and without rtPA, infarction measured"
+  },
+  {
+   "id": "R01605",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R mouse model, exosome treatment, TTC infarction area"
+  },
+  {
+   "id": "R01606",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, nanobody vs isotype control, stroke size"
+  },
+  {
+   "id": "R01607",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, liposome treatment, infarct volume"
+  },
+  {
+   "id": "R01608",
+   "d": "include",
+   "code": "INC",
+   "why": "pMCAO mice, Danhong injection, infarct area"
+  },
+  {
+   "id": "R01609",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with ischemic control group, brain tissue examined"
+  },
+  {
+   "id": "R01610",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAo mice vs sham, stroke volume reported"
+  },
+  {
+   "id": "R01611",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R mice, model vs exosome-treated group"
+  },
+  {
+   "id": "R01612",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, vesicle treatment, cerebral I/R injury"
+  },
+  {
+   "id": "R01613",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, vitamin D treatment, infarct size"
+  },
+  {
+   "id": "R01614",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, circUCK2 overexpression, BBB damage"
+  },
+  {
+   "id": "R01615",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "I/R injury nanoparticle study, abstract truncated, species and model unstated"
+  },
+  {
+   "id": "R01616",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R 2 h occlusion, DBD treatment, infarct volume"
+  },
+  {
+   "id": "R01617",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, folic acid diet, ischemic brain injury"
+  },
+  {
+   "id": "R01618",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO model, anesthesia comparison, infarct by TTC and MRI"
+  },
+  {
+   "id": "R01619",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO SD rats, decoction treatment, I/R injury"
+  },
+  {
+   "id": "R01620",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, miR-152-3p overexpression, BBB integrity"
+  },
+  {
+   "id": "R01621",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, EPC transplantation, atrophy volume"
+  },
+  {
+   "id": "R01622",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Kainic acid epilepsy mouse model, not MCAO"
+  },
+  {
+   "id": "R01623",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, drug combination vs single drugs"
+  },
+  {
+   "id": "R01624",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "MCAO model mentioned but mostly bioinformatics and OGD/R; in vivo unclear"
+  },
+  {
+   "id": "R01625",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R model, Gypenoside XVII treatment"
+  },
+  {
+   "id": "R01626",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO Wistar rats, vehicle control, infarct volume"
+  },
+  {
+   "id": "R01627",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO reperfusion, geraniol, TTC infarction"
+  },
+  {
+   "id": "R01628",
+   "d": "exclude",
+   "code": "E6",
+   "why": "MCAO rat warfarin pharmacokinetics; only blood and stool assessed"
+  },
+  {
+   "id": "R01629",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, hUCMSC dose groups vs model, infarct area"
+  },
+  {
+   "id": "R01630",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO in LRP1 knockout mice, lesion migration"
+  },
+  {
+   "id": "R01631",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, MCAO group vs BMSC group"
+  },
+  {
+   "id": "R01632",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, nVNS treated vs untreated ischemic"
+  },
+  {
+   "id": "R01633",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, nanoparticle treatment, ischemic penumbra"
+  },
+  {
+   "id": "R01634",
+   "d": "include",
+   "code": "INC",
+   "why": "90 min MCAO rats, decoction doses, TTC infarction"
+  },
+  {
+   "id": "R01635",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO hypertensive rats, electroacupuncture vs control"
+  },
+  {
+   "id": "R01636",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, model vs electroacupuncture, TTC infarct"
+  },
+  {
+   "id": "R01637",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombosis model, not MCAO"
+  },
+  {
+   "id": "R01638",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, vehicle vs DMF, infarct volume"
+  },
+  {
+   "id": "R01639",
+   "d": "include",
+   "code": "INC",
+   "why": "Focal cerebral ischemia diabetic rats, TTC infarct volume"
+  },
+  {
+   "id": "R01640",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal I/R by thread method, electroacupuncture vs control"
+  },
+  {
+   "id": "R01641",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model characterisation with 30 and 45 min occlusion"
+  },
+  {
+   "id": "R01642",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, MCAO vs MCAO plus CDDO-Im"
+  },
+  {
+   "id": "R01643",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO control rats vs extract, infarct volume"
+  },
+  {
+   "id": "R01644",
+   "d": "include",
+   "code": "INC",
+   "why": "60 min MCAO rats, control vs treatment, infarct volume"
+  },
+  {
+   "id": "R01645",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Genomic database analysis, in silico only"
+  },
+  {
+   "id": "R01646",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, stroke vs stroke plus saponin, brain edema"
+  }
+ ]
+}

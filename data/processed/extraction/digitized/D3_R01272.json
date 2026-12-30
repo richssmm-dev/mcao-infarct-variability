@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01272",
+ "groups": [
+  {
+   "group_id": "R01272_g03",
+   "figure_id": "Fig 2b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01272/12974_2019_1555_Fig2_HTML.jpg",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 252.5,
+    "v0": 0,
+    "p1": 76.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 118.5,
+   "err_px": 113.5,
+   "mean": 30.45,
+   "dispersion_value": 1.14,
+   "dispersion_type": "SEM",
+   "n": 7,
+   "unit": "%",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D2",
+   "why_they_differed": "D1 over-read SEM cap; mean line essentially same",
+   "note": ""
+  }
+ ]
+}

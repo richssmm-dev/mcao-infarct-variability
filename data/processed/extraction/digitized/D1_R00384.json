@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00384",
+ "groups": [
+  {
+   "group_id": "R00384_g01",
+   "figure_id": "Fig 2",
+   "panel": "saline bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00384_p5_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 435,
+    "v0": 0,
+    "p1": 147,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 213,
+   "err_px": 190,
+   "mean": 46.25,
+   "dispersion_value": 4.79,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00384_g02",
+   "figure_id": "Fig 3",
+   "panel": "saline bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00384_p5_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 971,
+    "v0": 0,
+    "p1": 709,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 754,
+   "err_px": 742,
+   "mean": 49.69,
+   "dispersion_value": 2.75,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.8,
+   "note": "Pooled saline; bar from zero."
+  },
+  {
+   "group_id": "R00384_g03",
+   "figure_id": "Fig 5",
+   "panel": "TNF+/+ saline bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00384_p6_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 418,
+    "v0": 0,
+    "p1": 146,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 264,
+   "err_px": 251,
+   "mean": 28.31,
+   "dispersion_value": 2.39,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.85,
+   "note": "Text gives saline TNF-/- 31.9 +/- 7.7 only; +/+ read from figure."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00677",
+ "groups": [
+  {
+   "group_id": "R00677_g01",
+   "figure_id": "Fig 2A (total, T)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00677_2Az_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 444,
+    "v0": 0,
+    "p1": 29,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 231,
+   "err_px": 208,
+   "mean": 205.3,
+   "dispersion_value": 22.2,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Control T (dark) bar"
+  }
+ ]
+}

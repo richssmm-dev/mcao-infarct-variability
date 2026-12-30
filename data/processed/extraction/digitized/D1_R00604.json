@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00604",
+ "groups": [
+  {
+   "group_id": "R00604_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00604_Fig2C_D1b.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 391,
+    "v0": 0,
+    "p1": 32,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 135,
+   "err_px": 89,
+   "mean": 49.92,
+   "dispersion_value": 8.97,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 32,
+   "unit": "%",
+   "confidence_0_to_1": 0.8,
+   "note": "n=32 from legend"
+  }
+ ]
+}

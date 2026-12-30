@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01708",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"groups were randomly assigned using dummy names\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Males, 2 months; weight and group comparability not stated."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Dummy names mentioned; concealment at assignment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated for sample preparation, acquisition, analysis; not surgery or care."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"blinded to group coding during sample preparation, data acquisition, and analysis\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=7 per group analysed; deaths and exclusions not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, some in additional files."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other problem apparent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Isoflurane with N2O; ketamine only at sacrifice. Infarct volume measured by Nissl at 7 days."
+}

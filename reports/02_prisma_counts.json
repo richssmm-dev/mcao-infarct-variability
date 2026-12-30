@@ -1,0 +1,57 @@
+{
+ "run_date": "2026-11-20",
+ "identification": {
+  "records_identified_by_source": {
+   "Embase": 19488,
+   "Europe PMC": 15883,
+   "PubMed": 16096,
+   "Scopus": 19516,
+   "Web of Science": 19437
+  },
+  "records_identified_total": 90420,
+  "duplicate_records_removed": 65380,
+  "duplicate_links_by_rule": {
+   "doi": 58297,
+   "pmid": 29027,
+   "title_year": 63930
+  },
+  "unique_records": 25040,
+  "possible_duplicates_flagged_for_review": 36
+ },
+ "universe": {
+  "outside_2000_2025": 13,
+  "preprints_set_aside": 251,
+  "removed_automated_tiab_rule": 5593,
+  "sampling_universe": 19183,
+  "by_year": {
+   "2000": 338,
+   "2001": 320,
+   "2002": 321,
+   "2003": 444,
+   "2004": 502,
+   "2005": 540,
+   "2006": 581,
+   "2007": 607,
+   "2008": 563,
+   "2009": 619,
+   "2010": 633,
+   "2011": 671,
+   "2012": 756,
+   "2013": 793,
+   "2014": 801,
+   "2015": 798,
+   "2016": 771,
+   "2017": 837,
+   "2018": 863,
+   "2019": 923,
+   "2020": 1012,
+   "2021": 1052,
+   "2022": 1057,
+   "2023": 985,
+   "2024": 1113,
+   "2025": 1283
+  }
+ },
+ "sources_not_yet_included": [],
+ "identical_files_skipped": []
+}

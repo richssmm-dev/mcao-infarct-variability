@@ -1,0 +1,34 @@
+{
+ "screen_id": "P00212",
+ "groups": [
+  {
+   "group_id": "P00212_g01",
+   "figure_id": "Fig 1C",
+   "panel": "Model",
+   "image": "data/raw/preprint_figures/P00212_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 1934,
+    "v0": 0,
+    "p1": 1287,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "points_px": [
+    1373,
+    1409,
+    1543,
+    1553,
+    1582,
+    1586,
+    1628
+   ],
+   "dispersion_type": "SD",
+   "n": 7,
+   "unit": "% cerebral infarction area",
+   "confidence_0_to_1": 0.85,
+   "note": "Model is the untreated MCAO control. All seven animals are plotted, so the SD comes from the points; the drawn whisker is narrower (about 3.0) and matches the SEM those points imply, which is what the caption says the bars are. Two of the seven sit well above the rest, at 43 and 41 against a cluster from 24 to 30. Caption gives n = 7 per group and mean +/- SEM. Read from a 6x crop."
+  }
+ ]
+}

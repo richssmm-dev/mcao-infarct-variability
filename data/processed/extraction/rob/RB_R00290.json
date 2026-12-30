@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00290",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Mice \"assigned to the following experiments and groups\"; no random method stated"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "All adult male C57BL/6j, 21-25 g; laser Doppler flow similar between groups"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing arrangement not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for outcome assessment not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct outlining by image analysis; blinding not mentioned"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Groups n=6, 8, 8; deaths and exclusions never mentioned, imbalance unexplained"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Laser Doppler flow and infarct volume both reported"
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Vehicle stated as 0.09% NaCl, apparently unmatched to drug solvent (HCl/NaOH)"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Halothane anaesthesia; permanent MCAO."
+}

@@ -1,0 +1,293 @@
+{
+ "label": "A:b023@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01065",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, agonist/siRNA vs control, infarct volume"
+  },
+  {
+   "id": "R01066",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with vehicle group"
+  },
+  {
+   "id": "R01067",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, S15 treated vs control, infarct volume"
+  },
+  {
+   "id": "R01068",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, isoquercetin vs vehicle"
+  },
+  {
+   "id": "R01069",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse MCAO but mainly reanalysis of public expression data"
+  },
+  {
+   "id": "R01070",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia, not MCAO"
+  },
+  {
+   "id": "R01071",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO model, enriched environment, infarct volume"
+  },
+  {
+   "id": "R01072",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, LBP pretreatment vs control"
+  },
+  {
+   "id": "R01073",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, NSC transplant timing groups"
+  },
+  {
+   "id": "R01074",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, B cell manipulation, TTC infarct"
+  },
+  {
+   "id": "R01075",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischaemia-reperfusion, model group comparison"
+  },
+  {
+   "id": "R01076",
+   "d": "include",
+   "code": "INC",
+   "why": "Aged rat tMCAO, vehicle vs MRE-269"
+  },
+  {
+   "id": "R01077",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, CALHM1 blockade/knockout, infarct volume"
+  },
+  {
+   "id": "R01078",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO, I/R vs NLIP groups"
+  },
+  {
+   "id": "R01079",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient focal ischaemia, Sac-1004 treatment"
+  },
+  {
+   "id": "R01080",
+   "d": "include",
+   "code": "INC",
+   "why": "Aged rat monofilament MCAO, C21 treatment, MRI infarct"
+  },
+  {
+   "id": "R01081",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat dMCAo, 9cRA vs vehicle"
+  },
+  {
+   "id": "R01082",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, HSA vs saline, infarct size"
+  },
+  {
+   "id": "R01083",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, schisantherin A, infarct volume"
+  },
+  {
+   "id": "R01084",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, SCM-198 treatment, infarct volume"
+  },
+  {
+   "id": "R01085",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, GSPE vs saline, MRI stroke volume"
+  },
+  {
+   "id": "R01086",
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic mice tMCAO, EPC vs control, infarct volume"
+  },
+  {
+   "id": "R01087",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, cPKCgamma knockout vs wild type"
+  },
+  {
+   "id": "R01088",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, treated vs non-treated animals"
+  },
+  {
+   "id": "R01089",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Erratum"
+  },
+  {
+   "id": "R01090",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, diabetic vs non-diabetic comparison"
+  },
+  {
+   "id": "R01091",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, anesthesia duration effect on infarct volume"
+  },
+  {
+   "id": "R01092",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse distal MCAO, Sals vs control"
+  },
+  {
+   "id": "R01093",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, propofol postconditioning"
+  },
+  {
+   "id": "R01094",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO-R, model vs treatment groups, TTC infarct"
+  },
+  {
+   "id": "R01095",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, model vs herb treated groups"
+  },
+  {
+   "id": "R01096",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, rTMS, lesion size"
+  },
+  {
+   "id": "R01097",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, SAA treatment, infarct area"
+  },
+  {
+   "id": "R01098",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, enriched vs standard housing"
+  },
+  {
+   "id": "R01099",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, Nrf2 activation and siRNA"
+  },
+  {
+   "id": "R01100",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, MSC transplantation"
+  },
+  {
+   "id": "R01101",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, hyperforin, infarct volume"
+  },
+  {
+   "id": "R01102",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, vehicle vs GSK360A, infarction"
+  },
+  {
+   "id": "R01103",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO model characterisation"
+  },
+  {
+   "id": "R01104",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, ticagrelor vs vehicle, infarct volume"
+  },
+  {
+   "id": "R01105",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, crenolanib treatment"
+  },
+  {
+   "id": "R01106",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO, Rac1 knockout vs control, infarct volume"
+  },
+  {
+   "id": "R01107",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, phenserine, infarction volume"
+  },
+  {
+   "id": "R01108",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, sevoflurane vs chloral hydrate, TTC infarct"
+  },
+  {
+   "id": "R01109",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat dMCAO, plasma vs vehicle, infarct volume"
+  },
+  {
+   "id": "R01110",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, safranal, infarct volume"
+  },
+  {
+   "id": "R01111",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, lipoic acid, TTC infarct volume"
+  },
+  {
+   "id": "R01112",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, cardiac outcome with treated/untreated groups"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00074",
+ "groups": [
+  {
+   "group_id": "P00074_g01",
+   "figure_id": "Fig 3C",
+   "panel": "PBS",
+   "image": "data/raw/preprint_figures/P00074_p28.png",
+   "page": 28,
+   "calibration": {
+    "axis": "y",
+    "p0": 729,
+    "v0": 0,
+    "p1": 468,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 513,
+   "err_px": 15,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Five bars; PBS is permanent MCAO with vehicle and is the control. Caption states means +/- standard deviation. The panel is small on the page, so the whisker is read coarsely."
+  }
+ ]
+}

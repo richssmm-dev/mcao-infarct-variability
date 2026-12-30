@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01027",
+ "groups": [
+  {
+   "group_id": "R01027_g01",
+   "figure_id": "Fig 1A-b (M, cerebral infarct area, red, right axis)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01027_g01_H.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 151.5,
+    "v0": 0,
+    "p1": 11.5,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 28.97,
+   "err_px": 19.53,
+   "mean": 105.0,
+   "dispersion_value": 8.1,
+   "dispersion_type": "error bar as reported (SEM/SD per paper), upper arm",
+   "px_per_errorbar": 9.4,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Native JPG is very low resolution (650x701); whole bar spans ~19 px, triangle marker and blue mortality line overlap the lower half. Mean taken as midpoint of the two cap centres (19.53 and 38.4 crop px), half-width 9.4 px = 8.1 units. Lower cap partly confounded by the blue line. Calibration on right (red) axis."
+  }
+ ]
+}

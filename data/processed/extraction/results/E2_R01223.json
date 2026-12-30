@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01223",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat filament tMCAO with saline control; MRI infarct only shown as representative image (Fig 1); no infarct volume or area values reported.",
+ "ft_where": "Results, Effects of FO preconditioning on infarct area; Fig 1",
+ "study": {
+  "doi": "10.31925/farmacia.2018.4.7",
+  "first_author": "Hutanu",
+  "year": 2018,
+  "country": "Romania",
+  "journal": "Farmacia",
+  "funding_source": "Internal research grant, University of Medicine and Pharmacy Targu Mures",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes, Ethics Committee UMF Targu Mures",
+  "mortality_reported": "yes",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

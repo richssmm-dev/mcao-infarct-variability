@@ -1,0 +1,4 @@
+set,metric,n,median,q1,q3
+validation,dispersion_over_mean,100,0.1132,0.0637,0.2099
+review,dispersion_over_mean,1131,0.1099,0.0662,0.1801
+review,px_per_errorbar,203,26.0,13.0,41.0

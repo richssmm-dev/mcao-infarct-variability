@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00076",
+ "groups": [
+  {
+   "group_id": "R00076_g02",
+   "figure_id": "Fig 1",
+   "image": "fig_R00076_g02_V.png",
+   "calibration": {
+    "p0": 735,
+    "v0": 0,
+    "p1": 71,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 711,
+   "err_px": 695,
+   "mean": 5.1,
+   "dispersion_value": 3.3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.25,
+   "note": "Total-infarct (circle) series at 3 h is overlapped by cortex triangle and axis line; value and error bar estimated, low confidence. Time axis 0 h at x=253, 24 h at 360."
+  }
+ ]
+}

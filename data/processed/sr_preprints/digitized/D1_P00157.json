@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00157",
+ "groups": [
+  {
+   "group_id": "P00157_g01",
+   "figure_id": "Fig 3D",
+   "panel": "MCAO / shNC",
+   "image": "data/raw/preprint_figures/P00157_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 1749,
+    "v0": 0,
+    "p1": 1373,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1598,
+   "err_px": 13,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "No plain MCAO arm in the infarct panel: every animal carries a lentiviral vector, so the control is MCAO with the scrambled shNC vector. Figure 3 is the first in-vivo cohort; Figure 4 repeats the design with ACSL4 overexpression and is not counted. Caption gives N = 5 and the methods say mean +/- standard deviation. Read from a 6x crop."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01662",
+ "groups": [
+  {
+   "group_id": "R01662_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B (infarct volume, vehicle tMCAO, 72 h)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01662_g01_S.png",
+   "page": 1,
+   "calibration": {
+    "p0": 77,
+    "v0": 400,
+    "p1": 532,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean": 316,
+   "dispersion_value": 30.4,
+   "dispersion_type": "SD (estimated from box-plot IQR 295-336; whiskers 273-356, n=8)",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Axis is absolute infarct volume in mm3 (rat, TTC, 72 h), so it is outside a percentage distribution; value is the correct vehicle box (median ~315). Earlier dispersion 39.6 looks inflated vs IQR-based 30."
+  }
+ ]
+}

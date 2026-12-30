@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00808",
+ "groups": [
+  {
+   "group_id": "R00808_g01",
+   "figure_id": "Fig 3F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00808_3F_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 240,
+    "v0": 0.1,
+    "p1": 15,
+    "v1": 0.35,
+    "scale": "linear"
+   },
+   "mean_px": 66,
+   "err_px": 55,
+   "mean": 0.2933,
+   "dispersion_value": 0.0123,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (unit not printed)",
+   "confidence_0_to_1": 0.6,
+   "note": "Control = Model group. Axis starts at 0.10 (truncated), bars drawn from axis base; low-resolution crop."
+  },
+  {
+   "group_id": "R00808_g02",
+   "figure_id": "Fig 4G",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00808_4G_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 254,
+    "v0": 0.2,
+    "p1": 20,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 121,
+   "err_px": 99,
+   "mean": 0.3137,
+   "dispersion_value": 0.0188,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (unit not printed)",
+   "confidence_0_to_1": 0.65,
+   "note": "Control = Vehicle. Axis starts at 0.20 (truncated)."
+  }
+ ]
+}

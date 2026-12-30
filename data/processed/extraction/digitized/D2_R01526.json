@@ -1,0 +1,36 @@
+{
+ "screen_id": "R01526",
+ "groups": [
+  {
+   "group_id": "R01526_g01",
+   "figure_id": "Fig 1E",
+   "panel": "MCAO+NG bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01526_1E_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 629,
+    "v0": 0,
+    "p1": 72,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 545,
+   "err_px": 519,
+   "mean": 2.26,
+   "dispersion_value": 0.7,
+   "dispersion_type": "SEM",
+   "points": [
+    4.63,
+    2.94,
+    1.72,
+    1.54,
+    0.38
+   ],
+   "n": 5,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; 5 points individually read (mean of points 2.20)."
+  }
+ ]
+}

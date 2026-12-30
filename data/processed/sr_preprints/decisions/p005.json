@@ -1,0 +1,258 @@
+{
+ "batch": "p005",
+ "reviewer": "single",
+ "decisions": [
+  {
+   "id": "P00169",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO methods comparison, wire-lifting vs Zea Longa, TTC infarct area"
+  },
+  {
+   "id": "P00170",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, 2'-fucosyllactose, cerebral infarct size"
+  },
+  {
+   "id": "P00171",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, coptisine, ischaemia size"
+  },
+  {
+   "id": "P00172",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, berberine, infarct volume"
+  },
+  {
+   "id": "P00173",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO vs sham, therapeutic hypothermia, cerebral glucose metabolism"
+  },
+  {
+   "id": "P00174",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Called photothrombotic MCAO; needs full text to decide whether the occlusion is in scope"
+  },
+  {
+   "id": "P00175",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, SPRED1 expression in brain after ischaemia-reperfusion"
+  },
+  {
+   "id": "P00176",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, MALAT1 knockdown, neurological deficits and apoptosis"
+  },
+  {
+   "id": "P00177",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, porcine cerebroside/ganglioside, TTC infarct volume"
+  },
+  {
+   "id": "P00178",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, auricular vagus nerve stimulation, cerebral infarct volume"
+  },
+  {
+   "id": "P00179",
+   "d": "include",
+   "code": "INC",
+   "why": "Distal MCAO mice, phosphorylated alpha-synuclein around the infarct"
+  },
+  {
+   "id": "P00180",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO-R, melatonin, infarct volume"
+  },
+  {
+   "id": "P00181",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, polygalasaponin F, infarct volume and brain water content"
+  },
+  {
+   "id": "P00182",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, TGN-020, TTC and glymphatic outcomes"
+  },
+  {
+   "id": "P00183",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO vs sham, circRNA profile in cortex, striatum and hippocampus"
+  },
+  {
+   "id": "P00184",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, hyperglycaemia and NLRP3 knockout, cerebral injury"
+  },
+  {
+   "id": "P00185",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, piperine, TTC infarction volume"
+  },
+  {
+   "id": "P00186",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Cerebral venous thrombosis study; MCAO is only a transcriptome comparator, control-group infarct data may be absent"
+  },
+  {
+   "id": "P00187",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, MSC exosomes, infarct ratio"
+  },
+  {
+   "id": "P00188",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, betulinic acid nanoparticles, infarct volume"
+  },
+  {
+   "id": "P00189",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90-min MCAO, AP39, infarct volume"
+  },
+  {
+   "id": "P00190",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R haemorrhagic transformation model, infarct and haemorrhage volumes"
+  },
+  {
+   "id": "P00191",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, enriched environment, infarct volume"
+  },
+  {
+   "id": "P00192",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, indole-3-carbinol, cerebral infarct size"
+  },
+  {
+   "id": "P00193",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, treadmill preconditioning, brain water content and BBB"
+  },
+  {
+   "id": "P00194",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, normobaric oxygen, cerebral injury and oedema"
+  },
+  {
+   "id": "P00195",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, fluoxetine and circMap2k1, cerebral infarction area"
+  },
+  {
+   "id": "P00196",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, icaritin, brain weight ratio and astrocyte polarisation"
+  },
+  {
+   "id": "P00197",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, edaravone dexborneol, infarction and neurological deficits"
+  },
+  {
+   "id": "P00198",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, ozone preconditioning, cerebral infarct volume"
+  },
+  {
+   "id": "P00199",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, endothelial phenotypic transition, Evans blue BBB outcome"
+  },
+  {
+   "id": "P00200",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO with chronic alcohol, infarct volume and BBB"
+  },
+  {
+   "id": "P00201",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, rTMS, infarct volume on T2WI"
+  },
+  {
+   "id": "P00202",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, Mediterranean-like diet and exercise, infarct and oedema volume"
+  },
+  {
+   "id": "P00203",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO/R, DCPIB, TTC and neuronal injury"
+  },
+  {
+   "id": "P00204",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, electroacupuncture, TTC infarct volume"
+  },
+  {
+   "id": "P00205",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, trilobatin, BBB integrity. Probable duplicate of P00166 - check before extraction"
+  },
+  {
+   "id": "P00206",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, D-allose, lesion volume and brain oedema"
+  },
+  {
+   "id": "P00207",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat t-MCAO, neural stem cell exosomes, brain histopathological injury"
+  },
+  {
+   "id": "P00208",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Non-human primate (Macaca mulatta), outside the rodent universe"
+  },
+  {
+   "id": "P00209",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, electroacupuncture at Baihui and Dazhui, TTC infarct volume"
+  },
+  {
+   "id": "P00210",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, DCPIB, TTC and pathological injury"
+  }
+ ]
+}

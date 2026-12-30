@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01925",
+ "groups": [
+  {
+   "group_id": "R01925_g01",
+   "figure_id": "Fig 2F",
+   "panel": "infarct volume, tMCAO/R+shNC",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01925_fig2F_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 265,
+    "v0": 0,
+    "p1": 52,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 163,
+   "err_px": 146,
+   "mean": 23.94,
+   "dispersion_value": 3.99,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.65,
+   "note": "Bar from zero; error bar drawn both sides, upper end used."
+  }
+ ]
+}

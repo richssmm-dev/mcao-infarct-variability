@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01184",
+ "groups": [
+  {
+   "group_id": "R01184_g01",
+   "figure_id": "Fig 1D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01184_g01_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1210,
+    "v0": 0,
+    "p1": 284,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 414,
+   "err_px": 373,
+   "mean": 42.98,
+   "dispersion_value": 2.21,
+   "dispersion_type": "SEM (upper cap centre minus bar top)",
+   "px_per_errorbar": 41,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": false,
+   "note": "MCAO control bar. Cap centre used. Dispersion 2.21 vs previous 2.505 (12% lower); cap thick (~12 px), outer edge would give ~2.6."
+  }
+ ]
+}

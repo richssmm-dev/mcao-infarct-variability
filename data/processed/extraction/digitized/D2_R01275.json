@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01275",
+ "groups": [
+  {
+   "group_id": "R01275_g01",
+   "figure_id": "Fig 3b",
+   "panel": "b (I/R)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01275_3b_D2c.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 1355,
+    "v0": 0,
+    "p1": 101,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 385,
+   "err_px": 340,
+   "mean": 27.07,
+   "dispersion_value": 1.26,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.9,
+   "note": "Lower error end 25.79 (px 431) symmetric; bar drawn from zero baseline."
+  }
+ ]
+}

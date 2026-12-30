@@ -1,0 +1,83 @@
+{
+ "screen_id": "R00859",
+ "groups": [
+  {
+   "group_id": "R00859_g07",
+   "figure_id": "Fig 5F",
+   "panel": "F AhR+/+ Veh",
+   "image": "data/raw/pdf_pages/fig_R00859_5F_D3z.png",
+   "page": 34,
+   "calibration": {
+    "axis": "y",
+    "p0": 1258,
+    "v0": 4,
+    "p1": 250,
+    "v1": 24,
+    "scale": "linear"
+   },
+   "mean_px": 672,
+   "err_px": 630,
+   "mean": 15.63,
+   "dispersion_value": 0.83,
+   "dispersion_type": "SEM",
+   "n": 11,
+   "unit": "% HIV (MRI)",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D1",
+   "why_they_differed": "Pale grey bar, very faint error cap; dispersion cap uncertain",
+   "note": "Pixels in 2x-upscaled 600 dpi render; zero tick checked (-0.01)."
+  },
+  {
+   "group_id": "R00859_g08",
+   "figure_id": "Fig 6A",
+   "panel": "A Veh",
+   "image": "data/raw/pdf_pages/fig_R00859_6A_D3.png",
+   "page": 35,
+   "calibration": {
+    "axis": "y",
+    "p0": 1315,
+    "v0": 0,
+    "p1": 218,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 340,
+   "err_px": 297,
+   "mean": 17.78,
+   "dispersion_value": 0.78,
+   "dispersion_type": "SEM",
+   "n": 10,
+   "unit": "% of contralateral hemisphere volume",
+   "confidence_0_to_1": 0.55,
+   "closer_to": "D1",
+   "why_they_differed": "Pale grey bar, faint error cap read differently",
+   "note": "2x-upscaled 600 dpi render."
+  },
+  {
+   "group_id": "R00859_g10",
+   "figure_id": "Fig 6C",
+   "panel": "C Veh",
+   "image": "data/raw/pdf_pages/fig_R00859_6C_D3.png",
+   "page": 35,
+   "calibration": {
+    "axis": "y",
+    "p0": 1185,
+    "v0": 0,
+    "p1": 92,
+    "v1": 22.5,
+    "scale": "linear"
+   },
+   "mean_px": 425,
+   "err_px": 400,
+   "mean": 15.65,
+   "dispersion_value": 0.51,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% of contralateral hemisphere volume",
+   "confidence_0_to_1": 0.55,
+   "closer_to": "D1",
+   "why_they_differed": "Pale grey bar, faint error cap; baseline/tick placement differed",
+   "note": "2x-upscaled 600 dpi render; mean slightly above both prior reads."
+  }
+ ]
+}

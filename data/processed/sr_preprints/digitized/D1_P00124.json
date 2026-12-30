@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00124",
+ "groups": [
+  {
+   "group_id": "P00124_g01",
+   "figure_id": "Fig 3c",
+   "panel": "MCAO/R 24 h",
+   "image": "data/raw/preprint_figures/P00124_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 868,
+    "v0": 0,
+    "p1": 397,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 625,
+   "err_px": 21,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "fraction of total brain volume (infarct)",
+   "confidence_0_to_1": 0.85,
+   "note": "The paper runs several experiments, each with its own MCAO/R control arm (the stargazin knockdown here, an H89 experiment elsewhere). Only the Fig 3c arm is taken, to avoid counting one study's control more than once. Caption gives n = 6 per group; the paper declares mean +/- SEM."
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "label": "B:b032@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01472",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, beta-asarone treatment with model group"
+  },
+  {
+   "id": "R01473",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with infarct size, treatment comparison"
+  },
+  {
+   "id": "R01474",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Glutamate excitotoxicity model, not MCAO"
+  },
+  {
+   "id": "R01475",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "MCAO injury model, animal species not stated in abstract"
+  },
+  {
+   "id": "R01476",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with infarct volume, PTH treatment"
+  },
+  {
+   "id": "R01477",
+   "d": "include",
+   "code": "INC",
+   "where": "",
+   "why": "Permanent MCAO rats, MRI lesion volume, treatment"
+  },
+  {
+   "id": "R01478",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, infarct volume, miRNA manipulation"
+  },
+  {
+   "id": "R01479",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO model testing curcumin analog"
+  },
+  {
+   "id": "R01480",
+   "d": "include",
+   "code": "INC",
+   "why": "Filament MCAO mice, infarct progression"
+  },
+  {
+   "id": "R01481",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with stem cell transplantation comparison"
+  },
+  {
+   "id": "R01482",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, EGCG treatment"
+  },
+  {
+   "id": "R01483",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, infarct volume, adiponectin treatment"
+  },
+  {
+   "id": "R01484",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice with infarct volume, lncRNA silencing"
+  },
+  {
+   "id": "R01485",
+   "d": "include",
+   "code": "INC",
+   "why": "Focal ischemia rats with model and treatment groups"
+  },
+  {
+   "id": "R01486",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, c-myc manipulation"
+  },
+  {
+   "id": "R01487",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice with lesion MRI; human part additional"
+  },
+  {
+   "id": "R01488",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, focal ischemia, glycine intervention"
+  },
+  {
+   "id": "R01489",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, cerebral injury, circRNA treatment"
+  },
+  {
+   "id": "R01490",
+   "d": "exclude",
+   "code": "E6",
+   "why": "MCAO model but only retinal ischemia outcomes, no brain"
+  },
+  {
+   "id": "R01491",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, infarct size, Lico B treatment"
+  },
+  {
+   "id": "R01492",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2 h MCAO with treatment"
+  },
+  {
+   "id": "R01493",
+   "d": "include",
+   "code": "INC",
+   "why": "pMCAO rats, infarct volume, neferine"
+  },
+  {
+   "id": "R01494",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with vehicle group, STS treatment"
+  },
+  {
+   "id": "R01495",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice with TTC infarct area"
+  },
+  {
+   "id": "R01496",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, treatment study"
+  },
+  {
+   "id": "R01497",
+   "d": "include",
+   "code": "INC",
+   "why": "Focal ischemia-reperfusion rats with model group"
+  },
+  {
+   "id": "R01498",
+   "d": "include",
+   "code": "INC",
+   "why": "Transient MCAO mice, hypoxic postconditioning"
+  },
+  {
+   "id": "R01499",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice with infarct area, electroacupuncture"
+  },
+  {
+   "id": "R01500",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, lesion volume, MSC versus model"
+  },
+  {
+   "id": "R01501",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R mice with infarct volume"
+  },
+  {
+   "id": "R01502",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat stroke model with infarct volume, cell transplantation"
+  },
+  {
+   "id": "R01503",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with saline and untreated controls"
+  },
+  {
+   "id": "R01504",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Brief 7-10 min MCAO mice TIA model, vehicle group, no infarct"
+  },
+  {
+   "id": "R01505",
+   "d": "include",
+   "code": "INC",
+   "why": "Permanent MCAO mice, infarction, rGDF11 treatment"
+  },
+  {
+   "id": "R01506",
+   "d": "include",
+   "code": "INC",
+   "why": "Transient MCAO mice, infarct volume, siRNA control"
+  },
+  {
+   "id": "R01507",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, infarct volume, IGF-1"
+  },
+  {
+   "id": "R01508",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, infarct volume, MCAO group versus UTI"
+  },
+  {
+   "id": "R01509",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with untreated I/R group, infarct"
+  },
+  {
+   "id": "R01510",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice with brain injury, Dot1L knockdown"
+  },
+  {
+   "id": "R01511",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO rats, nanoparticle neuroprotection"
+  },
+  {
+   "id": "R01512",
+   "d": "include",
+   "code": "INC",
+   "why": "pMCAO rats with vehicle group"
+  },
+  {
+   "id": "R01513",
+   "d": "include",
+   "code": "INC",
+   "why": "Transient MCAO mice, vehicle versus sEVs, infarct volume"
+  },
+  {
+   "id": "R01514",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R mice, infarct volume, TUG1 blockade"
+  },
+  {
+   "id": "R01515",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, infarction size, p53 KO"
+  }
+ ]
+}

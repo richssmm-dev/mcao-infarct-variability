@@ -1,0 +1,133 @@
+{
+ "articles": [
+  {
+   "id": "R00074",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "Model + shNC (vector control), 24 h TTC infarct",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "derivable",
+     "where": "Methods Animal experiments (24 mice, 4 groups); Statistics (mean ± SD); Figure 4B legend"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Model (untreated) and Model+shNC counted once as same model; infarct unit not stated (volume/area); n=6 inferred from 24/4 groups."
+  },
+  {
+   "id": "R00076",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "MCAO + PBS, 24 h TTC infarct",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods; Figure 1b legend (n=6 per group)"
+    },
+    {
+     "label": "MCAO + PBS, 72 h TTC infarct",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Results; Figure 1b legend (n=6 per group)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Methods say n=15/group but figures n=6; unexplained. Infarct ratio is sum of slice infarct areas over total slice areas."
+  },
+  {
+   "id": "R00077",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO 7 d + scrambled control siRNA, TTC infarct at 7 d",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods TTC staining; Figure 3f-g legend (n=5)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "MCAO-only and Con siRNA groups both shown at 7 d; counted once as same model. Infarct as % of whole cerebral tissue."
+  },
+  {
+   "id": "R00082",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "T1DM stroke + PBS, H&E lesion at 14 d",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods Animal model (PBS n=7); Statistics (mean ± SE); Figure 1B legend"
+    },
+    {
+     "label": "non-diabetic stroke + control, H&E lesion at 14 d",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods Animal model (Control n=5); Results; Figure S1B (supplement)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Non-DM control lesion only in supplementary Figure S1B (not in text). Exclusion by mNSS criteria described but no numbers excluded."
+  },
+  {
+   "id": "R00091",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "DMSO vehicle + 60 min MCAO, 24 h TTC infarct volume (core, penumbra, subcortex)",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "mm3",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods IV assessment; Figures 2 and 3 legends (n=7)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct reported per region (core, penumbra, subcortex), counted as one group. Table 2 gives n=6 for control vs n=7 in figures. Unit mm3 inferred."
+  }
+ ]
+}

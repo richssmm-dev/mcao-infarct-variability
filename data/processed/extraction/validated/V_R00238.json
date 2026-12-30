@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00238",
+ "groups": [
+  {
+   "group_id": "R00238_g01",
+   "figure_id": "Fig 7B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00238_g01_V.png",
+   "calibration": {
+    "p0": 642,
+    "v0": 0,
+    "p1": 326,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 488,
+   "err_px": 469,
+   "mean": 38.99,
+   "dispersion_value": 4.8,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Wt (grey) bar."
+  }
+ ]
+}

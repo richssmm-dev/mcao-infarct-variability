@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01076",
+ "groups": [
+  {
+   "group_id": "R01076_g01",
+   "figure_id": "Fig. 1C",
+   "panel": "C, 48 hours, Vehicle bar",
+   "image": "fig_R01076_S.png",
+   "page": 0,
+   "calibration": {
+    "p0": 673,
+    "v0": 0,
+    "p1": 155,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 263.95,
+   "dispersion_value": 41.7,
+   "dispersion_type": "SEM",
+   "unit": "mm3 (Infarct Volume)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "re-measured 264.9, SEM top +41"
+  },
+  {
+   "group_id": "R01076_g02",
+   "figure_id": "Fig. 1C",
+   "panel": "C, 21 days, Vehicle bar",
+   "image": "fig_R01076_S3.png",
+   "page": 0,
+   "calibration": {
+    "p0": 665,
+    "v0": 0,
+    "p1": 146,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 129.3,
+   "dispersion_value": 27.7,
+   "dispersion_type": "SEM",
+   "unit": "mm3 (Infarct Volume)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "re-measured ~128, SEM +27; group is 21-d vehicle"
+  }
+ ]
+}

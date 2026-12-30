@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00092",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00092_g01",
+   "figure_id": "Fig 1B right",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00092_p13.png",
+   "page": 13,
+   "calibration": {
+    "axis": "y",
+    "p0": 2448.5,
+    "v0": 0,
+    "p1": 2044.0,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 2145,
+   "err_px": 33.5,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% lesion area",
+   "confidence_0_to_1": 0.65,
+   "note": "D3 adjudication, from the D1 reading. The caption says n = 5 or 3 without saying which panel is which, and the extraction kept 5. Three is taken. The caption offers two numbers and gives no way to tie either to the lesion-area panel, so the group takes the one that gives it less weight in the synthesis. The dispersion is declared SD, so n enters only through the weighting and not through any conversion, which makes the conservative choice the cheap one. The reading itself does not change."
+  }
+ ]
+}

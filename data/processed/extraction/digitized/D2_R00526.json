@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00526",
+ "groups": [
+  {
+   "group_id": "R00526_g01",
+   "figure_id": "Fig 5B",
+   "panel": "B tMCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00526_5B_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 408,
+    "v0": 0,
+    "p1": 80,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 67,
+   "err_px": 57,
+   "mean": 51.98,
+   "dispersion_value": 1.53,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume vs ipsilateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline."
+  }
+ ]
+}

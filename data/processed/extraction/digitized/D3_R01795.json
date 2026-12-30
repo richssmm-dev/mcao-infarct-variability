@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01795",
+ "groups": [
+  {
+   "group_id": "R01795_g01",
+   "figure_id": "Fig 1D",
+   "panel": "D (MACO/R bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01795_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 738,
+    "v0": 0,
+    "p1": 456,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 487.1,
+   "err_px": 482.8,
+   "mean": 13.35,
+   "dispersion_value": 0.22,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "infarct volume ratio (%)",
+   "confidence_0_to_1": 0.65,
+   "closer_to": "D1",
+   "why_they_differed": "Error bar hidden among dots; D2 left dispersion null",
+   "note": "Small upper cap visible at left/right of dot cluster; cap-minus-mean 0.22 (13.57 vs 13.35)."
+  }
+ ]
+}

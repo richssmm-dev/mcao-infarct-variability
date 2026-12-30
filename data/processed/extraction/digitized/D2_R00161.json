@@ -1,0 +1,130 @@
+{
+ "screen_id": "R00161",
+ "groups": [
+  {
+   "group_id": "R00161_g02",
+   "figure_id": "Fig 2",
+   "panel": "white bar 3 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00161_f2_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 362,
+    "v0": 0,
+    "p1": 201,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 167,
+   "err_px": 156,
+   "mean": 242.2,
+   "dispersion_value": 13.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Error bar upward only; bars from zero baseline"
+  },
+  {
+   "group_id": "R00161_g03",
+   "figure_id": "Fig 2",
+   "panel": "white bar 6 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00161_f2_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 362,
+    "v0": 0,
+    "p1": 201,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 140,
+   "err_px": 121,
+   "mean": 275.8,
+   "dispersion_value": 23.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Error bar upward only; bars from zero baseline"
+  },
+  {
+   "group_id": "R00161_g04",
+   "figure_id": "Fig 2",
+   "panel": "white bar 12 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00161_f2_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 362,
+    "v0": 0,
+    "p1": 201,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 133,
+   "err_px": 110,
+   "mean": 284.5,
+   "dispersion_value": 28.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Error bar upward only; bars from zero baseline"
+  },
+  {
+   "group_id": "R00161_g05",
+   "figure_id": "Fig 2",
+   "panel": "white bar 24 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00161_f2_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 362,
+    "v0": 0,
+    "p1": 201,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 159,
+   "err_px": 150,
+   "mean": 252.2,
+   "dispersion_value": 11.2,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Error bar upward only; bars from zero baseline"
+  },
+  {
+   "group_id": "R00161_g06",
+   "figure_id": "Fig 2",
+   "panel": "white bar 72 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00161_f2_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 362,
+    "v0": 0,
+    "p1": 201,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 152,
+   "err_px": 140,
+   "mean": 260.9,
+   "dispersion_value": 14.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Error bar upward only; bars from zero baseline"
+  }
+ ]
+}

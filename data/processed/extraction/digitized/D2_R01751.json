@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01751",
+ "groups": [
+  {
+   "group_id": "R01751_g01",
+   "figure_id": "Fig 3",
+   "panel": "violin, MCAO + Media IA",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01751_fig3c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 483,
+    "v0": 0,
+    "p1": 62,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 245,
+   "err_px": null,
+   "mean": 16.96,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [],
+   "n": 10,
+   "unit": "infarct area %",
+   "confidence_0_to_1": 0.3,
+   "note": "Violin plot with individual points, no error bar; mean_px is approximate centre of the point cloud (visual estimate), source image low resolution (666 px wide, upscaled 5x). Dispersion not readable."
+  },
+  {
+   "group_id": "R01751_g02",
+   "figure_id": "Fig 3",
+   "panel": "violin, MCAO + Media IC",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01751_fig3c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 483,
+    "v0": 0,
+    "p1": 62,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 245,
+   "err_px": null,
+   "mean": 16.96,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [],
+   "n": 10,
+   "unit": "infarct area %",
+   "confidence_0_to_1": 0.3,
+   "note": "Violin plot with individual points, no error bar; mean_px is approximate centre of the point cloud (visual estimate), source image low resolution (666 px wide, upscaled 5x). Dispersion not readable. Cloud is dense around 16-17."
+  },
+  {
+   "group_id": "R01751_g03",
+   "figure_id": "Fig 3",
+   "panel": "violin, MCAO + Media IN",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01751_fig3c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 483,
+    "v0": 0,
+    "p1": 62,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 250,
+   "err_px": null,
+   "mean": 16.6,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [],
+   "n": 10,
+   "unit": "infarct area %",
+   "confidence_0_to_1": 0.3,
+   "note": "Violin plot with individual points, no error bar; mean_px is approximate centre of the point cloud (visual estimate), source image low resolution (666 px wide, upscaled 5x). Dispersion not readable."
+  }
+ ]
+}

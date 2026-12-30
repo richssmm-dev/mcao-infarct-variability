@@ -1,0 +1,61 @@
+{
+ "screen_id": "R01379",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animals were randomly assigned\"; design followed guidelines on \"simple randomization\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Same sex and age; \"Body weight values were similar in the two experimental groups\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Designed \"according to the STAIR/RIGOR guidelines\" regarding \"allocation concealment\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Only \"housed under standard conditions\"."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for outcome assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "\"blinded assessment of several outcomes\"; infarct measurement not specified."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "14/40 exclusions tabulated; infarct n only \"4-6\" per group, split not explained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported in Results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "One author holds a patent on uric acid plus citicoline."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Ketamine induction. Core temperature monitored. Exclusions include deaths before 12 h (2 vehicle) and no-infarct animals (1 vehicle)."
+}

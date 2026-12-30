@@ -1,0 +1,18 @@
+{
+ "screen_id": "R01224",
+ "groups": [
+  {
+   "group_id": "R01224_g01",
+   "figure_id": "Fig 2 (TTC image)",
+   "image": "fig_R01224_p3.png",
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "unit": "%",
+   "confidence_0_to_1": 0,
+   "note": "Fig 2 is only photographs of TTC-stained slices with no value axis, bars or points; no quantitative value can be read."
+  }
+ ]
+}

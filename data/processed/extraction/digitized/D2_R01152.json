@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01152",
+ "groups": [
+  {
+   "group_id": "R01152_g01",
+   "figure_id": "Fig. 1A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01152_1A_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 306,
+    "v0": 0,
+    "p1": 15,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 125,
+   "err_px": 77,
+   "mean": 311.0,
+   "dispersion_value": 84.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle bar; error bars symmetric (upper 393.5, lower 225.1, mean of the two half-widths used); bar from zero baseline. Filled circles (survivors) and open circles (low values) both plotted."
+  }
+ ]
+}

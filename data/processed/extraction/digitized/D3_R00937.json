@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00937",
+ "groups": [
+  {
+   "group_id": "R00937_g01",
+   "figure_id": "Fig 4B",
+   "panel": "PBS bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00937_g01_D3.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 857,
+    "v0": 0,
+    "p1": 82,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 270,
+   "err_px": 168,
+   "mean": 0.379,
+   "dispersion_value": 0.066,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "cm3",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "neither",
+   "why_they_differed": "Both within rounding; SD 0.066 lies between 0.06 and 0.07.",
+   "note": "Legend mean±SD, n=6-7; baseline zero."
+  }
+ ]
+}

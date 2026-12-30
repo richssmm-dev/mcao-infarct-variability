@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01477",
+ "groups": [
+  {
+   "group_id": "R01477_g01",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01477_S0.png",
+   "page": 5,
+   "calibration": {
+    "p0": 210,
+    "v0": 0,
+    "p1": 36,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean": 126.2,
+   "dispersion_value": 12.95,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.75,
+   "note": "Panel D axis 'Total infarct volume (mm3)', model bar ~125; panel C is the ratio (~0.63), not used."
+  }
+ ]
+}

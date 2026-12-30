@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01856",
+ "ft_decision": "exclude",
+ "ft_code": "E3",
+ "ft_why": "Murine stroke model is photothrombotic (called photothrombotic MCAO), not an MCA occlusion by filament, distal occlusion or embolus.",
+ "ft_where": "Methods; Fig 6A legend",
+ "study": {
+  "doi": "10.1038/s44321-024-00117-y",
+  "first_author": "Jiang",
+  "year": 2024,
+  "country": "China",
+  "journal": "EMBO Molecular Medicine",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

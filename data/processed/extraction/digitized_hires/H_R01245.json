@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01245",
+ "groups": [
+  {
+   "group_id": "R01245_g01",
+   "figure_id": "Fig 5i, MCAO bar",
+   "image": "fig_R01245_g01_H6.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 640.3,
+    "v0": 0,
+    "p1": 506.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 536.5,
+   "err_px": 528.8,
+   "mean": 46.55,
+   "dispersion_value": 3.45,
+   "dispersion_type": "SEM (assumed bar error)",
+   "px_per_errorbar": 7.7,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source JPG 787x748 px, no extra resolution at 600 dpi; read natively on 6x upscale. Cap centre convention. Previous 46.295/3.595 is the MCAO bar (first); Lv-control bar ~47.7."
+  }
+ ]
+}

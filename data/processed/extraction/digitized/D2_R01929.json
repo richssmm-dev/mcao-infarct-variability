@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01929",
+ "groups": [
+  {
+   "group_id": "R01929_g01",
+   "figure_id": "Fig. 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01929_1C_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 238,
+    "v0": 0,
+    "p1": 83,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": 101,
+   "mean": 39.68,
+   "dispersion_value": 4.51,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "Green bar = PMCAO (saline) control; upper error cap only read; low-resolution crop"
+  }
+ ]
+}

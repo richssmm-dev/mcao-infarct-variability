@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00583",
+ "groups": [
+  {
+   "group_id": "R00583_g01",
+   "figure_id": "Fig 3D (1d, Control)",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00583_F3D_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 377,
+    "v0": 0,
+    "p1": 61,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": null,
+   "mean": 290.2,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Open bar (edema only at 1 d); no error bar visible; SEM not readable."
+  },
+  {
+   "group_id": "R00583_g02",
+   "figure_id": "Fig 1D (day 1)",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00583_F1D_D2.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 287,
+    "v0": 0,
+    "p1": 43,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 77,
+   "err_px": 70,
+   "mean": 215.2,
+   "dispersion_value": 7.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Hatched bar from zero baseline."
+  }
+ ]
+}

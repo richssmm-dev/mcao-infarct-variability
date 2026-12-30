@@ -1,0 +1,23 @@
+{
+ "stage": "ta",
+ "tool": "sr-screener 1.0.0",
+ "complete": true,
+ "pending_records": 0,
+ "state_problems": [],
+ "identified_by_database": {
+  "PubMed": 250
+ },
+ "identified_total": 250,
+ "duplicates_removed": 0,
+ "records_screened": 250,
+ "records_to_screen": 250,
+ "records_excluded": 5,
+ "excluded_by_code": {
+  "E1": 1,
+  "E3": 4
+ },
+ "reports_sought_for_retrieval": 245,
+ "advanced_include": 239,
+ "advanced_unclear": 6,
+ "advanced_outside_allowed_languages": 13
+}

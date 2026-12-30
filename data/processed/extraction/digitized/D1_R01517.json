@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01517",
+ "groups": [
+  {
+   "group_id": "R01517_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01517_Fig2B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 942,
+    "v0": 0,
+    "p1": 61,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 335,
+   "err_px": 250,
+   "mean": 68.9,
+   "dispersion_value": 9.65,
+   "dispersion_type": "range",
+   "points": [],
+   "n": 8,
+   "unit": "Infarct volumes (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Median line; range low 65.38, high 78.55 (dispersion_value = high - median); individual points overlap so not read."
+  },
+  {
+   "group_id": "R01517_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01517_Fig2B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 942,
+    "v0": 0,
+    "p1": 61,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 364,
+   "err_px": 312,
+   "mean": 65.61,
+   "dispersion_value": 5.9,
+   "dispersion_type": "range",
+   "points": [],
+   "n": 8,
+   "unit": "Infarct volumes (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "N-EA+MCAO median line; range low 59.7, high 71.51 (dispersion_value = high - median); points overlap."
+  }
+ ]
+}

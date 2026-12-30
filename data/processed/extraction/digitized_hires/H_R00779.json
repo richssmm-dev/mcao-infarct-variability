@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00779",
+ "groups": [
+  {
+   "group_id": "R00779_g01",
+   "figure_id": "Fig 1c (left pair, Vehicle)",
+   "image": "fig_R00779_Hng.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 998.5,
+    "v0": 0,
+    "p1": 187.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 277.5,
+   "err_px": 231.5,
+   "mean": 44.45,
+   "dispersion_value": 2.84,
+   "dispersion_type": "error bar, upper arm (SEM/SD as stated in article)",
+   "px_per_errorbar": 46,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Pixel positions from intensity profiles of the rendered crop; calibration from axis tick rows; error bar end = cap centre; mean = bar top outline centre. Embedded raster is low resolution upsampled."
+  },
+  {
+   "group_id": "R00779_g02",
+   "figure_id": "Fig 1c (right pair, Vehicle)",
+   "image": "fig_R00779_Hng.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 998.5,
+    "v0": 0,
+    "p1": 187.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 309.5,
+   "err_px": 277.5,
+   "mean": 42.48,
+   "dispersion_value": 1.97,
+   "dispersion_type": "error bar, upper arm (SEM/SD as stated in article)",
+   "px_per_errorbar": 32,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Pixel positions from intensity profiles of the rendered crop; calibration from axis tick rows; error bar end = cap centre; mean = bar top outline centre. Embedded raster is low resolution upsampled."
+  }
+ ]
+}

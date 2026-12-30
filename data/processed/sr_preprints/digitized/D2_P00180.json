@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00180",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00180_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO-R",
+   "image": "data/raw/preprint_figures/P00180_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 1407.5,
+    "v0": 0,
+    "p1": 1030.5,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 1147,
+   "err_px": 26,
+   "dispersion_type": "SD",
+   "n": 15,
+   "unit": "% infarction by TTC, of total",
+   "confidence_0_to_1": 0.8,
+   "note": "Second reading. Four arms: sham, MCAO-R and two melatonin doses; the MCAO-R bar is the control. Caption gives mean plus or minus SD with n = 15 per group, though fewer than fifteen markers are drawn. Ticks at 1030.5, 1155.5, 1282.5 and 1407.5, 125.7 pixels per ten per cent. The markers sit over the cap and the significance bracket, so the row profile alone was ambiguous and a 16x crop settled it: the bracket is the long line near 1103, the error cap the short line at 1121 and the yellow bar top at 1147."
+  }
+ ]
+}

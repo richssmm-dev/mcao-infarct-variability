@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00985",
+ "groups": [
+  {
+   "group_id": "R00985_g01",
+   "figure_id": "Fig 3C",
+   "panel": "Saline bar",
+   "image": "data/raw/pdf_pages/fig_R00985_3C_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 254,
+    "v0": 0,
+    "p1": 22,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 72,
+   "err_px": 36,
+   "mean": 47.07,
+   "dispersion_value": 9.31,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

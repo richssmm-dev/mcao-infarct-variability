@@ -1,0 +1,36 @@
+{
+ "screen_id": "R00786",
+ "groups": [
+  {
+   "group_id": "R00786_g01",
+   "figure_id": "Fig 6D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00786_f6z_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 220,
+    "v0": 0,
+    "p1": 48,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 103,
+   "err_px": 62,
+   "mean": 10.2,
+   "dispersion_value": 3.58,
+   "dispersion_type": "unclear",
+   "points": [
+    13.95,
+    12.65,
+    11.51,
+    7.41,
+    5.58
+   ],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Individual points plus mean line with bars (6.63-13.78); bar spread matches SD of points (~3.4) rather than SEM, legend says SEM. Mean of points 10.2."
+  }
+ ]
+}

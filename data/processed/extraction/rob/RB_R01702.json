@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01702",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"150 mice were randomly divided into five groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Males, 8-10 weeks, 20-25 g; group comparability not stated."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described for surgery or treatment."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection stated only for neurological testing, not infarct measurement."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Observers blinded for neurobehavioral tests; nothing on TTC measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "312 mice; no deaths or exclusions reported; infarct n not stated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported in the results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "ML385 timing contradictory: \"3 days after MCAO\" versus \"1 h before MCAO\"."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Blinded assessment credited for behaviour only. No mortality reported despite 312 mice."
+}

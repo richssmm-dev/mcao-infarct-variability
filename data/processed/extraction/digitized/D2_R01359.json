@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01359",
+ "groups": [
+  {
+   "group_id": "R01359_g01",
+   "figure_id": "Fig 8c",
+   "panel": "c box plot",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01359_f8c_D2.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 407,
+    "v0": 25,
+    "p1": 88,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 200,
+   "err_px": null,
+   "mean": 41.2,
+   "dispersion_value": 3.45,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Box plot (legend says SD but figure is box-whisker): median 41.2, Q1 39.5, Q3 43.0, whiskers 35.9-45.5; dispersion_value = IQR. Figure is on PDF p11 (panel C)."
+  },
+  {
+   "group_id": "R01359_g02",
+   "figure_id": "Fig 8c",
+   "panel": "c box plot",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01359_f8c_D2.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 407,
+    "v0": 25,
+    "p1": 88,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 214,
+   "err_px": null,
+   "mean": 40.1,
+   "dispersion_value": 9.7,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Box plot (MCAO+NC): median 40.1, Q1 36.1, Q3 45.8, whiskers 33.1-49.2; dispersion_value = IQR. PDF p11 panel C."
+  }
+ ]
+}

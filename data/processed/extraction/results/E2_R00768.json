@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00768",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO acupuncture study reports only cluster-analysis comprehensive effect scores; no infarct rate values for model control or any group are given.",
+ "ft_where": "Results; Tables 1-2; Abstract",
+ "study": {
+  "doi": "10.1007/s11655-013-1530-7",
+  "first_author": "Chang",
+  "year": 2013,
+  "country": "China",
+  "journal": "Chinese Journal of Integrative Medicine",
+  "funding_source": "National Program on Key Basic Research Project (973 Program, 2006CB504504, 2010CB530500, 2012CB518505)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

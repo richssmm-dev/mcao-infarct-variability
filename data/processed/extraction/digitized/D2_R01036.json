@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01036",
+ "groups": [
+  {
+   "group_id": "R01036_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B control bar (black)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01036_f1_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 158.5,
+    "v0": 0,
+    "p1": 15.5,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 72.5,
+   "err_px": 64,
+   "mean": 18.04,
+   "dispersion_value": 1.79,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Image 800x208 (low res); tick/bar rows found from pixel positions. Control = vehicle (leftmost) bar from zero baseline."
+  }
+ ]
+}

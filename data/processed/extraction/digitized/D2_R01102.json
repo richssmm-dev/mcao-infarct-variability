@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01102",
+ "groups": [
+  {
+   "group_id": "R01102_g01",
+   "figure_id": "Figure 10",
+   "panel": "",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01102_fig10b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 318,
+    "v0": 0,
+    "p1": 39,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 79,
+   "err_px": 55,
+   "mean": 34.3,
+   "dispersion_value": 3.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% total infarct",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle bar; upper error bar only."
+  }
+ ]
+}

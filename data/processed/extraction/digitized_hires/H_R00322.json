@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00322",
+ "groups": [
+  {
+   "group_id": "R00322_g02",
+   "figure_id": "Fig 1B (saline)",
+   "image": "data/raw/pdf_pages/fig_R00322_g02_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 279,
+    "v0": 60,
+    "p1": 603,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 291,
+   "err_px": 270,
+   "mean": 58.89,
+   "dispersion_value": 1.94,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 21,
+   "confidence_0_to_1": 0.75,
+   "agrees_with_previous": true,
+   "note": "Line centres of bar outline and cap; outlined bar."
+  },
+  {
+   "group_id": "R00322_g03",
+   "figure_id": "Fig 1C (WT saline)",
+   "image": "data/raw/pdf_pages/fig_R00322_g03_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 768,
+    "v0": 10,
+    "p1": 137,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 243,
+   "err_px": 221,
+   "mean": 43.28,
+   "dispersion_value": 1.4,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 22,
+   "confidence_0_to_1": 0.75,
+   "agrees_with_previous": true,
+   "note": "Line centres of bar outline and cap."
+  },
+  {
+   "group_id": "R00322_g04",
+   "figure_id": "Fig 5 (saline + aCSF bar)",
+   "image": "data/raw/pdf_pages/fig_R00322_g04_H.png",
+   "page": 9,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1417,
+    "v0": 0,
+    "p1": 72,
+    "v1": 45,
+    "scale": "linear"
+   },
+   "mean_px": 789,
+   "err_px": 741,
+   "mean": 21.01,
+   "dispersion_value": 1.61,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 48,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Line centres; clean vector figure."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00666",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse tMCAO study of HDAC expression and shRNA knockdown; no infarct volume or size reported anywhere in the article.",
+ "ft_where": "Methods, Results (whole article)",
+ "study": {
+  "doi": "10.1111/j.1440-1681.2012.05729.x",
+  "first_author": "Chen",
+  "year": 2012,
+  "country": "China",
+  "journal": "Clinical and Experimental Pharmacology and Physiology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

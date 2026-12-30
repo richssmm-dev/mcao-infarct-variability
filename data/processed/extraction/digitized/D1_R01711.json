@@ -1,0 +1,35 @@
+{
+ "screen_id": "R01711",
+ "groups": [
+  {
+   "group_id": "R01711_g01",
+   "figure_id": "Fig. 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01711_3B_D1c.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 322,
+    "v0": 0,
+    "p1": 62,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 96,
+   "err_px": 75,
+   "mean": 26.08,
+   "dispersion_value": 2.42,
+   "dispersion_type": "range",
+   "points": [
+    28.5,
+    27.69,
+    24.69,
+    23.54
+   ],
+   "n": 4,
+   "unit": "% cerebral infarct volume ratio",
+   "confidence_0_to_1": 0.5,
+   "note": "Box plot (n=4 points; box=quartiles, whiskers=min-max). mean field is the median (box line) read at 96 px; dispersion_value = max whisker minus median (28.5-26.08); min whisker 23.54, so asymmetric. Low-resolution crop; points are approximate (individual points overlap)."
+  }
+ ]
+}

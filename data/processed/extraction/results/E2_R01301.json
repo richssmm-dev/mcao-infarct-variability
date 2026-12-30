@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01301",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Saline I/R control groups exist (24 h, 72 h) but infarct size by TTC is 'data not shown'; no infarct values reported.",
+ "ft_where": "Results, p.4 (page 4 of PDF)",
+ "study": {
+  "doi": "10.1002/jcb.28083",
+  "first_author": "Nejati",
+  "year": 2019,
+  "country": "Iran",
+  "journal": "Journal of Cellular Biochemistry",
+  "funding_source": "Kashan University of Medical Sciences (grant 9524); Research Chancellor of Kashan University of Medical Sciences",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

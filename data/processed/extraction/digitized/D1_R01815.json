@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01815",
+ "groups": [
+  {
+   "group_id": "R01815_g01",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01815_p5_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 255,
+    "v0": 0,
+    "p1": 147,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 158,
+   "err_px": 156,
+   "mean": 44.91,
+   "dispersion_value": 0.92,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "MCAO bar is the control; error bar type not stated in legend."
+  },
+  {
+   "group_id": "R01815_g02",
+   "figure_id": "Fig 2a",
+   "panel": "a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01815_p6_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 304,
+    "v0": 0,
+    "p1": 158,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 188,
+   "err_px": 185,
+   "mean": 39.73,
+   "dispersion_value": 1.02,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "GPR30 KO MCAO bar is the control; error bar type not stated."
+  }
+ ]
+}

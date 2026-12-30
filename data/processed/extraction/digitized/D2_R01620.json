@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01620",
+ "groups": [
+  {
+   "group_id": "R01620_g01",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO/R + agomir-NC (3rd bar, striped)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01620_Fig1C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 620,
+    "v0": 0,
+    "p1": 114,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 200,
+   "err_px": 184,
+   "mean": 33.2,
+   "dispersion_value": 1.27,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Image 4x upscaled crop; calibration y in upscaled frame. Axis label 'Infact volume(%)'. Group order: Sham, MCAO/R untreated (-), agomir-NC, agomir-miR-152-3p."
+  },
+  {
+   "group_id": "R01620_g02",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO/R untreated (-) (2nd bar, checkered)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01620_Fig1C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 620,
+    "v0": 0,
+    "p1": 114,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 200,
+   "err_px": 176,
+   "mean": 33.2,
+   "dispersion_value": 1.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Same image as g01."
+  }
+ ]
+}

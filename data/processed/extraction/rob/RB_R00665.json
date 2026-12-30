@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00665",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned' to groups; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Wistar, 290-330 g overall; no formal baseline comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Standard housing; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'all experimental procedures were performed in a blinded fashion'"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'all experimental procedures were performed in a blinded fashion'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths and exclusions reported; infarct n unstated, F(3,27) suggests fewer animals."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described tests, infarct size and body weight have results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Post-allocation exclusion of MCAO rats by day-1 behavioural severity."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Died: 3 (90-min), 1 (120-min); excluded: 1 and 2. ANOVA degrees of freedom inconsistent with stated group sizes."
+}

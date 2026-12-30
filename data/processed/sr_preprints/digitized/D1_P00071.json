@@ -1,0 +1,30 @@
+{
+ "screen_id": "P00071",
+ "groups": [
+  {
+   "group_id": "P00071_g01",
+   "figure_id": "Fig 2B left",
+   "panel": "Control",
+   "image": "data/raw/preprint_figures/P00071_p48.png",
+   "page": 48,
+   "calibration": {
+    "axis": "y",
+    "p0": 924.5,
+    "v0": 0,
+    "p1": 539.5,
+    "v1": 5,
+    "scale": "linear"
+   },
+   "median_px": 643,
+   "q1_px": 668,
+   "q3_px": 609,
+   "lo_px": 699.5,
+   "hi_px": 596,
+   "dispersion_type": "box_five_number",
+   "n": 8,
+   "unit": "mm2 of DARPP32-negative area in the striatum, bregma to 0.96 mm rostral",
+   "confidence_0_to_1": 0.8,
+   "note": "The lesion here is the DARPP32-negative striatal area at 8 weeks; Control is the control-virus arm of tMCAO and ND1 the conversion arm. Box plot, so the five-number summary is recorded and mean and SD left empty. The panel also draws a cross for the mean, which falls on the median line, and the same figure carries a volume panel in mm3 beside it; the extraction named the area panel, so that is the one read. The locator scored pages 46, 48 and 58 but ranked 58 first, which is the microglia density figure, so the right panel was found from the legends rather than the score. Box lines located by row profile between the box sides at x 1514 and 1568; the wide line above the boxes is the significance bracket, not a whisker cap."
+  }
+ ]
+}

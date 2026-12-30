@@ -1,0 +1,43 @@
+{
+ "screen_id": "R01441",
+ "groups": [
+  {
+   "group_id": "R01441_g02",
+   "figure_id": "Fig 7",
+   "image": "fig_R01441_g02_V.png",
+   "calibration": {
+    "p0": 342,
+    "v0": 0,
+    "p1": 32,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 207.7,
+   "err_px": 197.7,
+   "mean": 64.8,
+   "dispersion_value": 4.8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Panel D (Infarct volume), white WT bar, 3 d."
+  },
+  {
+   "group_id": "R01441_g03",
+   "figure_id": "Fig 7",
+   "image": "fig_R01441_g02_V.png",
+   "calibration": {
+    "p0": 342,
+    "v0": 0,
+    "p1": 32,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 266.3,
+   "err_px": 258.7,
+   "mean": 36.6,
+   "dispersion_value": 3.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Panel D, white WT bar, 7 d."
+  }
+ ]
+}

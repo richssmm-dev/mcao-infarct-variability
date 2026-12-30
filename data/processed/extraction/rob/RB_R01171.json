@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01171",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned into the stroke and sham surgery groups'; no method; control is a genotype."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "'Young adult male mice (7-8 weeks)'; WT littermates as controls."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Group housed; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'infarct area of each brain was measured by an investigator blinded to the surgical groups'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Allocated numbers, deaths and exclusions not reported; n = 6-8."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, behaviour, flow and blood flow outcomes all reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No further problem identified; authors declare no competing interests."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "MCAO anaesthetic not named. Blinding sentence sits in cresyl violet (day 7) passage. Bare 'randomly' scored unclear."
+}

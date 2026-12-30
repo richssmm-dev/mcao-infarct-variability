@@ -1,0 +1,32 @@
+{
+ "screen_id": "P00194",
+ "groups": [
+  {
+   "group_id": "P00194_g01",
+   "figure_id": "Fig 1F",
+   "panel": "M+21%O2",
+   "image": "data/raw/preprint_figures/P00194_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 1336.5,
+    "v0": 0,
+    "p1": 990.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "points_px": [
+    1060,
+    1084,
+    1094.5,
+    1104.5,
+    1123.5
+   ],
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct area (the axis reads Infract area, a typo)",
+   "confidence_0_to_1": 0.85,
+   "note": "M + 21% O2 is MCAO breathing room air, so it is the untreated arm; the 40% and 80% arms are the normobaric hyperoxia treatments. Five markers were located by row profile and the mean and sample SD come from them. Their mean of 42.17 lands within 0.2 of the drawn bar top at 41.97, which is the check. The paper says N = 5 mice per group and shows data as mean +/- SD in the figure legends, though its statistics section says SEM; since the points carry the reading here, that conflict does not touch this value."
+  }
+ ]
+}

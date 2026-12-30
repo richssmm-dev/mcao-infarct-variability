@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01216",
+ "groups": [
+  {
+   "group_id": "R01216_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01216_c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 309,
+    "v0": 0,
+    "p1": 57,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 131,
+   "err_px": 117,
+   "mean": 21.19,
+   "dispersion_value": 1.67,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Dispersion type per protocol; legend does not state it. Bar from zero baseline."
+  },
+  {
+   "group_id": "R01216_g02",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01216_c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 309,
+    "v0": 0,
+    "p1": 57,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 98,
+   "err_px": 79,
+   "mean": 25.12,
+   "dispersion_value": 2.26,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline."
+  }
+ ]
+}

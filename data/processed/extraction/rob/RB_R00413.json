@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00413",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Three groups of eight; no allocation method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male rats, 280–320 g; 'no differences between groups in pre- or post-ischemic' physiology."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'images analysed by an operator blind to treatment'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "24 rats, eight per group; figures report N = 8. Deaths or replacements not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volumes, temperatures and physiological variables described are all reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Temperature controlled intraoperatively only; spontaneous mild hypothermia (about 1 °C) during recovery, including saline controls."
+}

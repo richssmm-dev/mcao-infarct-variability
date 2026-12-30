@@ -1,0 +1,338 @@
+EXTRACTION BATCH pk_P00069 -- 12 preprints: P00069 .. P00080
+
+### P00069 | 2021 | bioRxiv | 10.1101/2021.08.16.456489
+TI: A Novel Model for Encephalomyosynangiosis Surgery after Middle Cerebral Artery Occlusion-Induced Stroke in Mice
+
+[species]
+  @1627 feasibility data for EMS after ischemic stroke in mice.
+  @1766 ischemic stroke in mice.
+  @4154 EMS in mice after MCAo.
+[occlusion]
+  @16462 occlusion without craniectomy in rats.
+  @16878 artery occlusion with the filament model.
+[duration]
+  @1790 After 3-4 hours of MCAo onset/sham, EMS was performed.
+  @6304 EMS is performed 3-4 hours after MCAo or sham surgery (EMS-only group).
+[anaesthesia]
+  @5636 Anesthetize mouse with 4-5% isoflurane for induction and 1.
+[dispersion]
+  @9843 Data are presented as mean ± SD.
+
+### P00070 | 2021 | bioRxiv | 10.1101/2021.08.26.457764
+TI: Post-stroke dendritic arbor regrowth – a cortical repair process requiring the actin nucleator Cobl
+
+[species]
+  @1237 artery occlusion in mice leads to a strong decline in dendritic arborization of penumbral neurons.
+  @5426 phase of cerebral ischemia in mice when compared to dendritic spine dynamics.
+  @5747 induced by different means in rats (Gonzalez and Kolb, 2003; Brown et al.
+[occlusion]
+  @57324 In this position the suture occluded MCA.
+  @57480 After 30 min of occlusion the suture was withdrawn to restore the blood flow and allow for reperfusion.
+  @62919 (Bitplane) using the filament tracer set with shortest distance algorithm (diameter: 2-16 µm).
+[duration]
+  @9484 Cobl protein levels declined by about 25% 3 h and 6 h after MCAO (Fig.
+  @10230 significantly elevated even at 24 h after MCAO (Fig.
+  @10406 and 48 h after MCAO, no differences in Cobl levels were observed anymore (Fig.
+[permanence]
+  @20688 none of these components showed any transient increase of expression levels after MCAO (Fig.
+  @24562 24 h reperfusion (Fig.
+  @39131 Recent observations in rats subjected to transient MCAO (Hu et al.
+[anaesthesia]
+  @56904 5% (v/v) isoflurane in N2O:O2 (3:1).
+  @65901 anesthetized by isoflurane and transcardial perfusion was performed with 4% (w/v) PFA in 0.
+[dispersion]
+  @109661 Data represent mean±SEM.
+  @111878 Quantitative data represent mean±SEM.
+  @116723 Data, mean±SEM.
+[infarct_values]
+  @6178 2006) rather than focusing on the ipsilateral penumbra neighboring the infarct area.
+  @54039 was reached (infarct volumetry) (B6.
+
+### P00071 | 2021 | bioRxiv | 10.1101/2021.09.26.461831
+TI: Direct neuronal conversion of microglia/macrophages reinstates neurological function after stroke
+
+[species]
+  @8950 microglia/macrophages into iN cells in the injured striatum of tMCAO mice.
+  @9844 Laboratory) were used for a mouse model of ischaemic stroke.
+  @18263 Striata of adult mice were stereotactically injected with 2.
+[occlusion]
+  @11190 monofilament was withdrawn to allow reperfusion.
+[permanence]
+  @6172 injured area other than astrocytes using a tMCAO model.
+  @8950 microglia/macrophages into iN cells in the injured striatum of tMCAO mice.
+  @11190 monofilament was withdrawn to allow reperfusion.
+[dispersion]
+  @27061 Data represent mean ± SEM.
+[groups_and_n]
+  @82956 (Sham + Control) group (n = 8 per group).
+  @100045 type tMCAO model mice injected with CD68–EGFP (Control, blue line, n = 12).
+
+### P00072 | 2021 | bioRxiv | 10.1101/2021.09.29.462381
+TI: A preclinical randomized multicenter trial of anti-IL-17A treatment for acute ischemic stroke
+
+[species]
+  @2790 Mice were randomly allocated (1:1).
+  @3150 Out of 136 mice, 109 mice were included in the analysis.
+  @10861 brains of mice that survived until day three underwent final analysis of infarct volumes.
+[occlusion]
+  @7876 conducted for 45 minutes using the intraluminal filament method (6-0 nylon) (Gelderblom et al.
+  @33544 method (Doccol: Filament # 602112PK10) as previously described for 45 min (Gelderblom et al.
+[duration]
+  @8857 injected intravenously 1 h after occlusion.
+  @10670 17A or 500 μg of IgG control 1 h following reperfusion.
+[permanence]
+  @2739 transient middle cerebral artery occlusion (tMCAO).
+  @2839 anti-IL-17A (500 µg) or isotype antibody (500 µg) were administered 1 h after tMCAO.
+  @3729 first positive pRCT in an ischemia reperfusion model.
+[unit]
+  @3340 04 mm3; IgG control: 75.
+  @11373 04 mm3 in the anti-IL-17A treatment group and 75.
+  @13036 rater one are shown in mm3.
+[edema_corr]
+  @35233 Infarct sizes were corrected for brain edema (Gerriets et al.
+[groups_and_n]
+  @9956 until day 3 was n=3 in the IL-17A treatment group and n=10 in the isotype control group.
+  @10160 isotype control group n=52).
+  @66220 group and n=52 in the IgG control group.
+  @66320 and n=51 in the IgG control group).
+[infarct_values]
+  @3234 revealed that the IL-17A neutralization significantly reduced infarct sizes (anti IL-17A: 61.
+  @9658 bleeding (n=2), undetectable infarct on the MRI (n=3) or technical causes (n=3).
+  @9855 bleeding (n=2), undetectable infarct on the MRI (n=1) or technical causes (n=3).
+  @12753 Neutralization of IL-17A significantly reduced infarct size and lowered mortality.
+  @14208 towards smaller infarcts in the anti-IL-17A group (Figure 3B).
+  @14293 IL-17A neutralization reduced only cortical infarcts.
+  @25422 explain why IL-17A neutralization was only effective in animals with cortical infarcts.
+  @67045 (A) The infarct sizes of rater one in mm3 for each individual center.
+  @68017 Correlation of MRI based ratings of infarct volumes of rater one and two (Pearson r=0.
+[figure_captions_with_infarct]
+  Figure 2. Neutralization of IL-17A significantly reduced infarct size and lowered mortality.
+  Figure 3. IL-17A neutralization reduced only cortical infarcts.
+
+### P00073 | 2021 | bioRxiv | 10.1101/2021.10.28.466225
+TI: Reduced myofibroblast transdifferentiation and fibrotic scarring in ischemic stroke after imatinib treatment
+
+[species]
+  @12751 following MCAO induction in mice treated with imatinib or PBS as vehicle control (Fig.
+  @13219 vehicle control mice after MCAO compared to sham operated controls.
+  @13820 extravasation 3 and 24 hours post MCAO in imatinib-treated mice to vehicle controls.
+[duration]
+  @13302 already 1 hour post MCAO the BBB is losing its integrity.
+  @13820 extravasation 3 and 24 hours post MCAO in imatinib-treated mice to vehicle controls.
+  @14003 46% 24 hours post MCAO in imatinib-treated mice compared to vehicle controls (Fig.
+[permanence]
+  @13655 rise in BBB permeability in various reperfusion models of MCAO29,30.
+  @76026 the blood-brain barrier after ischemia/reperfusion injury with permeability MRI.
+  @79047 long-term ischaemic reperfusion brain injury.
+[groups_and_n]
+  @15887 vessels in the ischemic area of vehicle controls (Fig.
+  @21340 ischemic area compared to vehicle controls 3 hours post MCAO (quantified in Fig.
+[infarct_values]
+  @21340 ischemic area compared to vehicle controls 3 hours post MCAO (quantified in Fig.
+  @57806 within the ischemic area per animal (n = 3 – 4 animals per treatment and time point).
+  @61661 5’-GGTGACCTGGATGAGAAGGA, 5’-TTCAAGCTTGTGGATGTGCTC.
+  @61837 5’-TTAAAAACCTGGATCGGAACCAA, 5’-GCATTAGCTTCAGATTTACGGGT (Ccl2).
+  @62227 5’-GTGGAACGCTCAGATTTCAT, 5’-TGGACATTAAGGCAGCATCT (Cldn5).
+
+### P00074 | 2021 | Research Square | 10.21203/rs.3.rs-1006155/v1
+TI: Effects of Magnetically Targeted Iron Oxide@Polydopamine-Labeled Human Umbilical Cord Mesenchymal Stem Cells In Cerebral Infarction In Mice
+
+[species]
+  @3562 mice treated with iron oxide@polydopamine-labeled mesenchymal stem cells.
+  @10992 The mice were anesthetized with 1.
+  @24541 Histopathological changes observed in different organs of mice in each group.
+[permanence]
+  @27239 to promote neurological functional recovery after pMCAO.
+[dispersion]
+  @17885 05 and expressed as mean ± standard deviation (SD, n = 6).
+  @22485 Data are presented as the means ± standard deviation.
+[groups_and_n]
+  @22817 administration; Sham, sham operation; TTC, 2,3,5-triphenyl-2H-tetrazoliuM chloride.
+  @25682 microglia was increased in the cortex (infarct region) of mice treated with PBS.
+  @44054 administration; Sham, sham operation; TTC, 2,3,5-triphenyl-2H-tetrazoliuM chloride.
+[infarct_values]
+  @22817 administration; Sham, sham operation; TTC, 2,3,5-triphenyl-2H-tetrazoliuM chloride.
+  @44054 administration; Sham, sham operation; TTC, 2,3,5-triphenyl-2H-tetrazoliuM chloride.
+[figure_captions_with_infarct]
+  Figure 3. Effects of HUMSCs on infarct volume and behavioral improvement. (A)
+
+### P00075 | 2021 | Research Square | 10.21203/rs.3.rs-1021026/v1
+TI: MiR155 Affect the Cerebral Ischemic Injury by Rheb/mTOR Signaling Pathway
+
+[species]
+  @1457 MCAO/R rats by changing the expression level of miR155 in the ischemic penumbra (IP) region of rats.
+  @8391 rats, and further verify the effect of miR155 on Rheb/mTOR signaling pathway in vivo.
+  @10564 of the ear stick and the incisor to assure that the rat brain is on horizon.
+[occlusion]
+  @11156 before frontal suture,+3mm on the right side of the median line, -1.
+  @11258 suture, +3mm on the right side of the median line,-1.
+  @13058 Afterward, a nylon suture (poly-L-lysine-coated monofilament nylon suture, 0.
+[duration]
+  @14274 hydrate (350 mg/kg) at 24 h of the reperfusion time.
+  @37310 expression was increased on 24 h after reperfusion in MCAO/R rats.
+[permanence]
+  @13581 of blocking, the nylon sutures were gently removed from the ICA and reperfusion for 24h was performed.
+  @14274 hydrate (350 mg/kg) at 24 h of the reperfusion time.
+  @34200 ischemia/reperfusion injury[24].
+[anaesthesia]
+  @10168 were anesthetized by an intraperitoneal injection of 10% chloral hydrate with a dose of 400 mg/kg.
+  @12549 10% chloral hydrate with a dose of 350 mg/kg and then fixed on the laboratory table.
+  @15352 intraperitoneal injection of 10% chloral hydrate (400 mg/kg).
+[dispersion]
+  @20151 as mean ± standard deviation.
+  @55453 The data are presented as the mean±SD;p<0.
+  @56042 The data are presented as the mean±SD; p<0.
+[infarct_values]
+  @3906 of the ischemic core, also called ischemic penumbra (IP)[8].
+  @22285 MiR155 positively influence the infarct volume of the cerebra of the rats enduring MCAO/R.
+  @22583 was estimated by TTC staining of the brain slices of rats in different groups (Figure 2).
+  @34508 characterized by a decrease in the infarct size and decreased apoptosis rate[25].
+  @55520 The infarction volume of the MCAO/R rats shrinks after knocking down the microRNA155 expression.
+
+### P00076 | 2021 | Research Square | 10.21203/rs.3.rs-1030512/v1
+TI: Neuroprotective Effects of Pharmacological Hypothermia on Glucose Metabolism in Ischemic Rats
+
+[species]
+  @11055 Infarct volumes were evaluated at 48 h of reperfusion in all rats.
+  @11121 The brains were resected from ischemic rats.
+  @14629 proteins were extracted from rat brain isolates and loaded onto gels for electrophoresis.
+[occlusion]
+  @9400 hours of MCAO (right side) using an intraluminal filament.
+  @9898 Two hours after occlusion, reperfusion was established by withdrawal of the filament under anesthesia.
+[duration]
+  @1826 Stroke was induced by middle cerebral artery occlusion (MCAO) for 2 h followed by 6 or 24 h of reperfusion.
+  @8360 and 2) 2 h MCAO group followed by 6 h (n=8×8), 24 h (n=8×8), or 48 h (n=8×8) of reperfusion.
+  @11055 Infarct volumes were evaluated at 48 h of reperfusion in all rats.
+[permanence]
+  @1826 Stroke was induced by middle cerebral artery occlusion (MCAO) for 2 h followed by 6 or 24 h of reperfusion.
+  @4036 repurposing known agents, as adjunct treatments to reperfusion therapy in the era of highly effective reperfusion [7, 8].
+  @7490 their contribution to oxidative injury and acidosis in ischemia/reperfusion injury, can be reduced by PH.
+[anaesthesia]
+  @9644 with a facemask using 1% isoflurane delivered from a calibrated precision vaporizer.
+  @43523 protection than halothane against focal cerebral ischaemia in the rat.
+[dispersion]
+  @51673 Data are presented as mean ± SD, *p < 0.
+  @54873 presented as mean ± SD, *p < 0.
+[edema_corr]
+  @47148 Yenari MA, Kauppinen TM, Swanson RA (2010) Microglial activation in stroke: therapeutic targets.
+[groups_and_n]
+  @8360 and 2) 2 h MCAO group followed by 6 h (n=8×8), 24 h (n=8×8), or 48 h (n=8×8) of reperfusion.
+[infarct_values]
+  @11055 Infarct volumes were evaluated at 48 h of reperfusion in all rats.
+  @11306 (TTC, Sigma, USA) for staining at 37°C.
+  @11439 We also measured and compared infarct size of the cortex and striatum at three different levels from anterior +1.
+  @17368 An infarct volume of 53.
+  @17443 Infarctions were reduced to 41.
+  @20766 phloretin, cytochalasin B, and TZD significantly decreased the infarct volumes to 29.
+  @51269 (B) Representative brain slices stained with TTC after 2 h MCAO and 48 h of reperfusion.
+  @53597 stained with TTC after 2 h MCAO and 48 h of reperfusion.
+
+### P00077 | 2021 | Research Square | 10.21203/rs.3.rs-1042952/v1
+TI: The Neuroprotective Effect of l-Borneolum on Cerebral Ischemic Stroke by Regulating Dll4/Notch1 Pathway
+
+[species]
+  @1376 Permanent middle cerebral artery occlusion (pMCAO) model rats were applied to this study.
+  @2368 Hes5, and VEGFA in the cortex while decreased the level of Caspase-3 in the cortex of rats.
+  @5531 predict the possible potential mechanism of l-borneolum on alleviating CIS rats.
+[permanence]
+  @1376 Permanent middle cerebral artery occlusion (pMCAO) model rats were applied to this study.
+  @7054 (pMCAO)-induced CIS in vivo.
+  @50512 Process of CIS model establishment and the successful status s of pMCAO model rats.
+[dispersion]
+  @19218 Data were expressed as mean ± standard deviation (`X ± SD).
+  @51482 Data were expressed as mean ± SD.
+[groups_and_n]
+  @14315 2% TTC solution (dissolved in physiological saline).
+  @26138 tissue of the sham group was rosy and no pale infarcts were formed.
+  @26240 model group and the vehicle group had a larger area of white infarcts.
+  @26344 infarctions than the model group.
+  @26549 group, the cerebral infarction rate of CIS rats in model and vehicle group increased significantly (P < 0.
+[infarct_values]
+  @14315 2% TTC solution (dissolved in physiological saline).
+  @14726 infarction rate = weight of infarct area/total weight of slice × 100%.
+  @26549 group, the cerebral infarction rate of CIS rats in model and vehicle group increased significantly (P < 0.
+
+### P00078 | 2021 | Research Square | 10.21203/rs.3.rs-1044260/v1
+TI: Gut Microbial Dysbiosis is Correlated with Stroke Severity Markers in Aged Rats Following Stroke
+
+[species]
+  @1919 Results: 39 aged male and female rats underwent middle cerebral artery occlusion.
+  @8430 and aged male rats approximately weighed between 505g and 705g.
+  @9646 the rats received a 5-hour transient Middle Cerebral Artery Occlusion (5t-MCAO).
+[sex_weight]
+  @8430 and aged male rats approximately weighed between 505g and 705g.
+[occlusion]
+  @12677 stump, and the entry point of the monofilament into the ECA/ICA bifurcation.
+  @12774 silk suture was used to secure the monofilament within the ECA.
+[duration]
+  @20598 and 5 hours post MCAO procedure in the 5t-MCAO.
+[permanence]
+  @9646 the rats received a 5-hour transient Middle Cerebral Artery Occlusion (5t-MCAO).
+  @15003 for three days post‐pMCAO until 72 hr.
+  @23011 a permanent occlusion and 31.
+[anaesthesia]
+  @18815 75% isoflurane in oxygen using an MRI compatible CWE Inc.
+[unit]
+  @19916 data are given as absolute volume in cubic millimeters.
+  @22928 50 mm3 infarct size, 131.
+  @22953 0 mm3 edema size, and 1.
+[infarct_values]
+  @22928 50 mm3 infarct size, 131.
+  @23040 46 mm3 infarct size, 102.
+  @24633 regression, the major bacterial phyla predict infarct size with an R2=0.
+  @25905 and decreases in Lachnospiraceae bacterium 3-1 predict infarct volume with an R2=0.
+  @27553 and 19 negatively correlated with infarct volume.
+
+### P00079 | 2021 | Research Square | 10.21203/rs.3.rs-1050647/v1
+TI: Nanobody-Mediated Inhibition of P2X7 on Microglia Improves Stroke Outcome
+
+[species]
+  @1521 ATP release was assessed in transgenic ATP sensor mice.
+  @2099 contralateral hemisphere or sham mice up to 24 h after stroke.
+  @2207 P2X7 axis in P2X7-overexpressing mice, which showed significantly greater stroke volumes after 24 h.
+[permanence]
+  @2713 the tMCAO-surgery did not result in smaller stroke size compared to isotype controls.
+  @3484 Currently the only available therapy is reperfusion of the ischemic brain area by either an i.
+  @5625 In this study, we used P2X7 specific nbs to treat mice directly before tMCAO surgery.
+[anaesthesia]
+  @9329 were anesthetized with isoflurane (4% for induction, 2,5% for maintenance) in 100% oxygen.
+[unit]
+  @13952 64 mm3 (**; p< 0.
+  @17375 49 mm3 ***; p<0.
+  @38703 64 mm3; **; p<0.
+[infarct_values]
+  @13826 mice had a mean ischemic volume of 52.
+  @13918 ischemic volume of 36.
+  @16108 3 % in the ischemic hemisphere in TTC-cohort and 62.
+  @38592 overexpressing mice have significant higher infarct volume (52.
+  @39003 Representative triphenyltetrazolium chloride (TTC) staining at day 1 following tMCAO treatment.
+  @40366 not differ significantly (A; TTC: Ctl-isotype: 58.
+
+### P00080 | 2021 | Research Square | 10.21203/rs.3.rs-1057666/v1
+TI: Remote Limb Ischemic Postconditioning Ameliorated Microglia-Mediated Inflammation Against Cerebral Ischemia/Reperfusion through Modulating Microglial Activation and Polarization via TLR4 Pathway
+
+[species]
+  @3445 3d and alleviated the neurological deficits of rats at 3d and 7d post-ischemia.
+  @6481 to M2 phenotype after focal cerebral I/R in mice, thus providing therapeutic effects.
+  @7490 markers in the brain cortex of rats after cerebral I/R.
+[occlusion]
+  @9124 Reperfusion was achieved after 90 min of ischemia by withdrawing the suture.
+  @43730 filament MCAO in the rat.
+[permanence]
+  @2935 and treated with vehicle or RIPC immediately after reperfusion.
+  @9124 Reperfusion was achieved after 90 min of ischemia by withdrawing the suture.
+  @9610 reperfusion for three continuous cycles.
+[dispersion]
+  @46637 Data are mean ± SD (n = 6).
+  @48566 control; data are mean ± SD (n = 6).
+  @51206 mean ± SD (n = 6).
+[groups_and_n]
+  @8000 to 3 groups: sham group (n = 18), MCAO group (n = 48), and RIPC group (n = 48).
+  @12066 7 post-reperfusion (rats in sham group were sacrificed on day 3; n=6 per subgroup).
+  @48566 control; data are mean ± SD (n = 6).
+[infarct_values]
+  @11364 triphenyltetrazolium chloride (TTC, Sigma Aldrich, USA) solution (0.
+  @16991 infarct size of the RIPC group ((22.
+  @23922 the infarct area at the 3rd day, particularly at the infarction border zone.
+  @48139 blot analysis of Bax, Caspase-3, and Bcl-2 in the peri-infarct area of all experimental groups.
+  @52054 analysis of TLR4 in the peri-infarct area after cerebral I/R.

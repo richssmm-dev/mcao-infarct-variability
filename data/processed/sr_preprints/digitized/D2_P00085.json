@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00085",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00085_g01",
+   "figure_id": "Fig 2b",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00085_p05.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 1013.5,
+    "v0": 0,
+    "p1": 360.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 441,
+   "err_px": 25.5,
+   "dispersion_type": "unclear",
+   "n": null,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Four arms: sham, sham plus LTC, MCAO and MCAO plus LTC; the plain MCAO bar is the control. Ticks at 360.5, 524.5, 688.5, 850.5 and 1013.5, 163 pixels per ten per cent. Cap at 415.5 over a ten-pixel stem and bar top at 441, so the whisker is 25.5 pixels and the CV lands near 0.045. This posting's body is image only, so neither the dispersion type nor the group size can be read from text."
+  }
+ ]
+}

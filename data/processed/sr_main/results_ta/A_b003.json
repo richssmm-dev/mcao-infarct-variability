@@ -1,0 +1,305 @@
+{
+ "label": "A:b003@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00101",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photochemical (photothrombotic) occlusion model"
+  },
+  {
+   "id": "R00102",
+   "d": "include",
+   "code": "INC",
+   "why": "Rats, transient MCAO, diabetic vs nondiabetic"
+  },
+  {
+   "id": "R00103",
+   "d": "include",
+   "code": "INC",
+   "why": "Rats, MCAO, saline control, infarct size"
+  },
+  {
+   "id": "R00104",
+   "d": "include",
+   "code": "INC",
+   "why": "Mice MCAO, L-arginine vs wild-type comparison"
+  },
+  {
+   "id": "R00105",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, placebo control, infarct size"
+  },
+  {
+   "id": "R00106",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO, nontrained controls"
+  },
+  {
+   "id": "R00107",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat and mouse filament MCAO model characterisation"
+  },
+  {
+   "id": "R00108",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Gerbils only"
+  },
+  {
+   "id": "R00109",
+   "d": "include",
+   "code": "INC",
+   "why": "Transgenic mice, transient focal ischemia"
+  },
+  {
+   "id": "R00110",
+   "d": "include",
+   "code": "INC",
+   "why": "Rats MCAO/R, saline-treated control, MRI lesion"
+  },
+  {
+   "id": "R00111",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced MCA occlusion"
+  },
+  {
+   "id": "R00112",
+   "d": "include",
+   "code": "INC",
+   "why": "Rats intraluminal MCAO, normothermic comparison"
+  },
+  {
+   "id": "R00113",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Retinal outcomes only, no brain assessment"
+  },
+  {
+   "id": "R00114",
+   "d": "include",
+   "code": "INC",
+   "why": "Mice transient focal ischemia, infarct volume"
+  },
+  {
+   "id": "R00115",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient focal ischemia, vehicle group, infarct size"
+  },
+  {
+   "id": "R00116",
+   "d": "include",
+   "code": "INC",
+   "why": "Mice MCAO, transgenic vs littermates, infarct volume"
+  },
+  {
+   "id": "R00117",
+   "d": "include",
+   "code": "INC",
+   "why": "Includes rat permanent MCAO with vehicle group"
+  },
+  {
+   "id": "R00118",
+   "d": "include",
+   "code": "INC",
+   "why": "Rats and mice MCAO, Tris controls, infarct volume"
+  },
+  {
+   "id": "R00119",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCA occlusion/reperfusion, hypothermia comparison"
+  },
+  {
+   "id": "R00120",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO model characterisation, sham controls"
+  },
+  {
+   "id": "R00121",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, vehicle-treated, infarct volume"
+  },
+  {
+   "id": "R00122",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal cerebral ischemia model, mRNA vs controls"
+  },
+  {
+   "id": "R00123",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, vehicle comparison, lesion volume"
+  },
+  {
+   "id": "R00124",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO, model characterisation"
+  },
+  {
+   "id": "R00125",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, grafts vs ischemic controls"
+  },
+  {
+   "id": "R00126",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 3h MCAO characterisation"
+  },
+  {
+   "id": "R00127",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference paper, review of gene targeting"
+  },
+  {
+   "id": "R00128",
+   "d": "include",
+   "code": "INC",
+   "why": "Young vs aged rats, reversible MCAO"
+  },
+  {
+   "id": "R00129",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, exercise vs no exercise, infarct volume"
+  },
+  {
+   "id": "R00130",
+   "d": "include",
+   "code": "INC",
+   "why": "SHR-SP rats permanent MCAO, PBS controls, infarct volume"
+  },
+  {
+   "id": "R00131",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO characterisation"
+  },
+  {
+   "id": "R00132",
+   "d": "include",
+   "code": "INC",
+   "why": "Mice 30 min MCAo, sham comparison, lesion size"
+  },
+  {
+   "id": "R00133",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Cardiac arrest global ischemia"
+  },
+  {
+   "id": "R00134",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO, thrombin/hirudin comparison"
+  },
+  {
+   "id": "R00135",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "MCAO only for mRNA; main experiment in non-ischemic rats"
+  },
+  {
+   "id": "R00136",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2h MCAO, NXY-059 vs untreated, infarct volume"
+  },
+  {
+   "id": "R00137",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO, untreated group A vs treated"
+  },
+  {
+   "id": "R00138",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent vs transient MCAO, infarct volume"
+  },
+  {
+   "id": "R00139",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Focal ischemia in rat with global and spinal; model details unclear"
+  },
+  {
+   "id": "R00140",
+   "d": "include",
+   "code": "INC",
+   "why": "Wistar rat intraluminal suture MCAO model"
+  },
+  {
+   "id": "R00141",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat thread MCAO, saline control, brain edema"
+  },
+  {
+   "id": "R00142",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCA ischemia, model vs training groups"
+  },
+  {
+   "id": "R00143",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, training vs control"
+  },
+  {
+   "id": "R00144",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with transplantation, histology"
+  },
+  {
+   "id": "R00145",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, saline model group"
+  },
+  {
+   "id": "R00146",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture-embolus MCAO, ischemia-reperfusion control group"
+  },
+  {
+   "id": "R00147",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, vehicle controls, infarct volume"
+  },
+  {
+   "id": "R00148",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Letter/comment, no abstract"
+  },
+  {
+   "id": "R00149",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, non-trained controls, infarct volume"
+  },
+  {
+   "id": "R00150",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO, vehicle control, infarct volume"
+  }
+ ]
+}

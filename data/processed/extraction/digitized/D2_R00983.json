@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00983",
+ "groups": [
+  {
+   "group_id": "R00983_g01",
+   "figure_id": "Fig 3B",
+   "panel": "I/R bar",
+   "image": "data/raw/pdf_pages/fig_R00983_3B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 398,
+    "v0": 0,
+    "p1": 63,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 118,
+   "err_px": 84,
+   "mean": 41.79,
+   "dispersion_value": 5.08,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarction",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

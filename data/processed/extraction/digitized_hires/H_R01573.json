@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01573",
+ "groups": [
+  {
+   "group_id": "R01573_g01",
+   "figure_id": "Fig 8B (0W bars)",
+   "image": "fig_R01573_H.png",
+   "page": 11,
+   "dpi": 600,
+   "calibration": {
+    "p0": 93.5,
+    "v0": 50,
+    "p1": 831.5,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 274.5,
+   "err_px": 22.0,
+   "mean": 37.74,
+   "dispersion_value": 1.49,
+   "dispersion_type": "SD (per legend, mean +/- s)",
+   "px_per_errorbar": 22.0,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Raster in PDF rendered at 600 dpi (clip 0.56-0.82 x, 0.10-0.235 y of page 11); pixel rows measured numerically. Bar top = outline centre, upper cap centre convention; checkered SED bar."
+  },
+  {
+   "group_id": "R01573_g02",
+   "figure_id": "Fig 8B (4W bars)",
+   "image": "fig_R01573_H.png",
+   "page": 11,
+   "dpi": 600,
+   "calibration": {
+    "p0": 93.5,
+    "v0": 50,
+    "p1": 831.5,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 455.0,
+   "err_px": 16.5,
+   "mean": 25.51,
+   "dispersion_value": 1.12,
+   "dispersion_type": "SD (per legend, mean +/- s)",
+   "px_per_errorbar": 16.5,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Raster in PDF rendered at 600 dpi (clip 0.56-0.82 x, 0.10-0.235 y of page 11); pixel rows measured numerically. Bar top = outline centre, upper cap centre convention; checkered SED bar."
+  }
+ ]
+}

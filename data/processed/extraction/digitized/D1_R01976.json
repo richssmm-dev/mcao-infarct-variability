@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01976",
+ "groups": [
+  {
+   "group_id": "R01976_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01976_Fig2C_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 401,
+    "v0": 0,
+    "p1": 54,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 110,
+   "err_px": 79,
+   "mean": 41.93,
+   "dispersion_value": 4.47,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% (infarct volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "Control read as the red MCAO bar (no separate DMSO bar in panel); source jpg upscaled 4x; bar from zero."
+  }
+ ]
+}

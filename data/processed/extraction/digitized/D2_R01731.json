@@ -1,0 +1,63 @@
+{
+ "screen_id": "R01731",
+ "groups": [
+  {
+   "group_id": "R01731_g01",
+   "figure_id": "Fig 3g",
+   "panel": "ZT18 stroke",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01731_3g_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 280,
+    "v0": 0,
+    "p1": 29,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 161,
+   "err_px": 117,
+   "mean": 23.71,
+   "dispersion_value": 8.76,
+   "dispersion_type": "unclear",
+   "points": [
+    35.26,
+    30.68,
+    28.29,
+    16.93,
+    14.14
+   ],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar with error bar plus individual points; error type not stated in legend; 5 of ~6 points read, overlapping ones omitted."
+  },
+  {
+   "group_id": "R01731_g02",
+   "figure_id": "Fig 3g",
+   "panel": "ZT06 stroke",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01731_3g_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 280,
+    "v0": 0,
+    "p1": 29,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 80,
+   "err_px": 61,
+   "mean": 39.84,
+   "dispersion_value": 3.79,
+   "dispersion_type": "unclear",
+   "points": [
+    45.62
+   ],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.55,
+   "note": "Bar with error bar plus points; error type not stated; points cluster and overlap, only top point read."
+  }
+ ]
+}

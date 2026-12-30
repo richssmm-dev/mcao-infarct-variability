@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00238",
+ "groups": [
+  {
+   "group_id": "P00238_g01",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO/R alone",
+   "image": "data/raw/preprint_figures/P00238_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 645,
+    "v0": 0,
+    "p1": 358,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 430,
+   "err_px": 48,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "fraction of infarct volume (axis reads % but runs 0 to 0.3, so 0.225 means 22.5%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bars are labelled by an MCAO/R, TA-dose and NMDP grid; the control is MCAO/R alone, the second bar. Sixth study in this stratum whose axis says % while the scale is a fraction. Caption gives n = 5 for this panel (n = 8 for the neurological score) and the methods say means +/- standard deviation. Read from a 9x crop."
+  }
+ ]
+}

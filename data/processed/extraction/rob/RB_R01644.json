@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01644",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Animals \"divided into five groups\"; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Only overall weight range 250-350 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "30 rats, n=6 per outcome; no deaths or exclusions mentioned either way."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, infarct volume and Nissl counts all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Abstract/conclusion mention olive oil and a 25 mg/kg group inconsistently; copy errors."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Persian-language article with English abstract. Chloral hydrate. Welfare: EU 2010/63 directive cited, no committee number."
+}

@@ -1,0 +1,305 @@
+{
+ "label": "A:b002@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00051",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAO, ischemic vs control comparison"
+  },
+  {
+   "id": "R00052",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO, treatment vs control, lesion volume"
+  },
+  {
+   "id": "R00053",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO, vehicle control, infarct size"
+  },
+  {
+   "id": "R00054",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCA occlusion model characterisation"
+  },
+  {
+   "id": "R00055",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO, vehicle control, infarct volume"
+  },
+  {
+   "id": "R00056",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, young vs old comparison"
+  },
+  {
+   "id": "R00057",
+   "d": "include",
+   "code": "INC",
+   "why": "SHR permanent MCAO, vehicle control, infarct volume"
+  },
+  {
+   "id": "R00058",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model, two insult durations"
+  },
+  {
+   "id": "R00059",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat striatal focal ischemia; MCAO not stated, no comparison clear"
+  },
+  {
+   "id": "R00060",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient focal ischemia, control brain comparison"
+  },
+  {
+   "id": "R00061",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, drug vs control, infarct volume"
+  },
+  {
+   "id": "R00062",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, hyperglycemic vs normoglycemic"
+  },
+  {
+   "id": "R00063",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, untreated control group, infarct size"
+  },
+  {
+   "id": "R00064",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient focal ischemia, SOD1 vs wild-type"
+  },
+  {
+   "id": "R00065",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse permanent MCAO, saline control, infarct volume"
+  },
+  {
+   "id": "R00066",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO model characterisation, lesion size"
+  },
+  {
+   "id": "R00067",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human patients"
+  },
+  {
+   "id": "R00068",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Dissertation on rat MCAO models; original data but not journal article"
+  },
+  {
+   "id": "R00069",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, vehicle control, infarct volume"
+  },
+  {
+   "id": "R00070",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse embolic MCAO study"
+  },
+  {
+   "id": "R00071",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat intracarotid silicone embolization; MCAO not explicit"
+  },
+  {
+   "id": "R00072",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, HBO vs untreated, damage volume"
+  },
+  {
+   "id": "R00073",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient focal ischemia, saline control, infarct volume"
+  },
+  {
+   "id": "R00074",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, control treatments, infarct size"
+  },
+  {
+   "id": "R00075",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse photochemical thrombotic MCA occlusion; model may be photothrombosis"
+  },
+  {
+   "id": "R00076",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, infarct volume time course"
+  },
+  {
+   "id": "R00077",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent and transient MCAO, BHB treatment, infarct area"
+  },
+  {
+   "id": "R00078",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse focal ischemia model with drug groups, infarct size"
+  },
+  {
+   "id": "R00079",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, vehicle control, infarct volume"
+  },
+  {
+   "id": "R00080",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, IPC vs non-IPC comparison"
+  },
+  {
+   "id": "R00081",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat thermocoagulation MCAO model characterisation, infarct size"
+  },
+  {
+   "id": "R00082",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Species and MCAO not stated; focal cerebral ischemia in vivo"
+  },
+  {
+   "id": "R00083",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO, sham/nonoccluded comparison"
+  },
+  {
+   "id": "R00084",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO vs age-matched controls, long-term behaviour"
+  },
+  {
+   "id": "R00085",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, non-infused control, infarct volume"
+  },
+  {
+   "id": "R00086",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Mouse global ischemia, bilateral carotid occlusion"
+  },
+  {
+   "id": "R00087",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO, control vs treatment groups"
+  },
+  {
+   "id": "R00088",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAO, water control, infarct volume"
+  },
+  {
+   "id": "R00089",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO model characterisation"
+  },
+  {
+   "id": "R00090",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCA occlusion model, sham comparison"
+  },
+  {
+   "id": "R00091",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, controls, lesion volume"
+  },
+  {
+   "id": "R00092",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, CaEDTA vs control, infarct volume"
+  },
+  {
+   "id": "R00093",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, infarct volume with antisense"
+  },
+  {
+   "id": "R00094",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, treated vs untreated model control"
+  },
+  {
+   "id": "R00095",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Review of animal stroke models, no original data"
+  },
+  {
+   "id": "R00096",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Bilateral carotid ligation, forebrain ischemia"
+  },
+  {
+   "id": "R00097",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO model, MRI characterisation"
+  },
+  {
+   "id": "R00098",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, time course characterisation"
+  },
+  {
+   "id": "R00099",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, expression time course"
+  },
+  {
+   "id": "R00100",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO, treated vs ischemic control"
+  }
+ ]
+}

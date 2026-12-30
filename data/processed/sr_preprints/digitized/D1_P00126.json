@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00126",
+ "groups": [
+  {
+   "group_id": "P00126_g01",
+   "figure_id": "Fig 3B",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00126_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 1524,
+    "v0": 0,
+    "p1": 1148,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1323,
+   "err_px": 41,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "cm2 as printed (infarct area; the unit is almost certainly mm2 - a whole rat coronal section is about 1 cm2, so 21.4 cm2 is impossible)",
+   "confidence_0_to_1": 0.8,
+   "note": "Six bars. The study has both a naive Control group and a Sham group; MCAO/R is the untreated ischaemic control and is the one taken. Methods give n = 8 for MCAO/R (n = 12 for the naive Control) and the caption says means +/- SD. The axis unit cannot be right as printed, but the CV is unaffected by the scale factor. Read from a 6x crop."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01000",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'stratified randomisation was performed' to sham, naive or MCAO groups. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Stratified on baseline behaviour scores 'to negate any potential pre-existing differences'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Cage groups described; random placement not described; tested in cage order."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only behavioural observer stated as blinded."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "'animals were tested in cage order'; no random selection for outcomes described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for behaviour, not for MRI or histological infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Pre-defined exclusions with numbers and reasons; 75 animals reconciled to 44 analysed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described behavioural, MRI and histological outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "One author's honorarium relates to staircase apparatus, not infarct measurement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "High post-MCAO exclusion (30 MCAO animals). Blinded assessment scored for behaviour. Only room temperature reported; supplement not available."
+}

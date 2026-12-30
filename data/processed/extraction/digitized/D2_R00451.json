@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00451",
+ "groups": [
+  {
+   "group_id": "R00451_g02",
+   "figure_id": "Fig 7F",
+   "panel": "F, Vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00451_7F_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 251,
+    "v0": 0,
+    "p1": 110,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 91,
+   "err_px": 72,
+   "mean": 34.04,
+   "dispersion_value": 4.05,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 12,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Figure labelled 7F (lesion volume) on PDF page 9."
+  },
+  {
+   "group_id": "R00451_g03",
+   "figure_id": "Fig 2B",
+   "panel": "B, Normoxia bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00451_2B_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 290,
+    "v0": 0,
+    "p1": 124,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 93,
+   "err_px": 67,
+   "mean": 59.34,
+   "dispersion_value": 7.83,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00451_g04",
+   "figure_id": "Fig 2D",
+   "panel": "D, Vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00451_2D_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 265,
+    "v0": 0,
+    "p1": 90,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 38,
+   "err_px": 17,
+   "mean": 64.86,
+   "dispersion_value": 6.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 12,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Text reports vehicle 64.8 +/- 6.0 for a different (3-h NBO+cilostazol 10) experiment; bar read matches."
+  }
+ ]
+}

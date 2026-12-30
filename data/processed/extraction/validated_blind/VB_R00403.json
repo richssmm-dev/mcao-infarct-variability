@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00403",
+ "groups": [
+  {
+   "group_id": "R00403_g04",
+   "figure_id": "Fig 4 caudate-putamen",
+   "image": "data/raw/pdf_pages/fig_R00403_g04_V.png",
+   "calibration": {
+    "p0": 515,
+    "v0": 0,
+    "p1": 83,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 129,
+   "err_px": 118,
+   "mean": 107.2,
+   "dispersion_value": 3.1,
+   "unit": "% of contralateral structure",
+   "confidence_0_to_1": 0.85,
+   "note": "Sham PC vehicle bar, caudate-putamen, panel with vehicle/PPT/DPN; dispersion is upper error-bar length (SEM assumed)."
+  }
+ ]
+}

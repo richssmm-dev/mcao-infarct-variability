@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00657",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "PBS control group (n=10) exists but infarct volume is not quantified; Figure 2 shows only representative TTC slices, no values.",
+ "ft_where": "Results, Histological determination of infarction lesion; Fig 2",
+ "study": {
+  "doi": "",
+  "first_author": "Lee",
+  "year": 2012,
+  "country": "Korea",
+  "journal": "Acta Cirurgica Brasileira",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

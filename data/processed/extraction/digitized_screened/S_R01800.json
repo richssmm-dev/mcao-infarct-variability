@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01800",
+ "groups": [
+  {
+   "group_id": "R01800_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B (MCAO group violin+box)",
+   "image": "data/raw/pdf_pages/fig_R01800_S.png",
+   "page": 5,
+   "calibration": {
+    "p0": 882,
+    "v0": 0,
+    "p1": 38,
+    "v1": 800,
+    "scale": "linear"
+   },
+   "mean": 454,
+   "dispersion_value": 61.6,
+   "dispersion_type": "IQR",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Median of box 454, Q1 426, Q3 487; matches previous 459.5. Axis is Infarct volume (mm3), n=5, MCAO group = control."
+  }
+ ]
+}

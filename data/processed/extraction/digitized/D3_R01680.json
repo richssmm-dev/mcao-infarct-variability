@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01680",
+ "groups": [
+  {
+   "group_id": "R01680_g01",
+   "figure_id": "Figure 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01680_3B_D3.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 953,
+    "v0": 0,
+    "p1": 153,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 356,
+   "err_px": null,
+   "mean": 37.31,
+   "dispersion_value": 1.95,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "Infarct Volume (%)",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D2",
+   "why_they_differed": "Caps hidden behind markers; SD taken from 5 point centres",
+   "note": "Mean line read; SD of 5 point centres"
+  },
+  {
+   "group_id": "R01680_g02",
+   "figure_id": "Figure 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01680_3B_D3.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 953,
+    "v0": 0,
+    "p1": 153,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 345,
+   "err_px": null,
+   "mean": 38.0,
+   "dispersion_value": 2.5,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "Infarct Volume (%)",
+   "confidence_0_to_1": 0.4,
+   "closer_to": "D2",
+   "why_they_differed": "Overlapping inverted triangles make point centres uncertain",
+   "note": "Mean line 38.0; point mean 38.2; SD of points 2.4-2.8, caps hidden"
+  }
+ ]
+}

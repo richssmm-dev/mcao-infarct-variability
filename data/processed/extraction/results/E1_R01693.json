@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01693",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "tMCAO mice with sham/stroke omics comparison; no infarct volume or size reported, only neurological score and CBF.",
+ "ft_where": "Results; Fig 1",
+ "study": {
+  "doi": "10.1016/j.neuroscience.2023.07.006",
+  "first_author": "Gao",
+  "year": 2023,
+  "country": "China",
+  "journal": "Neuroscience",
+  "funding_source": "China Postdoctoral Science Foundation; National Natural Science Foundation of China",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

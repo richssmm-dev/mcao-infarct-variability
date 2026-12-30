@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01644",
+ "groups": [
+  {
+   "group_id": "R01644_g01",
+   "figure_id": "Fig 1B",
+   "panel": "cortex",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01644_B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 211,
+    "v0": 20,
+    "p1": 66,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 103,
+   "err_px": 89,
+   "mean": 109.4,
+   "dispersion_value": 11.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Low-res Persian figure; legend states mean+-SD; y ticks read approximately; zero baseline."
+  },
+  {
+   "group_id": "R01644_g02",
+   "figure_id": "Fig 1C",
+   "panel": "hippocampus CA1",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01644_C_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 262,
+    "v0": 0,
+    "p1": 48,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 108,
+   "err_px": 93,
+   "mean": 71.96,
+   "dispersion_value": 7.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-res; legend states mean+-SD; zero baseline."
+  },
+  {
+   "group_id": "R01644_g03",
+   "figure_id": "Fig 1D",
+   "panel": "striatum",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01644_D_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 270,
+    "v0": 0,
+    "p1": 71,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 101,
+   "err_px": 84,
+   "mean": 50.95,
+   "dispersion_value": 5.1,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-res; legend states mean+-SD; zero baseline."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01340",
+ "groups": [
+  {
+   "group_id": "R01340_g02",
+   "figure_id": "Fig 2a",
+   "panel": "Fig 2a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01340_Fig2a_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 183,
+    "v0": 0,
+    "p1": 35,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 66,
+   "mean": 31.4,
+   "dispersion_value": 8.1,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.6,
+   "note": "Individual points plotted with mean +/- bar; error bar looks SD-sized although text says SEM; MCAO group"
+  }
+ ]
+}

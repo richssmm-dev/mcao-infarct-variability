@@ -1,0 +1,245 @@
+{
+ "label": "B:b005@71e8c97f9e9574febcc8d1a48a36894e587258a9bc300563c5180fb38864b76d",
+ "decisions": [
+  {
+   "id": "R00153",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, scalp acupuncture treatment study"
+  },
+  {
+   "id": "R00154",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO knock-in mice, microglia characterisation"
+  },
+  {
+   "id": "R00155",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice vs sham, in vivo component present"
+  },
+  {
+   "id": "R00156",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, drug vs vehicle, infarct reduction"
+  },
+  {
+   "id": "R00157",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO rats, cell transplant vs non-transplant stroke rats"
+  },
+  {
+   "id": "R00158",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, intraluminal thread, drug treatment"
+  },
+  {
+   "id": "R00159",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rat model, RIP3 characterisation"
+  },
+  {
+   "id": "R00160",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Retraction notice"
+  },
+  {
+   "id": "R00161",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, methylprednisolone vs saline vehicle"
+  },
+  {
+   "id": "R00162",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with in vitro OGD, in vivo present"
+  },
+  {
+   "id": "R00163",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, anti-IL-6 vs occlusion-only groups"
+  },
+  {
+   "id": "R00164",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO in SHR rats, ROCK2 inhibitor vs vehicle"
+  },
+  {
+   "id": "R00165",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "M2 occlusion model in rats, induction method and comparison unclear"
+  },
+  {
+   "id": "R00166",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, herb pair treatment"
+  },
+  {
+   "id": "R00167",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photochemical (rose bengal) ischaemia, not MCAO"
+  },
+  {
+   "id": "R00168",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO in transgenic mice, infarct region analysis"
+  },
+  {
+   "id": "R00169",
+   "d": "include",
+   "code": "INC",
+   "why": "Transient MCA embolization rats, enriched environment vs standard"
+  },
+  {
+   "id": "R00170",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, EZP vs model group, TTC"
+  },
+  {
+   "id": "R00171",
+   "d": "include",
+   "code": "INC",
+   "why": "Embolic MCAO rats, tPA combination treatments"
+  },
+  {
+   "id": "R00172",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO aging rats, control group, infarct volume"
+  },
+  {
+   "id": "R00173",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, osthole, infarction"
+  },
+  {
+   "id": "R00174",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAo female mice, Fortasyn vs control diet"
+  },
+  {
+   "id": "R00175",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, LPS vs untreated"
+  },
+  {
+   "id": "R00176",
+   "d": "include",
+   "code": "INC",
+   "why": "MCA occlusion rats, anti-VEGF vs saline control"
+  },
+  {
+   "id": "R00177",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, stem cell transplantation"
+  },
+  {
+   "id": "R00178",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, vehicle vs antidepressants"
+  },
+  {
+   "id": "R00179",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, Qingnao pills treatment"
+  },
+  {
+   "id": "R00180",
+   "d": "include",
+   "code": "INC",
+   "why": "Permanent MCAO rats, lesion characterisation"
+  },
+  {
+   "id": "R00181",
+   "d": "include",
+   "code": "INC",
+   "why": "P10 rat tMCAO, SU5416 vs vehicle"
+  },
+  {
+   "id": "R00182",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "MCAO rats but outcomes are muscle; brain outcome unclear"
+  },
+  {
+   "id": "R00183",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice vs sham, model characterisation"
+  },
+  {
+   "id": "R00184",
+   "d": "include",
+   "code": "INC",
+   "why": "Intraluminal MCAo rats, uncasted control group, histology"
+  },
+  {
+   "id": "R00185",
+   "d": "include",
+   "code": "INC",
+   "why": "P10 rat MCAO, EPO vs vehicle"
+  },
+  {
+   "id": "R00186",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO rats, SIRT1 overexpression, infarction"
+  },
+  {
+   "id": "R00187",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, ramelteon, KO mice"
+  },
+  {
+   "id": "R00188",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, no-rehabilitation control, exercise"
+  },
+  {
+   "id": "R00189",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, Cordyceps polysaccharide, infarct volume"
+  },
+  {
+   "id": "R00190",
+   "d": "include",
+   "code": "INC",
+   "why": "dMCAO mice, characterisation vs craniectomy"
+  },
+  {
+   "id": "R00191",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO rats, rTMS vs tMCAO group"
+  },
+  {
+   "id": "R00192",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, decoction vs model group"
+  }
+ ]
+}

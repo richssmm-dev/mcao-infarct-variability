@@ -1,0 +1,39 @@
+{
+ "screen_id": "R00982",
+ "groups": [
+  {
+   "group_id": "R00982_g03",
+   "figure_id": "Fig 6A",
+   "panel": "A WT",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00982_6Az_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 399,
+    "v0": 35,
+    "p1": 35,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 246,
+   "err_px": 222,
+   "mean": 45.51,
+   "dispersion_value": 1.65,
+   "dispersion_type": "SD",
+   "points": [
+    52.93,
+    49.97,
+    46.95,
+    45.92,
+    45.03,
+    44.0,
+    39.95,
+    38.91
+   ],
+   "n": 8,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Legend says mean±SD but the drawn bars (±1.65) are much smaller than the SD of the 8 points (~4.4), so the bars are probably SEM; type flagged for reviewer. Axis starts at 35, not 0."
+  }
+ ]
+}

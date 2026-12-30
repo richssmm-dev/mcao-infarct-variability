@@ -1,0 +1,65 @@
+{
+ "screen_id": "R01809",
+ "groups": [
+  {
+   "group_id": "R01809_g01",
+   "figure_id": "Fig 1C (file NRR-20-1445-g002.jpg; g001 is graphical abstract)",
+   "panel": "TTC infarct area, MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01809_1C_D2.png (4x upscaled copy of g002)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 474,
+    "v0": 0,
+    "p1": 85,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 278,
+   "err_px": 232,
+   "mean": 25.19,
+   "dispersion_value": 5.92,
+   "dispersion_type": "SEM",
+   "points": [
+    34.19,
+    26.61,
+    14.91
+   ],
+   "n": 3,
+   "unit": "% of total",
+   "confidence_0_to_1": 0.75,
+   "note": "Image low resolution; 4x upscaled. Points read individually; mean of points 25.2 matches bar."
+  },
+  {
+   "group_id": "R01809_g02",
+   "figure_id": "Fig 3D (file NRR-20-1445-g004.jpg)",
+   "panel": "TTC infarct area, MCAO bar (vehicle control)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01809_3D_D2.png (4x upscaled copy of g004)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 601,
+    "v0": 0,
+    "p1": 186,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 458,
+   "err_px": 413,
+   "mean": 17.23,
+   "dispersion_value": 5.42,
+   "dispersion_type": "SEM",
+   "points": [
+    32.89,
+    22.17,
+    16.02,
+    10.6,
+    4.82
+   ],
+   "n": 5,
+   "unit": "% of total",
+   "confidence_0_to_1": 0.7,
+   "note": "Group label says saline-injected; panel's control is the 'MCAO' bar. Points mean 17.3 matches bar. Low resolution."
+  }
+ ]
+}

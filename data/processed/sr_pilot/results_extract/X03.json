@@ -1,0 +1,133 @@
+{
+ "articles": [
+  {
+   "id": "R00034",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "MCAO/R untreated, 1 h/24 h TTC, Fig 1 (sham-comparison experiment)",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods TTC; Results 1; Figure 1A,B legend (n = 6, mean ± SD)"
+    },
+    {
+     "label": "MCAO/R + shRNA-NEG (negative lentivirus), 1 h/24 h TTC, Fig 2",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Results 2; Figure 2C,D legend (n = 6 stated at end of legend)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Statistics section says SEM but figure legends say SD (SD used). Fig 2 also has untreated IS/R group (not counted separately). n in Fig 2 legend ambiguous (10 vs 6)."
+  },
+  {
+   "id": "R00038",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO model group (untreated), 24 h TTC infarct ratio",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods model establishment, statistics; Figure 2C legend (n = 5)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Unit is 'infarct volume ratio' with denominator unspecified (assumed percent of brain). Model group value only in figure; legend wording confusing."
+  },
+  {
+   "id": "R00046",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO (thrombin-induced embolic), vehicle, 24 h histology infarct volume",
+     "species": "mouse",
+     "occlusion": "embolic",
+     "transient_or_permanent": "unclear",
+     "occlusion_min": null,
+     "unit_category": "mm3",
+     "dispersion_type": "SEM",
+     "value_source": "text",
+     "n_reported_how": "range",
+     "where": "Methods Thromboembolic Stroke, Statistics; Results 'Effect of rt-PA on Infarct Volume' (38.4 ± 7.5 mm3); Figure 3 legend n = 5-9"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "no",
+   "note": "Text value 38.4 ± 7.5 mm3 assumed to be MCAO group mean; 38% spontaneous recanalization in clot model; mortality 32% overall."
+  },
+  {
+   "id": "R00065",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO control (embolic clot), 24 h TTC total infarct volume",
+     "species": "rat",
+     "occlusion": "embolic",
+     "transient_or_permanent": "unclear",
+     "occlusion_min": null,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SD",
+     "value_source": "text",
+     "n_reported_how": "per_group_statement",
+     "where": "Results (42.41% ± 7.59%); Abstract and Methods (eight rats per group); Figure 1 legend"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "no",
+   "note": "Statistics section says SEM, Figure 1 legend says SD (SD used). Separate edema-only control subset has no infarct. 3 of 67 died of bleeding (not by group)."
+  },
+  {
+   "id": "R00070",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "MCAO/R untreated, T2 MRI infarct, day 15",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Methods 2.1, 2.6; Results 3.2 (12.70 ± 3.51%); Figure 4 legend n = 6"
+    },
+    {
+     "label": "MCAO/R untreated, T2 MRI infarct, day 1",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Results 3.2 (day 1 comparison P = 0.684); Figure 4 legend n = 6"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Day 1 control infarct value not given in text; assumed plotted in Figure 4 (legend only). If absent, count is 1."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00018",
+ "groups": [
+  {
+   "group_id": "R00018_g01",
+   "figure_id": "Fig. 4",
+   "image": "data/raw/pdf_pages/fig_R00018_g01_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 682.5,
+    "v0": 10,
+    "p1": 390.5,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 360.5,
+   "err_px": 324.5,
+   "mean": 21.03,
+   "dispersion_value": 1.23,
+   "dispersion_type": "SEM (type not re-verified; as previously extracted)",
+   "px_per_errorbar": 36,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Stroke centres used for bar top and cap; ticks 10 and 20 used for local calibration (tick spacing 296 vs 292 px, ~1%). Agrees with previous."
+  },
+  {
+   "group_id": "R00018_g02",
+   "figure_id": "Fig. 5 (total lesion, control bar)",
+   "image": "data/raw/pdf_pages/fig_R00018_g02_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 479.5,
+    "v0": 100,
+    "p1": 255.5,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 321.5,
+   "err_px": 293.5,
+   "mean": 135.3,
+   "dispersion_value": 6.2,
+   "dispersion_type": "SEM (type not re-verified; as previously extracted)",
+   "px_per_errorbar": 28,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Stroke centres for bar top and cap; ticks 100 and 150. Agrees with previous."
+  }
+ ]
+}

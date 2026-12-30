@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01638",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly divided into three homogeneous groups\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "\"homogeneous\" asserted; only overall weight range 250-300 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only TTC confirmation animal chosen randomly (n=1); other selection not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All evaluations have been done by an investigator that was blinded to groups.\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Animals with mNSS <3 or dead excluded and substituted; numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Body weight, EB hemisphere and edema comparisons \"data not shown\"."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct by stereology on n=6; TTC only n=1 per group; vehicle group 21.8% weight loss."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "No conflict-of-interest statement found. Chloral hydrate anaesthesia. Infarct volume in mm3, not % of hemisphere."
+}

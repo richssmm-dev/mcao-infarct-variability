@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01269",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly received modified and conventional MCAO'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Preoperative rotarod similar between groups (126.1 vs 125.6 s, p=0.930)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "7 deaths excluded, mortality by method; allocated n and subset allocation unclear."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes all have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear additional problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Zoletil (tiletamine, NMDA antagonist) plus xylazine counted as neuroprotective, like ketamine."
+}

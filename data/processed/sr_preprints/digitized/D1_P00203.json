@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00203",
+ "groups": [
+  {
+   "group_id": "P00203_g01",
+   "figure_id": "Fig 1G",
+   "panel": "tMCAO/R + DMSO, day 1",
+   "image": "data/raw/preprint_figures/P00203_p19.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 1593.5,
+    "v0": 0,
+    "p1": 1409.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1445,
+   "err_px": 7,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarction volume as a share of the contralateral hemisphere",
+   "confidence_0_to_1": 0.55,
+   "note": "tMCAO/R with DMSO is the vehicle arm and DCPIB the treatment. The panel carries three time blocks, day 1, day 3 and day 7; the day 1 reading is taken, matching the twenty-four hour convention used elsewhere in this stratum. This is the weakest reading of the set: the whole figure is an embedded raster only 831 pixels wide, so panel G gives about 3.7 pixels per unit on the y axis and the upper and lower caps disagree by a pixel and a half, which is about twenty per cent of the dispersion. The upper cap sits at 1438.5 and the lower near 1453 around a bar top at 1445, so the half-width was taken as 7 pixels. Flagged for the second reading. This study was also kept as the earlier of an overlapping pair with P00210."
+  }
+ ]
+}

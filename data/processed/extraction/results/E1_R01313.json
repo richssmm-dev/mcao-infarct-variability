@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01313",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat distal MCA coagulation with Tween-80 vehicle control, but only oxidative stress markers (DC, MDA, SOD, GP, catalase) reported; no infarct volume or size.",
+ "ft_where": "Methods; Results Table 1, Figures 1-2",
+ "study": {
+  "doi": "10.21668/health.risk/2019.1.11.eng",
+  "first_author": "Voronkov",
+  "year": 2019,
+  "country": "Russia",
+  "journal": "Health Risk Analysis",
+  "funding_source": "none (no sponsor support)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

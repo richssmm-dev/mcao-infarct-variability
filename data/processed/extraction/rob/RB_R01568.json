@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01568",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'We randomized 64 MCAO rats into nine different treatment groups' | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 300-320 g; no per-group comparison; inclusion score 1-3"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection mentioned only for two rats stained at 24 h"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "64 MCAO rats randomised, infarct n=6 per group; low survival; losses unaccounted"
+  },
+  "selective_reporting": {
+   "judgement": "unclear",
+   "support": "Neurological scores described for inclusion; per-group values not reported in text"
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Sham rats included among 'randomized MCAO rats'; group numbers internally inconsistent"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Anaesthetic and temperature not stated; survival given as percentages per group at 7 days."
+}

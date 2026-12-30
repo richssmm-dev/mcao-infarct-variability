@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00575",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Weight, age and sex not given in article; details deferred to supplement."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for immunostainings, not for infarct volumetry."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=10/group analysed; deaths, exclusions and replacements not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, edema, Evans blue and Bederson outcomes all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear problem identified; infarct volume based on only 3 sections."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 3,
+ "notes": "Surgical methods, anaesthetic and temperature are in the online supplement, which is not in the file."
+}

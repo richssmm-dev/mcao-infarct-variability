@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01757",
+ "groups": [
+  {
+   "group_id": "R01757_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C (IR + Veh, yellow bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01757_1C_D2t.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 327,
+    "v0": 0,
+    "p1": 54,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 123,
+   "err_px": 104,
+   "mean": 29.89,
+   "dispersion_value": 2.78,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "note": "Small crop; legend says mean+-SD"
+  }
+ ]
+}

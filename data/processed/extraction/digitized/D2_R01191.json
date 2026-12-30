@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01191",
+ "groups": [
+  {
+   "group_id": "R01191_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01191_Fig1B_D2b.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 150,
+    "v0": 0,
+    "p1": 41,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 112,
+   "err_px": 105,
+   "mean": 17.43,
+   "dispersion_value": 3.21,
+   "dispersion_type": "CI",
+   "points": [],
+   "n": 13,
+   "unit": "% corrected infarct volume",
+   "confidence_0_to_1": 0.5,
+   "note": "Low-resolution image; mean line and CI end estimated; individual points scatter plot"
+  }
+ ]
+}

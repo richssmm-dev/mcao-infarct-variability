@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01985",
+ "groups": [
+  {
+   "group_id": "R01985_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01985_1C_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 292.5,
+    "v0": 0,
+    "p1": 46.5,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 164,
+   "err_px": 135,
+   "mean": 52.24,
+   "dispersion_value": 11.78,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 20,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Legend says mean+-SEM; error bars look wide (possibly SD)."
+  },
+  {
+   "group_id": "R01985_g02",
+   "figure_id": "Fig 1E",
+   "panel": "E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01985_1E_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 314.5,
+    "v0": 0,
+    "p1": 54.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 143,
+   "err_px": 100.4,
+   "mean": 39.58,
+   "dispersion_value": 9.83,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.65,
+   "note": "Legend does not state error type for F1 panels; normoxic control bar."
+  },
+  {
+   "group_id": "R01985_g03",
+   "figure_id": "Fig 1G",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01985_1G_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 314.5,
+    "v0": 0,
+    "p1": 54.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 148,
+   "err_px": 100.4,
+   "mean": 51.23,
+   "dispersion_value": 14.65,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 14,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.65,
+   "note": "Legend does not state error type for F1 panels; normoxic control bar."
+  }
+ ]
+}

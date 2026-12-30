@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01874",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Allocation method and randomisation not mentioned."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 7 weeks, 22-24 g; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "TTC n=5 of n=10; selection method not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Only mNSS 7-12 mice followed; numbers excluded and deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described methods."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Severity filter (mNSS 7-12) may narrow control variability."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Entry restricted to mNSS 7-12 at 24 h."
+}

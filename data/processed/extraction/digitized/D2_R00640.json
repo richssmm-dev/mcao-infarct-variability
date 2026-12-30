@@ -1,0 +1,142 @@
+{
+ "screen_id": "R00640",
+ "groups": [
+  {
+   "group_id": "R00640_g01",
+   "figure_id": "Fig 2",
+   "panel": "upper graph, DMSO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_f2f_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 1122,
+    "v0": 0,
+    "p1": 213,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 552,
+   "err_px": null,
+   "mean": 313.5,
+   "dispersion_value": 67.6,
+   "dispersion_type": "individual_points",
+   "points": [
+    388.9,
+    372.4,
+    361.4,
+    363,
+    333.9,
+    325.6,
+    298.1,
+    232.1,
+    223.9,
+    220,
+    220
+   ],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Mean = drawn mean line (px 552); SD computed from 11 estimated point positions (some overlapping, point mean 303.6). Box: median 333.9, Q1 229.4, Q3 363, whiskers 220-382."
+  },
+  {
+   "group_id": "R00640_g02",
+   "figure_id": "Fig 2",
+   "panel": "upper graph, saline",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_f2g_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 1122,
+    "v0": 0,
+    "p1": 213,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 543,
+   "err_px": null,
+   "mean": 318.5,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Mean = drawn mean line; square markers overlap heavily so individual points and SD not recoverable. Box plot read in the same crop (px): median 540, Q1 598, Q3 475, whiskers 465-650 (not converted)."
+  },
+  {
+   "group_id": "R00640_g03",
+   "figure_id": "Fig 5",
+   "panel": "upper left bar, DMSO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_f5_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 592,
+    "v0": 0,
+    "p1": 79,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 218,
+   "err_px": 145,
+   "mean": 291.6,
+   "dispersion_value": 56.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero baseline; error bar upward end 348.5."
+  },
+  {
+   "group_id": "R00640_g04",
+   "figure_id": "Fig 6",
+   "panel": "upper graph, DMSO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_f6a_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 1404,
+    "v0": 0,
+    "p1": 150,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean_px": 467,
+   "err_px": null,
+   "mean": 448.3,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Mean = drawn mean line (px 467); points overlap too much to read individually."
+  },
+  {
+   "group_id": "R00640_g05",
+   "figure_id": "Fig 6",
+   "panel": "upper graph, saline",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_f6b_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 1404,
+    "v0": 0,
+    "p1": 150,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.3,
+   "note": "No mean line visible and squares overlap; mean/SD not recoverable. Box plot: median 388.5 (px 592), Q1 339.2, Q3 407.2, whiskers 281.8-427.8."
+  }
+ ]
+}

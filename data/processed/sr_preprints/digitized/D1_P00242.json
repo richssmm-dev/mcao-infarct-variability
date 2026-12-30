@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00242",
+ "groups": [
+  {
+   "group_id": "P00242_g01",
+   "figure_id": "Fig 1e",
+   "panel": "Model",
+   "image": "data/raw/preprint_figures/P00242_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 1788,
+    "v0": 0,
+    "p1": 1394,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 1502,
+   "err_px": 17,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "fraction of infarct size (axis reads % but runs 0 to 0.4, so 0.290 means 29.0%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Model is the untreated MCAO/R arm; Cell is hUC-MSC treatment. Seventh study in this stratum whose axis says % while the scale is a fraction. The caption covers eleven panels with a single n = 3-17, so the group size for the TTC panel cannot be pinned down; the methods give no per-panel count either. Dispersion is stated as SD. The CV is about 0.06, tight enough to be worth a second reading. Read from a 10x crop."
+  }
+ ]
+}

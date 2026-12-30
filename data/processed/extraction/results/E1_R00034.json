@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00034",
+ "ft_decision": "exclude",
+ "ft_code": "E7",
+ "ft_why": "PhD thesis; each data chapter states results were presented and published as papers (e.g. Metab Brain Dis 1997, Neuropathol Appl Neurobiol 1998, 2000). Duplicate of published data.",
+ "ft_where": "Ch 3 p.97, Ch 4 p.116, Ch 6, Ch 7 p.162",
+ "study": {
+  "doi": "",
+  "first_author": "Aspey",
+  "year": 2000,
+  "country": "United Kingdom",
+  "journal": "PhD thesis, University College London",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

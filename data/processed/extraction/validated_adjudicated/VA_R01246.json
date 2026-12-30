@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01246",
+ "groups": [
+  {
+   "group_id": "R01246_g03",
+   "figure_id": "Fig 8b",
+   "image": "fig_R01246_g03_V.png",
+   "calibration": {
+    "p0": 595,
+    "v0": 0,
+    "p1": 62,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 198,
+   "err_px": 180,
+   "mean": 22.3,
+   "dispersion_value": 1.0,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.9,
+   "note": ""
+  }
+ ]
+}

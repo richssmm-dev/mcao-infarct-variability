@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01885",
+ "groups": [
+  {
+   "group_id": "R01885_g01",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01885_fig1c_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 252,
+    "v0": 0,
+    "p1": 39,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 122,
+   "err_px": 95,
+   "mean": 24.4,
+   "dispersion_value": 5.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "infarction volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-res crop; error bar top read at the top of the whisker (~95 px); bar drawn from 0. Legend says n=8-10, SEM assumed per batch metadata; 10 vehicle dots visible."
+  }
+ ]
+}

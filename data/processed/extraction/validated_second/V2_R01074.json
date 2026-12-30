@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01074",
+ "groups": [
+  {
+   "group_id": "R01074_g03",
+   "figure_id": "Fig. 2a day 3",
+   "image": "fig_R01074_g03_V5.png",
+   "calibration": {
+    "p0": 650,
+    "v0": 0,
+    "p1": 165,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 377,
+   "err_px": 365,
+   "mean": 84.4,
+   "dispersion_value": 3.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "WT day 3 mean line and upper SEM-like whisker; image upscaled 5x (native 171px wide crop), calibration in upscaled px."
+  }
+ ]
+}

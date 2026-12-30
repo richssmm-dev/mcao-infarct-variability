@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00106",
+ "groups": [
+  {
+   "group_id": "P00106_g01",
+   "figure_id": "Fig 1e",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00106_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 2121,
+    "v0": 0,
+    "p1": 1757,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 1800,
+   "err_px": 21,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO is the untreated control; N-EA + MCAO is the non-acupoint stimulation arm. Measured 6 h after reperfusion following 2 h of ischaemia, and the mean reads 70.6%, which is high - the measure looks uncorrected for edema. Caption for this panel gives n = 8 per group and mean +/- SD. Read from a 5x crop."
+  }
+ ]
+}

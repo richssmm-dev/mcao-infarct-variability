@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00982",
+ "groups": [
+  {
+   "group_id": "R00982_g03",
+   "figure_id": "Fig 6A",
+   "image": "fig_R00982_g03_H.png",
+   "page": 8,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1200.5,
+    "v0": 35,
+    "p1": 108.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 740.5,
+   "err_px": 669.5,
+   "mean": 45.53,
+   "dispersion_value": 1.66,
+   "dispersion_type": "half-width of bar (legend says SD; bars look like SEM)",
+   "px_per_errorbar": 72.5,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap centre convention; caps at 669.5 and 814.5 px, half-range 72.5 px."
+  }
+ ]
+}

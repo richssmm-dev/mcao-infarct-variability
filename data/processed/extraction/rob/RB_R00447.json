@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00447",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Rats \"were divided into\" four groups; no randomisation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male rats; no difference between groups in body weight or temperature."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Individual cages; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon and caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"calculated by an investigator blind to the study groups\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Inclusion criteria applied (PtiO2 fall >50%), but excluded or dead animals not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, PtiO2 and infarct volume all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Methods say mean ± SD, Results and Table 2 say SEM."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "PtiO2 probe placed through a burr hole in all groups, including controls."
+}

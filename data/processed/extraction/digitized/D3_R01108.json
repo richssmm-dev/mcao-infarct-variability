@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01108",
+ "groups": [
+  {
+   "group_id": "R01108_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01108_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 271.6,
+    "v0": 0,
+    "p1": 98.4,
+    "v1": 48,
+    "scale": "linear"
+   },
+   "mean_px": 145,
+   "err_px": 138.6,
+   "mean": 35.09,
+   "dispersion_value": 1.77,
+   "dispersion_type": "SEM (unconfirmed; D1 SEM, D2 SD)",
+   "n": 12,
+   "unit": "% infarct volume/contralateral volume",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D2",
+   "why_they_differed": "D1 and D2 placed cap/baseline pixels differently at low resolution",
+   "note": "Chloral hydrate checkered bar; 5x zoom, baseline 0 at axis line"
+  }
+ ]
+}

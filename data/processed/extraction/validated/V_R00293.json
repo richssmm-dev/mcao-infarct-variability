@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00293",
+ "groups": [
+  {
+   "group_id": "R00293_g02",
+   "figure_id": "Fig 1",
+   "image": "data/raw/pdf_pages/fig_R00293_V.png",
+   "calibration": {
+    "p0": 1099,
+    "v0": 0,
+    "p1": 268,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 296,
+   "err_px": 289,
+   "mean": 116.0,
+   "dispersion_value": 1.0,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Fig 1 is a stacked bar in mm3, not % area: N.E.<12 bar top (ischemic cortex, white+grey stack) = 116 mm3, err 1.0; grey (non-ischemic) segment top = 50.0 mm3, err 1.0 (grey/total ~43%, white/total ~57%). Figure does not give the % total area directly. Neighbouring page text with printed numbers was visible in page renders (seen inadvertently); measurement is from the figure."
+  }
+ ]
+}

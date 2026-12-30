@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01231",
+ "groups": [
+  {
+   "group_id": "R01231_g02",
+   "figure_id": "Fig 1b",
+   "image": "fig_R01231_g02_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1039.5,
+    "v0": 0,
+    "p1": 51.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 227.5,
+   "err_px": 169,
+   "mean": 65.75,
+   "dispersion_value": 4.74,
+   "dispersion_type": "SEM (per legend)",
+   "px_per_errorbar": 58.5,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Veh bar (2nd). Cap centre convention; error bar symmetric (lower cap at 60.9, upper 70.4)."
+  }
+ ]
+}

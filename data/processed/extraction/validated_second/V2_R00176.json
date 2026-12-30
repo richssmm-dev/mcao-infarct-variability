@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00176",
+ "groups": [
+  {
+   "group_id": "R00176_g01",
+   "figure_id": "Fig. 2A",
+   "image": "fig_R00176_g01_V.png",
+   "calibration": {
+    "p0": 457,
+    "v0": 0,
+    "p1": 106,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 208,
+   "err_px": 190,
+   "mean": 28.38,
+   "dispersion_value": 2.05,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "BALB/c black bar, Day 1, on PDF page 6 (figure panel A). Dispersion = error-bar end minus bar top."
+  }
+ ]
+}

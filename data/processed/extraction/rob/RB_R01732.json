@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01732",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomized into two groups'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male Kunming mice, 30-35 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Temperature and light cycle only."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random microscope fields only; animal selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "7 unsuccessful models excluded; infarct n and deaths not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes all have results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Animal numbers conflict (102 with 80 randomised vs 90 with 45 per group)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Chloral hydrate anaesthesia. TUNEL time points and discussion (haemorrhage) inconsistent with methods."
+}

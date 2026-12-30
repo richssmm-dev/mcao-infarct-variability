@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01902",
+ "groups": [
+  {
+   "group_id": "R01902_g02",
+   "figure_id": "Fig. 1c",
+   "panel": "Iso Ab infarct area (horizontal bar, x pixels; 8x upscale)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01902_g001c_D3b.png",
+   "page": null,
+   "calibration": {
+    "axis": "x",
+    "p0": 187,
+    "v0": 0,
+    "p1": 1170,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 970,
+   "err_px": 1050,
+   "mean": 47.79,
+   "dispersion_value": 4.89,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D2",
+   "why_they_differed": "D1 error-cap pixel misread on tiny panel",
+   "note": "Panel tiny/low-res; whisker end ~1050 px."
+  },
+  {
+   "group_id": "R01902_g03",
+   "figure_id": "Fig. 3b",
+   "panel": "MCAO/R (DPBS) first bar; 8x upscale",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01902_g003b_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1106,
+    "v0": 0,
+    "p1": 93,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 451,
+   "err_px": 352,
+   "mean": 51.73,
+   "dispersion_value": 7.82,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% infarct area (MRI)",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D2",
+   "why_they_differed": "Error cap on low-res bar read at different heights",
+   "note": "Top point partly merges with cap; cap ~352 px."
+  }
+ ]
+}

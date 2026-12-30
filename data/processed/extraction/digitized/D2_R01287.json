@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01287",
+ "groups": [
+  {
+   "group_id": "R01287_g01",
+   "figure_id": "Fig 3C (1 h)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01287_3C_D2z.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 220,
+    "v0": 0,
+    "p1": 30,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 187,
+   "err_px": null,
+   "mean": 17.37,
+   "dispersion_value": 12.63,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot: mean field = median; Q1 12.1, Q3 24.7 (IQR width given); whiskers 9.5-27.4"
+  },
+  {
+   "group_id": "R01287_g02",
+   "figure_id": "Fig 3C (2 h)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01287_3C_D2z.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 220,
+    "v0": 0,
+    "p1": 30,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 116,
+   "err_px": null,
+   "mean": 54.74,
+   "dispersion_value": 26.31,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot: mean field = median; Q1 43.2, Q3 69.5; whiskers 22.1-83.2"
+  },
+  {
+   "group_id": "R01287_g03",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01287_4B_D2y.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 299,
+    "v0": 0,
+    "p1": 22,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 96,
+   "err_px": null,
+   "mean": 73.29,
+   "dispersion_value": 10.83,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Fig 4B is on PDF p7 (not p6). Box plot: mean field = median; Q1 71.5, Q3 82.3; whiskers 70.0-85.6. Batch listed SD but figure is a box plot"
+  }
+ ]
+}

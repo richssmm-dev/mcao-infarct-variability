@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01294",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat tMCAO enriched environment study; outcomes are neurological score, western blots, mitochondria counts and ATP; no infarct volume or size reported.",
+ "ft_where": "Results; Figs 3-7",
+ "study": {
+  "doi": "10.1007/s12031-019-01428-3",
+  "first_author": "Yu",
+  "year": 2020,
+  "country": "China",
+  "journal": "Journal of Molecular Neuroscience",
+  "funding_source": "Natural Science Foundation of China (81672242, 81601961)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

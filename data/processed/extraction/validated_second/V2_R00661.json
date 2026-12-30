@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00661",
+ "groups": [
+  {
+   "group_id": "R00661_g01",
+   "figure_id": "Results 2.5 / Fig. 4B",
+   "image": "fig_R00661_g01_V.png",
+   "calibration": {
+    "p0": 541,
+    "v0": 0,
+    "p1": 82,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 263,
+   "err_px": 170,
+   "mean": 24.2,
+   "dispersion_value": 8.1,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.8,
+   "note": "cMCAO bar; error bars 95% CI (half-width)"
+  }
+ ]
+}

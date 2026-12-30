@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00202",
+ "groups": [
+  {
+   "group_id": "R00202_g01",
+   "figure_id": "Fig 6C",
+   "image": "fig_R00202_g01_V.png",
+   "calibration": {
+    "p0": 1387,
+    "v0": 0,
+    "p1": 893,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 1192,
+   "err_px": 1128,
+   "mean": 23.68,
+   "dispersion_value": 7.78,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Err bar end 31.46; dispersion = end minus mean (SD/SEM unspecified in figure)."
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "screen_id": "R00357",
+ "groups": [
+  {
+   "group_id": "R00357_g01",
+   "figure_id": "Fig 1C (Pre 10 min vehicle)",
+   "image": "fig_R00357_C_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 556,
+    "v0": 20,
+    "p1": 157,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 180,
+   "err_px": 146,
+   "mean": 95.39,
+   "dispersion_value": 6.81,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 34,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Upper edge of cap (centre of line); mean = centre of bar-top line. Source raster limits detail."
+  },
+  {
+   "group_id": "R00357_g02",
+   "figure_id": "Fig 1C (Post 1 h vehicle)",
+   "image": "fig_R00357_C_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 556,
+    "v0": 20,
+    "p1": 157,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 239,
+   "err_px": 213,
+   "mean": 83.56,
+   "dispersion_value": 5.21,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 26,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Upper edge of cap (centre of line); mean = centre of bar-top line."
+  },
+  {
+   "group_id": "R00357_g03",
+   "figure_id": "Fig 1C (Post 3 h vehicle)",
+   "image": "fig_R00357_C_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 556,
+    "v0": 20,
+    "p1": 157,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 246,
+   "err_px": 216,
+   "mean": 82.16,
+   "dispersion_value": 6.01,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 30,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": false,
+   "note": "Upper edge of cap (centre of line); mean = centre of bar-top line. Dispersion 8% below previous (6.535)."
+  },
+  {
+   "group_id": "R00357_g04",
+   "figure_id": "Fig 2B",
+   "image": "fig_R00357_g04_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 890,
+    "v0": 0,
+    "p1": 214,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 272,
+   "err_px": 222,
+   "mean": 91.42,
+   "dispersion_value": 7.4,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 50,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Upper edge of cap (centre of line); mean = centre of bar-top line."
+  }
+ ]
+}

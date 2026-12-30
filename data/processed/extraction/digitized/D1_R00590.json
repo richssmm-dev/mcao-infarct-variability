@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00590",
+ "groups": [
+  {
+   "group_id": "R00590_g01",
+   "figure_id": "Fig 1C",
+   "panel": "Control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00590_f1c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 261,
+    "v0": 0,
+    "p1": 51,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 107,
+   "err_px": 83,
+   "mean": 36.67,
+   "dispersion_value": 5.71,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "relative infarct volume (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero; upper error bar only; legend does not state SD/SEM, type taken from batch metadata"
+  }
+ ]
+}

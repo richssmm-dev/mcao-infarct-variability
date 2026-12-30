@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01812",
+ "groups": [
+  {
+   "group_id": "R01812_g01",
+   "figure_id": "Fig 4B",
+   "panel": "infarct volume, Model bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01812_p10B_D2.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 700,
+    "v0": 0,
+    "p1": 105,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 338,
+   "err_px": 301,
+   "mean": 30.42,
+   "dispersion_value": 3.11,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar outline; mean read at bar-top line centre; individual points partly hidden. Figure is on PDF p10 (legend p10)."
+  },
+  {
+   "group_id": "R01812_g02",
+   "figure_id": "Fig 4B",
+   "panel": "infarct volume, LV-NC bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01812_p10B_D2.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 700,
+    "v0": 0,
+    "p1": 105,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 340,
+   "err_px": 294,
+   "mean": 30.25,
+   "dispersion_value": 3.87,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar outline; mean read at bar-top line centre."
+  }
+ ]
+}

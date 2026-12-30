@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00129",
+ "groups": [
+  {
+   "group_id": "P00129_g01",
+   "figure_id": "Fig 3D",
+   "panel": "PBS",
+   "image": "data/raw/preprint_figures/P00129_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 1040,
+    "v0": 0,
+    "p1": 710,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 793,
+   "err_px": 8.5,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "% infarct volume at 3 days",
+   "confidence_0_to_1": 0.7,
+   "note": "PBS is the vehicle arm of tMCAO and LEVs the treatment. Every figure in this posting carries the line Legend not included with this version, so there are no panel legends at all and no group size anywhere; the methods say only that data were expressed as mean plus or minus standard deviation, which is what is recorded. The locator had scored pages 21 to 23 equally and ranked the vesicle characterisation figure first; the infarct panel is Figure 3D. The error bar is eight pixels, so the CV comes out near 0.03, among the tightest in this stratum and worth a second reading. Bar top and cap located by colour threshold and row profile."
+  }
+ ]
+}

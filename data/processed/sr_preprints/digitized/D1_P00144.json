@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00144",
+ "groups": [
+  {
+   "group_id": "P00144_g01",
+   "figure_id": "Fig 5B",
+   "panel": "Vehicle",
+   "image": "data/raw/preprint_figures/P00144_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 928,
+    "v0": 0,
+    "p1": 425,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 478.5,
+   "err_px": 21,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "% cerebral infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Vehicle is the untreated MCAO/R arm; the others are leptin and leptin with the PI3K inhibitor LY294002. Every one of the nine figures in this posting carries the line Legend not included with this version, so no group size can be recovered for any panel. The statistics section says the data are shown as means plus or minus SEMs if normally distributed, which is a conditional statement but the only one the paper makes; the queue had left the type open and it is recorded as SEM. The locator had only page 17, the in vitro figure, so page 21 was rendered by hand and added to the page index. Bar outline, error cap and stem separated by row profile: the cap sits at 457.5 and the bar's six-pixel top outline at 478.5."
+  }
+ ]
+}

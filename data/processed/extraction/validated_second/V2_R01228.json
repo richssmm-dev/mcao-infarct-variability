@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01228",
+ "groups": [
+  {
+   "group_id": "R01228_g01",
+   "figure_id": "Fig 1B",
+   "image": "fig_R01228_g01_V.png",
+   "calibration": {
+    "p0": 517,
+    "v0": 0,
+    "p1": 51,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 163,
+   "err_px": 106,
+   "mean": 37.98,
+   "dispersion_value": 6.12,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "PBS bar in panel B; dispersion = upper error-bar length"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "screen_id": "P00132",
+ "groups": [
+  {
+   "group_id": "P00132_g01",
+   "figure_id": "Fig 2B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00132_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 741,
+    "v0": 0,
+    "p1": 350,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "points_px": [
+    366,
+    377,
+    427,
+    428,
+    448
+   ],
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarction area",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO is the untreated control. The caption writes the group size as n = 3/5 across all eight panels without saying which is which; this panel plots five points, so n = 5 is taken from the figure. All five are read and the SD computed from them; it agrees with the drawn whisker (3.6 against 3.4). Read from a 7x crop."
+  }
+ ]
+}

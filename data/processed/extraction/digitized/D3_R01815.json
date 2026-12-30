@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01815",
+ "groups": [
+  {
+   "group_id": "R01815_g01",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01815_g01_D3z.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 88,
+    "v0": 50,
+    "p1": 268,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 183,
+   "err_px": 172,
+   "mean": 44.72,
+   "dispersion_value": 0.61,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D2",
+   "why_they_differed": "D1 error bar end read too high.",
+   "note": "Rendered 1200 dpi; error type not stated, assumed SD."
+  },
+  {
+   "group_id": "R01815_g02",
+   "figure_id": "Fig 2a",
+   "panel": "a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01815_g02_D3z.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 93,
+    "v0": 50,
+    "p1": 335,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 340,
+   "err_px": 309,
+   "mean": 39.79,
+   "dispersion_value": 1.28,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D2",
+   "why_they_differed": "Small dispersion differences from cap reading.",
+   "note": "MCAO bar; rendered 1200 dpi; error type not stated, assumed SD."
+  }
+ ]
+}

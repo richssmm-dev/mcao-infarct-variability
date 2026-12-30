@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00993",
+ "groups": [
+  {
+   "group_id": "R00993_g01",
+   "figure_id": "Fig 1E (D1, Vehicle)",
+   "panel": "E, D1 Vehicle bar",
+   "image": "fig_R00993_p26.png",
+   "page": 26,
+   "calibration": {
+    "p0": 405,
+    "v0": 0,
+    "p1": 202,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean": 413.9,
+   "dispersion_value": 11.6,
+   "dispersion_type": "not stated (likely SEM; n=10)",
+   "unit": "mm3 (High intensity volume of T2WI)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Text gives 6 h DWI volume ~293 mm3; D1 T2WI larger (edema), consistent"
+  },
+  {
+   "group_id": "R00993_g02",
+   "figure_id": "Fig 1E (D14, Vehicle)",
+   "panel": "E, D14 Vehicle bar",
+   "image": "fig_R00993_p26.png",
+   "page": 26,
+   "calibration": {
+    "p0": 405,
+    "v0": 0,
+    "p1": 202,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean": 336.5,
+   "dispersion_value": 11.0,
+   "dispersion_type": "not stated (likely SEM; n=10)",
+   "unit": "mm3 (High intensity volume of T2WI)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Reads ~335 mm3 against 0-500 axis"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00054",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00054_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00054_p14.png",
+   "page": 14,
+   "calibration": {
+    "axis": "y",
+    "p0": 1268,
+    "v0": 0,
+    "p1": 868,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1011.0,
+   "err_px": 36.0,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Hand re-reading of the whisker. Panel B's chart is a scatter with a mean line and caps, not a bar chart. The MCAO column is red: mean line at rows 1010 to 1012, 53 pixels wide, centred on 1011; upper cap at 972 to 974, 37 pixels wide, centred on 973; lower cap at 1044 to 1046, 31 pixels wide, centred on 1045. The two are not quite symmetric, 38 pixels above and 34 below, because the square markers overlap both, so the half-width was taken as 36. The caption gives mean plus or minus standard deviation. This confirms the first reading rather than changing it. Calibration unchanged."
+  }
+ ]
+}

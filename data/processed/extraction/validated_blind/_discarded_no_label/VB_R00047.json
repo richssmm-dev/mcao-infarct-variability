@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00047",
+ "groups": [
+  {
+   "group_id": "R00047_g01",
+   "figure_id": "Results text; Fig 1-4",
+   "image": "fig_R00047_V3.png",
+   "calibration": {
+    "p0": 1522,
+    "v0": 0,
+    "p1": 723,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 915,
+   "err_px": 835,
+   "mean": 91.16,
+   "dispersion_value": 12.04,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Fig on p3 (first of four), Control bar. group_label empty: g01 assumed control, g02 preconditioned; other figs (p4, p5) not measured."
+  },
+  {
+   "group_id": "R00047_g02",
+   "figure_id": "Results text; Fig 1-4",
+   "image": "fig_R00047_V3.png",
+   "calibration": {
+    "p0": 1522,
+    "v0": 0,
+    "p1": 723,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 1197,
+   "err_px": 1142,
+   "mean": 48.81,
+   "dispersion_value": 8.26,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Preconditioned bar, same figure as g01."
+  }
+ ]
+}

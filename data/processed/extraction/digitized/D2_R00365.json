@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00365",
+ "groups": [
+  {
+   "group_id": "R00365_g01",
+   "figure_id": "Fig 2",
+   "panel": "Total lesion, nonalcohol (ketamine) bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00365_f2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 450,
+    "v0": 0,
+    "p1": 7,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 202,
+   "err_px": 177,
+   "mean": 55.98,
+   "dispersion_value": 5.65,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar drawn from zero. Group label says 'infarct lesion' but the figure shows Total Lesion (intermediate + infarct), Cortical Infarct, Subcortical Infarct; mean/dispersion here = Total Lesion bar. Cortical infarct 11.5 (SEM ~2.7), subcortical infarct ~8.8 (SEM ~2.0); sum ~20.3."
+  },
+  {
+   "group_id": "R00365_g02",
+   "figure_id": "Fig 2",
+   "panel": "Total lesion, nonalcohol (isoflurane) bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00365_f2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 450,
+    "v0": 0,
+    "p1": 7,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 187,
+   "err_px": 173,
+   "mean": 59.37,
+   "dispersion_value": 3.16,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar drawn from zero. Group label says 'infarct lesion' but the figure shows Total Lesion (intermediate + infarct), Cortical Infarct, Subcortical Infarct; mean/dispersion here = Total Lesion bar. Cortical infarct ~0.9 (SEM ~0.2), subcortical infarct ~5.6 (SEM ~1.8); sum ~6.5."
+  }
+ ]
+}

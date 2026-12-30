@@ -1,0 +1,83 @@
+{
+ "screen_id": "R00956",
+ "groups": [
+  {
+   "group_id": "R00956_g02",
+   "figure_id": "Fig 2A day 3 (Aged-MCAO)",
+   "panel": "Aged-MCAO day 3",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00956_D3.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 937,
+    "v0": 0,
+    "p1": 80,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 286,
+   "err_px": 222.7,
+   "mean": 45.58,
+   "dispersion_value": 4.43,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "% brain infarction volume",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D1",
+   "why_they_differed": "D2 low-res bars; SEM read from tiny error bars.",
+   "note": "Pixels refer to a 1000-dpi render (calibration frame of the saved crop); upper whisker end, lower whisker symmetric."
+  },
+  {
+   "group_id": "R00956_g06",
+   "figure_id": "Fig 2A day 7 (Young-MCAO)",
+   "panel": "Young-MCAO day 7",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00956_D3.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 937,
+    "v0": 0,
+    "p1": 80,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 517.3,
+   "err_px": 481.3,
+   "mean": 29.38,
+   "dispersion_value": 2.52,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "% brain infarction volume",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D1",
+   "why_they_differed": "D2 low-res bars; SEM read from tiny error bars.",
+   "note": "Pixels refer to a 1000-dpi render (calibration frame of the saved crop); upper whisker end, lower whisker symmetric."
+  },
+  {
+   "group_id": "R00956_g08",
+   "figure_id": "Fig 2A day 3 (Middle aged-MCAO)",
+   "panel": "Middle aged-MCAO day 3",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00956_D3.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 937,
+    "v0": 0,
+    "p1": 80,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 334,
+   "err_px": 275,
+   "mean": 42.22,
+   "dispersion_value": 4.13,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "% brain infarction volume",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D1",
+   "why_they_differed": "D2 low-res bars; SEM read from tiny error bars.",
+   "note": "Pixels refer to a 1000-dpi render (calibration frame of the saved crop); upper whisker end, lower whisker symmetric."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00150",
+ "groups": [
+  {
+   "group_id": "R00150_g03",
+   "figure_id": "Results text; Fig 1C",
+   "image": "fig_R00150_g03_V.png",
+   "calibration": {
+    "p0": 489,
+    "v0": 0,
+    "p1": 57,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 142,
+   "err_px": 87,
+   "mean": 80.3,
+   "dispersion_value": 12.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "First bar (Control); error bar upper cap read as mean+dispersion (SD/SEM not stated in figure)."
+  }
+ ]
+}

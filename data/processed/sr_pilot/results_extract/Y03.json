@@ -1,0 +1,121 @@
+{
+ "articles": [
+  {
+   "id": "R00034",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "IS/R + shRNA-NEG lentivirus control, 1 h tMCAO / 24 h TTC (untreated IS/R group in Fig 1/2 not counted separately)",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods TTC; Results 'PEG11as silencing reduces acute neuronal damage'; Figure 2C,D legend (n = 6)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Methods say mean +/- SEM but figure legends say mean +/- SD (SD chosen). Untreated IS/R and shRNA-NEG groups both present; counted once."
+  },
+  {
+   "id": "R00038",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO model group (untreated), 2 h ischemia, 24 h TTC",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods model establishment and statistics; Fig 2 legend (n = 5)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct 'volume ratio' denominator not stated (unit assumed pct_brain); model group not clearly given vehicle; Fig 2 legend n=5 and comparison group wording confusing."
+  },
+  {
+   "id": "R00046",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO (thrombin-induced clot, no rt-PA), 24 h silver-stain histology",
+     "species": "mouse",
+     "occlusion": "embolic",
+     "transient_or_permanent": "unclear",
+     "occlusion_min": null,
+     "unit_category": "mm3",
+     "dispersion_type": "SEM",
+     "value_source": "text",
+     "n_reported_how": "range",
+     "where": "Results 'Effect of rt-PA on Infarct Volume' (38.4+/-7.5 mm3); Figure 3 legend n = 5-9; Statistics s.e.m."
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "no",
+   "note": "Text value 38.4+/-7.5 mm3 assumed to be the MCAO control group; n only given as 5-9 for all groups; spontaneous recanalization in 38% of animals."
+  },
+  {
+   "id": "R00065",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO control (no sneezing), clot embolism, 24 h TTC",
+     "species": "rat",
+     "occlusion": "embolic",
+     "transient_or_permanent": "unclear",
+     "occlusion_min": null,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SD",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Results (42.41% +/- 7.59%); Figure 1 legend; n = 8 per group in Results"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "no",
+   "note": "Statistics section says SEM, figure legends say SD (SD chosen). Separate 8-rat control cohort used for edema only. 3 of 67 died of bleeding before randomization."
+  },
+  {
+   "id": "R00070",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "MCAO/R untreated, 90 min, T2 MRI infarct day 15",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Results 3.2 (12.70 +/- 3.51%); Figure 4 legend n = 6"
+    },
+    {
+     "label": "MCAO/R untreated, 90 min, T2 MRI infarct day 1",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods 2.6; Results 3.2; Figure 4(a) legend n = 6"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Day 1 infarct mean not stated in text, only a P value; assumed shown in Figure 4. Controls received no vehicle injection, only handling."
+  }
+ ]
+}

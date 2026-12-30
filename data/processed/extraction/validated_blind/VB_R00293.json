@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00293",
+ "groups": [
+  {
+   "group_id": "R00293_g02",
+   "figure_id": "Fig 1",
+   "image": "fig_vb6_293_F1.png",
+   "calibration": {
+    "p0": 1264,
+    "v0": 0,
+    "p1": 225,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 262,
+   "err_px": 252,
+   "mean": 115.7,
+   "dispersion_value": 1.2,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Figure shows volumes in mm3 (not % area). N.E.<12 bar: white (ischemic cortex) top = 115.7; grey (non-ischemic cortex) segment top ~49.8 (err ~1.2). Which segment matches the group is ambiguous."
+  }
+ ]
+}

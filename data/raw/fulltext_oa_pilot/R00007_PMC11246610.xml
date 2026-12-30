@@ -1,0 +1,1163 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="mco2652" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style superscripted?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">MedComm (2020)</journal-id><journal-id journal-id-type="iso-abbrev">MedComm (2020)</journal-id><journal-id journal-id-type="pmc-domain-id">4101</journal-id><journal-id journal-id-type="pmc-domain">mcomm</journal-id><journal-id journal-id-type="nlm-id">101769925</journal-id><journal-id journal-id-type="publisher-id">MCO2</journal-id><journal-title-group><journal-title>MedComm</journal-title></journal-title-group><issn pub-type="epub">2688-2663</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11246610</article-id><article-id pub-id-type="pmcid-ver">PMC11246610.1</article-id><article-id pub-id-type="pmcaid">11246610</article-id><article-id pub-id-type="pmcaiid">11246610</article-id><article-id pub-id-type="pmid">39006763</article-id><article-id pub-id-type="doi">10.1002/mco2.652</article-id><article-id pub-id-type="publisher-id">MCO2652</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>DNMT3A dysfunction promotes neuroinflammation and exacerbates acute ischemic stroke</article-title><alt-title alt-title-type="left-running-head">LYU <sc>et al.</sc>
+</alt-title></title-group><contrib-group><contrib id="mco2652-cr-0001" contrib-type="author"><name name-style="western"><surname>Lyu</surname><given-names initials="TJ">Tian‐Jie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1934-8643</contrib-id><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="mco2652-note-0001" ref-type="author-notes">
+<sup>#</sup>
+</xref></contrib><contrib id="mco2652-cr-0002" contrib-type="author"><name name-style="western"><surname>Qiu</surname><given-names initials="X">Xin</given-names></name><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="mco2652-note-0001" ref-type="author-notes">
+<sup>#</sup>
+</xref></contrib><contrib id="mco2652-cr-0003" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="Y">Yubo</given-names></name><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="mco2652-note-0001" ref-type="author-notes">
+<sup>#</sup>
+</xref></contrib><contrib id="mco2652-cr-0004" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="L">Ling</given-names></name><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mco2652-cr-0005" contrib-type="author"><name name-style="western"><surname>Dai</surname><given-names initials="Y">Yalun</given-names></name><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0006" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="X">Xuechun</given-names></name><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0007" contrib-type="author"><name name-style="western"><surname>Zhao</surname><given-names initials="S">Shunying</given-names></name><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0008" contrib-type="author"><name name-style="western"><surname>Xiang</surname><given-names initials="M">Meilin</given-names></name><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0009" contrib-type="author"><name name-style="western"><surname>Cui</surname><given-names initials="L">Lu</given-names></name><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0010" contrib-type="author"><name name-style="western"><surname>Cheng</surname><given-names initials="S">Si</given-names></name><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0011" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="Y">Yang</given-names></name><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0012" contrib-type="author"><name name-style="western"><surname>Gu</surname><given-names initials="H">Hongqiu</given-names></name><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0013" contrib-type="author"><name name-style="western"><surname>Jiang</surname><given-names initials="Y">Yong</given-names></name><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0014" contrib-type="author"><name name-style="western"><surname>Meng</surname><given-names initials="X">Xia</given-names></name><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0015" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="Y">Yilong</given-names></name><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mco2652-cr-0016" contrib-type="author"><name name-style="western"><surname>Zhao</surname><given-names initials="X">Xingquan</given-names></name><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mco2652-cr-0017" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="X">Xianwei</given-names></name><xref rid="mco2652-aff-0004" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="mco2652-cr-0018" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="Q">Qian</given-names></name><xref rid="mco2652-aff-0005" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="mco2652-cr-0019" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="M">Meng</given-names></name><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0020" contrib-type="author"><name name-style="western"><surname>Jiang</surname><given-names initials="Y">Yingyu</given-names></name><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0021" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="Z">Zhe</given-names></name><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0022" contrib-type="author"><name name-style="western"><surname>Huang</surname><given-names initials="X">Xinying</given-names></name><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0023" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="H">Hao</given-names></name><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mco2652-cr-0024" contrib-type="author" corresp="yes"><name name-style="western"><surname>Wang</surname><given-names initials="Y">Yongjun</given-names></name><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="mco2652-aff-0003" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="mco2652-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><xref rid="mco2652-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref><xref rid="mco2652-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref><xref rid="mco2652-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref><xref rid="mco2652-note-0002" ref-type="author-notes">
+<sup>##</sup>
+</xref><address><email>yongjunwang@ncrcnd.org.cn</email></address></contrib><contrib id="mco2652-cr-0025" contrib-type="author" corresp="yes"><name name-style="western"><surname>Li</surname><given-names initials="Z">Zixiao</given-names></name><xref rid="mco2652-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mco2652-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="mco2652-aff-0003" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="mco2652-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><xref rid="mco2652-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref><xref rid="mco2652-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref><xref rid="mco2652-note-0002" ref-type="author-notes">
+<sup>##</sup>
+</xref><address><email>lizixiao2008@hotmail.com</email></address></contrib></contrib-group><aff id="mco2652-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Neurology</named-content>
+<institution>Beijing Tiantan Hospital</institution>
+<institution>Capital Medical University</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="mco2652-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>China National Clinical Research Center for Neurological Diseases</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="mco2652-aff-0004">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Center for Metabolic Disease Research</named-content>
+<named-content content-type="organisation-division">Lewis Katz School of Medicine</named-content>
+<institution>Temple University</institution>
+<city>Philadelphia</city>
+<named-content content-type="country-part">Pennsylvania</named-content>
+<country country="US">USA</country>
+</aff><aff id="mco2652-aff-0005">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biochemistry and Molecular Biology</named-content>
+<named-content content-type="organisation-division">School of Basic Medical Sciences</named-content>
+<institution>Capital Medical University</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="mco2652-aff-0003">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Clinical Center for Precision Medicine in Stroke</named-content>
+<institution>Capital Medical University</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="mco2652-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Advanced Innovation Center for Human Brain Protection</named-content>
+<institution>Capital Medical University</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="mco2652-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Research Unit of Artificial Intelligence in Cerebrovascular Disease</named-content>
+<institution>Chinese Academy of Medical Sciences</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="mco2652-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Center for Excellence in Brain Science and Intelligence Technology Shanghai</named-content>
+<institution>Chinese Academy of Sciences</institution>
+<city>Shanghai</city>
+<country country="CN">China</country>
+</aff><aff id="mco2652-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<institution>Beijing Engineering Research Center of Digital Healthcare for Neurological Diseases</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="mco2652-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<institution>Chinese Institute for Brain Research</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Yongjun Wang, and Zixiao Li, Department of Neurology, Beijing Tiantan Hospital, Capital Medical University, Chinese Institute for Brain Research, No. 119 South 4th Ring West Rd, Fengtai District, Beijing 100070, China.<break/> Email: <email>yongjunwang@ncrcnd.org.cn</email>; <email>lizixiao2008@hotmail.com</email>
+<break/>
+</corresp><fn id="mco2652-note-0001" fn-type="equal"><label>#</label><p>Tian‐Jie Lyu, Xin Qiu, and Yubo Wang contributed equally to this study.</p></fn><fn id="mco2652-note-0002" fn-type="equal"><label>##</label><p>Yongjun Wang and Zixiao Li jointly supervised this study.</p></fn></author-notes><pub-date pub-type="epub"><day>14</day><month>7</month><year>2024</year></pub-date><pub-date pub-type="collection"><month>7</month><year>2024</year></pub-date><volume>5</volume><issue seq="410">7</issue><issue-id pub-id-type="pmc-issue-id">464942</issue-id><issue-id pub-id-type="doi">10.1002/mco2.v5.7</issue-id><elocation-id>e652</elocation-id><history>
+<date date-type="rev-recd"><day>18</day><month>5</month><year>2024</year></date>
+<date date-type="received"><day>25</day><month>6</month><year>2023</year></date>
+<date date-type="accepted"><day>30</day><month>5</month><year>2024</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>14</day><month>07</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>14</day><month>07</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-22 19:01:17.593"><day>22</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">MedComm</italic> published by Sichuan International Medical Exchange &amp; Promotion Association (SCIMEA) and John Wiley &amp; Sons Australia, Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MCO2-5-e652.pdf"><?pdf-name MCO2-5-e652.pdf?><?pdf-size 3095204?><?pdf-md5 8f5605aaa4f6ca2f23cdf21dc6fd0629?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:df29/11246610/8f5605aaa4f6/MCO2-5-e652.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MCO2-5-e652.pdf"/><abstract><title>Abstract</title><p>Somatic mutations related to clonal hematopoiesis of indeterminate potential (CHIP) are risk factors for stroke. The impact of <italic toggle="yes">DNMT3A</italic>, the most mutated gene in CHIP, on clinical functional outcomes of acute ischemic stroke (AIS) remains unclear. In a well‐characterized cohort of 8524 ischemic stroke patients, we demonstrated that <italic toggle="yes">DNMT3A</italic>‐driven CHIP was significantly associated with neurological disability in these patients. With a stroke mouse model of transient middle cerebral artery occlusion (tMCAO), we demonstrated that DNMT3A protein levels in the brain penumbra increased. The DNMT3A inhibitor RG108 administration amplified neutrophil proliferation in the blood, promoted neutrophil infiltration into the brain penumbra, and exaggerated proinflammatory activation in tMCAO male mice. DNMT3A inhibition also significantly increased infarct volume and worsened neurobehavioral function in tMCAO male mice. In conclusion, <italic toggle="yes">DNMT3A</italic> somatic mutations are associated with worsened neurological disability in some patients with AIS, potentially through increased neutrophil proliferation and infiltration in the ischemic brain region. These findings suggest a possible mechanism for proinflammatory activation and tissue damage in the affected brain tissue, highlighting the need for further research in this area.</p></abstract><abstract id="mco2652-abs-0001" abstract-type="graphical"><p>•Evaluate the association of <italic toggle="yes">DNMT3A</italic>‐driven clonal hematopoiesis and worse neurological functional disability in ischemic stroke patients in a well‐characterized cohort of 8524 patients with AIS.</p><p>•Use a molecular inhibitor of DNMT3A RG108 to confirm that DNMT3A‐dysfunction increases infarct volume and worsens neurobehavioral deficits in a tMCAO mouse model.</p><p>•The potential mechanism is an increase in neutrophil proliferation and infiltration into the ischemic brain region, resulting in proinflammatory activation and more damage to the brain tissue
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="MCO2-5-e652-g002.jpg"><?image-name MCO2-5-e652-g002.jpg?><?image-size 12375?><?image-md5 eeda140e0b35a30595d21d807ff59334?><?image-image-server-status NEVER_LOAD?><?image-original-height 113?><?image-original-width 180?><?image-scaled-height 113?><?image-scaled-width 180?><?image-cloudpmc-urn urn:cdn:blobs/df29/11246610/eeda140e0b35/MCO2-5-e652-g002.jpg?></graphic></boxed-text>.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="mco2652-kwd-0001">clonal hematopoiesis</kwd><kwd id="mco2652-kwd-0002">DNMT3A</kwd><kwd id="mco2652-kwd-0003">functional outcome</kwd><kwd id="mco2652-kwd-0004">proinflammatory</kwd><kwd id="mco2652-kwd-0005">RG108</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>National Natural Science Foundation of China
+</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap></funding-source><award-id>82171270</award-id><award-id>82111530203</award-id><award-id>U20A20358</award-id></award-group><award-group id="funding-0002"><funding-source><institution-wrap><institution>Beijing Natural Science Foundation
+</institution><institution-id institution-id-type="doi">10.13039/501100004826</institution-id></institution-wrap></funding-source><award-id>Z200016</award-id></award-group><award-group id="funding-0003"><funding-source><institution-wrap><institution>Ministry of Science and Technology of the People's Republic of China
+</institution><institution-id institution-id-type="doi">10.13039/501100002855</institution-id></institution-wrap></funding-source><award-id>2017YFC1310901</award-id><award-id>2016YFC0901002</award-id></award-group><award-group id="funding-0004"><funding-source>CAMS Innovation Fund for Medical Sciences</funding-source><award-id>2019‐I2M‐5‐029</award-id></award-group></funding-group><counts><fig-count count="8"/><table-count count="1"/><page-count count="17"/><word-count count="8738"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>July 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.4.5 mode:remove_FC converted:14.07.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="mco2652-cit-0064">
+<string-name name-style="western">
+<surname>Lyu</surname>
+<given-names>T‐J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qiu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>DNMT3A dysfunction promotes neuroinflammation and exacerbates acute ischemic stroke</article-title>. <source>MedComm</source>. <year>2024</year>;<volume>5</volume>:<elocation-id>e652</elocation-id>. <pub-id pub-id-type="doi">10.1002/mco2.652</pub-id>
+<pub-id pub-id-type="pmcid">PMC11246610</pub-id><pub-id pub-id-type="pmid">39006763</pub-id></mixed-citation>
+</p></notes></front><body><sec id="mco2652-sec-0010"><label>1</label><title>INTRODUCTION</title><p>Ischemic stroke is a leading cause of disability worldwide, with an increasing prevalence in recent years.<xref rid="mco2652-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Neurological disability after ischemic stroke is a major concern for both patients and caregivers.<xref rid="mco2652-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> However, there remains a lack of effective medications targeting post‐stroke functional recovery.</p><p>Clonal hematopoiesis of indeterminate potential (CHIP) is used to describe individuals with a somatic mutation associated with hematologic malignancy in the blood or bone marrow lacking other diagnostic criteria for hematologic malignancy.<xref rid="mco2652-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> A previous study of our large‐scale cohort of stroke patients that was based on a nationwide prospective registry, including 15,166 patients diagnosed with acute ischemic stroke (AIS) or transient ischemic attack (TIA), has shown that the presence of CHIP increases the risk of short‐term recurrent stroke in first‐ever AIS patients.<xref rid="mco2652-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+</p><p>The gene encoding DNA methyltransferase 3a (<italic toggle="yes">DNMT3A</italic>), the most common acquired mutation causing CHIP, is also important in epigenetic regulation and is thought to play a role in de novo methylation.<xref rid="mco2652-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> The presence of <italic toggle="yes">DNMT3A</italic>‐CHIP is associated with a significantly increased risk of heart failure, ischemic stroke, and mortality, with a 1.45‐fold higher prevalence in atrial fibrillation (AF) patients.<xref rid="mco2652-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Moreover, the prevalence of <italic toggle="yes">DNMT3A</italic>‐CHIP in AIS patients is notable when compared with healthy controls.<xref rid="mco2652-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Research has revealed that CHIP carriers, including those with <italic toggle="yes">DNMT3A</italic> mutations, face an elevated risk of hemorrhagic stroke.<xref rid="mco2652-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> As we previously reported, CHIP presence correlates with a higher likelihood of recurrent stroke and other vascular events within three months post‐AIS.<xref rid="mco2652-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Single‐cell transcriptome analysis in leukocytes from patients with heart failure indicates that <italic toggle="yes">DNMT3A</italic> mutations drive an increase in monocyte inflammatory gene expression, which can lead to enhanced proinflammatory activation and endothelial adhesion upon <italic toggle="yes">DNMT3A</italic> silencing in monocytes.<xref rid="mco2652-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="mco2652-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+</p><p>Recently, a cohort research reported that <italic toggle="yes">DNMT3A‐</italic>CHIP is significantly linked to worse initial stroke severity as measured by the NIHSS score and is independently associated with a higher risk of hemorrhagic transformation (OR = 3.31, 95% CI = 1.81−6.07) and functional disability at 90 days post‐stroke (OR = 2.31, 95% CI = 1.17−4.53).<xref rid="mco2652-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Laboratory evidence suggests that global DNA methylation levels are upregulated in the brains of mice following ischemia‐reperfusion.<xref rid="mco2652-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> However, DNMTs inhibitors or siRNAs were incubated with primary cultured neurons or injected into the mouse brain by intracerebral stereotaxic injection, focusing on their protective effect in neurons in previous studies.<xref rid="mco2652-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="mco2652-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="mco2652-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="mco2652-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="mco2652-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="mco2652-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="mco2652-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+</p><p>However, despite these intriguing findings, the impact of somatic DNMT3A mutations on the functional outcomes of AIS remains an enigma. It is yet to be determined whether these mutations play a neuroprotective role or exacerbate neuronal damage. Furthermore, the underlying mechanisms driving these effects warrant further elucidation. Thus, we aimed to evaluate the potential role of <italic toggle="yes">DNMT3A</italic> mutation on poststroke neurological disability in a well‐characterized cohort of AIS patients and to explore the underlying mechanism of DNMT3A‐exacerbated neurological disability in mice with ischemia/reperfusion brain injury.</p></sec><sec id="mco2652-sec-0020"><label>2</label><title>RESULTS</title><sec id="mco2652-sec-0030"><label>2.1</label><title>Characteristics of the study population and detection of <italic toggle="yes">DNMT3A</italic>‐driven CHIP</title><p>A total of 15,166 patients were recruited from August 2015 to March 2018 in the CNSR‐III, which is a nationwide and comprehensive clinical evaluation registry of ischemic stroke or TIA in China based on etiological classification, imaging, and biological markers.<xref rid="mco2652-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The CNSR‐III comprised 93.3% AIS patients (<italic toggle="yes">n</italic> = 14,146) and 6.7% TIA patients (<italic toggle="yes">n</italic> = 1020). To explore the association of DNMT3A‐driven CHIP with neurological functional disability of ischemic stroke, we included 10,241 AIS/TIA patients with qualified WGS data<xref rid="mco2652-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> in this study. The patients with loss of follow‐up (<italic toggle="yes">n</italic> = 114), history of malignancies (<italic toggle="yes">n</italic> = 94), TIA diagnosis (<italic toggle="yes">n</italic> = 679), recurrent stroke at 3 months (<italic toggle="yes">n</italic> = 612), and CHIP driven by other genes (<italic toggle="yes">n</italic> = 218) were excluded (Figure <xref rid="mco2652-fig-0001" ref-type="fig">1</xref>). Finally, 8524 AIS patients were enrolled in this study.</p><fig position="float" fig-type="FIGURE" id="mco2652-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Flowchart of patient enrollment.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="MCO2-5-e652-g007.jpg"><?image-name MCO2-5-e652-g007.jpg?><?image-size 37163?><?image-md5 a2dd8dc33f756f8d478ff816620cf4c0?><?image-image-server-status NEVER_LOAD?><?image-original-height 310?><?image-original-width 402?><?image-scaled-height 310?><?image-scaled-width 402?><?image-cloudpmc-urn urn:cdn:blobs/df29/11246610/a2dd8dc33f75/MCO2-5-e652-g007.jpg?><?thumb-name MCO2-5-e652-g007.gif?><?thumb-size 5792?><?thumb-md5 f829a94dc13a4217a2af694a2daff2e5?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 103?><?thumb-cloudpmc-urn urn:cdn:blobs/df29/11246610/f829a94dc13a/MCO2-5-e652-g007.gif?></graphic></fig><p>The baseline characteristics of the 8,524 patients are summarized in Table <xref rid="mco2652-tbl-0001" ref-type="table">1</xref>. The median age of the patients was 62 years (interquartile range [IQR], 54.0−70.0), and 90 of 8524 patients (1.1%) were identified as <italic toggle="yes">DNMT3A</italic>‐driven CHIP carriers. <italic toggle="yes">DNMT3A</italic>‐driven CHIP carriers were 5 years older than patients without the <italic toggle="yes">DNMT3A</italic> mutation. <italic toggle="yes">DNMT3A</italic>‐driven CHIP carriers were more likely to be female than non‐<italic toggle="yes">DNMT3A</italic> carriers (42.4% vs. 30.2%, <italic toggle="yes">p</italic> = 0.01), which might have led to a significantly lower rate of smoking habits in DNMT3A‐driven CHIP carriers (23.3% vs. 33.3%, <italic toggle="yes">p</italic> = 0.045). Except for coronary heart disease, traditional cardiovascular risk factors, such as a history of AIS/TIA, hypertension, diabetes mellitus, and hypercholesterolemia, were not significantly different between <italic toggle="yes">DNMT3A</italic>‐driven CHIP carriers and non‐<italic toggle="yes">DNMT3A</italic> carriers. The levels of low‐density lipoprotein, cholesterol, and interleukin‐1 receptor antagonist were significantly elevated in <italic toggle="yes">DNMT3A</italic>‐driven CHIP carriers.</p><table-wrap position="float" id="mco2652-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Baseline characteristics of the study population.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Characteristics</th><th align="left" rowspan="1" colspan="1">Total (<italic toggle="yes">n</italic> = 8524)</th><th align="left" rowspan="1" colspan="1">Non‐<italic toggle="yes">DNMT3A</italic> (<italic toggle="yes">N</italic> = 8434)</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DNMT3A</italic> (<italic toggle="yes">N</italic> = 90)</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">P</italic>‐value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Age (y), median (IQR)</td><td align="left" rowspan="1" colspan="1">62.0 (54.0−70.0)</td><td align="left" rowspan="1" colspan="1">62.0 (54.0−70.0)</td><td align="left" rowspan="1" colspan="1">67.0 (60.0−75.0)</td><td align="char" rowspan="1" colspan="1">&lt;0.0001</td></tr><tr><td align="left" rowspan="1" colspan="1">Age, <italic toggle="yes">n</italic> (%)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="char" rowspan="1" colspan="1">&lt;0.0001</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">&lt;40</td><td align="left" rowspan="1" colspan="1">221 (2.6)</td><td align="left" rowspan="1" colspan="1">221 (2.6)</td><td align="left" rowspan="1" colspan="1">0 (0)</td><td align="char" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">40–49</td><td align="left" rowspan="1" colspan="1">927 (10.9)</td><td align="left" rowspan="1" colspan="1">925 (11.0)</td><td align="left" rowspan="1" colspan="1">2 (2.2)</td><td align="char" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">50–59</td><td align="left" rowspan="1" colspan="1">2268 (26.6)</td><td align="left" rowspan="1" colspan="1">2248 (26.7)</td><td align="left" rowspan="1" colspan="1">20 (22.2)</td><td align="char" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">60‐69</td><td align="left" rowspan="1" colspan="1">2927 (34.3)</td><td align="left" rowspan="1" colspan="1">2897 (34.3)</td><td align="left" rowspan="1" colspan="1">30 (33.3)</td><td align="char" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">70–79</td><td align="left" rowspan="1" colspan="1">1718 (20.2)</td><td align="left" rowspan="1" colspan="1">1694 (20.1)</td><td align="left" rowspan="1" colspan="1">24 (26.7)</td><td align="char" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">≥80</td><td align="left" rowspan="1" colspan="1">463 (5.4)</td><td align="left" rowspan="1" colspan="1">449 (5.3)</td><td align="left" rowspan="1" colspan="1">14 (15.6)</td><td align="char" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Female, <italic toggle="yes">n</italic> (%)</td><td align="left" rowspan="1" colspan="1">2585 (30.3)</td><td align="left" rowspan="1" colspan="1">2547 (30.2)</td><td align="left" rowspan="1" colspan="1">38 (42.2)</td><td align="char" rowspan="1" colspan="1">0.01</td></tr><tr><td align="left" rowspan="1" colspan="1">BMI (kg/m<sup>2</sup>), mean ± SD</td><td align="left" rowspan="1" colspan="1">24.8 ± 3.3</td><td align="left" rowspan="1" colspan="1">24.8 ± 3.3</td><td align="left" rowspan="1" colspan="1">25.2 ± 4.5</td><td align="char" rowspan="1" colspan="1">0.63</td></tr><tr><td align="left" rowspan="1" colspan="1">Current smoking, <italic toggle="yes">n</italic> (%)</td><td align="left" rowspan="1" colspan="1">2832 (33.2)</td><td align="left" rowspan="1" colspan="1">2811 (33.3)</td><td align="left" rowspan="1" colspan="1">21 (23.3)</td><td align="char" rowspan="1" colspan="1">0.045</td></tr><tr><td align="left" rowspan="1" colspan="1">Drinking, <italic toggle="yes">n</italic> (%)</td><td align="left" rowspan="1" colspan="1">1477 (17.3)</td><td align="left" rowspan="1" colspan="1">1463 (17.3)</td><td align="left" rowspan="1" colspan="1">14 (15.6)</td><td align="char" rowspan="1" colspan="1">0.66</td></tr><tr><td align="left" rowspan="1" colspan="1">Medical history, <italic toggle="yes">n</italic> (%)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="char" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">IS/TIA</td><td align="left" rowspan="1" colspan="1">1948 (22.9)</td><td align="left" rowspan="1" colspan="1">1933 (22.9)</td><td align="left" rowspan="1" colspan="1">15 (16.7)</td><td align="char" rowspan="1" colspan="1">0.16</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">CHD</td><td align="left" rowspan="1" colspan="1">877 (10.3)</td><td align="left" rowspan="1" colspan="1">861 (10.2)</td><td align="left" rowspan="1" colspan="1">16 (17.8)</td><td align="char" rowspan="1" colspan="1">0.02</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Hypertension</td><td align="left" rowspan="1" colspan="1">5342 (62.7)</td><td align="left" rowspan="1" colspan="1">5283 (62.6)</td><td align="left" rowspan="1" colspan="1">59 (65.6)</td><td align="char" rowspan="1" colspan="1">0.57</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Diabetes mellitus</td><td align="left" rowspan="1" colspan="1">2025 (23.8)</td><td align="left" rowspan="1" colspan="1">1999 (23.7)</td><td align="left" rowspan="1" colspan="1">26 (28.9)</td><td align="char" rowspan="1" colspan="1">0.25</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Hypercholesterolemia</td><td align="left" rowspan="1" colspan="1">682 (8.0)</td><td align="left" rowspan="1" colspan="1">671 (8.0)</td><td align="left" rowspan="1" colspan="1">11 (12.2)</td><td align="char" rowspan="1" colspan="1">0.14</td></tr><tr><td align="left" rowspan="1" colspan="1">NIHSS</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="char" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">Median (IQR)</td><td align="left" rowspan="1" colspan="1">3.0 (2.0−6.0)</td><td align="left" rowspan="1" colspan="1">3.0 (2.0−6.0)</td><td align="left" rowspan="1" colspan="1">4.0 (2.0−6.0)</td><td align="char" rowspan="1" colspan="1">0.66</td></tr><tr><td align="left" rowspan="1" colspan="1">TOAST classification, <italic toggle="yes">n</italic> (%)</td><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="left" rowspan="1" colspan="1"/><td align="char" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">LAA</td><td align="left" rowspan="1" colspan="1">2090 (24.5)</td><td align="left" rowspan="1" colspan="1">2066 (24.5)</td><td align="left" rowspan="1" colspan="1">24 (26.7)</td><td align="char" rowspan="1" colspan="1">0.82</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">CE</td><td align="left" rowspan="1" colspan="1">545 (6.4)</td><td align="left" rowspan="1" colspan="1">537 (6.4)</td><td align="left" rowspan="1" colspan="1">8 (8.9)</td><td align="char" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">SAO</td><td align="left" rowspan="1" colspan="1">1993 (23.4)</td><td align="left" rowspan="1" colspan="1">1975 (23.4)</td><td align="left" rowspan="1" colspan="1">18 (20.0)</td><td align="char" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">SOE</td><td align="left" rowspan="1" colspan="1">96 (1.1)</td><td align="left" rowspan="1" colspan="1">95 (1.1)</td><td align="left" rowspan="1" colspan="1">1 (1.1)</td><td align="char" rowspan="1" colspan="1"/></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">SUE</td><td align="left" rowspan="1" colspan="1">3800 (44.6)</td><td align="left" rowspan="1" colspan="1">3761 (44.6)</td><td align="left" rowspan="1" colspan="1">39 (43.3)</td><td align="char" rowspan="1" colspan="1"/></tr><tr><td colspan="5" align="left" rowspan="1">Laboratory index, mean ± SD</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">hsCRP</td><td align="left" rowspan="1" colspan="1">7.6 ± 26.3</td><td align="left" rowspan="1" colspan="1">7.5 ± 26.3</td><td align="left" rowspan="1" colspan="1">9.3 ± 26.9</td><td align="char" rowspan="1" colspan="1">0.35</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">HGB</td><td align="left" rowspan="1" colspan="1">141.5 ± 16.9</td><td align="left" rowspan="1" colspan="1">141.6 ± 16.9</td><td align="left" rowspan="1" colspan="1">138.4 ± 16.0</td><td align="char" rowspan="1" colspan="1">0.08</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">WBC</td><td align="left" rowspan="1" colspan="1">7.3 ± 2.3</td><td align="left" rowspan="1" colspan="1">7.3 ± 2.3</td><td align="left" rowspan="1" colspan="1">7.2 ± 2.2</td><td align="char" rowspan="1" colspan="1">0.69</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">NEUT</td><td align="left" rowspan="1" colspan="1">4.9 ± 2.3</td><td align="left" rowspan="1" colspan="1">4.9 ± 2.2</td><td align="left" rowspan="1" colspan="1">5.6 ± 6.1</td><td align="char" rowspan="1" colspan="1">0.44</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">TG</td><td align="left" rowspan="1" colspan="1">1.6 ± 0.9</td><td align="left" rowspan="1" colspan="1">1.6 ± 0.9</td><td align="left" rowspan="1" colspan="1">1.6 ± 0.8</td><td align="char" rowspan="1" colspan="1">0.37</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">LDL</td><td align="left" rowspan="1" colspan="1">2.4 ± 1.1</td><td align="left" rowspan="1" colspan="1">2.4 ± 1.1</td><td align="left" rowspan="1" colspan="1">2.8 ± 1.3</td><td align="char" rowspan="1" colspan="1">0.01</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">HDL</td><td align="left" rowspan="1" colspan="1">1.0 ± 0.3</td><td align="left" rowspan="1" colspan="1">1.0 ± 0.3</td><td align="left" rowspan="1" colspan="1">1.0 ± 0.3</td><td align="char" rowspan="1" colspan="1">0.03</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">CHOL</td><td align="left" rowspan="1" colspan="1">4.1 ± 1.2</td><td align="left" rowspan="1" colspan="1">4.1 ± 1.2</td><td align="left" rowspan="1" colspan="1">4.5 ± 1.4</td><td align="char" rowspan="1" colspan="1">0.01</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">IL‐6</td><td align="left" rowspan="1" colspan="1">4.3 ± 4.5</td><td align="left" rowspan="1" colspan="1">4.3 ± 4.5</td><td align="left" rowspan="1" colspan="1">4.5 ± 4.5</td><td align="char" rowspan="1" colspan="1">0.31</td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">IL‐1RA</td><td align="left" rowspan="1" colspan="1">481.8 ± 505.1</td><td align="left" rowspan="1" colspan="1">480.8 ± 504.7</td><td align="left" rowspan="1" colspan="1">576.0 ± 537.8</td><td align="char" rowspan="1" colspan="1">0.01</td></tr></tbody></table><table-wrap-foot><fn id="mco2652-tbl1-note-0001"><p>Abbreviations: BMI, body mass index; CE, cardioembolic; CHD, coronary heart disease; CHOL, cholesterol; HDL, high‐density lipoprotein; HGB, hemoglobin; hsCRP, high sensitivity C‐reaction protein; IL‐1RA, interleukin‐1 receptor antagonist.; IL‐6, interleukin‐6;IQR, interquartile range; IS, ischemic stroke; LAA, large‐artery atherosclerosis; LDL, low‐density lipoprotein; NEUT, neutrophil absolute value; NIHSS, National Institutes of Health Stroke Scale score; SAO, small‐ artery occlusion; SOE, stroke of other determined etiology; SUE, stroke of undetermined etiology; TG, triglyceride; TIA, transient ischemic attack; TOAST, the Trial Org 10172 in Acute Stroke Treatment; WBC, absolute white blood cell.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="mco2652-sec-0040"><label>2.2</label><title>
+<italic toggle="yes">DNMT3A</italic>‐CHIP is associated with neurological functional disability in acute ischemic stroke</title><p>During a follow‐up period of 3 months, we observed a higher rate of neurological functional disability in <italic toggle="yes">DNMT3A</italic>‐driven CHIP carriers than that in non‐<italic toggle="yes">DNMT3A</italic> carriers (Figure <xref rid="mco2652-fig-0002" ref-type="fig">2A</xref>). Multivariable analysis showed that the odds ratio (OR) with a 95% confidence interval (CI) of <italic toggle="yes">DNMT3A</italic>‐driven CHIP for risk of neurological functional disability was 1.39 (1.27−1.52; Figure <xref rid="mco2652-fig-0002" ref-type="fig">2B</xref>). The associations between <italic toggle="yes">DNMT3A</italic>‐driven CHIP and neurological functional disability in the prespecified subgroups are shown in Figure <xref rid="mco2652-fig-0003" ref-type="fig">3</xref>. The effect of <italic toggle="yes">DNMT3A</italic>‐driven CHIP on functional disability was adjusted by sex, baseline high‐sensitivity C‐reactive protein (hsCRP) levels, baseline interleukin‐6 (IL‐6) levels, and the modified Rankin scale (mRS) score at discharge. <italic toggle="yes">DNMT3A</italic>‐driven CHIP increased the risk of neurological functional disability only in females (OR, 2.45; 95% CI, 2.14−2.80; <italic toggle="yes">p</italic>
+<sub>interaction </sub>&lt; 0.001), patients with baseline hsCRP &gt; 3.0 mg/L (OR, 1.58; 95% CI, 1.41−1.78; <italic toggle="yes">p</italic>
+<sub>interaction </sub>= 0.002), baseline IL‐6 &gt; 3.4 mg/L (OR, 1.87; 95% CI, 1.66−2.11; <italic toggle="yes">p</italic>
+<sub> </sub>&lt; 0.001), and patients with mRS ≥ 2 at discharge (OR, 1.37; 95% CI, 1.23−1.53; <italic toggle="yes">p</italic>
+<sub>interaction </sub>= 0.03).</p><fig position="float" fig-type="FIGURE" id="mco2652-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>
+<italic toggle="yes">DNMT3A</italic>‐driven CHIP was associated with neurological functional disability. (A) The proportion of patients with a 3‐month mRS score with a range of 0−6 driven by DNMT3A mutation status. mRS, modified Rankin scale. (B) Association of DNMT3A‐driven CHIP with neurological functional disability. Adjusted<sup>a</sup> Logistic regression model was adjusted for inverse probability of treatment weighted (IPTW) with age, sex, BMI, smoking, drinking, history of the disease (hypertension, diabetes mellitus, hyperlipidemia, coronary heart disease), admitting NIHSS, and TOAST classification. Neurological functional disability, defined as a modified Rankin scale (mRS) score 3−6; OR, odds ratio; 95% CI, 95% confidence interval.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="MCO2-5-e652-g006.jpg"><?image-name MCO2-5-e652-g006.jpg?><?image-size 57777?><?image-md5 c47f3391e83a75df709c77d30d601081?><?image-image-server-status NEVER_LOAD?><?image-original-height 388?><?image-original-width 600?><?image-scaled-height 388?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/df29/11246610/c47f3391e83a/MCO2-5-e652-g006.jpg?><?thumb-name MCO2-5-e652-g006.gif?><?thumb-size 6153?><?thumb-md5 3110738eb55c7991540a2a10e5668b7a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 123?><?thumb-cloudpmc-urn urn:cdn:blobs/df29/11246610/3110738eb55c/MCO2-5-e652-g006.gif?></graphic></fig><fig position="float" fig-type="FIGURE" id="mco2652-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Associations between DNMT3A‐driven CHIP and neurological functional disability at 3 months in selected subgroups. A logistic regression model was adjusted for the inverse probability of treatment weighted (IPTW) and age, sex, BMI, smoking, drinking, history of the disease (i.e., hypertension, diabetes mellitus, and hyperlipidemia), TOAST classification, and NIHSS score. No. of event means the number of patients with neurological functional disability. OR, odds ratio; 95% CI, 95% confidence interval; hsCRP, high‐sensitivity C‐reactive protein; IL‐6, interleukin 6; ICAS, intracranial atherosclerotic stenosis; ICAO, intracranial atherosclerotic occlusion.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="MCO2-5-e652-g001.jpg"><?image-name MCO2-5-e652-g001.jpg?><?image-size 29658?><?image-md5 3506a8e174c45f1595310b7536f8ec08?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 552?><?image-original-width 840?><?image-scaled-height 368?><?image-scaled-width 560?><?image-cloudpmc-urn urn:cdn:blobs/df29/11246610/3506a8e174c4/MCO2-5-e652-g001.jpg?><?thumb-name MCO2-5-e652-g001.gif?><?thumb-size 4965?><?thumb-md5 38bb26f88e7a5465e67ef3849686ad6f?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 121?><?thumb-cloudpmc-urn urn:cdn:blobs/df29/11246610/38bb26f88e7a/MCO2-5-e652-g001.gif?></graphic></fig></sec><sec id="mco2652-sec-0050"><label>2.3</label><title>The DNMT3A inhibitor RG108 significantly increased infarct volume and worsened neurobehavioral deficits in mice with transient middle cerebral artery occlusion</title><p>To explore the potential mechanisms underlying the effect of <italic toggle="yes">DNMT3A</italic> mutation on neurological functional disability in AIS, the function of DNMT3A was inhibited using the small‐molecule compound SGI1027<xref rid="mco2652-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> or RG108 (10 mg/kg)<xref rid="mco2652-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> in mice with transient middle cerebral artery occlusion (tMCAO; Figure <xref rid="mco2652-fig-0004" ref-type="fig">4A</xref>). The Preliminary experiment results show that RG108 has superiority over SGI‐1027 in DNMT3A functional inhibition (Figures <xref rid="mco2652-supitem-0001" ref-type="supplementary-material">S1</xref> and <xref rid="mco2652-supitem-0001" ref-type="supplementary-material">S2A</xref>). RG108 is recognized as a specific inhibitor of both DNMT3A and DNMT1.<xref rid="mco2652-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="mco2652-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> At 24 h post‐tMCAO, we assessed infarct volume using T2‐weighted imaging (T2WI), apparent diffusion coefficient (ADC) parameters of magnetic resonance imaging (MRI; Figure <xref rid="mco2652-fig-0004" ref-type="fig">4B</xref>), and 2,3,5‐triphenyltetrazolium chloride (TTC) staining (Figure <xref rid="mco2652-fig-0004" ref-type="fig">4D</xref>). Our results showed a significant approximately 20% increase in infarct volume in the RG108 group as compared with the vehicle group (T2WI: 118.6 mm<sup>3</sup> vs. 97.96 mm<sup>3</sup>; ADC: 120.2 mm<sup>3</sup> vs. 101.0 mm<sup>3</sup>; TTC: 37.39% vs. 28.99%; Figure <xref rid="mco2652-fig-0004" ref-type="fig">4C, E</xref>). During 18–24 h post‐tMCAO, three different behavioral tests were used to assess neurological deficits after stroke. First, we scored neurological function using the modified Garcia test,<xref rid="mco2652-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="mco2652-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> which showed that the RG108 group had a lower mean neurological score than the vehicle group (5.62 vs. 6.85, <italic toggle="yes">p</italic> &lt; 0.05, Figure <xref rid="mco2652-fig-0004" ref-type="fig">4F</xref>). Second, the foot misplacement apparatus (FMA) approach<xref rid="mco2652-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="mco2652-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> showed that mice treated with RG108 tended to have more average missed steps (14.8 vs. 5.3, <italic toggle="yes">p</italic> &lt; 0.05, Figure <xref rid="mco2652-fig-0004" ref-type="fig">4G</xref>). Third, an open‐field test was used to assess the motor activity of rodents. The RG108 and vehicle groups displayed a significantly decreased total distance compared with the sham group (Figure <xref rid="mco2652-fig-0004" ref-type="fig">4H</xref>). Besides, the RG108 group has a decreased mean total distance compared with the vehicle group (777.2 vs. 2561.6, <italic toggle="yes">p</italic> &lt; 0.05; Figure <xref rid="mco2652-fig-0004" ref-type="fig">4H</xref>).</p><fig position="float" fig-type="FIGURE" id="mco2652-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Inhibition of DNMT3A function resulted in larger infarct volumes and worse neurological outcomes in mice. (A) Schematic of experimental study design. (B) Representative T2‐weighted images (T2WI) and ADC images with stroke lesions highlighted by red outline for each group. (C) Quantification of infarct volume based on MRI for each group. (Vehicle, (<italic toggle="yes">n</italic> = 9; RG108, <italic toggle="yes">n</italic> = 10). (D) Coronal brain sections by TTC staining for each group. (E) Quantification of infarct volume based on TTC staining for each group. (vehicle, <italic toggle="yes">n</italic> = 13; RG108, <italic toggle="yes">n</italic> = 13). An independent <italic toggle="yes">t</italic>‐test was used. (F–H) Evaluation of neurological deficits using a modified Garcia test (Sham, <italic toggle="yes">n</italic> = 13; Vehicle, <italic toggle="yes">n</italic> = 13; RG108, <italic toggle="yes">n</italic> = 13), the foot misplacement apparatus (Sham, <italic toggle="yes">n</italic> = 12; Vehicle, <italic toggle="yes">n</italic> = 10; RG108, <italic toggle="yes">n</italic> = 10), and the open field test (Sham, <italic toggle="yes">n</italic> = 15; Vehicle, <italic toggle="yes">n</italic> = 14; RG108, <italic toggle="yes">n</italic> = 13). One‐way analysis of variance (ANOVA) with Tukey's multiple comparisons post hoc test were used. *<italic toggle="yes">p </italic>&lt; 0.05, **<italic toggle="yes">p </italic>&lt; 0.01, ***<italic toggle="yes">p </italic>&lt; 0.001, All data were expressed as mean ± SEM with scatter plots. Scale bar, as indicated.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="MCO2-5-e652-g008.jpg"><?image-name MCO2-5-e652-g008.jpg?><?image-size 162763?><?image-md5 67bb8a4926c686a00b26489a86781d15?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 950?><?image-original-width 600?><?image-scaled-height 950?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/df29/11246610/67bb8a4926c6/MCO2-5-e652-g008.jpg?><?thumb-name MCO2-5-e652-g008.gif?><?thumb-size 10095?><?thumb-md5 423894da7347ee3fadb201903966e970?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 158?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/df29/11246610/423894da7347/MCO2-5-e652-g008.gif?></graphic></fig><p>RG108 treatment for DNMT3A inhibition resulted in an expansion of infarct volume and deterioration of neurological deficits after cerebral ischemia in mice. Brain tissue and peripheral blood were collected to verify the molecular effect of RG108 on DNMT3A. We quantified DNMT3A using western blotting in tissues of the ischemic penumbra (the area adjacent to the infarct in the 11 o'clock direction of the brain slice) and the control area (the contralateral side of the penumbra, the 13 o'clock direction of the brain slice; Figure <xref rid="mco2652-fig-0005" ref-type="fig">5A</xref>). Compared with the sham group, the DNMT3A level was significantly increased in the control area and penumbra in mice with tMCAO, regardless of whether they received RG108. However, RG108 further elevated the DNMT3A level in the penumbra area compared with the vehicle group (Figure <xref rid="mco2652-fig-0005" ref-type="fig">5A, B</xref>; Figure <xref rid="mco2652-supitem-0001" ref-type="supplementary-material">S2B</xref>). ELISA of peripheral blood cells showed that 5‐methylcytosine (5‐mC) in the RG108 group was significantly lower than that in the vehicle group, which could be due to DNMT3A function loss (Figure <xref rid="mco2652-fig-0005" ref-type="fig">5C</xref>). Taken together, cerebral ischemia increased DNMT3A levels in the brain, particularly in the penumbral area. RG108 inhibits DNMT3A function, which leads to a compensatory increase in DNMT3A protein expression.</p><fig position="float" fig-type="FIGURE" id="mco2652-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>RG108 treatment resulted in DNMT3A inhibition, which referred to the decrease of the 5‐mc level of total DNA. (A) Brain section with penumbra (upper) and western blot for DNMT3a in the infarct penumbra and contralateral region (lower). (B) Quantification of the western blot in panel A (Sham, <italic toggle="yes">n</italic> = 6; Vehicle, <italic toggle="yes">n</italic> = 6; RG108, <italic toggle="yes">n</italic> = 6). Two‐way ANOVA analysis with Tukey's multiple comparisons post hoc test was used. The differences within groups between the control and the Penumbra regions: Sham (<italic toggle="yes">p</italic> = 0.8847), Vehicle (<italic toggle="yes">p</italic> = 0.0106), and RG108 (<italic toggle="yes">p</italic> = 0.0014). (C) DNA methylation level of DNA 5‐mC with the peripheral blood cell using ELISA (Sham, <italic toggle="yes">n</italic> = 6; Vehicle, <italic toggle="yes">n</italic> = 5; RG108, <italic toggle="yes">n</italic> = 6). One‐way ANOVA with Tukey's multiple comparisons post hoc test was used. *<italic toggle="yes">p </italic>&lt; 0.05, **<italic toggle="yes">p </italic>&lt; 0.01, ***<italic toggle="yes">p </italic>&lt; 0.001. All data were expressed as mean ± SEM with scatter plots. Scale bar, as indicated.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="MCO2-5-e652-g003.jpg"><?image-name MCO2-5-e652-g003.jpg?><?image-size 32747?><?image-md5 0e6968748a6fca111ada311a6b1d08d0?><?image-image-server-status NEVER_LOAD?><?image-original-height 150?><?image-original-width 600?><?image-scaled-height 150?><?image-scaled-width 600?><?image-cloudpmc-urn urn:cdn:blobs/df29/11246610/0e6968748a6f/MCO2-5-e652-g003.jpg?><?thumb-name MCO2-5-e652-g003.gif?><?thumb-size 7351?><?thumb-md5 937c20eb0c5c903ca6132a6607658172?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 50?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/df29/11246610/937c20eb0c5c/MCO2-5-e652-g003.gif?></graphic></fig></sec><sec id="mco2652-sec-0060"><label>2.4</label><title>DNMT3A inhibition boosts neuroinflammation after ischemic stroke</title><p>To explore the underlying mechanism of DNMT3A inhibition, we performed a transcriptomic analysis of the ischemic penumbra cortex of mice treated with RG108 or vehicle (Figure <xref rid="mco2652-fig-0006" ref-type="fig">6A</xref>). Bulk RNA‐sequencing was used on ischemic penumbra tissues harvested from mice 24 h post‐tMCAO. We processed samples from six mice, with three serving as a vehicle group and three treated with RG108. Principal component analysis showed that the RG108 group differed dramatically from the vehicle group, and there was a relatively small within‐group variability in the transcriptome. Meanwhile, the correlation analysis of gene expression between samples showed similar results to those of the principal component analysis (Figure <xref rid="mco2652-fig-0006" ref-type="fig">6B</xref>). We found 616 differentially expressed genes (DEGs) upregulated (fold change &gt; 2 and adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05) and 91 DEGs downregulated (fold change ← 2 and adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05) in the RG108 group compared with the vehicle group (Figure <xref rid="mco2652-fig-0006" ref-type="fig">6C, D</xref>; Tables <xref rid="mco2652-supitem-0002" ref-type="supplementary-material">S3</xref> and <xref rid="mco2652-supitem-0002" ref-type="supplementary-material">S4</xref>). Upregulated DEGs were used for biological pathway analysis based on gene ontology (GO) enrichment, GO networks, and the Kyoto Encyclopedia of Genes and Genomes (KEGG). RG108 is involved in proinflammatory biological processes, including leukocyte migration and cell–cell adhesion, cytokine production and interaction, extracellular structure and matrix organization, granulocyte/neutrophil migration, and cell–cell adhesion (Figure <xref rid="mco2652-supitem-0001" ref-type="supplementary-material">S3A–D</xref>, Tables <xref rid="mco2652-supitem-0002" ref-type="supplementary-material">S5</xref> and <xref rid="mco2652-supitem-0002" ref-type="supplementary-material">S6</xref>).</p><fig position="float" fig-type="FIGURE" id="mco2652-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Transcriptome analysis of brain penumbra area in mice with RG108 treatment. (A) Schematic strategy for drug injection, penumbra tissue collection, and RNA sequencing after ischemic stroke. (B) Principal component analysis (upper) and correlation analysis (lower) showed the overall transcriptomic similarity of vehicle group (V) or RG108 group (RG). PC, principal component. (C) The hierarchical heatmap showed the differentially expressed genes (DEGs) in comparison to the RG108 vs. vehicle group. (D) Volcano plots showed the DEGs of the RG108 group as compared with the vehicle group; Red spots indicated the upregulated genes (fold change &gt; 2 and adjusted <italic toggle="yes">p‐</italic>value &lt; 0.05). Blue spots indicated the downregulated genes (fold change &lt; 2 and adjusted <italic toggle="yes">p</italic>‐value &lt; 0.05); The labeled gene indicated the top 10 genes by fold change. FC, fold change. (E) GSEA enrichment analysis was performed with DEGs in the RNA‐sequencing data. The top 20 pathways ranked by NES score were shown. <italic toggle="yes">p</italic>‐values were shown as legends indicated. (F–H) The three representative pathways upregulated in the RG108 group were presented. Genes were preliminarily ranked according to the fold change values, and each vertical black bar represented one gene and the corresponding position in the ranked gene list. NES, normalized enrichment score; FDR, false discovery rate. (I–K) The three most potential signal pathways, which were combined with GO terms, KEGG and GSEA pathways, included neutrophil migration &amp; chemotaxis (I), leucocyte migration &amp; cell−cell adhesion (J), and cytokine production &amp; interaction (K). The corresponding heatmaps show the top 20 DEG expressions in the indicated pathway in both groups with Z‐score normalized. (L) RT‐qPCR validation of gene expression IN the poststroke penumbra cortex (<italic toggle="yes">n</italic> = 5−8 per group). One‐way ANOVA with Holm‐Sidak's multiple comparisons post hoc test was used for each gene. (M) ELISA analysis of IL‐6 with the peripheral blood plasma (Sham, <italic toggle="yes">n</italic> = 8; Vehicle, <italic toggle="yes">n</italic> = 8; RG108, <italic toggle="yes">n</italic> = 7). One‐way ANOVA with Tukey's multiple comparisons post hoc test was used. *<italic toggle="yes">p </italic>&lt; 0.05, **<italic toggle="yes">p </italic>&lt; 0.01, ***<italic toggle="yes">p </italic>&lt; 0.001, as compared with Sham group; #<italic toggle="yes">p </italic>&lt; 0.05, ##<italic toggle="yes">p </italic>&lt; 0.01, as compared with Vehicle group. All data were expressed with mean ± SEM for individual plots.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="MCO2-5-e652-g005.jpg"><?image-name MCO2-5-e652-g005.jpg?><?image-size 123076?><?image-md5 6e625cba880f15f09af30bbf4c319d13?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 935?><?image-original-width 840?><?image-scaled-height 623?><?image-scaled-width 560?><?image-cloudpmc-urn urn:cdn:blobs/df29/11246610/6e625cba880f/MCO2-5-e652-g005.jpg?><?thumb-name MCO2-5-e652-g005.gif?><?thumb-size 8652?><?thumb-md5 e3f15e8529adaa6708aca9a86ba9f8b6?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 111?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/df29/11246610/e3f15e8529ad/MCO2-5-e652-g005.gif?></graphic></fig></sec><sec id="mco2652-sec-0070"><label>2.5</label><title>Neutrophil migration and chemotaxis are enhanced by DNMT3A inhibition in ischemic stroke</title><p>To avoid the omission of some important but less obviously altered genes in GO and KEGG enrichment analyses, gene set enrichment analysis (GSEA) was performed with all the genes in the experiment.<xref rid="mco2652-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> GSEA showed that the top pathways included neutrophil/granulocyte/leukocyte migration and chemotaxis, and positive regulation of tumor necrosis factor superfamily cytokine production, which were similar to the results of GO terms and KEGG pathway enrichment analysis (Figure <xref rid="mco2652-fig-0006" ref-type="fig">6E–H</xref>, Tables <xref rid="mco2652-supitem-0002" ref-type="supplementary-material">S7</xref>). According to pathway analysis, three pathways were mainly enriched: neutrophil migration and chemotaxis, leukocyte migration and cell–cell adhesion, and cytokine production and interaction. The expression of the top 20 DEGs is shown in the corresponding heatmaps (Figure <xref rid="mco2652-fig-0006" ref-type="fig">6I–K</xref>). To further verify the results of these enrichment analyses, we performed quantitative real‐time PCR and ELISA for a subset of the top DEGs in the indicated pathway. Compared with the sham group, nearly all genes related to the three pathways were significantly upregulated in the poststroke brain. On the other hand, four genes (<italic toggle="yes">Il11</italic>, <italic toggle="yes">Il6</italic>, <italic toggle="yes">Cxcl1</italic>, and <italic toggle="yes">Cxcl2</italic>) of the cytokine production and interaction pathway, six genes (<italic toggle="yes">Il6, Cxcl1, Cxcl2, S100a8, Sell</italic>, and <italic toggle="yes">Thbs1</italic>) of leukocyte migration and cell−cell adhesion, and four genes (<italic toggle="yes">Cxcl1, Cxcl2, S100a8</italic>, and <italic toggle="yes">Sell</italic>) of neutrophil migration and chemotaxis were significantly upregulated in the RG108 group compared with the vehicle group (Figure <xref rid="mco2652-fig-0006" ref-type="fig">6L</xref>). As expected, the level of the proinflammatory cytokine IL‐6 in the serum of the RG108 group was also higher than that in the vehicle group (Figure <xref rid="mco2652-fig-0006" ref-type="fig">6M</xref>).</p></sec><sec id="mco2652-sec-0080"><label>2.6</label><title>Increased neutrophils in the peripheral blood and ischemic hemisphere with DNMT3A inhibition</title><p>To further validate the results of RNA sequencing, we tested the immune response in the peripheral blood and ischemic hemisphere. First, we performed peripheral hematological parameter analysis at three different time points: baseline, 3 days after continuous administration (tMCAO 0 h), and 24 h after tMCAO. White blood cell (WBC, Figure <xref rid="mco2652-fig-0007" ref-type="fig">7A</xref>) and neutrophil (Figure <xref rid="mco2652-fig-0007" ref-type="fig">7B</xref>) counts continuously decreased in all three groups (sham, vehicle, and RG108). At 24 h after tMCAO, compared with the vehicle group, the RG108 group had many more neutrophils (Figure <xref rid="mco2652-fig-0007" ref-type="fig">7B</xref>). In addition, the percentage of neutrophils comprising the WBC increased from 27.03% to 33.16% (<italic toggle="yes">p</italic> &lt; 0.01, Figure <xref rid="mco2652-fig-0007" ref-type="fig">7C</xref>). Therefore, DNMT3A inhibition promotes peripheral blood neutrophil proliferation after ischemic reperfusion.</p><fig position="float" fig-type="FIGURE" id="mco2652-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>DNMT3A inhibition promotes peripheral blood neutrophil proliferation and infiltration into the ischemic hemisphere after ischemic reperfusion. (A−C) Peripheral hematological changes in mice with different treatments at different time points of untreated (naïve), 3 days after continuous i.p. administration (injected 3 days), 24 h after tMCAO (tMCAO 24 h). White blood cell count (WBC) was shown in (A), neutrophil cell count in peripheral blood in (B), and the percentage of neutrophils in white blood cells in (C). <italic toggle="yes">n</italic> = 8 mice for the time point of baseline, <italic toggle="yes">n</italic> = 8−15 mice per group for the latter two‐time points. two‐way ANOVA analysis with Tukey's multiple comparisons post hoc test was used. * is for Sham group and # is for Vehicle group. (D) Myeloid cells in the poststroke brain were assessed by flow cytometry. <italic toggle="yes">t</italic>‐SNE map of CD45<sup>+</sup>CD11b<sup>+</sup> myeloid cells concatenated with 5500 cells per sample pooled from all samples in the three groups (top left). Each dot represents a single cell. The colors were coded by their cell type (top left) or experimental group (Sham, vehicle, and RG108). (E) Expression of the markers used for cell clusters for each single cell was overlaid on the t‐SNE map. The color gradient was coded by the marker's intensity. (F−H) We measured the cell count and percentage of CXCR2<sup>+</sup> activated myeloid cells including neutrophils (F), macrophage (G), and microglia (H). The manual gating measure is shown in Figure <xref rid="mco2652-supitem-0001" ref-type="supplementary-material">S4</xref>. Sham, <italic toggle="yes">n</italic> = 6; Vehicle, <italic toggle="yes">n</italic> = 5; RG108, <italic toggle="yes">n</italic> = 6. One‐way ANOVA with Tukey's multiple comparisons post hoc test was used. *<italic toggle="yes">p </italic>&lt; 0.05, **<italic toggle="yes">p </italic>&lt; 0.01, ***<italic toggle="yes">p </italic>&lt; 0.001. All data were expressed as mean ± SEM with individual plots.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="MCO2-5-e652-g004.jpg"><?image-name MCO2-5-e652-g004.jpg?><?image-size 104907?><?image-md5 8457a1f8efda51d771ca9581b7b2e1b4?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 693?><?image-original-width 840?><?image-scaled-height 462?><?image-scaled-width 560?><?image-cloudpmc-urn urn:cdn:blobs/df29/11246610/8457a1f8efda/MCO2-5-e652-g004.jpg?><?thumb-name MCO2-5-e652-g004.gif?><?thumb-size 7499?><?thumb-md5 b42211f123e2e8117c7f1d7f5107e0d2?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 83?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/df29/11246610/b42211f123e2/MCO2-5-e652-g004.gif?></graphic></fig><p>Based on these results, we tested myeloid cells in the ischemic hemisphere 24 h after tMCAO by flow cytometry,<xref rid="mco2652-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="mco2652-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> and CD45<sup>+</sup>CD11b<sup>+</sup> myeloid cells were concatenated after manual gating to perform subclustering with high‐dimensional analysis (Figure <xref rid="mco2652-fig-0007" ref-type="fig">7D, E</xref>; Figure <xref rid="mco2652-supitem-0001" ref-type="supplementary-material">S4</xref>). CD11b<sup>+</sup>CD45<sup>low</sup> microglia comprised the largest population of immune cells in the brain (Figure <xref rid="mco2652-fig-0007" ref-type="fig">7D</xref>). Compared with the sham group, the vehicle and RG108 groups had more infiltrated CD45<sup>+</sup>CD11b<sup>+</sup>Ly6G<sup>+</sup> neutrophils and CD45<sup>+</sup>CD11b<sup>+</sup>Ly6G<sup>−</sup>F4/80<sup>+</sup> macrophages in the ischemic hemisphere, including increased CXCR2<sup>+</sup> activated cells<xref rid="mco2652-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="mco2652-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="mco2652-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> (Figure <xref rid="mco2652-fig-0007" ref-type="fig">7D–G</xref>). The vehicle and RG108 groups had fewer microglia and more CXCR2<sup>+</sup>‐activated microglia (Figure <xref rid="mco2652-fig-0007" ref-type="fig">7H</xref>). In addition, compared with the vehicle group, the RG108 group had much more infiltrated neutrophils (Figure <xref rid="mco2652-fig-0007" ref-type="fig">7F</xref>) than macrophages (Figure <xref rid="mco2652-fig-0007" ref-type="fig">7G</xref>). However, CXCR2<sup>+</sup>‐activated neutrophils and macrophage cells did not show differences between the vehicle and RG108 groups (Figure <xref rid="mco2652-fig-0007" ref-type="fig">7F, G</xref>). Taken together, DNMT3A inhibition promotes the infiltration of neutrophils into the ischemic hemisphere after ischemic reperfusion. To explore proliferation gene expression in neutrophils, we have conducted additional flow cytometry analysis of Ki67 expression in neutrophils from peripheral blood and ischemic brain tissue in tMCAO model mice. The results show that there are more Ki67‐positive neutrophils both circulating and infiltrating into brain tissue with RG108 treated (Figure <xref rid="mco2652-supitem-0001" ref-type="supplementary-material">S5A–D</xref>).</p></sec></sec><sec id="mco2652-sec-0090"><label>3</label><title>DISCUSSION</title><p>Our study suggests that somatic mutations in <italic toggle="yes">DNMT3A</italic> are significantly associated with poor short‐term neurological functional outcomes after stroke, especially in the subgroup of patients with higher hsCRP or IL‐6 levels at baseline and mRS scores at discharge. Meanwhile, animal experiments have demonstrated that inhibition of DNMT3A could lead to poor functional outcomes in tMCAO mice, which might be due to hyperactivation of proinflammatory processes through neutrophil proliferation in the blood and infiltration into the penumbra of the ischemic brain.</p><p>Age‐related somatic mutations in <italic toggle="yes">DNMT3A</italic>‐driven CHIP are significantly associated with the progression and poor prognosis of chronic heart failure.<xref rid="mco2652-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> Bhattacharya et al.<xref rid="mco2652-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> demonstrated that mutated <italic toggle="yes">DNMT3A</italic> is associated with the occurrence of hemorrhagic but not ischemic stroke.<xref rid="mco2652-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> However, we recently reported that the presence of <italic toggle="yes">DNMT3A‐</italic>driven CHIP increases the risk of short‐term recurrent stroke in first‐ever AIS patients.<xref rid="mco2652-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> In this study, we also found that the <italic toggle="yes">DNMT3A</italic> mutation increased the risk of short‐term neurological functional disability. Our results can be validated in another cohort research, which reported that <italic toggle="yes">DNMT3A‐</italic>CHIP is significantly linked to worse initial stroke severity as measured by the NIHSS score and a higher risk of hemorrhagic transformation and functional disability at 90 days poststroke.<xref rid="mco2652-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> In our study, due to the WGS data being sequenced at a depth of 30X to broadly cover the whole genome, we have conservatively defined a variation as having a variant allele fraction (VAF) greater than 5% to enhance the robustness of our study. This threshold is higher than the 2%, or even 1.5%, typically referenced in previous study.<xref rid="mco2652-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="mco2652-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="mco2652-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> These measures were taken to ensure that our identification of <italic toggle="yes">DNMT3A</italic>‐CHIP is both reliable and significant within the context of our research parameters. Furthermore, the clinical finding was verified in a mouse model in which inhibition of DNMT3A by RG108 increased infarct volume via proinflammatory pathways.</p><p>DNA methylation plays an important role in the ischemic injury of the brain and the regulation of inflammation.<xref rid="mco2652-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> The level of total DNA methylation increases after ischemic stroke in mice, while the protein level of DNMTs is upregulated, mainly in DNMT3A, rather than DNMT1 or DNMT3b.<xref rid="mco2652-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="mco2652-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Genetic deletion of DNMT1 or treatment with the DNA methyltransferase inhibitor 5‐aza‐2′‐deoxycytidine intracerebroventricularly reduced the damage to ischemic tissue and infarct volume.<xref rid="mco2652-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="mco2652-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> In contrast to the permanent and systemic changes introduced by knockout models, RG108 offers a temporal and potentially tissue‐specific approach that better mimics DNMT3A dysfunction. As <italic toggle="yes">DNMT3A</italic>‐CHIP is a pre‐existing condition in stroke patients, we administered the inhibitor once daily for 3 days prior to surgery and again at reperfusion onset to better simulate this clinical context. We found that DNMT3A inhibition by RG108 in a tMCAO stroke mouse model increased infarct volume and exacerbated neurobehavioral function, which is inconsistent with previous reports that inhibition of DNMTs function with antagonists or siRNA exerts neuroprotective effects.<xref rid="mco2652-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="mco2652-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="mco2652-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="mco2652-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="mco2652-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="mco2652-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="mco2652-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> RG108 does not enter the brain at sufficient concentrations due to the blood‐brain barrier.<xref rid="mco2652-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="mco2652-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> In previous studies, DNMTs inhibitors or siRNAs were incubated with primary cultured neurons or injected into the mouse brain by intracerebral stereotaxic injection, focusing on their protective effect in neurons.<xref rid="mco2652-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="mco2652-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="mco2652-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="mco2652-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="mco2652-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="mco2652-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="mco2652-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> However, we selected different DNMTs inhibitors and injection methods, which focused on inflammation and yielded inconsistent results. Our results focused on how DNMT3A dysfunction affects the inflammatory immune cells after AIS and demonstrated that DNMT3A dysfunction causes neurological functional disability in AIS through the mechanism of neutrophil proliferation and infiltration. In a previous study that focused on the relationship between type 1 diabetes and stroke severity, Kalani et al.<xref rid="mco2652-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> concluded that persistent systemic hyperglycemia exacerbates the inflammatory response after ischemic stroke and reduces the levels of DNMT1, DNMT3A, and global 5‐mC in the brain, leading to larger infarct size, more severe edema, and cell death.<xref rid="mco2652-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> This is similar to our results to a certain extent, indicating a possible association between DNMT3A functional deficits via inflammation and poor functional outcomes after stroke. It reveals that DNMT3A inhibition can offer central neuroprotection, while peripheral DNMT3A inhibition increases inflammation and stroke severity. Abovementioned evidence underscores the complex roles of DNMT3A in epigenetic regulation and its systemic effects.</p><p>
+<italic toggle="yes">DNMT3A</italic> disruption in hematopoietic cells promotes cardiac dysfunction and macrophage accumulation in the myocardium, suggesting that hematopoietic <italic toggle="yes">DNMT3A</italic> deficiency leads to heart failure by upregulating specific inflammatory cytokines (such as IL‐6, CCL5, and CXCL1).<xref rid="mco2652-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> In patients with severe degenerative aortic valve stenosis or chronic post‐ischemic heart failure, single‐cell RNA sequencing of peripheral blood monocytes showed that <italic toggle="yes">DNMT3A</italic>‐driven CHIP increased the expression of proinflammatory cytokines, cellular receptor CD163, and the NLRP3 inflammasome complex, although there was no significant difference in the plasma levels of IL‐6 and hsCRP between <italic toggle="yes">DNMT3A</italic>‐driven CHIP carriers and non‐CHIP carriers.<xref rid="mco2652-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> It appears that the presence of <italic toggle="yes">DNMT3A</italic>‐driven CHIP causes an excessive inflammatory response in patients with cardiovascular disease.</p><p>Notably, we found that when DNMT3A function was inhibited, RNA‐seq results showed that most genes in the ischemic penumbra of stroke were upregulated, which is consistent with previous studies.<xref rid="mco2652-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> The CXC family genes were significantly upregulated in the present study. Meanwhile, the upregulated DEGs were mainly enriched in proinflammatory biological processes, especially in the pathways of neutrophil migration and chemotaxis.<xref rid="mco2652-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="mco2652-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="mco2652-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> However, previous studies using peripheral blood mononuclear cells have shown that aberrant DNA methylation could cause macrophage/monocyte dysfunction in atherosclerotic cardiovascular disease.<xref rid="mco2652-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="mco2652-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="mco2652-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="mco2652-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="mco2652-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>, <xref rid="mco2652-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref> This discrepancy was probably due to the relatively small number of neutrophils during peripheral blood mononuclear cell preparation.<xref rid="mco2652-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>
+</p><p>Similarly, neutrophils are a key component of myeloid hematopoiesis in the immune inflammatory response after stroke.<xref rid="mco2652-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref> Neutrophils are recruited to the ischemic site within 24 h after stroke onset and reach a peak at 1−3 days, which worsens functional outcome.<xref rid="mco2652-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>, <xref rid="mco2652-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref> Our findings showed that inhibition of DNMT3A function increased peripheral blood neutrophils and caused brain neutrophil infiltration after ischemic stroke, which is consistent with the RNA sequencing results. Previous studies have demonstrated that neutrophils are recruited to the infarct region, which can lead to the destruction of the blood‐brain barrier and impairment of vascular reconstruction and remodeling.<xref rid="mco2652-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref> Several studies investigating neutrophils as potential therapeutic targets have consistently demonstrated a reduction in neurological deficits and infarct volume. These interventions include depletion of polymorphonuclear neutrophils (PMNs) through administration of anti‐Ly6G antibodie<xref rid="mco2652-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref>; inhibition of PMN brain entry via colchicine<xref rid="mco2652-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref> or CXCR2 or very late antigen‐4 blockade; and blocking of neutrophil adhesion to endothelial cells (intracellular adhesion molecule‐1 or selectins, etc.).<xref rid="mco2652-bib-0057" ref-type="bibr">
+<sup>57</sup>
+</xref> Therefore, we illustrated that dysfunction of <italic toggle="yes">DNMT3A</italic> leads to the increase and infiltration of peripheral and central neutrophils and the excessive activation of proinflammatory processes, which in turn leads to a worse functional prognosis after stroke. It is necessary to explore targeted therapies for inflammatory pathways in the future.</p><p>One limitation of this study is that we mimicked the <italic toggle="yes">DNMT3A</italic> mutation in a mouse model by administering a DNMT3A inhibitor, which might not fully reflect the effects of the <italic toggle="yes">DNMT3A</italic> mutation. This approach has two known limitations: First, a small amount of RG108 may cross the blood–brain barrier (BBB) and exert a minor effect on neuronal DNMT3a; second, besides inhibiting DNMT3a, RG108 could also potentially affect other members of the DNMT family, such as DNMT1, which was not evaluated in this study. However, our study strongly suggests that DNMT3A dysfunction is associated with the risk of neurological functional disability by increasing neutrophil infiltration and the activation of proinflammatory factors. Second, it is regrettable that we did not observe neutrophil alterations in the laboratory indices of the clinical cohort. Given the complexity of clinical samples, it is necessary to design more rigorous cohorts in the future for further investigation. Third, our study focused on only one time point. Future studies may need to include more time points to clarify the overall effect of mutations on ischemic stroke.</p><p>In conclusion, our study provides evidence that DNMT3A dysfunction is associated with neurological functional disability in ischemic stroke patients and mice. The potential mechanism is an increase in neutrophil proliferation and infiltration into the ischemic brain region, resulting in proinflammatory activation and more damage to the brain tissue.</p></sec><sec id="mco2652-sec-0100"><label>4</label><title>METHODS AND MATERIALS</title><sec id="mco2652-sec-0110"><label>4.1</label><title>Study population</title><p>Patients enrolled in this study were selected from the Third China National Stroke Registry (CNSR‐III),<xref rid="mco2652-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> a nationwide prospective registry for patients presenting to hospitals with acute ischemic cerebrovascular events, including AIS and TIA. Patients from 201 hospitals across China were recruited for this study from August 2015 to March 2018. The diagnosis of AIS was based on the WHO criteria and confirmed by MRI or computed tomography of the brain. A total of 8524 AIS patients without a history of malignancy and recurrent stroke at 3 months were included in this study. More details on the patient enrollment process are shown in Figure <xref rid="mco2652-supitem-0001" ref-type="supplementary-material">S1</xref>. Signed informed consent was obtained from all the patients before they were enrolled in the study. The study protocol was approved by the ethics committee of Beijing Tiantan Hospital. Patients at 3‐month follow‐up visits were interviewed face‐to‐face by trained research coordinators. The mRS was used to evaluate the functional dependence of each patient (range 0 [no symptoms] to 6 [death]).<xref rid="mco2652-bib-0058" ref-type="bibr">
+<sup>58</sup>
+</xref> The primary outcome in the current study was neurological functional disability, defined as an mRS score of 3−6.</p></sec><sec id="mco2652-sec-0120"><label>4.2</label><title>Whole‐genome sequencing and somatic mutation detection</title><p>Samples preservation and WGS analysis protocols were published as previous.<xref rid="mco2652-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Total DNA was isolated from peripheral WBCs using a magnetic blood genomic DNA kit (DP329; TIANGEN Biotech Co Ltd). WGS was performed using the BGISEQ‐500 platform (BGI Genomics) with an average depth greater than 30× for each subject.<xref rid="mco2652-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> GATK MuTect2 software (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://software.broadinstitute.org/gatk" ext-link-type="uri">https://software.broadinstitute.org/gatk</ext-link>) was used to detect the putative somatic variants of <italic toggle="yes">DNMT3A</italic>. All variants with a VAF of at least 0.05 (5%) were considered. Variants that had been previously reported in the literature and/or the Catalog of Somatic Mutations in Cancer (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/" ext-link-type="uri">http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/</ext-link>) were used in the subsequent analysis.</p></sec><sec id="mco2652-sec-0130"><label>4.3</label><title>Animals</title><p>Experiments were performed on C57Bl/6J male mice (age 8−10 weeks, weight 25 g). Animals were fed on a normal chow diet, had ad libitum access to food and water, and maintained at 24°C under a 12 h light/dark cycle.</p><p>Apart from G*Power, no other statistical methods were used to predetermine the sample size.<xref rid="mco2652-bib-0059" ref-type="bibr">
+<sup>59</sup>
+</xref>, <xref rid="mco2652-bib-0060" ref-type="bibr">
+<sup>60</sup>
+</xref> The number of experimental mice for each group is specified in the corresponding figure captions. The mice were randomized into each group and the investigators were blinded to allocation during experiments and outcome assessment.</p></sec><sec id="mco2652-sec-0140"><label>4.4</label><title>Drug administration</title><p>RG108 (N‐phthalyl‐L‐tryptophan, DNA methylation inhibitor), 10 mg/kg (Selleck Chemicals; catalog number: S2821) or SGI‐1027, 10 mg/kg (Selleck Chemicals; catalog number: S7276) was dissolved separately in dimethyl sulfoxide and then diluted in normal saline. RG108/ SGI‐1027 and vehicle were injected via the tail vein once a day 3 days before surgery and once again at the onset of reperfusion, four times in total.</p></sec><sec id="mco2652-sec-0150"><label>4.5</label><title>Cerebral ischemia model: transient middle cerebral artery occlusion</title><p>To induce ischemia/reperfusion brain injury, mice from both drug‐ and vehicle‐injected groups were subjected to tMCAO surgery, as previously described.<xref rid="mco2652-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="mco2652-bib-0061" ref-type="bibr">
+<sup>61</sup>
+</xref> The tMCAO experiments were performed in a blinded manner. The detailed procedure of the tMCAO surgery can be found in the Supporting Information.</p></sec><sec id="mco2652-sec-0160"><label>4.6</label><title>MR imaging of cerebral infarcts with mice</title><p>MRI scans were performed at the Beijing Neurosurgical Institute Imaging Facility using an echo planar capable, 7.0 T small animal MRI system (Bruker; BioSpec70/20USR). Scans were performed in anesthetized (2.5% ethobrom) mice 24 h poststroke, as previously described.<xref rid="mco2652-bib-0062" ref-type="bibr">
+<sup>62</sup>
+</xref>
+</p></sec><sec id="mco2652-sec-0170"><label>4.7</label><title>Infarct analysis by TTC staining</title><p>At 24 h after cerebral ischemia, the mice were deeply anesthetized with isoflurane. The brains were rapidly removed and sliced into seven 1‐mm thick slices. The infarct volume was measured by TTC staining for approximately 30 min, as previously described.<xref rid="mco2652-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Using ImageJ software, we scanned and calculated the relative area of the corresponding region in each brain slice. The detailed calculating procedure of the infarct volume can be found in the Supporting Information.</p></sec><sec id="mco2652-sec-0180"><label>4.8</label><title>Neurological function assessment</title><p>Mouse neurological function was assessed by experimenters without knowing any information about the mice. Briefly, we conducted a modified Garcia Test 18−24 h after tMCAO to assess neurological deficits, and five tests were performed, including body proprioception, vibrissae touch, limb symmetry, lateral turning, and forelimb walking. The scores on each test ranged from 0−3, as previously described.<xref rid="mco2652-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="mco2652-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+</p></sec><sec id="mco2652-sec-0190"><label>4.9</label><title>Behavioral testing</title><p>All behavioral tests were carried out 24 h after tMCAO. The investigators were blinded to the allocation during the experiments and the outcome assessment.</p><p>Foot misplacement test: Mice were placed in a testing room for 60 min before testing. An automatic foot misplacement apparatus (Bioseb In Vivo Research Instruments; # BIO‐FMA) with a mouse corridor was used.</p><p>The open field test: Mice were placed in the open field from the same corner (50 cm × 50 cm × 40 cm, a total of 25 squares), after which they were adapted for 1 min. Their activities in the open field within 30 min were photographed and recorded.</p><p>The detailed procedure of the behavioral testing can be found in the Supplementary Information (<xref rid="mco2652-supitem-0001" ref-type="supplementary-material">SI</xref>).</p></sec><sec id="mco2652-sec-0200"><label>4.10</label><title>RNA‐sequencing and data analysis</title><p>Mice were anesthetized 24 h after tMCAO and perfused with cooled phosphate‐buffered saline. The ischemic penumbra tissue was quickly dissected and separated on ice (the penumbra area was defined as adjacent to the infarct area, which was milky white after stripping the skull). Six mice were sampled (three in the vehicle group and three in the RG108 group). DEseq2<xref rid="mco2652-bib-0063" ref-type="bibr">
+<sup>63</sup>
+</xref> was used for principal component analysis and identification of differentially expressed genes. Genes with an expression |log<sub>2</sub>fold change| &gt; 1 and <italic toggle="yes">q‐</italic>value (adjusted <italic toggle="yes">p</italic>‐value) &lt; 0.05 were defined as statistically significantly differentially expressed.</p><p>All heatmaps, volcanic maps, and violin diagrams were visualized using ggplot2 in R, version 4.1.0. The detailed procedure of the sample treatment and data analysis can be found in the Supporting Information.</p></sec><sec id="mco2652-sec-0210"><label>4.11</label><title>ELISA assay</title><p>The levels of IL‐6 and 5‐mC in the peripheral blood were detected using IL‐6 (Abcam, ab222503) and 5‐mC (Epigentek; P1030) ELISA kits according to the manufacturer's instructions. Absorption at 450 nm was determined using a microplate reader (Tecan Trading AG; # SPARK). The concentration of IL‐6 and 5‐mC were determined according to the standard curve generated simultaneously.</p></sec><sec id="mco2652-sec-0220"><label>4.12</label><title>Flow cytometry and hematological cell counts</title><p>Mouse peripheral blood and brain samples were collected and processed for single‐cell suspensions. Blood was drawn under deep anesthesia, and hematologic parameters were assessed using an automated cell counter machine (BC‐5000 Vet, Mindray Animal Medical). After blood collection, the brain was perfused and dissected, with the ischemic hemisphere treated with collagenase and digested at 37°C. The resulting mixture was centrifuged, and the pellet was resuspended and purified using Percoll gradient centrifugation to isolate viable cells. These were then resuspended in the FACS buffer for further analysis. A panel of fluorophore‐conjugated antibodies was used to label various immune cell types, including myeloid, microglia, neutrophil, and macrophage populations. The stained cells were analyzed using a Beckman flow cytometer (CytoFLEX S).</p><p>Flow cytometry data were subsequently analyzed using the Flow Jo software (BD, V10.8). Manual gating and subclustering of each sample was performed as indicated in the supplementary material (Figure <xref rid="mco2652-supitem-0001" ref-type="supplementary-material">S4</xref>), followed by unsupervised high‐dimensional subclustering analysis. The cell counts and the activated percentage of the indicated myeloid cell subgroups were calculated. The antibodies and reagents used in this study are listed in Table <xref rid="mco2652-supitem-0002" ref-type="supplementary-material">S2</xref>. The detailed procedure and additional data can be found in the Supporting Information.</p></sec><sec id="mco2652-sec-0230"><label>4.13</label><title>Data analysis and statistics</title><sec id="mco2652-sec-0240"><label>4.13.1</label><title>Clinical research</title><p>Categorical variables are presented as numbers (percentages). Continuous variables are presented as means with standard deviation or medians (IQR). Student's <italic toggle="yes">t</italic>‐test was used for continuous variables, and the chi‐square test was used for the comparison of response rate differences. The association of <italic toggle="yes">DNMT3A</italic> with a neurological functional disability was tested using logistic regression adjusted with an inverse probability of treatment weighting (IPTW) model. The IPTW model assigns weights to individuals based on their treatment probabilities, allowing for the estimation of causal effects in observational studies by addressing confounding. It creates a pseudopopulation with balanced treatment groups and provides an adjusted estimate of the treatment effect. Statistical significance was defined as a two‐sided <italic toggle="yes">p</italic>‐value &lt; 0.05. Statistical analyses were conducted using SAS version 9.4 (SAS Institute Inc.).</p></sec><sec id="mco2652-sec-0250"><label>4.13.2</label><title>Basic scientific research</title><p>The number (<italic toggle="yes">n</italic>) of biological replicates or mice is indicated in the individual figure legends. The experimental variations in each graph are represented as the mean ± SEM. All the measurements were performed using independent samples. Independent Student's <italic toggle="yes">t</italic>‐test, one‐way analysis of variance (ANOVA), and repeated‐measurement two‐way ANOVA were employed for statistical analysis, as indicated in the individual figure legends. For multiple comparisons, ANOVA, post hoc Tukey, or Holm‐Sidak's tests were applied as indicated. Assumptions of normal data distribution and homoscedasticity were adopted in the <italic toggle="yes">t</italic>‐test and one‐way ANOVA. All statistical tests were two‐sided. Statistical significance was set at <italic toggle="yes">p</italic> &lt; 0.05. The stack chart of mRS and all histogram charts were generated using GraphPad Prism (version 9.0.0).</p></sec></sec></sec><sec id="mco2652-sec-0260"><title>AUTHOR CONTRIBUTIONS</title><p>Zixiao Li and Yongjun Wang conceptualized and designed the study. Tian‐Jie Lyua, Xin Qiua, Yubo Wang, Ling Zhang, Yalun Dai, Xuechun Wang, Shunying Zhao, Meilin Xiang, Lu Cui, Si Cheng, Yang Liu, Hongqiu Gu, Yong Jiang, Yingyu Jiang, and Zhe Xu acquired and analyzed the data. Tian‐Jie Lyua, Xin Qiua, and Yubo Wang drafted the manuscript and the figures. Tian‐Jie Lyua, Xin Qiua, Yubo Wang, Yong Jiang, Xia Meng, Yilong Wang, Xingquan Zhao, Xianwei Wang, Qian Li, Meng Wang, Xinying Huang, Hao Li, Yongjun Wang, and Zixiao Li revised and approved the manuscript. All authors read and approved the final manuscript.</p></sec><sec sec-type="COI-statement" id="mco2652-sec-0280"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare no conflict of interest.</p></sec><sec id="mco2652-sec-0310"><title>ETHICS APPROVAL</title><p>Patients were selected from the CNSR‐III study, which was approved by the ethics committee at Beijing Tiantan Hospital (IRB approval number: KY2015‐001‐01). Written informed consent was obtained from all participants. The Animal Welfare Ethics Committee of the Beijing Neurosurgical Institute approved the animal procedures (approval no. SYXK(Jing)2019‐0007;2020.12.1‐2023.12.1), which were conducted following the ethical principles outlined in the NIH Guide for the Care and Use of Laboratory Animals.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="mco2652-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MCO2-5-e652-s001.pdf" position="float" orientation="portrait"><?suppdata-name MCO2-5-e652-s001.pdf?><?suppdata-size 5750764?><?suppdata-md5 6ecec34b3bba4e8d8e0d039c69e83638?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:df29/11246610/6ecec34b3bba/MCO2-5-e652-s001.pdf?></media></supplementary-material><supplementary-material id="mco2652-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MCO2-5-e652-s002.xlsx" position="float" orientation="portrait"><?suppdata-name MCO2-5-e652-s002.xlsx?><?suppdata-size 201564?><?suppdata-md5 d6d22971661ebdc3696481b6f041be54?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type vnd.openxmlformats-officedocument.spreadsheetml.sheet?><?suppdata-cloudpmc-urn urn:app:df29/11246610/d6d22971661e/MCO2-5-e652-s002.xlsx?></media></supplementary-material></sec></body><back><ack id="mco2652-sec-0270"><title>ACKNOWLEDGEMENTS</title><p>The authors thank Fu‐Dong Shi and Qiang Liu for their editorial assistance, CNSR‐III Investigators for the clinical data collection of a well‐characterized cohort, and laboratory members and platform manager of China National Clinical Research Center for Neurological Diseases and the Department of Function Neuroimaging, Beijing Tiantan Hospital, Capital Medical University, for participating in data collection of animal experiments. The authors also thank Editage (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.editage.cn" ext-link-type="uri">www.editage.cn</ext-link>) for English language editing and BioRender.com which provided materials for graphical abstract creation. This study was supported by grants from the National Natural Science Foundation of China (grant numbers: 82171270, 82111530203, and U20A20358), the Beijing Natural Science Foundation (Z200016), the Ministry of Science and Technology of the People's Republic of China (grant numbers: 2017YFC1310901 and 2016YFC0901002), and the CAMS Innovation Fund for Medical Sciences (2019‐I2M‐5‐029).</p></ack><sec sec-type="data-availability" id="mco2652-sec-0300"><title>DATA AVAILABILITY STATEMENT</title><p>The raw RNA‐seq data of this study are available in the Genome Sequence Archive (GSA) repository (CRA009071). All data generated or analyzed during this study are included in this manuscript and its supplementary information files. Other data that support the findings of this study are available on reasonable request from the corresponding author.</p></sec><ref-list id="mco2652-bibl-0001"><title>REFERENCES</title><ref id="mco2652-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="mco2652-cit-0001">
+<string-name name-style="western">
+<surname>Chun</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clarke</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Development, validation and comparison of multivariable risk scores for prediction of total stroke and stroke types in Chinese adults: a prospective study of 0.5 million adults</article-title>. <source>Stroke Vasc Neurol</source>. <year>2022</year>;<volume>7</volume>(<issue>4</issue>):<fpage>328</fpage>‐<lpage>336</lpage>.<pub-id pub-id-type="pmid">35292536</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/svn-2021-001251</pub-id><pub-id pub-id-type="pmcid">PMC9453839</pub-id></mixed-citation></ref><ref id="mco2652-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="mco2652-cit-0002">
+<string-name name-style="western">
+<surname>Gardener</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romano</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>EE</given-names>
+</string-name>, et al. <article-title>Functional status at 30 and 90 days after mild ischaemic stroke</article-title>. <source>Stroke Vasc Neurol</source>. <year>2022</year>;<volume>7</volume>(<issue>5</issue>):<fpage>375</fpage>‐<lpage>380</lpage>.<pub-id pub-id-type="pmid">35474180</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/svn-2021-001333</pub-id><pub-id pub-id-type="pmcid">PMC9614160</pub-id></mixed-citation></ref><ref id="mco2652-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="mco2652-cit-0003">
+<string-name name-style="western">
+<surname>Steensma</surname>
+<given-names>DP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bejar</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jaiswal</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Clonal hematopoiesis of indeterminate potential and its distinction from myelodysplastic syndromes</article-title>. <source>Blood</source>. <year>2015</year>;<volume>126</volume>(<issue>1</issue>):<fpage>9</fpage>‐<lpage>16</lpage>.<pub-id pub-id-type="pmid">25931582</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood-2015-03-631747</pub-id><pub-id pub-id-type="pmcid">PMC4624443</pub-id></mixed-citation></ref><ref id="mco2652-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="mco2652-cit-0004">
+<string-name name-style="western">
+<surname>Qiu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dai</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Somatic mutation contributing to clonal haematopoiesis is a risk factor of recurrent stroke in first‐ever acute ischaemic stroke: a prospective cohort study</article-title>. <source>Stroke Vasc Neurol</source>. <year>2022</year>;<volume>8</volume>(<issue>2</issue>):<fpage>103</fpage>‐<lpage>110</lpage>.<pub-id pub-id-type="pmid">36137598</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/svn-2022-001756</pub-id><pub-id pub-id-type="pmcid">PMC10176982</pub-id></mixed-citation></ref><ref id="mco2652-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="mco2652-cit-0005">
+<string-name name-style="western">
+<surname>Jaiswal</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Libby</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Clonal haematopoiesis: connecting ageing and inflammation in cardiovascular disease</article-title>. <source>Nat Rev Cardiol</source>. <year>2020</year>;<volume>17</volume>(<issue>3</issue>):<fpage>137</fpage>‐<lpage>144</lpage>.<pub-id pub-id-type="pmid">31406340</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41569-019-0247-5</pub-id><pub-id pub-id-type="pmcid">PMC9448847</pub-id></mixed-citation></ref><ref id="mco2652-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="mco2652-cit-0006">
+<string-name name-style="western">
+<surname>Ahn</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>An</surname>
+<given-names>HY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ryu</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Clonal haematopoiesis of indeterminate potential and atrial fibrillation: an east Asian cohort study</article-title>. <source>Eur Heart J</source>. <year>2024</year>;<volume>45</volume>(<issue>10</issue>):<fpage>778</fpage>‐<lpage>790</lpage>.<pub-id pub-id-type="pmid">38231881</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/eurheartj/ehad869</pub-id></mixed-citation></ref><ref id="mco2652-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="mco2652-cit-0007">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>An</surname>
+<given-names>HY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lim</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Clonal hematopoiesis and acute ischemic stroke outcomes</article-title>. <source>Ann Neurol</source>. <year>2023</year>;<volume>94</volume>(<issue>5</issue>):<fpage>836</fpage>‐<lpage>847</lpage>.<pub-id pub-id-type="pmid">37532684</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ana.26754</pub-id></mixed-citation></ref><ref id="mco2652-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="mco2652-cit-0008">
+<string-name name-style="western">
+<surname>Arends</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liman</surname>
+<given-names>TG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strzelecka</surname>
+<given-names>PM</given-names>
+</string-name>, et al. <article-title>Associations of clonal hematopoiesis with recurrent vascular events and death in patients with incident ischemic stroke</article-title>. <source>Blood</source>. <year>2023</year>;<volume>141</volume>(<issue>7</issue>):<fpage>787</fpage>‐<lpage>799</lpage>.<pub-id pub-id-type="pmid">36441964</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1182/blood.2022017661</pub-id></mixed-citation></ref><ref id="mco2652-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="mco2652-cit-0009">
+<string-name name-style="western">
+<surname>Qiu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dai</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Somatic mutation contributing to clonal haematopoiesis is a risk factor of recurrent stroke in first‐ever acute ischaemic stroke: a prospective cohort study</article-title>. <source>Stroke Vasc Neurol</source>. <year>2023</year>;<volume>8</volume>(<issue>2</issue>):<fpage>103</fpage>‐<lpage>110</lpage>.<pub-id pub-id-type="pmid">36137598</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/svn-2022-001756</pub-id><pub-id pub-id-type="pmcid">PMC10176982</pub-id></mixed-citation></ref><ref id="mco2652-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="mco2652-cit-0010">
+<string-name name-style="western">
+<surname>Epelman</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>PP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mann</surname>
+<given-names>DL</given-names>
+</string-name>. <article-title>Role of innate and adaptive immune mechanisms in cardiac injury and repair</article-title>. <source>Nat Rev Immunol</source>. <year>2015</year>;<volume>15</volume>(<issue>2</issue>):<fpage>117</fpage>‐<lpage>129</lpage>.<pub-id pub-id-type="pmid">25614321</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nri3800</pub-id><pub-id pub-id-type="pmcid">PMC4669103</pub-id></mixed-citation></ref><ref id="mco2652-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="mco2652-cit-0011">
+<string-name name-style="western">
+<surname>Abplanalp</surname>
+<given-names>WT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cremer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>John</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Clonal hematopoiesis‐driver DNMT3A mutations alter immune cells in heart failure</article-title>. <source>Circ Res</source>. <year>2021</year>;<volume>128</volume>(<issue>2</issue>):<fpage>216</fpage>‐<lpage>228</lpage>.<pub-id pub-id-type="pmid">33155517</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/CIRCRESAHA.120.317104</pub-id></mixed-citation></ref><ref id="mco2652-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="mco2652-cit-0012">
+<string-name name-style="western">
+<surname>Kalani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kamat</surname>
+<given-names>PK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tyagi</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Diabetic stroke severity: epigenetic remodeling and neuronal, glial, and vascular dysfunction</article-title>. <source>Diabetes</source>. <year>2015</year>;<volume>64</volume>(<issue>12</issue>):<fpage>4260</fpage>‐<lpage>4271</lpage>.<pub-id pub-id-type="pmid">26470785</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2337/db15-0422</pub-id><pub-id pub-id-type="pmcid">PMC4876759</pub-id></mixed-citation></ref><ref id="mco2652-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="mco2652-cit-0013">
+<string-name name-style="western">
+<surname>Chestnut</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Price</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lesuisse</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>
+<given-names>LJ</given-names>
+</string-name>. <article-title>Epigenetic regulation of motor neuron cell death through DNA methylation</article-title>. <source>J Neurosci</source>. <year>2011</year>;<volume>31</volume>(<issue>46</issue>):<fpage>16619</fpage>‐<lpage>16636</lpage>.<pub-id pub-id-type="pmid">22090490</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.1639-11.2011</pub-id><pub-id pub-id-type="pmcid">PMC3238138</pub-id></mixed-citation></ref><ref id="mco2652-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="mco2652-cit-0014">
+<string-name name-style="western">
+<surname>Zhan</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pang</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Attenuation of Piwil2 induced by hypoxic postconditioning prevents cerebral ischemic injury by inhibiting CREB2 promoter methylation</article-title>. <source>Brain Pathol</source>. <year>2022</year>:<elocation-id>e13109</elocation-id>.<pub-id pub-id-type="pmid">35794855</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/bpa.13109</pub-id><pub-id pub-id-type="pmcid">PMC9836370</pub-id></mixed-citation></ref><ref id="mco2652-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="mco2652-cit-0015">
+<string-name name-style="western">
+<surname>Pandi</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakka</surname>
+<given-names>VP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dharap</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roopra</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vemuganti</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>MicroRNA miR‐29c down‐regulation leading to de‐repression of its target DNA methyltransferase 3a promotes ischemic brain damage</article-title>. <source>PLoS One</source>. <year>2013</year>;<volume>8</volume>(<issue>3</issue>):<elocation-id>e58039</elocation-id>.<pub-id pub-id-type="pmid">23516428</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0058039</pub-id><pub-id pub-id-type="pmcid">PMC3596316</pub-id></mixed-citation></ref><ref id="mco2652-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="mco2652-cit-0016">
+<string-name name-style="western">
+<surname>Endres</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meisel</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Biniszkiewicz</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>DNA methyltransferase contributes to delayed ischemic brain injury</article-title>. <source>J Neurosci</source>. <year>2000</year>;<volume>20</volume>(<issue>9</issue>):<fpage>3175</fpage>‐<lpage>3181</lpage>.<pub-id pub-id-type="pmid">10777781</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.20-09-03175.2000</pub-id><pub-id pub-id-type="pmcid">PMC6773114</pub-id></mixed-citation></ref><ref id="mco2652-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="mco2652-cit-0017">
+<string-name name-style="western">
+<surname>Asada</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hayashi</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murakami</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Investigating the relationship between neuronal cell death and early DNA methylation after ischemic injury</article-title>. <source>Front Neurosci</source>. <year>2020</year>;<volume>14</volume>:<elocation-id>581915</elocation-id>.<pub-id pub-id-type="pmid">33177984</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnins.2020.581915</pub-id><pub-id pub-id-type="pmcid">PMC7591788</pub-id></mixed-citation></ref><ref id="mco2652-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="mco2652-cit-0018">
+<string-name name-style="western">
+<surname>Asada</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hayashi</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takagi</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Possible involvement of DNA methylation and protective effect of zebularine on neuronal cell death after glutamate excitotoxity</article-title>. <source>Biol Pharm Bull</source>. <year>2022</year>;<volume>45</volume>(<issue>6</issue>):<fpage>770</fpage>‐<lpage>779</lpage>.<pub-id pub-id-type="pmid">35650104</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1248/bpb.b22-00147</pub-id></mixed-citation></ref><ref id="mco2652-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="mco2652-cit-0019">
+<string-name name-style="western">
+<surname>Dock</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Theodorsson</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Theodorsson</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>DNA methylation inhibitor zebularine confers stroke protection in ischemic rats</article-title>. <source>Transl Stroke Res</source>. <year>2015</year>;<volume>6</volume>(<issue>4</issue>):<fpage>296</fpage>‐<lpage>300</lpage>.<pub-id pub-id-type="pmid">25824538</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s12975-015-0397-7</pub-id></mixed-citation></ref><ref id="mco2652-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="mco2652-cit-0020">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jing</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meng</surname>
+<given-names>X</given-names>
+</string-name>, et al. <article-title>The Third China National Stroke Registry (CNSR‐III) for patients with acute ischaemic stroke or transient ischaemic attack: design, rationale and baseline patient characteristics</article-title>. <source>Stroke Vasc Neurol</source>. <year>2019</year>;<volume>4</volume>(<issue>3</issue>):<fpage>158</fpage>‐<lpage>164</lpage>.<pub-id pub-id-type="pmid">31709123</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/svn-2019-000242</pub-id><pub-id pub-id-type="pmcid">PMC6812638</pub-id></mixed-citation></ref><ref id="mco2652-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="mco2652-cit-0021">
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Whole genome sequencing of 10K patients with acute ischaemic stroke or transient ischaemic attack: design, methods and baseline patient characteristics</article-title>. <source>Stroke Vasc Neurol</source>. <year>2021</year>;<volume>6</volume>(<issue>2</issue>):<fpage>291</fpage>‐<lpage>297</lpage>.<pub-id pub-id-type="pmid">33443231</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/svn-2020-000664</pub-id><pub-id pub-id-type="pmcid">PMC8258062</pub-id></mixed-citation></ref><ref id="mco2652-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="mco2652-cit-0022">
+<string-name name-style="western">
+<surname>Pappalardi</surname>
+<given-names>MB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keenan</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cockerill</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Discovery of a first‐in‐class reversible DNMT1‐selective inhibitor with improved tolerability and efficacy in acute myeloid leukemia</article-title>. <source>Nat Cancer</source>. <year>2021</year>;<volume>2</volume>(<issue>10</issue>):<fpage>1002</fpage>‐<lpage>1017</lpage>.<pub-id pub-id-type="pmid">34790902</pub-id>
+<pub-id pub-id-type="pmcid">PMC8594913</pub-id></mixed-citation></ref><ref id="mco2652-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="mco2652-cit-0023">
+<string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeng</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>The DNA methylation inhibitor RG108 protects against noise‐induced hearing loss</article-title>. <source>Cell Biol Toxicol</source>. <year>2021</year>;<volume>37</volume>(<issue>5</issue>):<fpage>751</fpage>‐<lpage>771</lpage>.<pub-id pub-id-type="pmid">33723744</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10565-021-09596-y</pub-id><pub-id pub-id-type="pmcid">PMC8490244</pub-id></mixed-citation></ref><ref id="mco2652-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="mco2652-cit-0024">
+<string-name name-style="western">
+<surname>Doyle</surname>
+<given-names>KP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fathali</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Siddiqui</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buckwalter</surname>
+<given-names>MS</given-names>
+</string-name>. <article-title>Distal hypoxic stroke: a new mouse model of stroke with high throughput, low variability and a quantifiable functional deficit</article-title>. <source>J Neurosci Methods</source>. <year>2012</year>;<volume>207</volume>(<issue>1</issue>):<fpage>31</fpage>‐<lpage>40</lpage>.<pub-id pub-id-type="pmid">22465679</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jneumeth.2012.03.003</pub-id><pub-id pub-id-type="pmcid">PMC3348433</pub-id></mixed-citation></ref><ref id="mco2652-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="mco2652-cit-0025">
+<string-name name-style="western">
+<surname>Garcia</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>KF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hu</surname>
+<given-names>XJ</given-names>
+</string-name>. <article-title>Neurological deficit and extent of neuronal necrosis attributable to middle cerebral artery occlusion in rats. Statistical validation</article-title>. <source>Stroke</source>. <year>1995</year>;<volume>26</volume>(<issue>4</issue>):<fpage>627</fpage>‐<lpage>634</lpage>. discussion 35.<pub-id pub-id-type="pmid">7709410</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/01.str.26.4.627</pub-id></mixed-citation></ref><ref id="mco2652-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="mco2652-cit-0026">
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dasgupta</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shen</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>MicroRNA‐210 downregulates TET2 and contributes to inflammatory response in neonatal hypoxic‐ischemic brain injury</article-title>. <source>J Neuroinflammation</source>. <year>2021</year>;<volume>18</volume>(<issue>1</issue>):<fpage>6</fpage>.<pub-id pub-id-type="pmid">33402183</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12974-020-02068-w</pub-id><pub-id pub-id-type="pmcid">PMC7786974</pub-id></mixed-citation></ref><ref id="mco2652-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="mco2652-cit-0027">
+<string-name name-style="western">
+<surname>Delarue</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robac</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Massardier</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marie</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guerout</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Comparison of the effects of two therapeutic strategies based on olfactory ensheathing cell transplantation and repetitive magnetic stimulation after spinal cord injury in female mice</article-title>. <source>J Neurosci Res</source>. <year>2021</year>;<volume>99</volume>(<issue>7</issue>):<fpage>1835</fpage>‐<lpage>1849</lpage>.<pub-id pub-id-type="pmid">33960512</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jnr.24836</pub-id><pub-id pub-id-type="pmcid">PMC8359979</pub-id></mixed-citation></ref><ref id="mco2652-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="mco2652-cit-0028">
+<string-name name-style="western">
+<surname>Subramanian</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tamayo</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mootha</surname>
+<given-names>VK</given-names>
+</string-name>, et al. <article-title>Gene set enrichment analysis: a knowledge‐based approach for interpreting genome‐wide expression profiles</article-title>. <source>Proc Natl Acad Sci USA</source>. <year>2005</year>;<volume>102</volume>(<issue>43</issue>):<fpage>15545</fpage>‐<lpage>15550</lpage>.<pub-id pub-id-type="pmid">16199517</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.0506580102</pub-id><pub-id pub-id-type="pmcid">PMC1239896</pub-id></mixed-citation></ref><ref id="mco2652-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="mco2652-cit-0029">
+<string-name name-style="western">
+<surname>Jian</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>X</given-names>
+</string-name>, et al. <article-title>The involvement and therapy target of immune cells after ischemic stroke</article-title>. <source>Front Immunol</source>. <year>2019</year>;<volume>10</volume>:<fpage>2167</fpage>.<pub-id pub-id-type="pmid">31572378</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2019.02167</pub-id><pub-id pub-id-type="pmcid">PMC6749156</pub-id></mixed-citation></ref><ref id="mco2652-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="mco2652-cit-0030">
+<string-name name-style="western">
+<surname>Gelderblom</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leypoldt</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steinbach</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Temporal and spatial dynamics of cerebral immune cell accumulation in stroke</article-title>. <source>Stroke</source>. <year>2009</year>;<volume>40</volume>(<issue>5</issue>):<fpage>1849</fpage>‐<lpage>1857</lpage>.<pub-id pub-id-type="pmid">19265055</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/STROKEAHA.108.534503</pub-id></mixed-citation></ref><ref id="mco2652-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="mco2652-cit-0031">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>YL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>
+<given-names>QY</given-names>
+</string-name>, et al. <article-title>CXCL1‐CXCR2 axis mediates angiotensin II‐induced cardiac hypertrophy and remodelling through regulation of monocyte infiltration</article-title>. <source>Eur Heart J</source>. <year>2018</year>;<volume>39</volume>(<issue>20</issue>):<fpage>1818</fpage>‐<lpage>1831</lpage>.<pub-id pub-id-type="pmid">29514257</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/eurheartj/ehy085</pub-id></mixed-citation></ref><ref id="mco2652-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="mco2652-cit-0032">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Spinal microglia‐derived TNF promotes the astrocytic JNK/CXCL1 pathway activation in a mouse model of burn pain</article-title>. <source>Brain Behav Immun</source>. <year>2022</year>;<volume>102</volume>:<fpage>23</fpage>‐<lpage>39</lpage>.<pub-id pub-id-type="pmid">35143878</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbi.2022.02.006</pub-id></mixed-citation></ref><ref id="mco2652-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="mco2652-cit-0033">
+<string-name name-style="western">
+<surname>Dhayni</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zibara</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Issa</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kamel</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bennis</surname>
+<given-names>Y</given-names>
+</string-name>. <article-title>Targeting CXCR1 and CXCR2 receptors in cardiovascular diseases</article-title>. <source>Pharmacol Ther</source>. <year>2022</year>;<volume>237</volume>:<elocation-id>108257</elocation-id>.<pub-id pub-id-type="pmid">35908611</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pharmthera.2022.108257</pub-id></mixed-citation></ref><ref id="mco2652-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="mco2652-cit-0034">
+<string-name name-style="western">
+<surname>Dorsheimer</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Assmus</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rasper</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Association of mutations contributing to clonal hematopoiesis with prognosis in chronic ischemic heart failure</article-title>. <source>JAMA Cardiol</source>. <year>2019</year>;<volume>4</volume>(<issue>1</issue>):<fpage>25</fpage>‐<lpage>33</lpage>.<pub-id pub-id-type="pmid">30566180</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamacardio.2018.3965</pub-id><pub-id pub-id-type="pmcid">PMC6439691</pub-id></mixed-citation></ref><ref id="mco2652-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="mco2652-cit-0035">
+<string-name name-style="western">
+<surname>Bhattacharya</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zekavat</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haessler</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Clonal hematopoiesis is associated with higher risk of stroke</article-title>. <source>Stroke</source>. <year>2022</year>;<volume>53</volume>(<issue>3</issue>):<fpage>788</fpage>‐<lpage>797</lpage>.<pub-id pub-id-type="pmid">34743536</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/STROKEAHA.121.037388</pub-id><pub-id pub-id-type="pmcid">PMC8885769</pub-id></mixed-citation></ref><ref id="mco2652-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="mco2652-cit-0036">
+<string-name name-style="western">
+<surname>Greenberg</surname>
+<given-names>MVC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bourc'his</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>The diverse roles of DNA methylation in mammalian development and disease</article-title>. <source>Nat Rev Mol Cell Biol</source>. <year>2019</year>;<volume>20</volume>(<issue>10</issue>):<fpage>590</fpage>‐<lpage>607</lpage>.<pub-id pub-id-type="pmid">31399642</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41580-019-0159-6</pub-id></mixed-citation></ref><ref id="mco2652-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="mco2652-cit-0037">
+<string-name name-style="western">
+<surname>Qiu</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhan</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Epigenetic regulations of microglia/macrophage polarization in ischemic stroke</article-title>. <source>Front Mol Neurosci</source>. <year>2021</year>;<volume>14</volume>:<elocation-id>697416</elocation-id>.<pub-id pub-id-type="pmid">34707480</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnmol.2021.697416</pub-id><pub-id pub-id-type="pmcid">PMC8542724</pub-id></mixed-citation></ref><ref id="mco2652-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="mco2652-cit-0038">
+<string-name name-style="western">
+<surname>Dong</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Locci</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gatta</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grayson</surname>
+<given-names>DR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guidotti</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>N‐phthalyl‐l‐tryptophan (RG108), like Clozapine (CLO), induces chromatin remodeling in brains of prenatally stressed mice</article-title>. <source>Mol Pharmacol</source>. <year>2019</year>;<volume>95</volume>(<issue>1</issue>):<fpage>62</fpage>‐<lpage>69</lpage>.<pub-id pub-id-type="pmid">30397000</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1124/mol.118.113415</pub-id><pub-id pub-id-type="pmcid">PMC6277925</pub-id></mixed-citation></ref><ref id="mco2652-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="mco2652-cit-0039">
+<string-name name-style="western">
+<surname>Szyf</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Prospects for the development of epigenetic drugs for CNS conditions</article-title>. <source>Nat Rev Drug Discov</source>. <year>2015</year>;<volume>14</volume>(<issue>7</issue>):<fpage>461</fpage>‐<lpage>474</lpage>.<pub-id pub-id-type="pmid">26000723</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrd4580</pub-id></mixed-citation></ref><ref id="mco2652-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="mco2652-cit-0040">
+<string-name name-style="western">
+<surname>Sano</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oshima</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katanasaka</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sano</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walsh</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>CRISPR‐Mediated gene editing to assess the roles of Tet2 and Dnmt3a in clonal hematopoiesis and cardiovascular disease</article-title>. <source>Circ Res</source>. <year>2018</year>;<volume>123</volume>(<issue>3</issue>):<fpage>335</fpage>‐<lpage>341</lpage>.<pub-id pub-id-type="pmid">29728415</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/CIRCRESAHA.118.313225</pub-id><pub-id pub-id-type="pmcid">PMC6054544</pub-id></mixed-citation></ref><ref id="mco2652-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="mco2652-cit-0041">
+<string-name name-style="western">
+<surname>Abplanalp</surname>
+<given-names>WT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mas‐Peiro</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cremer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>John</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dimmeler</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeiher</surname>
+<given-names>AM</given-names>
+</string-name>. <article-title>Association of clonal hematopoiesis of indeterminate potential with inflammatory gene expression in patients with severe degenerative aortic valve stenosis or chronic postischemic heart failure</article-title>. <source>JAMA Cardiol</source>. <year>2020</year>;<volume>5</volume>(<issue>10</issue>):<fpage>1170</fpage>‐<lpage>1175</lpage>.<pub-id pub-id-type="pmid">32639511</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamacardio.2020.2468</pub-id><pub-id pub-id-type="pmcid">PMC7344831</pub-id></mixed-citation></ref><ref id="mco2652-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="mco2652-cit-0042">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>PG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Niroula</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shkolnik</surname>
+<given-names>V</given-names>
+</string-name>, et al. <article-title>Dnmt3a‐mutated clonal hematopoiesis promotes osteoporosis</article-title>. <source>J Exp Med</source>. <year>2021</year>;<volume>218</volume>(<issue>12</issue>).<pub-id pub-id-type="doi" assigning-authority="pmc">10.1084/jem.20211872</pub-id><pub-id pub-id-type="pmcid">PMC8552148</pub-id><pub-id pub-id-type="pmid">34698806</pub-id></mixed-citation></ref><ref id="mco2652-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="mco2652-cit-0043">
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luo</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Stroke subtype‐dependent synapse elimination by reactive gliosis in mice</article-title>. <source>Nat Commun</source>. <year>2021</year>;<volume>12</volume>(<issue>1</issue>):<fpage>6943</fpage>.<pub-id pub-id-type="pmid">34836962</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-021-27248-x</pub-id><pub-id pub-id-type="pmcid">PMC8626497</pub-id></mixed-citation></ref><ref id="mco2652-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="mco2652-cit-0044">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nie</surname>
+<given-names>EH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yin</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>GDF10 is a signal for axonal sprouting and functional recovery after stroke</article-title>. <source>Nat Neurosci</source>. <year>2015</year>;<volume>18</volume>(<issue>12</issue>):<fpage>1737</fpage>‐<lpage>1745</lpage>.<pub-id pub-id-type="pmid">26502261</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nn.4146</pub-id><pub-id pub-id-type="pmcid">PMC4790086</pub-id></mixed-citation></ref><ref id="mco2652-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="mco2652-cit-0045">
+<string-name name-style="western">
+<surname>Ito</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aswendt</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>AG</given-names>
+</string-name>, et al. <article-title>RNA‐sequencing analysis revealed a distinct motor cortex transcriptome in spontaneously recovered mice after stroke</article-title>. <source>Stroke</source>. <year>2018</year>;<volume>49</volume>(<issue>9</issue>):<fpage>2191</fpage>‐<lpage>2199</lpage>.<pub-id pub-id-type="pmid">30354987</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/STROKEAHA.118.021508</pub-id><pub-id pub-id-type="pmcid">PMC6205731</pub-id></mixed-citation></ref><ref id="mco2652-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="mco2652-cit-0046">
+<string-name name-style="western">
+<surname>Sano</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oshima</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Tet2‐mediated clonal hematopoiesis accelerates heart failure through a mechanism involving the IL‐1beta/NLRP3 inflammasome</article-title>. <source>J Am Coll Cardiol</source>. <year>2018</year>;<volume>71</volume>(<issue>8</issue>):<fpage>875</fpage>‐<lpage>886</lpage>.<pub-id pub-id-type="pmid">29471939</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jacc.2017.12.037</pub-id><pub-id pub-id-type="pmcid">PMC5828038</pub-id></mixed-citation></ref><ref id="mco2652-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="mco2652-cit-0047">
+<string-name name-style="western">
+<surname>Jaiswal</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Natarajan</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Silver</surname>
+<given-names>AJ</given-names>
+</string-name>, et al. <article-title>Clonal hematopoiesis and risk of atherosclerotic cardiovascular disease</article-title>. <source>N Engl J Med</source>. <year>2017</year>;<volume>377</volume>(<issue>2</issue>):<fpage>111</fpage>‐<lpage>121</lpage>.<pub-id pub-id-type="pmid">28636844</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa1701719</pub-id><pub-id pub-id-type="pmcid">PMC6717509</pub-id></mixed-citation></ref><ref id="mco2652-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="mco2652-cit-0048">
+<string-name name-style="western">
+<surname>Fuster</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MacLauchlan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zuriaga</surname>
+<given-names>MA</given-names>
+</string-name>, et al. <article-title>Clonal hematopoiesis associated with TET2 deficiency accelerates atherosclerosis development in mice</article-title>. <source>Science</source>. <year>2017</year>;<volume>355</volume>(<issue>6327</issue>):<fpage>842</fpage>‐<lpage>847</lpage>.<pub-id pub-id-type="pmid">28104796</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aag1381</pub-id><pub-id pub-id-type="pmcid">PMC5542057</pub-id></mixed-citation></ref><ref id="mco2652-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="mco2652-cit-0049">
+<string-name name-style="western">
+<surname>Cao</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jia</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Inhibiting DNA methylation by 5‐Aza‐2'‐deoxycytidine ameliorates atherosclerosis through suppressing macrophage inflammation</article-title>. <source>Endocrinology</source>. <year>2014</year>;<volume>155</volume>(<issue>12</issue>):<fpage>4925</fpage>‐<lpage>4938</lpage>.<pub-id pub-id-type="pmid">25251587</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/en.2014-1595</pub-id><pub-id pub-id-type="pmcid">PMC4239421</pub-id></mixed-citation></ref><ref id="mco2652-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="mco2652-cit-0050">
+<string-name name-style="western">
+<surname>Lauer</surname>
+<given-names>FT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denson</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burchiel</surname>
+<given-names>SW</given-names>
+</string-name>. <article-title>Isolation, cryopreservation, and immunophenotyping of human peripheral blood mononuclear cells</article-title>. <source>Curr Protoc Toxicol</source>. <year>2017</year>;<volume>74</volume>:18 20 1‐18 20 16<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/cptx.31</pub-id><pub-id pub-id-type="pmcid">PMC5726299</pub-id><pub-id pub-id-type="pmid">29117436</pub-id></mixed-citation></ref><ref id="mco2652-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="mco2652-cit-0051">
+<string-name name-style="western">
+<surname>Xie</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Single‐cell transcriptome profiling reveals neutrophil heterogeneity in homeostasis and infection</article-title>. <source>Nat Immunol</source>. <year>2020</year>;<volume>21</volume>(<issue>9</issue>):<fpage>1119</fpage>‐<lpage>1133</lpage>.<pub-id pub-id-type="pmid">32719519</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41590-020-0736-z</pub-id><pub-id pub-id-type="pmcid">PMC7442692</pub-id></mixed-citation></ref><ref id="mco2652-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="mco2652-cit-0052">
+<string-name name-style="western">
+<surname>Otxoa‐de‐Amezaga</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miró‐Mur</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pedragosa</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Microglial cell loss after ischemic stroke favors brain neutrophil accumulation</article-title>. <source>Acta Neuropathol</source>. <year>2019</year>;<volume>137</volume>(<issue>2</issue>):<fpage>321</fpage>‐<lpage>341</lpage>.<pub-id pub-id-type="pmid">30580383</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00401-018-1954-4</pub-id><pub-id pub-id-type="pmcid">PMC6513908</pub-id></mixed-citation></ref><ref id="mco2652-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="mco2652-cit-0053">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phan</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sobey</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Targeting the immune system for ischemic stroke</article-title>. <source>Trends Pharmacol Sci</source>. <year>2021</year>;<volume>42</volume>(<issue>2</issue>):<fpage>96</fpage>‐<lpage>105</lpage>.<pub-id pub-id-type="pmid">33341247</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tips.2020.11.010</pub-id></mixed-citation></ref><ref id="mco2652-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="mco2652-cit-0054">
+<string-name name-style="western">
+<surname>Kang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>X</given-names>
+</string-name>, et al. <article-title>Neutrophil extracellular traps released by neutrophils impair revascularization and vascular remodeling after stroke</article-title>. <source>Nat Commun</source>. <year>2020</year>;<volume>11</volume>(<issue>1</issue>):<fpage>2488</fpage>.<pub-id pub-id-type="pmid">32427863</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-020-16191-y</pub-id><pub-id pub-id-type="pmcid">PMC7237502</pub-id></mixed-citation></ref><ref id="mco2652-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="mco2652-cit-0055">Mohamud Yusuf A, <string-name name-style="western">
+<surname>Hagemann</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ludewig</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gunzer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hermann</surname>
+<given-names>DM</given-names>
+</string-name>. <article-title>Roles of polymorphonuclear neutrophils in ischemic brain injury and post‐ischemic brain remodeling</article-title>. <source>Front Immunol</source>. <year>2021</year>;<volume>12</volume>:<elocation-id>825572</elocation-id>.<pub-id pub-id-type="pmid">35087539</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2021.825572</pub-id><pub-id pub-id-type="pmcid">PMC8787127</pub-id></mixed-citation></ref><ref id="mco2652-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="mco2652-cit-0056">
+<string-name name-style="western">
+<surname>Shibuya</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Itokazu</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ueda</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamashita</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Intravital imaging reveals the ameliorating effect of colchicine in a photothrombotic stroke model via inhibition of neutrophil recruitment</article-title>. <source>Transl Stroke Res</source>. <year>2023</year>;<volume>14</volume>(<issue>1</issue>):<fpage>100</fpage>‐<lpage>110</lpage>.<pub-id pub-id-type="pmid">35441983</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s12975-022-01022-7</pub-id></mixed-citation></ref><ref id="mco2652-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="mco2652-cit-0057">
+<string-name name-style="western">
+<surname>Jickling</surname>
+<given-names>GC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ander</surname>
+<given-names>BP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stamova</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhan</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharp</surname>
+<given-names>FR</given-names>
+</string-name>. <article-title>Targeting neutrophils in ischemic stroke: translational insights from experimental studies</article-title>. <source>J Cereb Blood Flow Metab</source>. <year>2015</year>;<volume>35</volume>(<issue>6</issue>):<fpage>888</fpage>‐<lpage>901</lpage>.<pub-id pub-id-type="pmid">25806703</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/jcbfm.2015.45</pub-id><pub-id pub-id-type="pmcid">PMC4640255</pub-id></mixed-citation></ref><ref id="mco2652-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="mco2652-cit-0058">
+<string-name name-style="western">
+<surname>Banks</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marotta</surname>
+<given-names>CA</given-names>
+</string-name>. <article-title>Outcomes validity and reliability of the modified Rankin scale: implications for stroke clinical trials: a literature review and synthesis</article-title>. <source>Stroke</source>. <year>2007</year>;<volume>38</volume>(<issue>3</issue>):<fpage>1091</fpage>‐<lpage>1096</lpage>.<pub-id pub-id-type="pmid">17272767</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/01.STR.0000258355.23810.c6</pub-id></mixed-citation></ref><ref id="mco2652-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="mco2652-cit-0059">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartmann</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>How to calculate sample size in animal and human studies</article-title>. <source>Front Med (Lausanne)</source>. <year>2023</year>;<volume>10</volume>:<elocation-id>1215927</elocation-id>.<pub-id pub-id-type="pmid">37663663</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fmed.2023.1215927</pub-id><pub-id pub-id-type="pmcid">PMC10469945</pub-id></mixed-citation></ref><ref id="mco2652-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="mco2652-cit-0060">
+<string-name name-style="western">
+<surname>Charan</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kantharia</surname>
+<given-names>ND</given-names>
+</string-name>. <article-title>How to calculate sample size in animal studies?</article-title>
+<source>J Pharmacol Pharmacother</source>. <year>2013</year>;<volume>4</volume>(<issue>4</issue>):<fpage>303</fpage>‐<lpage>306</lpage>.<pub-id pub-id-type="pmid">24250214</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4103/0976-500X.119726</pub-id><pub-id pub-id-type="pmcid">PMC3826013</pub-id></mixed-citation></ref><ref id="mco2652-bib-0061"><label>61</label><mixed-citation publication-type="miscellaneous" id="mco2652-cit-0061">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>JA‐O</given-names>
+</string-name>, <article-title>Animal models of stroke</article-title>. (2576‐2095 (Electronic)).</mixed-citation></ref><ref id="mco2652-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="mco2652-cit-0062">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marcinek</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Noninvasive in vivo small animal MRI and MRS: basic experimental procedures</article-title>. <source>J Vis Exp</source>. <year>2009</year>(<issue>32</issue>).<pub-id pub-id-type="doi" assigning-authority="pmc">10.3791/1592</pub-id><pub-id pub-id-type="pmcid">PMC2865975</pub-id><pub-id pub-id-type="pmid">19844191</pub-id></mixed-citation></ref><ref id="mco2652-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="mco2652-cit-0063">
+<string-name name-style="western">
+<surname>Love</surname>
+<given-names>MI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huber</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anders</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Moderated estimation of fold change and dispersion for RNA‐seq data with DESeq2</article-title>. <source>Genome Biol</source>. <year>2014</year>;<volume>15</volume>(<issue>12</issue>):<fpage>550</fpage>.<pub-id pub-id-type="pmid">25516281</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-014-0550-8</pub-id><pub-id pub-id-type="pmcid">PMC4302049</pub-id></mixed-citation></ref></ref-list></back></article>

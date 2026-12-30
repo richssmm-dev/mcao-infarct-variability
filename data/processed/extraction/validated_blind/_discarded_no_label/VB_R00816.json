@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00816",
+ "groups": [
+  {
+   "group_id": "R00816_g01",
+   "figure_id": "text; Fig 3",
+   "image": "data/raw/pdf_pages/fig_R00816_g01_V.png",
+   "calibration": {
+    "p0": 500,
+    "v0": 0,
+    "p1": 90,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 229,
+   "err_px": 115,
+   "mean": 23.13,
+   "dispersion_value": 9.73,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.75,
+   "note": "group_label empty; panel (infarction volume, Fig 3 region) shows 5 groups, measured control group bar"
+  }
+ ]
+}

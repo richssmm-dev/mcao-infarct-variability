@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01890",
+ "groups": [
+  {
+   "group_id": "R01890_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01890_fig2b_up_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 628,
+    "v0": 0,
+    "p1": 113,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 246,
+   "err_px": 230,
+   "mean": 0.297,
+   "dispersion_value": 0.012,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct size ratio (fraction)",
+   "confidence_0_to_1": 0.7,
+   "note": "Image file g003 upscaled 4x; M = first drawn bar (S bar absent/zero). Bar from 0. Unit is ratio, not %."
+  },
+  {
+   "group_id": "R01890_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01890_fig2b_up_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 628,
+    "v0": 0,
+    "p1": 113,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 233,
+   "err_px": 218,
+   "mean": 0.307,
+   "dispersion_value": 0.012,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct size ratio (fraction)",
+   "confidence_0_to_1": 0.7,
+   "note": "mimic NC = third bar (yellow). Error bar top at ~218 px; bar from 0."
+  }
+ ]
+}

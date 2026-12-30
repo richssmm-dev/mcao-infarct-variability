@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01911",
+ "groups": [
+  {
+   "group_id": "R01911_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "data/raw/figures/R01911/41598_2025_4863_Fig2_HTML.jpg (native pixels)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 144,
+    "v0": 0,
+    "p1": 37,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 48.5,
+   "err_px": 43,
+   "mean": 44.63,
+   "dispersion_value": 2.57,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume ratio (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "24h MCAO model bar (third bar); error bar upward only; baseline 0; low-resolution image"
+  }
+ ]
+}

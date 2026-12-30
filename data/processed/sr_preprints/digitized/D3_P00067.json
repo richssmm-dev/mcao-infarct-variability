@@ -1,0 +1,20 @@
+{
+ "screen_id": "P00067",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00067_g01",
+   "figure_id": "NA",
+   "panel": "tMCAO + vehicle",
+   "mean_value": 0.61,
+   "dispersion_value": 0.04,
+   "dispersion_type": "SEM",
+   "n": "8",
+   "unit": "hemispheric volume ratio (ipsi/contra)",
+   "value_source": "text",
+   "confidence_0_to_1": null,
+   "excluded": true,
+   "note": "D3 adjudication, excluded. The measure is the ratio of ipsilateral to contralateral hemispheric volume preserved two weeks after tMCAO, not an infarct volume, and the model is neonatal. Excluded from the synthesis. The protocol's inclusion criterion asks for the infarct volume or size of the control group; preserved hemispheric volume at two weeks is atrophy, measured on an inverted scale where a larger number means less damage, so its coefficient of variation is not comparable with any other group in the stratum. The group stays on record and can be looked at on its own if the neonatal question is ever asked. Age is not the reason: the protocol admits rats and mice of any age, and this is a neonatal MCAO, not the Rice-Vannucci model the protocol excludes."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01228",
+ "groups": [
+  {
+   "group_id": "R01228_g01",
+   "figure_id": "Fig 1A-B",
+   "image": "fig_R01228_g01_V.png",
+   "calibration": {
+    "p0": 431,
+    "v0": 0,
+    "p1": 43,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 297,
+   "err_px": 270,
+   "mean": 17.3,
+   "dispersion_value": 3.5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.35,
+   "note": "group_label empty: reported MSCs bar (error upper end 20.75). Others: PBS 37.9 (err 6.1), Annexin V ~38.5, MSCs+LatA ~27, MSCs+Annexin V ~34.8."
+  }
+ ]
+}

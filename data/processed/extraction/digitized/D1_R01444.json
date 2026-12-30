@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01444",
+ "groups": [
+  {
+   "group_id": "R01444_g02",
+   "figure_id": "Fig 2C",
+   "panel": "MCAO+Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01444_2C_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 632,
+    "v0": 0,
+    "p1": 253,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 341,
+   "err_px": 306,
+   "mean": 46.07,
+   "dispersion_value": 5.54,
+   "dispersion_type": "SD",
+   "points": [
+    53.03,
+    49.08,
+    40.53,
+    40.21,
+    39.89,
+    39.89
+   ],
+   "n": 6,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Scatter with mean line and SD whiskers; individual triangles read approximately"
+  }
+ ]
+}

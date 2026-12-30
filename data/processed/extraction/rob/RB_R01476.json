@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01476",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly allocated to three groups'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Weight range 230-260 g and male only; no group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "No blinding of surgeons or caregivers described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for MRI not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neuroscore and Iba-1 counts, not for MRI infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "n=6 allocated per group; infarct volume shows n=3, unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, neuroscore, immunofluorescence, PCR and protein outcomes all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Fig. 4 legend gives n=4 for MRI images but n=3 for quantification."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Drug was pretreatment before MCAO. Temperature reported only for housing. Blinding reported for neuroscore and Iba-1 counts, not infarct."
+}

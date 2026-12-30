@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01922",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO with PBS/AAV-shNC control, but no infarct volume or size reported; outcomes are BBB/BSCB permeability, Evans blue, protein expression, cytokines.",
+ "ft_where": "Methods and Results, Figs 1-6",
+ "study": {
+  "doi": "10.1016/j.brainresbull.2025.111441",
+  "first_author": "Wang",
+  "year": 2025,
+  "country": "China",
+  "journal": "Brain Research Bulletin",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

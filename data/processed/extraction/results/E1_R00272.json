@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00272",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 2 h filament MCAO expression study (NCX mRNA/protein); no infarct volume or size measured for any group.",
+ "ft_where": "Methods and Results pp2-3; Figs 1-2",
+ "study": {
+  "doi": "10.1016/j.neulet.2006.06.003",
+  "first_author": "Li",
+  "year": 2006,
+  "country": "China",
+  "journal": "Neuroscience Letters",
+  "funding_source": "National Natural Science Foundation of China (30371644); National 863 Foundation Project (2004AA2Z3815)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

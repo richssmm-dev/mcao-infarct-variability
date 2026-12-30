@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00608",
+ "groups": [
+  {
+   "group_id": "R00608_g01",
+   "figure_id": "Fig 4B (hemisphere)",
+   "panel": "Hemisphere WT (black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00608_g004B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 254,
+    "v0": 0,
+    "p1": 6,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 197,
+   "err_px": 193,
+   "mean": 18.39,
+   "dispersion_value": 1.29,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "percent infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Image file pone.0025077.g004.jpg; small error bar, +/- 1-2 px uncertainty"
+  }
+ ]
+}

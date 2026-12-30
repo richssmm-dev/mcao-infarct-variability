@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01679",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat distal electrocoagulation MCAO with saline control, but only JAK2/STAT3 protein expression measured; authors state no infarct volume was demonstrated.",
+ "ft_where": "Discussion (limitations); Results",
+ "study": {
+  "doi": "10.1038/s41598-023-33156-5",
+  "first_author": "Jia",
+  "year": 2023,
+  "country": "China",
+  "journal": "Scientific Reports",
+  "funding_source": "National Natural Science Foundation of China (81960223)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

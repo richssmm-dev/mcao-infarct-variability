@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01248",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Rats 'were divided into 6 experimental groups'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Sprague Dawley, 200-225 g; no group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'Experiments were performed in a blinded manner.'"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'Experiments were performed in a blinded manner.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "9 excluded for flow and 6 deaths reported, but not by group."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Arterial blood gases measured before and after ischemia; results not reported in article."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct described as ratio of ipsilateral to contralateral hemisphere volumes; infarct group sizes not in text."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Online supplement not available in the file. Blinding statement is generic."
+}

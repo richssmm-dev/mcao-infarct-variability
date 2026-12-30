@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01431",
+ "groups": [
+  {
+   "group_id": "R01431_g01",
+   "figure_id": "Fig 7g",
+   "panel": "MCAO + normal saline + sh-NC (red)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01431_f7g_D1.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 598,
+    "v0": 0,
+    "p1": 62,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 193,
+   "err_px": 150,
+   "mean": 30.22,
+   "dispersion_value": 3.21,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% (infarct volume / contralateral hemisphere)",
+   "confidence_0_to_1": 0.85,
+   "note": "Scatter with mean+-SD bars; PDF p.12 (Fig 7 is on page 12, not 11)."
+  },
+  {
+   "group_id": "R01431_g02",
+   "figure_id": "Fig 7g",
+   "panel": "MCAO untreated (blue)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01431_f7g_D1.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 598,
+    "v0": 0,
+    "p1": 62,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 176,
+   "err_px": 127,
+   "mean": 31.49,
+   "dispersion_value": 3.66,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% (infarct volume / contralateral hemisphere)",
+   "confidence_0_to_1": 0.85,
+   "note": "Fig 7g blue group. Fig 1f MCAO (page 6, fig_R01431_f1f_D1.png; cal 457->0, 50->40): mean px 130 = 32.14, err px 94, SD 3.54."
+  }
+ ]
+}

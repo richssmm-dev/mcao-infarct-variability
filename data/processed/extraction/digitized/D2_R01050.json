@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01050",
+ "groups": [
+  {
+   "group_id": "R01050_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B IRI+S bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01050_f1_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 424.5,
+    "v0": 0,
+    "p1": 188.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 274.5,
+   "err_px": 250.5,
+   "mean": 25.42,
+   "dispersion_value": 4.07,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "note": "Y axis is infarct volume (%); the unit_reported in batch said not stated. Bar from zero baseline."
+  }
+ ]
+}

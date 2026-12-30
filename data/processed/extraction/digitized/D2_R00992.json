@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00992",
+ "groups": [
+  {
+   "group_id": "R00992_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B (IR bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00992_1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 277,
+    "v0": 0,
+    "p1": 70,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 109,
+   "err_px": 104,
+   "mean": 24.35,
+   "dispersion_value": 0.72,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; IR bar is the 2nd bar, error bar drawn upward only."
+  }
+ ]
+}

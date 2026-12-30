@@ -1,0 +1,62 @@
+{
+ "screen_id": "R00223",
+ "groups": [
+  {
+   "group_id": "R00223_g04",
+   "figure_id": "Fig 3A",
+   "panel": "A vehicle line 90 min",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00223_fig3_D3.png",
+   "page": 4,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "n": 10,
+   "unit": "mm2 per cutting level",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D1 left null; D2 averaged 5 level means, no valid group SEM",
+   "note": "Vehicle line plot of mean area at 5 cutting levels (mm2 per level), not a whole-brain group value; per-level SEM cannot be pooled to a group SEM; excluded from main analysis (D2 unweighted level mean not a valid group mean)."
+  },
+  {
+   "group_id": "R00223_g05",
+   "figure_id": "Fig 3B",
+   "panel": "B vehicle line 120 min",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00223_fig3_D3.png",
+   "page": 4,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "n": 10,
+   "unit": "mm2 per cutting level",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D1 left null; D2 averaged 5 level means, no valid group SEM",
+   "note": "Vehicle line plot of mean area at 5 cutting levels (mm2 per level), not a whole-brain group value; per-level SEM cannot be pooled to a group SEM; excluded from main analysis (D2 unweighted level mean not a valid group mean)."
+  },
+  {
+   "group_id": "R00223_g06",
+   "figure_id": "Fig 3C",
+   "panel": "C vehicle line permanent",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00223_fig3_D3.png",
+   "page": 4,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "n": 10,
+   "unit": "mm2 per cutting level",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D1 left null; D2 averaged 5 level means, no valid group SEM",
+   "note": "Vehicle line plot of mean area at 5 cutting levels (mm2 per level), not a whole-brain group value; per-level SEM cannot be pooled to a group SEM; excluded from main analysis (D2 unweighted level mean not a valid group mean)."
+  }
+ ]
+}

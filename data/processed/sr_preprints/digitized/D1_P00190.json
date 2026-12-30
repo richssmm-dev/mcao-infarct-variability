@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00190",
+ "groups": [
+  {
+   "group_id": "P00190_g01",
+   "figure_id": "Fig 1D (24 h)",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00190_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 902,
+    "v0": 0,
+    "p1": 682,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 743,
+   "err_px": 6,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "infarction volume over contralateral volume, a ratio",
+   "confidence_0_to_1": 0.75,
+   "note": "MCAO is the untreated control; HT is the hyperglycaemia-plus-thrombolysis arm, which worsens the infarct, and rGAS6 is the treatment. The 24 h panel is taken; the paper also shows 72 h. The caption bounds the group size for this panel as n = 5-7 without giving it, so n is left empty. Caption says results are scattered graphs with individual points and SD. The dispersion is very tight - about 0.016 on a mean of 0.434, a CV near 0.04 - and the markers are too crowded to separate, so the whisker caps were read and averaged. Read from a 10x crop."
+  }
+ ]
+}

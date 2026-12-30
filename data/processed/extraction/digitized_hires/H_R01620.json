@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01620",
+ "groups": [
+  {
+   "group_id": "R01620_g01",
+   "figure_id": "Fig 1C",
+   "image": "C:/Users/06444876907/AppData/Local/Temp/claude/s/866623745113/scratchpad/r1620.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 675,
+    "v0": 10,
+    "p1": 296,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 233,
+   "err_px": 208,
+   "mean": 33.32,
+   "dispersion_value": 1.32,
+   "dispersion_type": "SEM/SD not stated; error bar (cap top)",
+   "px_per_errorbar": 4.2,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": false,
+   "note": "Source JPG is only 762 px wide; upscaled 6x (coords in 6x image); err px native ~4. Bar 2 (agomir-NC) assigned to g01 because dispersion order matches previous (1.39); bar 1 (MCAO/R untreated) mean 33.38 disp 1.84 would be g02. Cap outer edge used. Previous mean 33.23 for both groups; mine 33.32/33.38."
+  },
+  {
+   "group_id": "R01620_g02",
+   "figure_id": "Fig 1C",
+   "image": "C:/Users/06444876907/AppData/Local/Temp/claude/s/866623745113/scratchpad/r1620.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 675,
+    "v0": 10,
+    "p1": 296,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 232,
+   "err_px": 197,
+   "mean": 33.38,
+   "dispersion_value": 1.84,
+   "dispersion_type": "SEM/SD not stated; error bar (cap top)",
+   "px_per_errorbar": 5.8,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Bar 1 (MCAO/R untreated). Native JPG ~6 px for bar; cap outer edge used. Previous 2.02 vs 1.84 (9% lower); previous mean 33.23."
+  }
+ ]
+}

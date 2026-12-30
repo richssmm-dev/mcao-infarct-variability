@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01477",
+ "groups": [
+  {
+   "group_id": "R01477_g01",
+   "figure_id": "Fig 2D",
+   "panel": "total infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01477_2D_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 209,
+    "v0": 0,
+    "p1": 37,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 64,
+   "err_px": 49,
+   "mean": 126.5,
+   "dispersion_value": 13.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Model bar from zero; axis is Total infarct volume (mm3)."
+  }
+ ]
+}

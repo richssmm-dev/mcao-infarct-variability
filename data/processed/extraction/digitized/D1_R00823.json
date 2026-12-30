@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00823",
+ "groups": [
+  {
+   "group_id": "R00823_g01",
+   "figure_id": "Fig 5B",
+   "panel": "B (ND dot plot)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00823_5Bup_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 659,
+    "v0": 0,
+    "p1": 176,
+    "v1": 75,
+    "scale": "linear"
+   },
+   "mean_px": 387,
+   "err_px": 336,
+   "mean": 42.24,
+   "dispersion_value": 7.92,
+   "dispersion_type": "CI",
+   "points": [],
+   "n": 20,
+   "unit": "mm3 infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Image upscaled 4x from 600x300 JPG (crop rows 100-300) before gridding; pixels refer to upscaled image. Mean line 387 px, upper bar 336, lower 437 (half-width 7.9-7.8). Legend says CI; bars look like 95% CI of mean. Unit is mm3 (not %)."
+  }
+ ]
+}

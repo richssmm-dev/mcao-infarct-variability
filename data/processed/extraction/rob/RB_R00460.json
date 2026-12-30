@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00460",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"remaining animals were randomly divided into 2 groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "All male, 2 months, 25-30 g overall; groups not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "22 operated, six died within 5 days, 16 analysed as 8 per group."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Lesion volume, behaviour, CST density and PRV labelling all reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis or pooling problem identified for infarct volume."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Anaesthetic not reported. Allocation was to sacrifice time point, after early deaths. Text gives day 21 once, apparently meaning day 32."
+}

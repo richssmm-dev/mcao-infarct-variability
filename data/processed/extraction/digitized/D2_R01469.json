@@ -1,0 +1,41 @@
+{
+ "screen_id": "R01469",
+ "groups": [
+  {
+   "group_id": "R01469_g01",
+   "figure_id": "Fig 7D/E",
+   "panel": "D/E",
+   "image": "",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 18,
+   "unit": "",
+   "confidence_0_to_1": 0,
+   "note": "Image file g007 shows in vitro astrocyte assays (cytokines, ROS, GSH, SOD, MDA), not the in vivo TTC panel; g001-g006 also lack it. Fig 7D/E infarct panel not available in the figure folder."
+  },
+  {
+   "group_id": "R01469_g02",
+   "figure_id": "Fig 7D/E",
+   "panel": "D/E",
+   "image": "",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 18,
+   "unit": "",
+   "confidence_0_to_1": 0,
+   "note": "Same: in vivo infarct figure not in folder."
+  }
+ ]
+}

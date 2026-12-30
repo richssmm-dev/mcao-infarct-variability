@@ -1,0 +1,130 @@
+{
+ "screen_id": "R01034",
+ "groups": [
+  {
+   "group_id": "R01034_g01",
+   "figure_id": "Fig 1D (3 d)",
+   "panel": "D Con 3 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01034_p3_1D_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 740,
+    "v0": 0,
+    "p1": 132,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 491,
+   "err_px": null,
+   "mean": 163.8,
+   "dispersion_value": 101.3,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Box plot: mean=median 163.8; Q1 125.7, Q3 227.0, whiskers 79.6-238.8; dispersion_value = IQR width. unit mm3 (axis)."
+  },
+  {
+   "group_id": "R01034_g02",
+   "figure_id": "Fig 1D (7 d)",
+   "panel": "D Con 7 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01034_p3_1D_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 740,
+    "v0": 0,
+    "p1": 132,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 454,
+   "err_px": null,
+   "mean": 188.2,
+   "dispersion_value": 99.3,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Box plot: median 188.2; Q1 133.6, Q3 232.9, whiskers 96.1-338.8; dispersion_value = IQR width. unit mm3."
+  },
+  {
+   "group_id": "R01034_g03",
+   "figure_id": "Fig 1D (28 d)",
+   "panel": "D Con 28 d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01034_p3_1D_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 740,
+    "v0": 0,
+    "p1": 132,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 441,
+   "err_px": null,
+   "mean": 196.7,
+   "dispersion_value": 104.0,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Box plot: median 196.7; Q1 143.4, Q3 247.4, whiskers 126.3-344.7; dispersion_value = IQR width. unit mm3."
+  },
+  {
+   "group_id": "R01034_g04",
+   "figure_id": "Fig 2A (right)",
+   "panel": "A right Con",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01034_p4_2A_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 645,
+    "v0": 0,
+    "p1": 78,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 247,
+   "err_px": null,
+   "mean": 0.421,
+   "dispersion_value": 0.183,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 8,
+   "unit": "infarct volume ratio",
+   "confidence_0_to_1": 0.85,
+   "note": "Box plot: median 0.421; Q1 0.335, Q3 0.518, whiskers 0.280-0.549; dispersion_value = IQR width. Ratio axis."
+  },
+  {
+   "group_id": "R01034_g05",
+   "figure_id": "Fig 4D (WT)",
+   "panel": "D WT",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01034_p7_4D_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 527,
+    "v0": 0,
+    "p1": 241,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 288,
+   "err_px": null,
+   "mean": 0.501,
+   "dispersion_value": 0.134,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume ratio",
+   "confidence_0_to_1": 0.55,
+   "note": "Box plot, small low-res panel: median line very close to top of box (median 0.501, Q3 0.516), Q1 0.382, whiskers 0.271-0.520; dispersion_value = IQR width; median/Q3 separation uncertain."
+  }
+ ]
+}

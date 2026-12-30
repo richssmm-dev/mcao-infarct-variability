@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01947",
+ "groups": [
+  {
+   "group_id": "R01947_g03",
+   "figure_id": "Fig 5E",
+   "panel": "E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01947_g03_D3.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 272,
+    "v0": 0,
+    "p1": 65,
+    "v1": 4,
+    "scale": "linear"
+   },
+   "mean_px": 103,
+   "err_px": 164,
+   "mean": 3.266,
+   "dispersion_value": 1.18,
+   "dispersion_type": "IQR (Q3-Q1; mean is median)",
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D2",
+   "why_they_differed": "D1 left dispersion blank; D2 gave IQR width Q3-Q1.",
+   "note": "Box plot; median coincides with Q3 (px103), Q1 px164 = 2.087; whiskers min-max."
+  }
+ ]
+}

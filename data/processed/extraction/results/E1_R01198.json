@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01198",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse transient MCAO with Lv-GFP control, but only neurogenesis cell counts and Western blots reported; no infarct volume measured.",
+ "ft_where": "Results; Fig. 5-6",
+ "study": {
+  "doi": "10.1038/s41419-018-1007-x",
+  "first_author": "Yu",
+  "year": 2018,
+  "country": "USA",
+  "journal": "Cell Death & Disease",
+  "funding_source": "American Heart Association SDG; National Natural Science Foundation; Hunan Natural Science Foundation",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "yes",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "yes",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

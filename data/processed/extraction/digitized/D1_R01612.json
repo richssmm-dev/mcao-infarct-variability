@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01612",
+ "groups": [
+  {
+   "group_id": "R01612_g01",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01612_2D_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 755,
+    "v0": 0,
+    "p1": 144,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 357,
+   "err_px": 303,
+   "mean": 32.57,
+   "dispersion_value": 4.42,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "note": "MCAO (red) bar; sham near zero."
+  },
+  {
+   "group_id": "R01612_g02",
+   "figure_id": "Fig 5G",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01612_5G_D1.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 747,
+    "v0": 0,
+    "p1": 215,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 402,
+   "err_px": 357,
+   "mean": 32.42,
+   "dispersion_value": 4.23,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "note": "MCAO (red) bar; second bar of panel."
+  }
+ ]
+}

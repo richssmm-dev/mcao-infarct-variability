@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00667",
+ "groups": [
+  {
+   "group_id": "R00667_g02",
+   "figure_id": "Fig. 2a (72 h I/R bar)",
+   "image": "fig_R00667_g02_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1154.5,
+    "v0": 0,
+    "p1": 242.5,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 368.5,
+   "err_px": 320.5,
+   "mean": 258.6,
+   "dispersion_value": 15.7,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 48.0,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Embedded raster is low-res (about 4x upsampled at 600 dpi, ~12 native px per bar). Cap centre vs bar-top line centre; same distance with outer edges. Caption says mean+-SEM."
+  }
+ ]
+}

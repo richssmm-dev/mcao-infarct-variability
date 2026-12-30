@@ -1,0 +1,57 @@
+{
+ "screen_id": "R00686",
+ "groups": [
+  {
+   "group_id": "R00686_g02",
+   "figure_id": "Fig. 4B day 7",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00686_h_D3.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 876,
+    "v0": 0,
+    "p1": 218,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 360,
+   "err_px": 345,
+   "mean": 156.8,
+   "dispersion_value": 4.6,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "closer_to": "D2",
+   "why_they_differed": "Tiny error bar on low-res bitmap; cap height misjudged by D1",
+   "note": ""
+  },
+  {
+   "group_id": "R00686_g03",
+   "figure_id": "Fig. 4B day 14",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00686_h_D3.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 876,
+    "v0": 0,
+    "p1": 218,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 496,
+   "err_px": 488,
+   "mean": 115.5,
+   "dispersion_value": 2.4,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.45,
+   "closer_to": "neither",
+   "why_they_differed": "Error cap merged into bar outline; cap thickness ambiguous",
+   "note": ""
+  }
+ ]
+}

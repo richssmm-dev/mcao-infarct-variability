@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00584",
+ "ft_decision": "exclude",
+ "ft_code": "E3",
+ "ft_why": "Mouse distal MCA branch occluded by quantum-dot laser photothrombosis (not MCAO by filament, ligation, clip, FeCl3 or embolus); protocol paper, infarct only in figure.",
+ "ft_where": "Methods Quantum Dot-Facilitated Laser Occlusion; Notes; Fig 10",
+ "study": {
+  "doi": "10.1007/s12975-010-0044-2",
+  "first_author": "DeFazio",
+  "year": 2011,
+  "country": "USA",
+  "journal": "Translational Stroke Research",
+  "funding_source": "University of Miami Scientific Awards Committee; NIH NS034773, NS045676",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

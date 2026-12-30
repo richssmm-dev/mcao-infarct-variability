@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01871",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'The groups were assigned randomly'; no method in main text."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Age 10-16 weeks, sex stated; baseline weights and group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of assignment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'Surgery, behavioral assessments and evaluation... performed by an observer blinded to the group allocation'"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'evaluation of readout parameters were performed by an observer blinded to the group allocation'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "148 mice; deaths and exclusions not reported; exclusion criteria only in supplement."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes for all described methods are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Separate experiments share control and treated data; male and female data pooled post hoc."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Anaesthetic and temperature are in the supplement, not in the article file, so scored 0."
+}

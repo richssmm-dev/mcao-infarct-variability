@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00613",
+ "groups": [
+  {
+   "group_id": "R00613_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00613_3Bz_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 303,
+    "v0": 0,
+    "p1": 31,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 54,
+   "err_px": 43,
+   "mean": 36.62,
+   "dispersion_value": 1.62,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Low-res crop; first (black) bar = ischemia+saline; n=6 printed on bar"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01965",
+ "groups": [
+  {
+   "group_id": "R01965_g01",
+   "figure_id": "Fig 6D (left)",
+   "image": "fig_R01965_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1011,
+    "v0": 0,
+    "p1": 849,
+    "v1": 5000000,
+    "scale": "linear"
+   },
+   "mean_px": 906.8,
+   "err_px": 900.3,
+   "mean": 3216000,
+   "dispersion_value": 201000,
+   "dispersion_type": "error bar as drawn (SEM presumed)",
+   "px_per_errorbar": 6.5,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source JPG 640 px wide; native-pixel read (axis ticks 0..5,000,000 at rows 1011..849). Mean = top edge of orange bar (row 906.8, outline line); cap centre row 900.3 (triangle markers overlap but cap line is distinct). Young control group."
+  }
+ ]
+}

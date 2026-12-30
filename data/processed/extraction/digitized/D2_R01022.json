@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01022",
+ "groups": [
+  {
+   "group_id": "R01022_g01",
+   "figure_id": "Fig 1e",
+   "panel": "e",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01022_Fig1e_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 203,
+    "v0": 0,
+    "p1": 30,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 88,
+   "err_px": 84,
+   "mean": 9.97,
+   "dispersion_value": 0.35,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Vehicle, cortex (CTX) tissue loss. Striatum (STR) vehicle read separately: mean_px 120 -> 7.2, err_px 118 -> dispersion 0.17."
+  }
+ ]
+}

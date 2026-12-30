@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00583",
+ "groups": [
+  {
+   "group_id": "R00583_g01",
+   "figure_id": "Fig 3D (1d, Control)",
+   "panel": "1d Control bar (total edema+atrophy)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00583_f3d_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 376,
+    "v0": 0,
+    "p1": 60,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": null,
+   "mean": 289.1,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar drawn from zero; no error bar shown for 1 d bars, so dispersion not readable"
+  },
+  {
+   "group_id": "R00583_g02",
+   "figure_id": "Fig 1D (day 1)",
+   "panel": "day 1 bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00583_f1d_D1.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 286,
+    "v0": 0,
+    "p1": 43,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 77,
+   "err_px": 69,
+   "mean": 215.0,
+   "dispersion_value": 8.3,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero baseline; upper error bar only"
+  }
+ ]
+}

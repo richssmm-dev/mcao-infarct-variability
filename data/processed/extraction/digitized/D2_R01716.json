@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01716",
+ "groups": [
+  {
+   "group_id": "R01716_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01716_f2C_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 320,
+    "v0": 0,
+    "p1": 44,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 102,
+   "err_px": 76,
+   "mean": 39.49,
+   "dispersion_value": 4.71,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "infarct area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Upper error bar only; bar from zero baseline. Legend does not state error-bar type; SD per batch metadata."
+  },
+  {
+   "group_id": "R01716_g02",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01716_f2C_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 320,
+    "v0": 0,
+    "p1": 44,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 74,
+   "mean": 41.67,
+   "dispersion_value": 2.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "infarct area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO+Vehicle (3rd bar); upper error bar only; bar from zero baseline."
+  }
+ ]
+}

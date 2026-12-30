@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00289",
+ "groups": [
+  {
+   "group_id": "R00289_g02",
+   "figure_id": "Fig 2D",
+   "image": "data/raw/pdf_pages/fig_R00289_V.png",
+   "calibration": {
+    "p0": 434,
+    "v0": 0,
+    "p1": 48,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 127,
+   "err_px": 111,
+   "mean": 318.1,
+   "dispersion_value": 16.6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Black bar (MCAO). The figure-page render also showed the page text with printed values (seen inadvertently); measurement taken from the figure."
+  }
+ ]
+}

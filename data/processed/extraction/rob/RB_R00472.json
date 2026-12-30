@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00472",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Rats \"were randomly assigned\" to exposure or no exposure. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 280-300 g; \"no differences\" in physiological variables between groups (4-week experiment)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment at assignment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing arrangement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"The person who performed MCAO was blind to the group assignment.\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct volumes assessed \"by a person blinded to the group assignment.\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Deaths reported by group (1 at 24 h; 5 and 2 at 4 weeks); analysed n matches."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported; 24-h physiology summarised as similar, not tabulated."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Controls pooled two anaesthetic contexts by experiment set; TUNEL sham group added only in later purchases."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 7,
+ "notes": "Deaths with severe infarcts excluded from infarct volume. Volatile anaesthetics (isoflurane/desflurane) used for MCAO. PMC author manuscript."
+}

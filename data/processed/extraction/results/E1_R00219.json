@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00219",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "P7 rat pup MCAO; only volume of uninjured/remaining ipsilateral tissue (PBS 60±11 mm3; 7 d % contralateral) reported, no lesion/infarct volume with dispersion.",
+ "ft_where": "Results p4-5; Fig 1C, Fig 4A-B",
+ "study": {
+  "doi": "10.1038/sj.jcbfm.9600121",
+  "first_author": "Fox",
+  "year": 2005,
+  "country": "USA",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "UCP R-738-02, NIH NS44025, NIH NS35902, HHMI, Genentech scholarships",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

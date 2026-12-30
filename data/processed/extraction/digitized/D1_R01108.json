@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01108",
+ "groups": [
+  {
+   "group_id": "R01108_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B (image file g01 = Fig 2)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01108_f1c_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 203,
+    "v0": 0,
+    "p1": 28,
+    "v1": 48,
+    "scale": "linear"
+   },
+   "mean_px": 77,
+   "err_px": 70,
+   "mean": 34.56,
+   "dispersion_value": 1.92,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 12,
+   "unit": "% infarct volume/contralateral volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Chloral hydrate bar; small low-resolution image; baseline zero. Axis label says % of contralateral volume."
+  }
+ ]
+}

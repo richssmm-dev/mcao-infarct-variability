@@ -1,0 +1,98 @@
+{
+ "screen_id": "R00342",
+ "groups": [
+  {
+   "group_id": "R00342_g03",
+   "figure_id": "Fig 1",
+   "panel": "forest plot",
+   "image": null,
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Not digitised: forest plot prints saline mean±SD (n) as text: exp1(a) 146±37 (7); exp2 118±45 (9); exp3 130±44 (16); exp4 296±73 (6); exp5 243±34 (7). Read these from the image text/article; no pixel reading needed."
+  },
+  {
+   "group_id": "R00342_g04",
+   "figure_id": "Fig 2B",
+   "panel": "B (24 h, vehicle=white bar assumed)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00342_f2B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 214,
+    "v0": 0,
+    "p1": 21,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 100,
+   "err_px": 85,
+   "mean": 236.3,
+   "dispersion_value": 31.1,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.45,
+   "note": "Low-resolution JPG (no upscaling). Vehicle assumed to be the white (first) bar; legend does not state it or the error-bar type."
+  },
+  {
+   "group_id": "R00342_g05",
+   "figure_id": "Fig 2B",
+   "panel": "B (2 h, vehicle=white bar assumed)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00342_f2B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 214,
+    "v0": 0,
+    "p1": 21,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 146,
+   "err_px": 130,
+   "mean": 140.9,
+   "dispersion_value": 33.2,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.45,
+   "note": "Low-resolution JPG. Vehicle assumed white bar; error-bar type not stated."
+  },
+  {
+   "group_id": "R00342_g06",
+   "figure_id": "Fig 2B",
+   "panel": "B (48 h, vehicle=white bar assumed)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00342_f2B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 214,
+    "v0": 0,
+    "p1": 21,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 76,
+   "err_px": 47,
+   "mean": 286.0,
+   "dispersion_value": 60.1,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.45,
+   "note": "Low-resolution JPG. Vehicle assumed white bar; error-bar type not stated."
+  }
+ ]
+}

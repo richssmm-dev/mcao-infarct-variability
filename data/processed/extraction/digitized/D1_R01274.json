@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01274",
+ "groups": [
+  {
+   "group_id": "R01274_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01274_Fig1B_D1z.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 599,
+    "v0": 0,
+    "p1": 127,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 343,
+   "err_px": 424,
+   "mean": 32.54,
+   "dispersion_value": 10.29,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Box plot (median line). Median 32.5; Q1 22.3 (px 424), Q3 44.8 (px 247); whiskers 13.2-61.0. dispersion_value = median-Q1 (10.3); upper IQR half 12.2. Q1/Q3 as IQR bounds. Caption n for M group not stated (text n=11 for M), n from extraction 7."
+  }
+ ]
+}

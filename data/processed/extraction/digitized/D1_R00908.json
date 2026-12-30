@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00908",
+ "groups": [
+  {
+   "group_id": "R00908_g01",
+   "figure_id": "Fig 1A",
+   "panel": "A",
+   "image": "data/raw/pdf_pages/fig_R00908_1A_D1z.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 692,
+    "v0": 0,
+    "p1": 68,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 240,
+   "err_px": 207,
+   "mean": 25.35,
+   "dispersion_value": null,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 6,
+   "unit": "% infarction area",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot, not bar: line is the median 25.35; Q3 27.2 (px 207), Q1 24.34 (px 258), whisker top 28.27, outlier + at 17.22. Legend says SD but plot shows median/quartiles. Dispersion not SD; IQR 24.34-27.2 (width 2.86). Mean not available."
+  }
+ ]
+}

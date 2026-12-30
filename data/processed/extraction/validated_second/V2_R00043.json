@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00043",
+ "groups": [
+  {
+   "group_id": "R00043_g03",
+   "figure_id": "Results text; Fig 2",
+   "image": "data/raw/pdf_pages/fig_R00043_g03_V.png",
+   "calibration": {
+    "p0": 677,
+    "v0": 0,
+    "p1": 103,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 283,
+   "err_px": 211,
+   "mean": 205.9,
+   "dispersion_value": 37.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Lower panel of page 5, 'DMSO' bar under '24 hours before MCAO'. dispersion_value = upper error bar end minus mean (one-sided bar, 243.6-205.9)."
+  }
+ ]
+}

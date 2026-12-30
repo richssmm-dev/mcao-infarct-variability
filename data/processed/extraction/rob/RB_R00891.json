@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00891",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 250-300 g; within-strain group comparability not described in main text."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'We performed surgery and evaluation of all readout parameters while being blinded'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Evaluation of all readouts 'blinded to the experimental groups'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths and exclusions mentioned, but counts conflict (2.0 mg/kg n=5 versus n=4)."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, neurological, inflammatory and neuronal outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Stated 43 SHR cannot cover group sizes; same controls reused for later dose series."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Includes SHR (hypertensive) and WKY controls. Rats without infarct at 24 h were excluded. Online supplement not available."
+}

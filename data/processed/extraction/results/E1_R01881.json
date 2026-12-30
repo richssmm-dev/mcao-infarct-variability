@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01881",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "MCAO control infarct % only in Fig 7B (image unavailable); no n and no dispersion type for the infarct data stated in text or legend.",
+ "ft_where": "Results (MCAO model); Fig 7 legend; Methods",
+ "study": {
+  "doi": "10.1002/mco2.70107",
+  "first_author": "Wang",
+  "year": 2025,
+  "country": "China",
+  "journal": "MedComm",
+  "funding_source": "National Natural Science Foundation of China; Natural Science Foundation of Hunan Province; National Key R&D Program of China; Science and Technology Innovation Program of Hunan Province",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

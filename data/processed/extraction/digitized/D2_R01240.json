@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01240",
+ "groups": [
+  {
+   "group_id": "R01240_g02",
+   "figure_id": "Fig 5A (I/R24h bar)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01240_f5A_D2.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 1042,
+    "v0": 0,
+    "p1": 104,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 337,
+   "err_px": 186,
+   "mean": 26.31,
+   "dispersion_value": 5.63,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "infarct size (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from 0; upper error bar only; legend says S.D. in text but dispersion type not stated for this panel; figure legend gives no error-bar type."
+  },
+  {
+   "group_id": "R01240_g03",
+   "figure_id": "Fig 5A (I/R12h bar)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01240_f5A_D2.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 1042,
+    "v0": 0,
+    "p1": 104,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 486,
+   "err_px": 383,
+   "mean": 20.75,
+   "dispersion_value": 3.84,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "infarct size (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from 0; upper error bar only."
+  },
+  {
+   "group_id": "R01240_g04",
+   "figure_id": "Fig 5A (I/R6h bar)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01240_f5A_D2.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 1042,
+    "v0": 0,
+    "p1": 104,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 765,
+   "err_px": 638,
+   "mean": 10.34,
+   "dispersion_value": 4.73,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "infarct size (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from 0; upper error bar only."
+  },
+  {
+   "group_id": "R01240_g05",
+   "figure_id": "Fig 5A (I/R0h bar)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01240_f5A_D2.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 1042,
+    "v0": 0,
+    "p1": 104,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 923,
+   "err_px": 874,
+   "mean": 4.44,
+   "dispersion_value": 1.83,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "infarct size (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from 0; upper error bar only; small bar."
+  }
+ ]
+}

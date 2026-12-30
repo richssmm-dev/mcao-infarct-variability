@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00163",
+ "groups": [
+  {
+   "group_id": "R00163_g01",
+   "figure_id": "Fig 2 (saline bar, 4 h)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00163_g01_H.png",
+   "page": 0,
+   "dpi": 600,
+   "calibration": {
+    "p0": 268,
+    "v0": 0,
+    "p1": 139,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 139,
+   "err_px": 131,
+   "mean": 50.0,
+   "dispersion_value": 3.1,
+   "dispersion_type": "error bar (type not stated in figure; SEM presumed)",
+   "px_per_errorbar": 8,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source is a 600x450 raster; cannot be re-rendered above native resolution, so pixels read on the native image. Axis ticks at 0 (y=268) and 50 (y=139); bar top 139, upper end of error line 131 (no cap). Error bar 8 px."
+  }
+ ]
+}

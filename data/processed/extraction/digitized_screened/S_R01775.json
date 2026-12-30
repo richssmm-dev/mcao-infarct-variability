@@ -1,0 +1,97 @@
+{
+ "screen_id": "R01775",
+ "groups": [
+  {
+   "group_id": "R01775_g03",
+   "figure_id": "Fig 2H",
+   "panel": "H (H&E ischemic area, neonatal, day 1)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01775/cells-13-00519-g002.jpg",
+   "page": 1,
+   "calibration": {
+    "p0": 1515,
+    "v0": 0,
+    "p1": 1213,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean": 34.4,
+   "dispersion_value": 7.3,
+   "dispersion_type": "SD",
+   "unit": "Ischemic areas (%)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.88,
+   "note": "Day-1 H&E value; spread vs day-14 groups is a real time-point difference (formula: (contra-intact)/(contra x 2) x 100). Pixel coords on 2x upscale. Neonatal P13 vs adult age groups, no separate control group."
+  },
+  {
+   "group_id": "R01775_g04",
+   "figure_id": "Fig 2H",
+   "panel": "H (H&E ischemic area, adult, day 1)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01775/cells-13-00519-g002.jpg",
+   "page": 1,
+   "calibration": {
+    "p0": 1515,
+    "v0": 0,
+    "p1": 1213,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean": 39.8,
+   "dispersion_value": 1.7,
+   "dispersion_type": "SD",
+   "unit": "Ischemic areas (%)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.88,
+   "note": "Day-1 value."
+  },
+  {
+   "group_id": "R01775_g05",
+   "figure_id": "Fig 2I",
+   "panel": "I (H&E ischemic area, neonatal, day 14)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01775/cells-13-00519-g002.jpg",
+   "page": 1,
+   "calibration": {
+    "p0": 1515,
+    "v0": 0,
+    "p1": 1215,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean": 2.4,
+   "dispersion_value": 0.47,
+   "dispersion_type": "SD",
+   "unit": "Ischemic areas (%)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.88,
+   "note": "Day-14 value; low because lesion shrinks by day 14 (real, text reports significant reduction)."
+  },
+  {
+   "group_id": "R01775_g06",
+   "figure_id": "Fig 2I",
+   "panel": "I (H&E ischemic area, adult, day 14)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01775/cells-13-00519-g002.jpg",
+   "page": 1,
+   "calibration": {
+    "p0": 1515,
+    "v0": 0,
+    "p1": 1215,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean": 6.27,
+   "dispersion_value": 1.05,
+   "dispersion_type": "SD",
+   "unit": "Ischemic areas (%)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.88,
+   "note": "Day-14 value."
+  }
+ ]
+}

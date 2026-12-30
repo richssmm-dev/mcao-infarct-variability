@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00765",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "'randomly allocated ... using a computer-generated randomization list'."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male SHR; 'similar weight and occlusion percentage, without significant differences' between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of the randomisation list not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "Vehicle or simvastatin injected 'in a blinded manner'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neurological score only, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "50 animals, 12 excluded, yet 22 deaths and 10/26, 12/29 mortality; counts inconsistent."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported; physiology and neurological score in supplement."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No other evident problem; authors declare no conflict."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Vehicle arm also received tPA. Exclusions not reported by group; infarct analysed only in survivors (vehicle n=15, simvastatin n=13)."
+}

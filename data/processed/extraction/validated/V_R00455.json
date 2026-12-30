@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00455",
+ "groups": [
+  {
+   "group_id": "R00455_g04",
+   "figure_id": "Fig 2A",
+   "image": "data/raw/pdf_pages/fig_R00455_Fig2A_V.png",
+   "calibration": {
+    "p0": 690,
+    "v0": 20,
+    "p1": 92,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 174,
+   "err_px": 141,
+   "mean": 106.3,
+   "dispersion_value": 5.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Open TAT-HA bar (2nd open bar). While locating the page I inadvertently saw Results text of this article, which includes printed values; measurement is from the figure only."
+  },
+  {
+   "group_id": "R00455_g05",
+   "figure_id": "Fig 2A (open saline bar)",
+   "image": "data/raw/pdf_pages/fig_R00455_Fig2A_V.png",
+   "calibration": {
+    "p0": 690,
+    "v0": 20,
+    "p1": 92,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 235,
+   "err_px": 183,
+   "mean": 96.09,
+   "dispersion_value": 8.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "First open bar. Printed text values seen inadvertently on the page (see g04); measurement from the figure."
+  }
+ ]
+}

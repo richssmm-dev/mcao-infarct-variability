@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00947",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat distal MCAO with saline control, but infarct volume/size is not quantified; only immunofluorescence of glial markers reported.",
+ "ft_where": "Methods; Results (Fig 5, Table 3)",
+ "study": {
+  "doi": "10.1186/s12868-015-0219-6",
+  "first_author": "",
+  "year": 2015,
+  "country": "",
+  "journal": "BMC Neuroscience",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00109",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00109_g01",
+   "figure_id": "Fig 2h",
+   "panel": "I/R+IgG",
+   "image": "data/raw/preprint_figures/P00109_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 587,
+    "v0": 0,
+    "p1": 374,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 437.0,
+   "err_px": 10.5,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "fraction of hemisphere (axis reads % of hemisphere but is scaled 0 to 0.8, so multiply by 100 for a percentage)",
+   "confidence_0_to_1": 0.85,
+   "note": "Programmatic re-reading of the whisker. The first reading of this group was made by eye on an enlarged crop and the D1/D2 comparison showed that method runs long, because the bar's own top outline gets read as part of the whisker. The panel, the control group and the calibration are unchanged from the first reading; only the whisker was measured again, by analysis/93_reread_dispersion.py. Bar x 1728 to 1758, width 31; bar top 437; cap centred on 426.5, 17 px wide over a 5 px stem. Whisker 10.5 px against the 12.0 px of the first reading, 0.03944 against 0.04507 in the panel's own units."
+  }
+ ]
+}

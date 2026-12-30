@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01024",
+ "groups": [
+  {
+   "group_id": "R01024_g03",
+   "figure_id": "Fig 3c",
+   "image": "data/raw/pdf_pages/fig_R01024_g03_V.png",
+   "calibration": {
+    "p0": 526,
+    "v0": 0,
+    "p1": 34,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 397,
+   "err_px": 375,
+   "mean": 20.98,
+   "dispersion_value": 3.57,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "PRINTED VALUE SEEN: I opened the page that included the Results text and saw the M 28 d value before measuring. Measurement itself is from the figure; whisker partly hidden by IEM marker."
+  }
+ ]
+}

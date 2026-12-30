@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00096",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00096_g01",
+   "figure_id": "Fig 2b",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00096_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 2179.5,
+    "v0": 0,
+    "p1": 1415.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1656,
+   "err_px": 53,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Second reading. Four arms: sham, MCAO, rosiglitazone and rosiglitazone plus daidzin; the plain MCAO bar is the control. Caption gives n = 6 and mean plus or minus SD. Ticks at 1415.5, 1607, 1798.5, 1988 and 2179.5, 191 pixels per ten per cent. Six markers are drawn over the bar and merge with its outline into one blob, so the reading comes from the bar top at 1656 and the cap at 1603 rather than from the points."
+  }
+ ]
+}

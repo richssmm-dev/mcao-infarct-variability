@@ -1,0 +1,83 @@
+{
+ "screen_id": "R00833",
+ "groups": [
+  {
+   "group_id": "R00833_g01",
+   "figure_id": "Fig 4b",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00833_g_D3d.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1107,
+    "v0": 0,
+    "p1": 160,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 407,
+   "err_px": 351,
+   "mean": 44.35,
+   "dispersion_value": 3.55,
+   "dispersion_type": "SEM",
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D2",
+   "why_they_differed": "thick bar outline and cap lines on low-res jpg; SEM cap edge ambiguous",
+   "note": "Read on 6x upscale; bar top taken at outline centre; MCAO 72h, 7d, 14d bars."
+  },
+  {
+   "group_id": "R00833_g02",
+   "figure_id": "Fig 4b",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00833_g_D3d.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1107,
+    "v0": 0,
+    "p1": 160,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 471,
+   "err_px": 411,
+   "mean": 40.3,
+   "dispersion_value": 3.8,
+   "dispersion_type": "SEM",
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D2",
+   "why_they_differed": "thick bar outline and cap lines on low-res jpg; SEM cap edge ambiguous",
+   "note": "Read on 6x upscale; bar top taken at outline centre; MCAO 72h, 7d, 14d bars."
+  },
+  {
+   "group_id": "R00833_g03",
+   "figure_id": "Fig 4b",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00833_g_D3d.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1107,
+    "v0": 0,
+    "p1": 160,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 669,
+   "err_px": 578,
+   "mean": 27.75,
+   "dispersion_value": 5.77,
+   "dispersion_type": "SEM",
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D2",
+   "why_they_differed": "thick bar outline and cap lines on low-res jpg; SEM cap edge ambiguous",
+   "note": "Read on 6x upscale; bar top taken at outline centre; MCAO 72h, 7d, 14d bars."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01675",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Single-cell transcriptomics after 35-min filament MCAO in mice; no infarct or lesion volume reported for any group.",
+ "ft_where": "Whole article (Results, Methods)",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": 2023,
+  "country": "USA",
+  "journal": "",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

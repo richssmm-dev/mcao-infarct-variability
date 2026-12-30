@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00844",
+ "groups": [
+  {
+   "group_id": "R00844_g03",
+   "figure_id": "Fig 4E",
+   "panel": "Vehicle (7 d)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00844_4E_D1z.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1122,
+    "v0": 0,
+    "p1": 102,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 170,
+   "err_px": 122,
+   "mean": 37.33,
+   "dispersion_value": 1.89,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": null,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Image 4x upscaled from zns9991459780004.jpg (original px x420-639,y310-610); pixel values refer to upscaled grid. Error-bar type and n not stated in legend."
+  },
+  {
+   "group_id": "R00844_g04",
+   "figure_id": "Fig 4E",
+   "panel": "Saline (7 d)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00844_4E_D1z.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1122,
+    "v0": 0,
+    "p1": 102,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 222,
+   "err_px": 152,
+   "mean": 35.29,
+   "dispersion_value": 2.75,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": null,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Same image/calibration as g03."
+  }
+ ]
+}

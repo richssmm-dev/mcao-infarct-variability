@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01567",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation to siRNA or scramble groups described"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Weight 22-25 g, age 8-10 weeks, male; no per-group comparison"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon or caregivers not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for neurobehaviour tests, not infarct measurement"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Allocated numbers, deaths and exclusions not reported; n 6 (infarct), 7-8 (score)"
+  },
+  "selective_reporting": {
+   "judgement": "unclear",
+   "support": "Sham procedure described, but no sham results reported"
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis problem or conflict apparent for infarct outcome"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment credited for neurological scoring only."
+}

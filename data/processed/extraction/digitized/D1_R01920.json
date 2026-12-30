@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01920",
+ "groups": [
+  {
+   "group_id": "R01920_g01",
+   "figure_id": "Fig 2c (Group II)",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01920_F2c_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 1002,
+    "v0": 0,
+    "p1": 148,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 335,
+   "err_px": 278,
+   "mean": 195.3,
+   "dispersion_value": 16.6,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.75,
+   "note": "Group II MCAO control; upper cap read; bar top via line centre"
+  }
+ ]
+}

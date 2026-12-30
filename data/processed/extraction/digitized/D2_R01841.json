@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01841",
+ "groups": [
+  {
+   "group_id": "R01841_g01",
+   "figure_id": "Fig. 2J-K",
+   "panel": "K",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01841_K4_D2.png (4x upscale of crop of Fig2 jpg)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 857,
+    "v0": 0,
+    "p1": 283,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 659,
+   "err_px": 621,
+   "mean": 17.25,
+   "dispersion_value": 3.31,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Second bar (MCAO/R, non-diabetic); upscaled crop; bar from 0"
+  },
+  {
+   "group_id": "R01841_g02",
+   "figure_id": "Fig. 2H-I",
+   "panel": "I",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01841_I4_D2.png (4x upscale of crop of Fig2 jpg)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 858,
+    "v0": 0,
+    "p1": 298,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 570,
+   "err_px": 530,
+   "mean": 15.43,
+   "dispersion_value": 2.14,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% T2 lesion ratio",
+   "confidence_0_to_1": 0.8,
+   "note": "Second bar (MCAO/R, non-diabetic); bar from 0"
+  }
+ ]
+}

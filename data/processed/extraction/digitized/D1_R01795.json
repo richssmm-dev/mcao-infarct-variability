@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01795",
+ "groups": [
+  {
+   "group_id": "R01795_g01",
+   "figure_id": "Fig 1D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01795_1Dz_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 318,
+    "v0": 0,
+    "p1": 35,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 66,
+   "err_px": 61,
+   "mean": 13.36,
+   "dispersion_value": 0.26,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 8,
+   "unit": "% (infarct volume ratio)",
+   "confidence_0_to_1": 0.6,
+   "note": "Error bar hidden among 8 dots; err_px approximated from top of dot cluster, SD likely small. Control (MCAO/R) bar; CON group is zero."
+  }
+ ]
+}

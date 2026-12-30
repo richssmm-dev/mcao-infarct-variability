@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01839",
+ "groups": [
+  {
+   "group_id": "R01839_g01",
+   "figure_id": "Fig. 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01839_Fig2B_D2z.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 223,
+    "v0": 0,
+    "p1": 27,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 66,
+   "err_px": 41,
+   "mean": 48.06,
+   "dispersion_value": 7.65,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Dot plot with mean line and error bars; MCAO group (model)."
+  }
+ ]
+}

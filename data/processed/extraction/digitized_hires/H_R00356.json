@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00356",
+ "groups": [
+  {
+   "group_id": "R00356_g01",
+   "figure_id": "Fig 2",
+   "image": "fig_R00356_g01_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1033,
+    "v0": 0,
+    "p1": 68,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 170,
+   "err_px": 127,
+   "mean": 89.43,
+   "dispersion_value": 4.46,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 43,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Upper edge of cap (centre of line); mean = centre of bar-top line."
+  }
+ ]
+}

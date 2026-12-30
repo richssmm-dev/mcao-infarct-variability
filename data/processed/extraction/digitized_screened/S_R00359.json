@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00359",
+ "groups": [
+  {
+   "group_id": "R00359_g02",
+   "figure_id": "Fig 1G",
+   "panel": "G",
+   "image": "fig_R00359_g02_S.png",
+   "page": 6,
+   "calibration": {
+    "p0": 469,
+    "v0": 0,
+    "p1": 70,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 294.7,
+   "dispersion_value": 32.1,
+   "dispersion_type": "SEM",
+   "unit": "none printed (axis 'Hyper intense lesion area', 0-400)",
+   "value_source": "figure",
+   "verdict": "corrected",
+   "what_was_wrong": "unit is not % hemisphere; axis has no unit, scale 0-400",
+   "confidence_0_to_1": 0.8,
+   "note": "Value reading was right (I/R ~295, SEM ~32). Methods say percent hemisphere but axis runs to 400 and matches infarct 290.6 mm3 in 1H; not a percentage, treat unit as unknown/arbitrary."
+  }
+ ]
+}

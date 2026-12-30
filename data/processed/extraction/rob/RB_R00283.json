@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00283",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"rats with MCAO were randomly divided into five groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "\"Male Wistar-Kyoto (WKY) rats weighing 300-350 g\""
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Cage and light conditions given; no random placement."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Six rats per group taken for TTC; selection method not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for neurological score, not infarct area."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "13 per group split 6 and 7; deaths and exclusions never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, infarct area, biochemistry and in vitro results all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct reported as area, not volume; no conflict of interest statement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Blinded assessment scored for neurological score only. Chloral hydrate anaesthesia."
+}

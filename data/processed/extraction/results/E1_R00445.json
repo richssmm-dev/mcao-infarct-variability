@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00445",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO Niaspan study on arteriogenesis, CBF and functional outcome; no infarct volume or lesion size reported for any group.",
+ "ft_where": "Whole article (Methods, Results)",
+ "study": {
+  "doi": "10.1038/jcbfm.2009.11",
+  "first_author": "Chen",
+  "year": 2009,
+  "country": "USA",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "NIH/NINDS grants (RO1 NS047682, PO1 NS23393 and others)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

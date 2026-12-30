@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01902",
+ "groups": [
+  {
+   "group_id": "R01902_g02",
+   "figure_id": "Fig. 1c",
+   "panel": "Infarct area, Iso Ab (horizontal bars)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01902_f1c_D2.png",
+   "page": 1,
+   "calibration": {
+    "axis": "x",
+    "p0": 207,
+    "v0": 0,
+    "p1": 820,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 696,
+   "err_px": 746,
+   "mean": 47.86,
+   "dispersion_value": 4.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.6,
+   "note": "Horizontal bar chart: calibration and pixels are x positions (0 and 60 ticks) in 5x upscaled crop; bar end 696, error cap 746."
+  },
+  {
+   "group_id": "R01902_g03",
+   "figure_id": "Fig. 3b",
+   "panel": "MRI infarct area, MCAO/R (DPBS) bar (leftmost)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01902_f3b_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 740,
+    "v0": 0,
+    "p1": 108,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 335,
+   "err_px": 268,
+   "mean": 51.27,
+   "dispersion_value": 8.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "MRI infarct area (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Mean at bar top 335 px; upper error cap 268 px (5x upscaled crop). Bar label in figure is MCAO/R, taken as DPBS control."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01781",
+ "groups": [
+  {
+   "group_id": "R01781_g01",
+   "figure_id": "Fig 2A",
+   "panel": "A (bar chart)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01781_F2A_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 164,
+    "v0": 0,
+    "p1": 56,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 102.5,
+   "err_px": 95,
+   "mean": 22.78,
+   "dispersion_value": 2.78,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "Cerebral infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "MCAO (untreated) bar; pixels on native gr2.jpg; only 3 individual points visible so n=6 not verified."
+  }
+ ]
+}

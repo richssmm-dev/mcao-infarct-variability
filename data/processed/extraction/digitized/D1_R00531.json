@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00531",
+ "groups": [
+  {
+   "group_id": "R00531_g01",
+   "figure_id": "Fig 2",
+   "panel": "Control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00531_f2_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 337,
+    "v0": 0,
+    "p1": 45,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 86,
+   "err_px": 52,
+   "mean": 51.6,
+   "dispersion_value": 7.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00531_g02",
+   "figure_id": "Fig 2",
+   "panel": "Vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00531_f2_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 337,
+    "v0": 0,
+    "p1": 45,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 94,
+   "err_px": 69,
+   "mean": 49.9,
+   "dispersion_value": 5.1,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00531_g03",
+   "figure_id": "Fig 3",
+   "panel": "Control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00531_f3_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 312,
+    "v0": 0,
+    "p1": 20,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 58,
+   "err_px": 28,
+   "mean": 52.2,
+   "dispersion_value": 6.2,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

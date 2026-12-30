@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00188",
+ "groups": [
+  {
+   "group_id": "P00188_g01",
+   "figure_id": "Fig 5B",
+   "panel": "PBS",
+   "image": "data/raw/preprint_figures/P00188_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 840,
+    "v0": 0,
+    "p1": 487,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 522,
+   "err_px": 8,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct volume (axis title printed as 'Infarcvt volume')",
+   "confidence_0_to_1": 0.8,
+   "note": "No sham arm in the infarct panel: PBS is the vehicle-treated MCAO control and is the one taken. Methods say all data were expressed as the mean +/- standard deviation and the mice were randomised into four groups of five. The dispersion is very tight - SD 1.36 on a mean of 54.1, a CV near 0.025, the smallest read in this stratum - and should get a second look at D2. Read from a 10x crop."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01684",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into 2 experimental groups'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "12-16 week male mice; no baseline comparison between groups reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Single housing room; rack or cage order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Manual lesion delineation; blinding not mentioned."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "'Two animals from MCAO group (2/8, 25%) did not survive' and were not analysed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Lesion volume, neurological score and immunohistochemistry outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Small unequal groups (sham 4, MCAO 6); no other clear problem."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "No untreated-MCAO versus treatment design; MCAO versus sham. No competing-interest statement in the supplied text file."
+}

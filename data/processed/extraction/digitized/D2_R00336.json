@@ -1,0 +1,130 @@
+{
+ "screen_id": "R00336",
+ "groups": [
+  {
+   "group_id": "R00336_g02",
+   "figure_id": "Figure 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00336_p3A_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 768,
+    "v0": 0,
+    "p1": 170,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 521,
+   "err_px": 494,
+   "mean": 16.52,
+   "dispersion_value": 1.81,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of whole ipsilateral hemisphere (brain damage %)",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero baseline; upper error bar read; 4 h"
+  },
+  {
+   "group_id": "R00336_g01",
+   "figure_id": "Figure 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00336_p3A_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 768,
+    "v0": 0,
+    "p1": 170,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 199,
+   "err_px": 178,
+   "mean": 38.06,
+   "dispersion_value": 1.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of whole ipsilateral hemisphere (brain damage %)",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero baseline; upper error bar read; 24 h"
+  },
+  {
+   "group_id": "R00336_g03",
+   "figure_id": "Figure 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00336_p3A_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 768,
+    "v0": 0,
+    "p1": 170,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 321,
+   "err_px": 260,
+   "mean": 29.9,
+   "dispersion_value": 4.08,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of whole ipsilateral hemisphere (brain damage %)",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero baseline; upper error bar read; 2 d"
+  },
+  {
+   "group_id": "R00336_g04",
+   "figure_id": "Figure 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00336_p3A_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 768,
+    "v0": 0,
+    "p1": 170,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 309,
+   "err_px": 219,
+   "mean": 30.7,
+   "dispersion_value": 6.02,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of whole ipsilateral hemisphere (brain damage %)",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero baseline; upper error bar read; 3 d"
+  },
+  {
+   "group_id": "R00336_g05",
+   "figure_id": "Figure 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00336_p3A_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 768,
+    "v0": 0,
+    "p1": 170,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 298,
+   "err_px": 210,
+   "mean": 31.44,
+   "dispersion_value": 5.88,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of whole ipsilateral hemisphere (brain damage %)",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero baseline; upper error bar read; 7 d"
+  }
+ ]
+}

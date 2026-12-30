@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00030",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "pMCAO rats, vehicle vs isradipine; text gives only '>40% reduction' of infarct. Table 2 reports ADC/T2/CBV/CBF, not infarct volume; no vehicle infarct volume value.",
+ "ft_where": "Results, Table 2, Fig 1",
+ "study": {
+  "doi": "10.1002/1099-1492(200010)13:6<361::AID-NBM654>3.0.CO;2-C",
+  "first_author": "Reese",
+  "year": 2000,
+  "country": "Switzerland",
+  "journal": "NMR in Biomedicine",
+  "funding_source": "Hjarnfonden, Swedish Medical Research Council; Lars Hiertas Minne",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "not_reported",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

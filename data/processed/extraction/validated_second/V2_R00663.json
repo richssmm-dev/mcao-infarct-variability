@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00663",
+ "groups": [
+  {
+   "group_id": "R00663_g01",
+   "figure_id": "Fig. 1B",
+   "image": "fig_R00663_g01_V.png",
+   "calibration": {
+    "p0": 573,
+    "v0": 0,
+    "p1": 87,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 165,
+   "err_px": 128,
+   "mean": 41.98,
+   "dispersion_value": 3.8,
+   "unit": "% of total brain section area",
+   "confidence_0_to_1": 0.85,
+   "note": "upper error-bar arm only; tick labels read from crop"
+  }
+ ]
+}

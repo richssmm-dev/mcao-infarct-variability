@@ -1,0 +1,31 @@
+{
+ "screen_id": "P00089",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00089_g02",
+   "figure_id": "Fig 6C",
+   "panel": "MCAO+DMSO",
+   "image": "data/raw/preprint_figures/P00089_p26.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 1650.5,
+    "v0": 0,
+    "p1": 1154,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "median_px": 1315,
+   "q1_px": 1351.5,
+   "q3_px": 1291.5,
+   "lo_px": 1357,
+   "hi_px": 1263.5,
+   "dispersion_type": "box_five_number",
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Box plot, so the five-number summary is recorded and mean and SD are left empty. MCAO plus DMSO is the vehicle arm and the second of the four boxes; plain MCAO is a separate group. The boxes are solid red with black lines, so the lines were found by thresholding below 70 rather than below 140, which otherwise swallows the fill: cap at 1263.5, box top at 1291.5, median at 1315, box bottom at 1351.5 and a lower cap at 1357 that sits almost against the box, so the lower whisker is close to zero length. Nine ticks every 62.1 pixels per five per cent. Caption gives n = 5 rats per group for the TTC work and states the DMSO arm at 25.1 per cent, against a median here of 27.0."
+  }
+ ]
+}

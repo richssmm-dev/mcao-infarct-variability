@@ -1,0 +1,26 @@
+{
+ "screen_id": "P00148",
+ "groups": [
+  {
+   "group_id": "P00148_g01",
+   "figure_id": "Fig 1D",
+   "panel": "NC siRNA",
+   "image": "data/raw/preprint_figures/P00148_p19.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 1732,
+    "v0": 0,
+    "p1": 1228,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 1490,
+   "dispersion_type": "unreadable_at_posted_resolution",
+   "n": 6,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.7,
+   "note": "Panel D has no plain untreated MCAO/R arm - the ischaemic comparator is NC siRNA, the scrambled-oligo control, which is what is taken here; NC p-AAV is a second negative control from the separate 14-day cohort and is not counted, to keep one group per study. The mean is readable at 47.9 but the dispersion is not: the six markers and the whisker merge into a single black blob about three percentage points tall, and at 20x magnification the cap still cannot be told from a marker. Recorded with the mean only rather than guessing between an SD of about 1.3 (from where the points seem to sit) and about 2.5 (if the tallest tick is the cap). Caption gives mean +/- SD, n = 6. A second reader at D2 may be able to separate them."
+  }
+ ]
+}

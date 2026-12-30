@@ -1,0 +1,12 @@
+{
+ "label": "FTB:R00098@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00098",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse distal MCA cauterization; DMSO vehicle control TTC infarct volume in Fig 1b, mean ± SEM, n=6/group.",
+   "where": "Methods, MCAO and Infarct volume quantification; Fig 1b legend"
+  }
+ ]
+}

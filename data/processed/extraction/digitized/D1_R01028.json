@@ -1,0 +1,43 @@
+{
+ "screen_id": "R01028",
+ "groups": [
+  {
+   "group_id": "R01028_g01",
+   "figure_id": "Fig 5b",
+   "panel": "b Control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01028_fig5_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 529,
+    "v0": 0,
+    "p1": 315,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 420,
+   "err_px": null,
+   "mean": 76.4,
+   "dispersion_value": 34.0,
+   "dispersion_type": "individual_points",
+   "points": [
+    135.3,
+    126.9,
+    107.2,
+    88.3,
+    84.8,
+    72.9,
+    70.8,
+    68.0,
+    61.0,
+    51.2,
+    44.2,
+    16.8
+   ],
+   "n": 12,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "12 control points read individually; mean bar at 76.4 (point mean 77.3); dispersion_value = SD of read points."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "screen_id": "P00025",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00025_g01",
+   "figure_id": "NA",
+   "panel": "MCAo, 6 h reperfusion",
+   "mean_value": 39.26,
+   "dispersion_value": 1.51,
+   "dispersion_type": "SEM",
+   "n": 12,
+   "unit": "infarct size (%)",
+   "value_source": "text",
+   "confidence_0_to_1": 0.8,
+   "note": "D3 adjudication, from the text reading. The paper gives N = 12-14 per group without saying which applies to the infarct panel, and the two timepoints might be the same animals measured twice. Both groups are kept and n = 12 is taken for each. They cannot be the same animals: TTC staining is terminal, so a rat killed at 6 hours cannot be stained again at 72, and the protocol treats different assessment times in different animals as separate control groups. Twelve is the lower end of the stated range and so the conservative choice, since a smaller n gives the group less weight. The paper states results as means plus or minus SEM."
+  },
+  {
+   "group_id": "P00025_g02",
+   "figure_id": "NA",
+   "panel": "MCAo, 72 h reperfusion",
+   "mean_value": 47.11,
+   "dispersion_value": 1.14,
+   "dispersion_type": "SEM",
+   "n": 12,
+   "unit": "infarct size (%)",
+   "value_source": "text",
+   "confidence_0_to_1": 0.8,
+   "note": "D3 adjudication, from the text reading. Same as the 6-hour group: N = 12-14 per group, and whether the two timepoints share animals. Kept as a separate group at 72 hours with n = 12, for the same reasons. TTC is terminal, so these are different animals from the 6-hour group, and the protocol allows a study several control groups at different assessment times."
+  }
+ ]
+}

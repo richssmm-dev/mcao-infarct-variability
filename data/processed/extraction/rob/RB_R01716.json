@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01716",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Rats were randomly divided into six groups\"; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "All male, 250–280 g overall; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Three rats per group collected for TTC; random selection not stated."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct measurement blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "14 deaths and 9 exclusions reported, but not by group; analysed group sizes not given."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods all appear in Results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "48 rats, 23 lost, six groups is hard to reconcile; possible repeated-observation pseudo-replication."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Anaesthetic never stated. Neurological scorers \"did not participate in the study design\", which is not blinding."
+}

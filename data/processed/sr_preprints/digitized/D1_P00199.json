@@ -1,0 +1,30 @@
+{
+ "screen_id": "P00199",
+ "groups": [
+  {
+   "group_id": "P00199_g01",
+   "figure_id": "Fig 1C",
+   "panel": "IS",
+   "image": "data/raw/preprint_figures/P00199_p24.png",
+   "page": 24,
+   "calibration": {
+    "axis": "y",
+    "p0": 1018,
+    "v0": 0,
+    "p1": 807,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "median_px": 900,
+   "q1_px": 1018,
+   "q3_px": 893,
+   "lo_px": 1018,
+   "hi_px": 859,
+   "dispersion_type": "box_five_number",
+   "n": 3,
+   "unit": "% total infarct volume, edema-corrected as (A-B)/A x 100",
+   "confidence_0_to_1": 0.75,
+   "note": "Box plot, so the five-number summary is recorded and mean and SD are left empty. IS is two hours of ischaemia with no reperfusion and no treatment, so it is the control; IS/RE and IS/RL are early and late reperfusion arms of the same model. Forty-eight rats were allocated twelve per group but only three per group went to TTC, which is the n recorded. The box is extreme: the lower quartile sits at zero, so at least a quarter of the ischaemic animals showed no infarct at all, while the maximum is 60%. On n = 3 that reading is fragile - flagged for D2."
+  }
+ ]
+}

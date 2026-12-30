@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00112",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "PDF has only pages 1271-1272 of 6; abstract describes NOS Western blots and immunohistochemistry, no infarct volume mentioned, but results and discussion are missing.",
+ "ft_where": "Abstract; Methods p2",
+ "study": {
+  "doi": "",
+  "first_author": "Karabiyikoglu",
+  "year": 2003,
+  "country": "United States",
+  "journal": "Journal of Neurosurgery",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

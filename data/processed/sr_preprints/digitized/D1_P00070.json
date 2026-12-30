@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00070",
+ "groups": [
+  {
+   "group_id": "P00070_g01",
+   "figure_id": "Fig S1H",
+   "panel": "WT",
+   "image": "data/raw/preprint_figures/P00070_p64.png",
+   "page": 64,
+   "calibration": {
+    "axis": "y",
+    "p0": 2667.5,
+    "v0": 0,
+    "p1": 2399.5,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 2597,
+   "err_px": 15,
+   "dispersion_type": "SEM",
+   "n": 14,
+   "unit": "% lesion volume per total brain volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Wild type after 30 min MCAO is the control; the other arm is the Cobl knockout, and the paper reports no difference between them. The legend states means +/- SEM with n(WT) = 14, read 7 days after reperfusion on MAP2-stained serial sections. The locator never scored this page: pages 65 and 66 carry the legend text and page 66 a different plate, so page 64 was rendered by hand and added to the page index. Bar top, cap and ticks located by threshold and row profile. The implied SD is about 4.2 on a mean of 5.3, a CV near 0.80 and the widest reading in this stratum; the plotted points back that up, running from about 1 to about 16 per cent."
+  }
+ ]
+}

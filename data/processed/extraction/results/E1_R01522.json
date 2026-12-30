@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01522",
+ "ft_decision": "exclude",
+ "ft_code": "E4",
+ "ft_why": "Only sham (no MCAO) and QSW-treated MCAO rats; authors state no untreated MCAO control group. No infarct volume reported either.",
+ "ft_where": "Methods 2.8; Discussion",
+ "study": {
+  "doi": "",
+  "first_author": "Song",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "China Postdoctoral Science Foundation; Sichuan Provincial Administration of TCM; Chengdu University of TCM",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,130 @@
+{
+ "screen_id": "R00161",
+ "groups": [
+  {
+   "group_id": "R00161_g02",
+   "figure_id": "Fig 2",
+   "panel": "non-transplanted bar, 3 h",
+   "image": "data/raw/pdf_pages/fig_R00161_f2c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 712,
+    "v0": 0,
+    "p1": 308,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 226,
+   "err_px": 198,
+   "mean": 240.6,
+   "dispersion_value": 13.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Upper error bar only. Calibrated on ticks 0 and 200; the 100 tick is slightly off linear (501 px vs 510 expected), so values above 200 carry ~+-3 mm3 uncertainty."
+  },
+  {
+   "group_id": "R00161_g03",
+   "figure_id": "Fig 2",
+   "panel": "non-transplanted bar, 6 h",
+   "image": "data/raw/pdf_pages/fig_R00161_f2c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 712,
+    "v0": 0,
+    "p1": 308,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 157,
+   "err_px": 109,
+   "mean": 274.8,
+   "dispersion_value": 23.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Upper error bar only. Calibrated on ticks 0 and 200; the 100 tick is slightly off linear (501 px vs 510 expected), so values above 200 carry ~+-3 mm3 uncertainty."
+  },
+  {
+   "group_id": "R00161_g04",
+   "figure_id": "Fig 2",
+   "panel": "non-transplanted bar, 12 h",
+   "image": "data/raw/pdf_pages/fig_R00161_f2c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 712,
+    "v0": 0,
+    "p1": 308,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 139,
+   "err_px": 84,
+   "mean": 283.7,
+   "dispersion_value": 26.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Upper error bar only. Calibrated on ticks 0 and 200; the 100 tick is slightly off linear (501 px vs 510 expected), so values above 200 carry ~+-3 mm3 uncertainty."
+  },
+  {
+   "group_id": "R00161_g05",
+   "figure_id": "Fig 2",
+   "panel": "non-transplanted bar, 24 h",
+   "image": "data/raw/pdf_pages/fig_R00161_f2c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 712,
+    "v0": 0,
+    "p1": 308,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 205,
+   "err_px": 180,
+   "mean": 251.0,
+   "dispersion_value": 12.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Upper error bar only. Calibrated on ticks 0 and 200; the 100 tick is slightly off linear (501 px vs 510 expected), so values above 200 carry ~+-3 mm3 uncertainty."
+  },
+  {
+   "group_id": "R00161_g06",
+   "figure_id": "Fig 2",
+   "panel": "non-transplanted bar, 72 h",
+   "image": "data/raw/pdf_pages/fig_R00161_f2c_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 712,
+    "v0": 0,
+    "p1": 308,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 189,
+   "err_px": 158,
+   "mean": 258.9,
+   "dispersion_value": 15.4,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Upper error bar only. Calibrated on ticks 0 and 200; the 100 tick is slightly off linear (501 px vs 510 expected), so values above 200 carry ~+-3 mm3 uncertainty."
+  }
+ ]
+}

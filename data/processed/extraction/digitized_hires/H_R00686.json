@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00686",
+ "groups": [
+  {
+   "group_id": "R00686_g01",
+   "figure_id": "Fig. 4B day 3",
+   "image": "fig_R00686_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 779.6,
+    "v0": 0,
+    "p1": 123.3,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 199.5,
+   "err_px": 184.4,
+   "mean": 176.8,
+   "dispersion_value": 4.6,
+   "dispersion_type": "SEM (assumed)",
+   "px_per_errorbar": 15.1,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": false,
+   "note": "NE bar, 3rd day. Low-res blurred raster (about 4x upsampled); cap and bar-top outline nearly merge. Cap centre vs outline centre; previous 3.65 is lower than my 4.6."
+  },
+  {
+   "group_id": "R00686_g02",
+   "figure_id": "Fig. 4B day 7",
+   "image": "fig_R00686_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 779.6,
+    "v0": 0,
+    "p1": 123.3,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 264.0,
+   "err_px": 247.8,
+   "mean": 157.1,
+   "dispersion_value": 5.0,
+   "dispersion_type": "SEM (assumed)",
+   "px_per_errorbar": 16.2,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "NE bar, 7th day. Cap clearly separated from outline. Cap centre vs outline centre."
+  },
+  {
+   "group_id": "R00686_g03",
+   "figure_id": "Fig. 4B day 14",
+   "image": "fig_R00686_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 779.6,
+    "v0": 0,
+    "p1": 123.3,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 404.5,
+   "err_px": 394.0,
+   "mean": 114.3,
+   "dispersion_value": 3.2,
+   "dispersion_type": "SEM (assumed)",
+   "px_per_errorbar": 10.5,
+   "confidence_0_to_1": 0.35,
+   "agrees_with_previous": false,
+   "note": "NE bar, 14th day. Cap and thick bar outline merge into one dark band; cap top edge ~390, outline assumed 8 px thick, so bar-top centre is uncertain by a few px. Previous 2.4 is lower than my 3.2."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01298",
+ "groups": [
+  {
+   "group_id": "R01298_g01",
+   "figure_id": "Fig 3A",
+   "panel": "A I/R",
+   "image": "data/raw/pdf_pages/fig_R01298_3A_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 624,
+    "v0": 0,
+    "p1": 87,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 249,
+   "err_px": 238,
+   "mean": 55.87,
+   "dispersion_value": 1.63,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "Hemisphere area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Upper error end used."
+  },
+  {
+   "group_id": "R01298_g02",
+   "figure_id": "Fig 3B",
+   "panel": "B I/R",
+   "image": "data/raw/pdf_pages/fig_R01298_3B_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 623,
+    "v0": 0,
+    "p1": 68,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 215,
+   "err_px": 193,
+   "mean": 58.81,
+   "dispersion_value": 3.17,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "Infarction volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Upper error end used."
+  },
+  {
+   "group_id": "R01298_g03",
+   "figure_id": "Fig 3A",
+   "panel": "A I",
+   "image": "data/raw/pdf_pages/fig_R01298_3A_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 624,
+    "v0": 0,
+    "p1": 87,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 320,
+   "err_px": 306,
+   "mean": 45.29,
+   "dispersion_value": 2.08,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "Hemisphere area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Upper error end used."
+  },
+  {
+   "group_id": "R01298_g04",
+   "figure_id": "Fig 3B",
+   "panel": "B I",
+   "image": "data/raw/pdf_pages/fig_R01298_3B_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 623,
+    "v0": 0,
+    "p1": 68,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 293,
+   "err_px": 237,
+   "mean": 47.57,
+   "dispersion_value": 8.07,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "Infarction volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Upper error end used."
+  }
+ ]
+}

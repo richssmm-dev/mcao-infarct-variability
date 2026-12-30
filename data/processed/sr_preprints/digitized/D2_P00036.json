@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00036",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00036_g01",
+   "figure_id": "Fig 2B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00036_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 912,
+    "v0": 0,
+    "p1": 395,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 628,
+   "err_px": 5,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "% infarct volume of whole brain",
+   "confidence_0_to_1": 0.75,
+   "note": "Second reading. Five arms: sham, MCAO, nimodipine and two PNS doses; the plain MCAO bar is the control. Caption says mean plus or minus SEM with n = 6 to 9 per group, so no single group size can be pinned down. Ticks at 395, 498.5, 602.5, 706, 809.5 and 912, 103.4 pixels per ten per cent. The whisker on this bar is remarkably short: the cap sits five pixels above the bar top where the other four arms carry caps ten to twenty times longer, which puts the CV near 0.05 even after converting the SEM. That is what the panel draws, but it is the kind of value worth adjudicating."
+  }
+ ]
+}

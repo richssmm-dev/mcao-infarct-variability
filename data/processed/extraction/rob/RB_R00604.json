@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00604",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Rats were randomly assigned\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 250-300 g; physiology similar between groups but weight by group not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Three to five per cage; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection stated only for physiological monitoring."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neurological scores and cell counts, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Infarct only in survivors, analysed n not given; rCBF-criterion exclusions not counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported; physiological data summarised as not different."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Vehicle n=32 versus treatment n=13; imbalance not explained."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Permanent MCAO, chloral hydrate. Survivor bias likely affects vehicle infarct estimate and variability."
+}

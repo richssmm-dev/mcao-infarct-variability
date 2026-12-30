@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01937",
+ "groups": [
+  {
+   "group_id": "R01937_g01",
+   "figure_id": "Fig 1D",
+   "panel": "Infarct volume (%)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01937_1D_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 586,
+    "v0": 0,
+    "p1": 108,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 249,
+   "err_px": 231,
+   "mean": 28.2,
+   "dispersion_value": 1.51,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct area of total brain",
+   "confidence_0_to_1": 0.85,
+   "note": "3rd bar (MCAO/R+LV-NC); bar from zero baseline; rendered at 600 dpi"
+  },
+  {
+   "group_id": "R01937_g02",
+   "figure_id": "Fig 1D",
+   "panel": "Infarct volume (%)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01937_1D_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 586,
+    "v0": 0,
+    "p1": 108,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 217,
+   "err_px": 203,
+   "mean": 30.88,
+   "dispersion_value": 1.17,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct area of total brain",
+   "confidence_0_to_1": 0.85,
+   "note": "2nd bar (MCAO/R untreated); bar from zero baseline"
+  }
+ ]
+}

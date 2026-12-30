@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00911",
+ "groups": [
+  {
+   "group_id": "R00911_g01",
+   "figure_id": "Fig 6b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00911_f6b_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 269,
+    "v0": 0,
+    "p1": 47,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 74,
+   "err_px": 64,
+   "mean": 61.49,
+   "dispersion_value": 3.15,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% ipsilateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Saline bar; low-resolution crop; bar from zero baseline; upper error bar only."
+  }
+ ]
+}

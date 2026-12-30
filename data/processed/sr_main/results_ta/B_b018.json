@@ -1,0 +1,299 @@
+{
+ "label": "B:b018@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00826",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 20 vs 45 min MCAO groups, fMRI recovery"
+  },
+  {
+   "id": "R00827",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat suture MCAO time course vs sham"
+  },
+  {
+   "id": "R00828",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat eMCAO and tMCAO vs sham and naive"
+  },
+  {
+   "id": "R00829",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO young vs aged, with or without sevoflurane"
+  },
+  {
+   "id": "R00830",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO CG pretreatment, infarct volume"
+  },
+  {
+   "id": "R00831",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO tPA and edaravone groups"
+  },
+  {
+   "id": "R00832",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat thread MCAO, ischemia-reperfusion vs cilostazol"
+  },
+  {
+   "id": "R00833",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO isoflurane preconditioning, infarct volume"
+  },
+  {
+   "id": "R00834",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO cell therapy vs PBS"
+  },
+  {
+   "id": "R00835",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO expression study with in vivo ischemia"
+  },
+  {
+   "id": "R00836",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO under warfarin, vehicle-treated group"
+  },
+  {
+   "id": "R00837",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 30 min MCAO, age-group characterisation"
+  },
+  {
+   "id": "R00838",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAo, control vs thymosin doses"
+  },
+  {
+   "id": "R00839",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO candesartan vs saline, infarct size"
+  },
+  {
+   "id": "R00840",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO groups, infarct volume with BYHWD"
+  },
+  {
+   "id": "R00841",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischemia model"
+  },
+  {
+   "id": "R00842",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2 h MCAo reperfusion study"
+  },
+  {
+   "id": "R00843",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO exercise groups vs control, TTC infarct"
+  },
+  {
+   "id": "R00844",
+   "d": "include",
+   "code": "INC",
+   "why": "Includes transient focal ischemia in rats with triol"
+  },
+  {
+   "id": "R00845",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO sevoflurane vs none, infarct volume"
+  },
+  {
+   "id": "R00846",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombosis model"
+  },
+  {
+   "id": "R00847",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model group vs Mailuoning"
+  },
+  {
+   "id": "R00848",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model group vs HTZZ"
+  },
+  {
+   "id": "R00849",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO intranasal peptide, MRI infarct size"
+  },
+  {
+   "id": "R00850",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Cultured neurons only in vitro"
+  },
+  {
+   "id": "R00851",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO time-course bioluminescence imaging"
+  },
+  {
+   "id": "R00852",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO bevacizumab vs saline controls"
+  },
+  {
+   "id": "R00853",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, untreated control vs treatments"
+  },
+  {
+   "id": "R00854",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Global ischemia, four-vessel occlusion"
+  },
+  {
+   "id": "R00855",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient focal ischemia piroxicam, infarct volume"
+  },
+  {
+   "id": "R00856",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO metformin vs control, infarct volume"
+  },
+  {
+   "id": "R00857",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 60 min MCAO, T2 MRI lesion characterisation"
+  },
+  {
+   "id": "R00858",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAo 15 vs 45 min histology characterisation"
+  },
+  {
+   "id": "R00859",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO AhR loss-of-function, damage"
+  },
+  {
+   "id": "R00860",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO progesterone, infarct volume"
+  },
+  {
+   "id": "R00861",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO sex comparison, infarct volumes"
+  },
+  {
+   "id": "R00862",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model vs treatment group"
+  },
+  {
+   "id": "R00863",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO pathology time-course characterisation"
+  },
+  {
+   "id": "R00864",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with propranolol comparison"
+  },
+  {
+   "id": "R00865",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO resveratrol vs vehicle, infarct volume"
+  },
+  {
+   "id": "R00866",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO enriched environment vs standard housing"
+  },
+  {
+   "id": "R00867",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats used with drug treatment"
+  },
+  {
+   "id": "R00868",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO stroke, neurogenesis characterisation"
+  },
+  {
+   "id": "R00869",
+   "d": "include",
+   "code": "INC",
+   "why": "Obese mice 90 min MCAO, TSC, infarct volume"
+  },
+  {
+   "id": "R00870",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 2 h MCAO nanoparticles, infarct volume"
+  },
+  {
+   "id": "R00871",
+   "d": "include",
+   "code": "INC",
+   "why": "Hyperglycemic MCAO rats, infarction volume"
+  },
+  {
+   "id": "R00872",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent occlusion, saline control, TTC stroke volume"
+  },
+  {
+   "id": "R00873",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO reperfusion temporal characterisation, TTC"
+  },
+  {
+   "id": "R00874",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO SHED vs PBS, infarct volume"
+  }
+ ]
+}

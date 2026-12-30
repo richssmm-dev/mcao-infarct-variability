@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00754",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Permanent MCAO rats with vehicle control, but no infarct volume or size reported; outcomes are 123I-IMZ SPECT uptake ratios, rotarod and NeuN counts.",
+ "ft_where": "Methods; Results; Figs 1-5",
+ "study": {
+  "doi": "10.1161/STROKEAHA.113.001612",
+  "first_author": "Saito",
+  "year": 2013,
+  "country": "Japan",
+  "journal": "Stroke",
+  "funding_source": "Grants-in-aid, Ministry of Education, Science and Culture of Japan; MEXT Project for Developing Innovation Systems",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

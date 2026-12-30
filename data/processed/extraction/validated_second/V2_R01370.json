@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01370",
+ "groups": [
+  {
+   "group_id": "R01370_g03",
+   "figure_id": "Fig. 1B",
+   "image": "fig_R01370_g03_V.png",
+   "calibration": {
+    "p0": 611,
+    "v0": 0,
+    "p1": 171,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 297,
+   "err_px": 79.5,
+   "mean": 35.7,
+   "dispersion_value": 9.0,
+   "unit": "% of contralateral hemisphere volume",
+   "confidence_0_to_1": 0.85,
+   "note": "13d group (blue diamonds), mean = orange line; error bars symmetric (218-377 px), type unstated in figure (likely SD)"
+  }
+ ]
+}

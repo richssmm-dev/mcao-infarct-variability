@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00828",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation method or statement."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Wistar, 275-310 g; no group-wise baseline comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Climate-controlled housing; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Neurological score and lung histology blinded; infarct measurement blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Infarct volume from unexplained 'subgroup' (n=6) of surviving embolic MCAO rats."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Edema calculation described in Methods; no edema result reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "Two model experiments reported separately; funders had no role."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Embolic MCAO: 37 operated, 11 excluded, 10 died; tMCAO: 2 excluded, 1 died. Blinded assessment refers to neurological score and histology."
+}

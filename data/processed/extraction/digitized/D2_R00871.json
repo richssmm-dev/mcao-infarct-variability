@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00871",
+ "groups": [
+  {
+   "group_id": "R00871_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00871_1B_D2x.png (3x upscale of nihms651646f1.jpg lower-left)",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 642,
+    "v0": 0,
+    "p1": 82,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 213,
+   "err_px": 194,
+   "mean": 0.306,
+   "dispersion_value": 0.014,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "fraction of contralateral hemisphere (infarct volume/contralateral)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar DX+MCAO (2nd position; DX+Sham bar absent). Axis 0-0.4 labelled 'Infarction Volume/Contralateral' (fraction, = 30.6%). Upper error end only drawn; bar from zero baseline."
+  }
+ ]
+}

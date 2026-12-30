@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01169",
+ "groups": [
+  {
+   "group_id": "R01169_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01169_Fig3B_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 293,
+    "v0": 0,
+    "p1": 16,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 56.2,
+   "err_px": 48.4,
+   "mean": 29.92,
+   "dispersion_value": 0.99,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "infarct rate %",
+   "confidence_0_to_1": 0.8,
+   "note": "Model group (black bar), pMCAO+saline."
+  },
+  {
+   "group_id": "R01169_g02",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01169_Fig3B_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 293,
+    "v0": 0,
+    "p1": 16,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 92.7,
+   "err_px": 87.5,
+   "mean": 25.31,
+   "dispersion_value": 0.66,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "infarct rate %",
+   "confidence_0_to_1": 0.75,
+   "note": "Vehicle group (grey bar, Tween 80); mean taken as midpoint of upper and lower caps and bar top."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01787",
+ "groups": [
+  {
+   "group_id": "R01787_g01",
+   "figure_id": "Fig. 3B",
+   "image": "data/raw/figures/R01787/DDDT-18-1499-g0003.jpg",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 134.3,
+    "v0": 0,
+    "p1": 10.24,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 50.0,
+   "err_px": 45.0,
+   "mean": 47.57,
+   "dispersion_value": 2.82,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 5.0,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "I/R bar. Native 753x628 raster; no resolution gain from rendering. Upper cap (6 px wide, row ~45) partly overlapped by an upward triangle marker; cap centre estimated from the clean right-hand columns (rows 44-46, centroid ~45.0); lower cap hidden by markers. Convention: centre of bar-top line vs centre of cap line, tick centres 0 and 70. Mean 47.57 is 0.5 below previous (about 0.9 px)."
+  }
+ ]
+}

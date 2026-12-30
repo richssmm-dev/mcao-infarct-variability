@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01175",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'mice were randomly divided into 3 groups'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "'Male ICR mice (6 weeks old, body weight 23-25 g)'"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only image regions were randomly selected, not animals."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for behavioural tests only, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "About 40% died by day 7; infarct n and attrition per group unaccounted."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Laser Doppler blood flow measurement described, no result reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Paired t test used between independent groups; survivor bias at day 7."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "blinded_assessment rests on behavioural tests only. Isoflurane/N2O anaesthesia. Bare 'randomly' scored unclear."
+}

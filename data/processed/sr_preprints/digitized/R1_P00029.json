@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00029",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00029_g01",
+   "figure_id": "Fig 2B",
+   "panel": "Model (untreated MCAO)",
+   "image": "data/raw/preprint_figures/P00029_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 1489,
+    "v0": 0,
+    "p1": 1068,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 1135.0,
+   "err_px": 22.0,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% infarct volume versus whole area",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker; the automatic re-reader could not tell this bar from its neighbours. Bar x 767 to 857, width 91, top 1135; cap at 1113 over a three-pixel stem, 47 pixels wide and centred on the bar. Panel, control group and calibration unchanged from the first reading."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01975",
+ "groups": [
+  {
+   "group_id": "R01975_g03",
+   "figure_id": "Fig 2A (Mild, 15 d)",
+   "image": "data/raw/pdf_pages/fig_R01975_g03_H.png",
+   "page": 4,
+   "dpi": 1000,
+   "calibration": {
+    "p0": 557.5,
+    "v0": 0,
+    "p1": 294,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 307.5,
+   "err_px": 290.5,
+   "mean": 9.49,
+   "dispersion_value": 0.69,
+   "dispersion_type": "SEM/SD (type not re-verified; as previously extracted)",
+   "px_per_errorbar": 18.25,
+   "confidence_0_to_1": 0.75,
+   "agrees_with_previous": true,
+   "note": "Embedded raster (about 3 px blocks at 1000 dpi). Ticks 0 and 10; bar top = centre of outline stroke. Error bar is two-sided: upper cap centre y=290.5 (+0.64), lower cap centre y=327 (-0.74); dispersion = half the cap-to-cap distance (18.25 px). Agrees with previous (9.455 / 0.69)."
+  }
+ ]
+}

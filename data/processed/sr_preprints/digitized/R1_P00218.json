@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00218",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00218_g01",
+   "figure_id": "Fig 1c",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00218_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "x",
+    "p0": 1771,
+    "v0": 0,
+    "p1": 2044,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 1992.5,
+   "err_px": 29.5,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct area of total brain volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Hand re-reading of the whisker. Panel c is a horizontal bar chart, so the automatic pass skips it. The MCAO/R bar is the bottom one, grey and hatched, spanning rows 855 to 885; its right-hand outline is the column at x 1991 to 1994, so the value sits on 1992.5, and the cap is the vertical run at x 2020 to 2024 centred on 2022, joined to the bar by a horizontal stem at rows 869 to 872. The axis ticks fall at 1771, 1861, 1951 and 2041 for 0, 20, 40 and 60, which matches the calibration the first reading used. The caption gives mean plus or minus SD with n = 5. This confirms the first reading rather than changing it. Calibration unchanged."
+  }
+ ]
+}

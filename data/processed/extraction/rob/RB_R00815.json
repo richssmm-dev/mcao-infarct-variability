@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00815",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned to four groups'; method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult male SD, 250–300 g; no per-group baseline comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgery by same investigator; blinding not stated."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Subsets (n=10, n=6) used; selection method not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "TTC infarct volume by 'two investigators who were blinded to the study protocol'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths and low-rCBF exclusions totalled 8/160; not broken down by group."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported; physiological data in supplementary table."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "'data represented the results from three independent experiments'; possible pooling unclear for in vivo data."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Ketamine/xylazine anaesthesia."
+}

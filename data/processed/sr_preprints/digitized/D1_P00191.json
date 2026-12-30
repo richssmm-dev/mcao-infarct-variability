@@ -1,0 +1,32 @@
+{
+ "screen_id": "P00191",
+ "groups": [
+  {
+   "group_id": "P00191_g01",
+   "figure_id": "Fig B",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00191_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 2669,
+    "v0": 0,
+    "p1": 2297,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "points_px": [
+    2357.5,
+    2390,
+    2408.5,
+    2441,
+    2447.5
+   ],
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "I/R with no enrichment is the control; the other arms are environmental enrichment alone, enrichment with a scrambled AAV and enrichment with ALK5 knockdown. Five markers were located by colour threshold and row profile, one of them sitting under the bar's top line, and the mean and sample SD come from them. Their mean of 20.98 lands within 0.3 of the drawn bar top at 20.69, which is the check. The axis is broken: it runs 0 to 30 per cent and then jumps to 100, so only the lower segment was used for calibration, with ticks every 124 pixels per ten per cent. The paper states mean plus or minus standard deviation and the extraction recorded n = 5."
+  }
+ ]
+}

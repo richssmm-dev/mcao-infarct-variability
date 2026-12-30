@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01519",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"mice were allocated to either Sham or MCAO randomly\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Five-week-old male mice; weights and between-group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "120 mice bought, 90% model success, infarct n=5; exclusions and deaths not accounted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results presented for described methods; edema only shown with infarct figure."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Only MCAO mice scoring 1–3 used afterwards, post-allocation selection narrowing variability."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Isoflurane anaesthesia. Control group for MCAO is scrambled-shRNA AAV. Laser speckle threshold used to define successful occlusion."
+}

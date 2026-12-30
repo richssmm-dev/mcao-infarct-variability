@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01300",
+ "groups": [
+  {
+   "group_id": "R01300_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01300_f2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 380,
+    "v0": 0,
+    "p1": 55,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 145,
+   "err_px": 124,
+   "mean": 0.2892,
+   "dispersion_value": 0.0259,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 12,
+   "unit": "infarct volume (axis 0-0.4, fraction; text says percentage of total volume)",
+   "confidence_0_to_1": 0.75,
+   "note": "tMCAO bar (2nd), from 0. Axis unlabelled for units."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "screen_id": "P00245",
+ "pass": "D2",
+ "blind": false,
+ "groups": [
+  {
+   "group_id": "P00245_g01",
+   "figure_id": "Fig 4f",
+   "panel": "Untreated",
+   "image": "data/raw/preprint_figures/P00245_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "x",
+    "p0": 1825.5,
+    "v0": 0,
+    "p1": 2106,
+    "v1": 50000,
+    "scale": "linear"
+   },
+   "mean_px": 2118,
+   "err_px": null,
+   "dispersion_type": "none_reported",
+   "n": 1,
+   "unit": "px2 (infarcted area)",
+   "confidence_0_to_1": 0.8,
+   "note": "Second reading, not blind: the first reading of this study was made in the same session. Horizontal bar chart with five arms: normal non-ischaemic, untreated, sham stimulation, anodal and cathodal tDCS. Untreated is the untreated stroke control and sham is the sham-stimulated stroke control, so the study contributes two control groups. The caption says only one representative section per group was analysed, so there are no error bars and nothing to read as a dispersion, whatever the extraction recorded. Bars start at x 1826; gridlines at 1825.5 for zero, 2050 for 40000 and 2106 for 50000, 56.1 pixels per ten thousand. The unit is squared pixels of a photograph, not an area or a volume, which makes the value hard to compare with anything else in the review."
+  },
+  {
+   "group_id": "P00245_g02",
+   "figure_id": "Fig 4f",
+   "panel": "Sham",
+   "image": "data/raw/preprint_figures/P00245_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "x",
+    "p0": 1825.5,
+    "v0": 0,
+    "p1": 2106,
+    "v1": 50000,
+    "scale": "linear"
+   },
+   "mean_px": 2100,
+   "err_px": null,
+   "dispersion_type": "none_reported",
+   "n": 1,
+   "unit": "px2 (infarcted area)",
+   "confidence_0_to_1": 0.8,
+   "note": "Second reading, not blind. Sham here means sham tDCS stimulation in a stroke animal, so it is a second control group alongside Untreated, not a sham operation. Same calibration as the first group; bar ends at x 2100. For reference the anodal bar ends at 2058 and the cathodal at 2032."
+  }
+ ]
+}

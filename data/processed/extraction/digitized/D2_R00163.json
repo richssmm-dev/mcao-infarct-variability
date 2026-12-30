@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00163",
+ "groups": [
+  {
+   "group_id": "R00163_g01",
+   "figure_id": "Fig 2",
+   "panel": "saline (cream) bar, dosing at 4 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00163_f2_D2.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 268,
+    "v0": 0,
+    "p1": 113,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 139,
+   "err_px": 131,
+   "mean": 49.94,
+   "dispersion_value": 3.09,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 31,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.55,
+   "note": "Error bar type not stated in figure; n read from figure labels in parentheses; image is a figure file, no page"
+  },
+  {
+   "group_id": "R00163_g02",
+   "figure_id": "Fig 2",
+   "panel": "saline (cream) bar, dosing at 5 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00163_f2_D2.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 268,
+    "v0": 0,
+    "p1": 113,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 148,
+   "err_px": 136,
+   "mean": 46.45,
+   "dispersion_value": 4.65,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 28,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.55,
+   "note": "Error bar type not stated in figure; n read from figure labels in parentheses; image is a figure file, no page"
+  },
+  {
+   "group_id": "R00163_g03",
+   "figure_id": "Fig 2",
+   "panel": "saline (cream) bar, dosing at 6 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00163_f2_D2.png",
+   "page": 0,
+   "calibration": {
+    "axis": "y",
+    "p0": 268,
+    "v0": 0,
+    "p1": 113,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 144,
+   "err_px": 136,
+   "mean": 48.0,
+   "dispersion_value": 3.1,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 19,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.55,
+   "note": "Error bar type not stated in figure; n read from figure labels in parentheses; image is a figure file, no page"
+  }
+ ]
+}

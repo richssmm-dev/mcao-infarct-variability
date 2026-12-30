@@ -1,0 +1,245 @@
+{
+ "label": "B:b040@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01821",
+   "d": "include",
+   "code": "INC",
+   "why": "WT vs ApoE-/- mice, intraluminal MCAO"
+  },
+  {
+   "id": "R01822",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with miRNA modulation, TTC infarct"
+  },
+  {
+   "id": "R01823",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO plus stress model, treatment comparison"
+  },
+  {
+   "id": "R01824",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "tMCAO model, species not stated, probe distribution study"
+  },
+  {
+   "id": "R01825",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats treated with TCM granules"
+  },
+  {
+   "id": "R01826",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, model vs treatment groups, TTC infarct"
+  },
+  {
+   "id": "R01827",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse ischemic stroke, model not stated as MCAO; aortic reactivity"
+  },
+  {
+   "id": "R01828",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat embolic MCAO with tPA and extract"
+  },
+  {
+   "id": "R01829",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R with Cd72 knockdown, infarct volume"
+  },
+  {
+   "id": "R01830",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with electroacupuncture, infarct volume"
+  },
+  {
+   "id": "R01831",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R with capsule pretreatment, TTC"
+  },
+  {
+   "id": "R01832",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO treated with ATRA, infarct volume"
+  },
+  {
+   "id": "R01833",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, ST2 KO vs WT"
+  },
+  {
+   "id": "R01834",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice treated with exosomes"
+  },
+  {
+   "id": "R01835",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO rats with extract, infarction measured"
+  },
+  {
+   "id": "R01836",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse ischemic stroke model, MCAO not stated explicitly"
+  },
+  {
+   "id": "R01837",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Bilateral carotid artery occlusion, global ischemia"
+  },
+  {
+   "id": "R01838",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat unilateral MCAO with MCAO-only comparison group"
+  },
+  {
+   "id": "R01839",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with diosmin, infarct volume"
+  },
+  {
+   "id": "R01840",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse suture MCAO, vehicle vs SR9009, TTC"
+  },
+  {
+   "id": "R01841",
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic and control mice with MCAO/R"
+  },
+  {
+   "id": "R01842",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with stem cell transplantation comparison"
+  },
+  {
+   "id": "R01843",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO time-course characterisation by MSI"
+  },
+  {
+   "id": "R01844",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R with triolein, infarct volume"
+  },
+  {
+   "id": "R01845",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Laser Doppler placement methods protocol, no brain outcome"
+  },
+  {
+   "id": "R01846",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO/R with H2S donor"
+  },
+  {
+   "id": "R01847",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO with VEGF-C manipulation, infarcts"
+  },
+  {
+   "id": "R01848",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO treated with nanoparticles"
+  },
+  {
+   "id": "R01849",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, sham vs reperfusion vs decoction"
+  },
+  {
+   "id": "R01850",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO with STING inhibitor"
+  },
+  {
+   "id": "R01851",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with sodium ferulate and BMSC comparison"
+  },
+  {
+   "id": "R01852",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R with SMEK1 manipulation"
+  },
+  {
+   "id": "R01853",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R treated with gastrodin"
+  },
+  {
+   "id": "R01854",
+   "d": "include",
+   "code": "INC",
+   "why": "Permanent MCAO mice treated with capsule, TTC"
+  },
+  {
+   "id": "R01855",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO treated with exosomes"
+  },
+  {
+   "id": "R01856",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Photothrombotic model stated, but MCAO also mentioned; unclear"
+  },
+  {
+   "id": "R01857",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse filament MCAO model characterisation, infarct variability"
+  },
+  {
+   "id": "R01858",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse and rat MCAO, vehicle vs JM-20 trial"
+  },
+  {
+   "id": "R01859",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, model vs gastrodin groups"
+  },
+  {
+   "id": "R01860",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, model vs moxibustion groups, infarct volume"
+  }
+ ]
+}

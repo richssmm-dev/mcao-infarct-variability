@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00104",
+ "groups": [
+  {
+   "group_id": "R00104_g01",
+   "figure_id": "Fig 1 Total vehicle",
+   "image": "fig_R00104_g01_H.png",
+   "page": 2,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1547,
+    "v0": 0,
+    "p1": 49,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 619.75,
+   "err_px": 549,
+   "mean": 30.95,
+   "dispersion_value": 2.36,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 70.75,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Vehicle bar top line centre to cap centre; 70.75 px at 600 dpi."
+  }
+ ]
+}

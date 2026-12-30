@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00467",
+ "groups": [
+  {
+   "group_id": "R00467_g01",
+   "figure_id": "Fig 1B (also Fig 2 pooled vehicle)",
+   "panel": "B",
+   "image": "fig_R00467_g01_S0.png",
+   "page": 6,
+   "calibration": {
+    "p0": 580,
+    "v0": 0,
+    "p1": 421,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean": 469.0,
+   "dispersion_value": 23.1,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle bar ~465-469 mm3; sum of Fig 1A slice areas x 2 mm = ~466 mm3, consistent. Large 2h MCAo rat infarct, genuine."
+  }
+ ]
+}

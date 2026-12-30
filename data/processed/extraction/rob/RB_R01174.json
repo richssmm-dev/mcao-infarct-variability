@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01174",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned into five groups'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "'Male Sprague Dawley rats (30, weight, 250-300 g)'"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'infarct area was analyzed by an observer blinded to the experimental conditions'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Six allocated per group, figures show n=4; no explanation."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All described outcomes have results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Vehicle for IRI group not described; abstract lists three groups, methods five."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Pentobarbital and alpha-chloralose anaesthesia. Bare 'randomly' scored unclear."
+}

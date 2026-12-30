@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00227",
+ "groups": [
+  {
+   "group_id": "R00227_g01",
+   "figure_id": "Fig. 1A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00227_g01_V.png",
+   "calibration": {
+    "p0": 522,
+    "v0": 0,
+    "p1": 168,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 227,
+   "err_px": 202,
+   "mean": 100.0,
+   "dispersion_value": 8.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Day 7 panel A used (Abstract day not seen); day 21 panel B pre-vehicle would be mean 47.5, err 5.2."
+  }
+ ]
+}

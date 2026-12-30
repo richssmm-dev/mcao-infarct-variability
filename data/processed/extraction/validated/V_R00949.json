@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00949",
+ "groups": [
+  {
+   "group_id": "R00949_g02",
+   "figure_id": "Fig 8",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00949_g02_V.png",
+   "calibration": {
+    "p0": 531,
+    "v0": 0,
+    "p1": 79,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 205,
+   "err_px": 188,
+   "mean": 28.85,
+   "dispersion_value": 1.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Printed value was visible in the figure caption on the page; measurement is from the bar."
+  }
+ ]
+}

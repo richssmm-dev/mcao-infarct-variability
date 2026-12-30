@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01613",
+ "groups": [
+  {
+   "group_id": "R01613_g01",
+   "figure_id": "Fig 1",
+   "image": "data/raw/pdf_pages/fig_R01613_g01_H3.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 75.6,
+    "v0": 30,
+    "p1": 14.0,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 43.0,
+   "err_px": 32.6,
+   "mean": 35.29,
+   "dispersion_value": 1.46,
+   "dispersion_type": "SD/SEM (unspecified); both caps visible, symmetric about 35.5",
+   "px_per_errorbar": 9.0,
+   "confidence_0_to_1": 0.65,
+   "agrees_with_previous": true,
+   "note": "MCAO group. Source JPG low resolution; read on 5x upscale of crop (245x122), pixels divided by 5. Mean from bar top line centre (35.29); cap midpoint gives 35.52. Dispersion from cap centres (upper 36.98, lower 34.06, half-range 1.46)."
+  }
+ ]
+}

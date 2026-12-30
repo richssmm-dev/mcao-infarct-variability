@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01193",
+ "groups": [
+  {
+   "group_id": "R01193_g01",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "fig_R01193_g1_full.png",
+   "page": 1,
+   "calibration": {
+    "p0": null,
+    "v0": 0,
+    "p1": null,
+    "v1": null,
+    "scale": "linear"
+   },
+   "mean": 9.52,
+   "dispersion_value": 1.17,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.88,
+   "note": "Axis Mean damage volume (mm3); 20-min MCAO bar. Duration-dependent damage (20<40<60 min) explains 5x spread."
+  },
+  {
+   "group_id": "R01193_g03",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "fig_R01193_g1_full.png",
+   "page": 1,
+   "calibration": {
+    "p0": null,
+    "v0": 0,
+    "p1": null,
+    "v1": null,
+    "scale": "linear"
+   },
+   "mean": 48.32,
+   "dispersion_value": 3.52,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.88,
+   "note": "Axis Mean damage volume (mm3); 60-min MCAO bar. Spread vs 20-min group is the genuine occlusion-duration effect."
+  }
+ ]
+}

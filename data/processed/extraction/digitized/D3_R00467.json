@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00467",
+ "groups": [
+  {
+   "group_id": "R00467_g01",
+   "figure_id": "Fig 1B (also Fig 2 pooled vehicle)",
+   "panel": "B vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00467_1B_D3.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 674,
+    "v0": 0,
+    "p1": 146,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 179,
+   "err_px": 155,
+   "mean": 468.8,
+   "dispersion_value": 22.7,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "closer_to": "D1",
+   "why_they_differed": "Low-res crops; small error-bar end pixel differences.",
+   "note": "Bar from zero; upper error bar only."
+  }
+ ]
+}

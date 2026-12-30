@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01157",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"simple randomization with computer-generated random numbers\"."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male Sprague-Dawley rats weighing 320-340 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Assigned before surgery; concealment from surgeon not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Group-housed four per cage; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Claims blinding, but same investigator performed MCAO or postconditioning surgery."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for each assay not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All procedures and measurements were performed in a blinded and randomized fashion\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "LDF exclusions reported, but group sizes conflict between text and flowchart."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Text: 41 controls, 28 postconditioning; Fig. 1: MCAO 28, postconditioning 41."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "MCAO controls: 10 excluded on laser Doppler criteria; no deaths reported."
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01115",
+ "groups": [
+  {
+   "group_id": "R01115_g01",
+   "figure_id": "Fig 3B",
+   "panel": "vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01115_fig3B_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 327,
+    "v0": 0,
+    "p1": 37,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 141,
+   "err_px": 75,
+   "mean": 19.24,
+   "dispersion_value": 6.83,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% infarcted volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; upper error bar read."
+  }
+ ]
+}

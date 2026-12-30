@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00066",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Single MCAO cohort; no random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Single cohort; weights reported, no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"All aspects of the experiment were coded and run blind.\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Coded and run blind; histology observers blinded to MRI and behaviour."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "77 operated, 21 died, 45 completed; 11 animals unaccounted; early deaths removed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Histology, MRI, behaviour and weight results reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Industry involvement (AstraZeneca) without conflict statement; MRI only in subset."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "No treatment or control groups; correlation study. Histology at 60 days as relative area, not volume."
+}

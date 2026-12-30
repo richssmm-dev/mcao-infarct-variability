@@ -1,0 +1,205 @@
+{
+ "batch": "pk_P00108",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00108",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal monofilament",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "MCAO",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "six groups of n = 5; dispersion not declared in the text"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00109",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "chloral hydrate",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO control",
+     "control_type": "untreated MCAO",
+     "unit_reported": "total infarct volume",
+     "value_source": "figure",
+     "figure_id": "Fig 2g-h",
+     "dispersion_type": "SEM"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00110",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "poly-L-lysine-coated nylon monofilament",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO/R model, 24 h reperfusion",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 4,
+     "unit_reported": "infarction volume",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "infarct volume measured at several reperfusion times; take the earliest standard timepoint. Possible sample overlap with P00075 (same group, same model and pathway, different first author) - flag for the duplicate review"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00111",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 90,
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "MCAO, untreated",
+     "control_type": "untreated MCAO",
+     "infarct_mean": 372.2,
+     "dispersion_value": 26.9,
+     "dispersion_type": "SEM",
+     "unit_reported": "mm3",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 2c-d",
+     "table_or_figure_id": "Fig 2c,d",
+     "ambiguity_flag": "372 mm3 is at the top of the plausible range for a rat MCAO infarct; confirm the unit and the calculation at digitisation"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00112",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Brain endothelial cell study; the text never mentions infarct volume, size or area"
+  },
+  {
+   "screen_id": "P00113",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "MCAO rats but no infarct volume, size or area measured; infarct appears only in citations to myocardial work"
+  },
+  {
+   "screen_id": "P00114",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Wistar (outbred)",
+   "sex": "male",
+   "weight_g": "280-320",
+   "age_weeks": "11-12",
+   "permanence": "transient",
+   "occlusion_method": "monofilament nylon suture",
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "edema_correction": "yes",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "normothermia",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 6,
+     "infarct_mean": 125.1,
+     "dispersion_value": 44.3,
+     "dispersion_type": "SD",
+     "unit_reported": "mm3 (oedema-corrected)",
+     "value_source": "text",
+     "page_or_section": "Abstract and Results",
+     "note": "text states data are mean +/- SD unless otherwise stated"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00115",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "permanent",
+   "occlusion_method": "MCAO (pMCAO)",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "model group",
+     "control_type": "untreated MCAO",
+     "unit_reported": "cerebral infarction rate (% by weight)",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    },
+    {
+     "group_label": "vehicle group",
+     "control_type": "vehicle",
+     "unit_reported": "cerebral infarction rate (% by weight)",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ],
+   "note": "kept as the earlier of a duplicate pair with P00077 (same first author Dong T, same drug, same pathway, same model, same formula)"
+  },
+  {
+   "screen_id": "P00116",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "occlusion_duration_min": 60,
+   "anesthetic_agent": "chloral hydrate",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO/R + vehicle",
+     "control_type": "vehicle",
+     "n_analyzed": 9,
+     "unit_reported": "% of ipsilateral volume",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00117",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Synaptic loss and microglial phagocytosis study; the text never mentions infarct volume, size or area"
+  },
+  {
+   "screen_id": "P00118",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "MCAO",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "DMSO control",
+     "control_type": "vehicle",
+     "n_analyzed": 6,
+     "unit_reported": "% of uninfarcted hemisphere area",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00119",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Rat MCAO with 20 per group, but the text never mentions infarct volume, size, area or rate; outcomes are apoptosis and angiogenesis markers"
+  }
+ ]
+}

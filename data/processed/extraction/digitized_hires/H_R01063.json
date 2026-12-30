@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01063",
+ "groups": [
+  {
+   "group_id": "R01063_g01",
+   "figure_id": "Fig 1C",
+   "image": "data/raw/pdf_pages/fig_R01063_g01_H.png",
+   "page": 30,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1044,
+    "v0": 0,
+    "p1": 175,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 123,
+   "err_px": 92,
+   "mean": 159.0,
+   "dispersion_value": 5.3,
+   "dispersion_type": "SEM/SD not stated (upper cap only)",
+   "px_per_errorbar": 31,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "MCAO/R bar; outer edge of upper cap; bar top at outline centre."
+  },
+  {
+   "group_id": "R01063_g02",
+   "figure_id": "Fig 4C",
+   "image": "data/raw/pdf_pages/fig_R01063_g02_H.png",
+   "page": 34,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1417,
+    "v0": 0,
+    "p1": 47,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 155,
+   "err_px": 136,
+   "mean": 184.2,
+   "dispersion_value": 2.8,
+   "dispersion_type": "SEM/SD not stated (upper cap only)",
+   "px_per_errorbar": 19,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "MCAO/R bar; cap centre line."
+  }
+ ]
+}

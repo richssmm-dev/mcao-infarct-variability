@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01288",
+ "groups": [
+  {
+   "group_id": "R01288_g02",
+   "figure_id": "Fig 1B",
+   "panel": "B (WT IR bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01288_g02_D3.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 1136,
+    "v0": 0,
+    "p1": 97,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 588,
+   "err_px": 520,
+   "mean": 63.29,
+   "dispersion_value": 7.86,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "neither",
+   "why_they_differed": "Blurry error-bar tip; both means agree, SD differs slightly",
+   "note": "Bar from 0, upper error end 71.15."
+  },
+  {
+   "group_id": "R01288_g03",
+   "figure_id": "Fig 3B",
+   "panel": "B (IR bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01288_g03_D3.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 1137,
+    "v0": 0,
+    "p1": 132,
+    "v1": 90,
+    "scale": "linear"
+   },
+   "mean_px": 567,
+   "err_px": 465,
+   "mean": 51.04,
+   "dispersion_value": 9.14,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D1",
+   "why_they_differed": "Blurry error-bar tip; tick labels offset ambiguous",
+   "note": "Axis tick labels only (no tick marks readable); label centres used."
+  }
+ ]
+}

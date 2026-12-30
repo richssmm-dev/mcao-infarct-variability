@@ -1,0 +1,43 @@
+{
+ "screen_id": "R01441",
+ "groups": [
+  {
+   "group_id": "R01441_g02",
+   "figure_id": "Fig 7d",
+   "image": "fig_R01441_g02_V.png",
+   "calibration": {
+    "p0": 599,
+    "v0": 0,
+    "p1": 78,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 374,
+   "err_px": 356,
+   "mean": 64.8,
+   "dispersion_value": 5.2,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "White bar (WT, per legend) at 3 days."
+  },
+  {
+   "group_id": "R01441_g03",
+   "figure_id": "Fig 7d",
+   "image": "fig_R01441_g02_V.png",
+   "calibration": {
+    "p0": 599,
+    "v0": 0,
+    "p1": 78,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 471,
+   "err_px": 458,
+   "mean": 36.9,
+   "dispersion_value": 3.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "White bar (WT, per legend) at 7 days."
+  }
+ ]
+}

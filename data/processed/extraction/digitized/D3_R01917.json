@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01917",
+ "groups": [
+  {
+   "group_id": "R01917_g01",
+   "figure_id": "Fig 4A",
+   "panel": "Control bar; 8x upscale",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01917_g004b_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1072,
+    "v0": 0,
+    "p1": 177,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 275,
+   "err_px": 263,
+   "mean": 89.05,
+   "dispersion_value": 1.34,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "% of hemisphere volume",
+   "confidence_0_to_1": 0.4,
+   "closer_to": "D2",
+   "why_they_differed": "D1 left dispersion blank; whisker hidden behind triangles",
+   "note": "Small cap beside triangles at ~263 px; dispersion approximate (1-2)."
+  }
+ ]
+}

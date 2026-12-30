@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01473",
+ "groups": [
+  {
+   "group_id": "R01473_g01",
+   "figure_id": "Fig 2B",
+   "panel": "infarct size 24 h (labelled A in figure)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01473_24h_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 243,
+    "v0": 0,
+    "p1": 33,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 106,
+   "err_px": 93,
+   "mean": 65.24,
+   "dispersion_value": 6.19,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero; vehicle MCAO bar; panel labelled A in the PDF, batch calls it Fig 2B."
+  },
+  {
+   "group_id": "R01473_g02",
+   "figure_id": "Fig 2D",
+   "panel": "infarct size 72 h (labelled C in figure)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01473_72h_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 231,
+    "v0": 0,
+    "p1": 22,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 80,
+   "err_px": 65,
+   "mean": 72.25,
+   "dispersion_value": 7.18,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero; n not given for 72 h; panel labelled C in the PDF."
+  }
+ ]
+}

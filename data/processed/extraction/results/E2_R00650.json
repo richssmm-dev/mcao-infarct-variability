@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00650",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Intraluminal MCAO rats with no treatment, but lesion volumes (MRI-derived) given only as approximate single values in text (~53 mm3) with dispersion/individual points only possibly in unavailable Fig. 4/8.",
+ "ft_where": "Results 2.1-2.2; Fig. 4 and Fig. 8 legends",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "USA",
+  "journal": "",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

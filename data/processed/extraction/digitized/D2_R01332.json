@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01332",
+ "groups": [
+  {
+   "group_id": "R01332_g01",
+   "figure_id": "Fig 5a",
+   "panel": "wt infarct size box plot",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01332_5a_D2.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 202,
+    "v0": 0,
+    "p1": 37,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 158,
+   "err_px": 120,
+   "mean": 16.0,
+   "dispersion_value": 21.46,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 21,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot: value is MEDIAN (line at 158px), not mean; Q1 8.36 (179px), Q3 29.82 (120px), IQR=21.46 used as dispersion_value; whiskers 0 to 57.09 (range, 45px). Legend says mean+-SD but plot is box-whisker; mean not readable."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+group_id,study_id,true_mean,true_dispersion,dispersion_type,unit_reported,n_analyzed,value_source,table_or_figure_id
+R00001_g04,R00001,24,25,SD,% of contralateral structure (edema-corrected),10,text,Fig. 1 legend / Results text
+R00003_g01,R00003,65.8,21.2,SD,mm3,10,text,Fig. 3 / text
+R00009_g01,R00009,95.0,7.4,SEM,mm3,6,text,Fig. 1
+R00043_g03,R00043,206,38,SD,mm3,5,text,Results text; Fig 2
+R00047_g01,R00047,93,12,SEM,mm3 (edema-corrected); also % of ipsilateral hemisphere,10,text,Results text; Fig 1-4
+R00047_g02,R00047,73,7,SEM,mm3 (edema-corrected); also % of ipsilateral hemisphere,7,text,Results text; Fig 1-4
+R00053_g01,R00053,261.3,45.8,SD,mm3,10,text,Results text; Table 1; Fig 3
+R00053_g02,R00053,216.6,73.6,SD,mm3,9,text,Results text; Table 1; Fig 4
+R00055_g01,R00055,135,31,SEM,mm3,7,text,Results text; Fig 1
+R00057_g01,R00057,166.7,21.0,SD,mm3,10,text,Abstract; Fig 1A
+R00057_g02,R00057,173.2,32.4,SD,mm3,12,text,Abstract; Fig 1A
+R00072_g01,R00072,322,111,SD,mm3,8,text,Fig. 2 (per-slice)
+R00076_g02,R00076,4.5,0.8,SD,mm3,6,text,Fig 1
+R00079_g01,R00079,44.2,13.2,SD,% of contralateral hemispheric volume,12,text,Fig 2A
+R00079_g02,R00079,32.0,16.1,SD,% of contralateral hemispheric volume,18,text,Fig 2B
+R00103_g01,R00103,223,62,SD,mm3,9,text,Results text; Fig 4
+R00150_g03,R00150,79.8,13.9,SD,mm3,8,text,Results text; Fig 1C
+R00152_g03,R00152,29.6,3.6,SD,% hemispheric lesion volume (of contralateral hemisphere),7,text,Fig 3A
+R00159_g01,R00159,258.8,14.8,SD,mm3,12,text,Results text; Fig 2
+R00159_g02,R00159,289.4,22.0,SD,mm3,12,text,Results text; Fig 2
+R00161_g01,R00161,258,55,SD,mm3,6,text,"Fig 2 (C), text 3.1"
+R00176_g01,R00176,28.1,2.2,SEM,mm3,5,text,Fig. 2A
+R00181_g01,R00181,13.1,3,SEM,"% of contralateral hemisphere (tissue loss, Swanson)",6,text,Fig 2a
+R00181_g06,R00181,16.5,3,SEM,"% of contralateral hemisphere (tissue loss, Swanson)",11,text,Fig 4a
+R00202_g01,R00202,23.8,7.7,SD,mm3,6,text,Fig 6C; text
+R00206_g01,R00206,87.4,9.4,SEM,mm3,4,text,Fig 3C; text 3.4
+R00216_g01,R00216,6.3,1.5,SEM,% of left (contralateral) hemisphere volume,12,text,Fig 3
+R00227_g01,R00227,100.8,8.2,SEM,mm3,8,text,Abstract; Fig. 1
+R00231_g01,R00231,354,283,SD,mm3,8,text,text; Fig 2C
+R00238_g01,R00238,39.0,4.9,SEM,% volume of contralateral hemisphere,9,text,Fig 7B
+R00258_g01,R00258,179,10,SEM,mm3,4,text,Fig. 1
+R00261_g01,R00261,306.5,48.5,SD,mm3,8,text,Fig. 2A; Table 1
+R00266_g01,R00266,32.6,1.9,SEM,% (lesion area / whole brain section area),15,text,Fig 1B
+R00286_g01,R00286,76,14,SEM,mm3,6,text,Fig 3
+R00286_g05,R00286,359,28,SEM,mm3,7,text,Fig 4
+R00289_g02,R00289,316.4,17.9,SEM,mm3,5,text,Fig 2D
+R00293_g02,R00293,66.43,0.38,SEM,% total area (damaged/pallid area as % of ipsilateral hemisphere volume),4,text,Fig 1
+R00375_g02,R00375,72,10,SEM,mm3,6,text,Fig 2
+R00403_g04,R00403,107.5,2.7,SEM,% of contralateral structure,9,text,Fig 4 caudate-putamen
+R00439_g03,R00439,74,6,SD,% of the hemisphere,4,text,Results text; Fig. 6E
+R00455_g04,R00455,106.5,6.0,SEM,mm3,7,text,Fig 2A
+R00455_g05,R00455,96.0,9.0,SEM,mm3,7,text,Fig 2A
+R00471_g01,R00471,104,42,SD,mm3,7,text,Fig 2A
+R00480_g01,R00480,19.3,3.5,SD,% (infarct weight / brain weight x 100),8,text,Fig 6; Table 1
+R00485_g01,R00485,28.2,8.5,SEM,mm3,7,text,Fig 3A; Table 1
+R00575_g01,R00575,77.1,19.1,SD,mm3,10,text,Fig 5A
+R00596_g01,R00596,203.3,13.41,SEM,mm3,10,text,Fig 1C
+R00616_g01,R00616,35.6,4.1,SD,percentage of the cerebral infarction area,5,text,Results text; Fig. 1A
+R00652_g01,R00652,56.45,1.55,SEM,% of the non-ischemic side (hemispheric infarct volume),6,text,Fig. 1b
+R00661_g01,R00661,24.28,11.31,SD,% infarct area of total hemispheric area,20,text,Results 2.5 / Fig. 4B
+R00663_g01,R00663,42.0,3.76,SEM,% of total area of brain section (single section 1 mm posterior to bregma),3,text,Results 3.1 / Fig. 1B
+R00684_g01,R00684,42,12,SD,% of ipsilateral hemisphere volume,6,text,Results text; Fig. 2a
+R00685_g04,R00685,40.28,3.61,SD,% contralateral hemisphere (Swanson-corrected),8,text,Fig. 4N
+R00688_g01,R00688,128.6,6.6,SEM,mm3,6,text,Fig 2A
+R00767_g01,R00767,43.5,2.7,SEM,"% of contralateral cortex (cortical infarct volume, corrected for swelling)",12,text,Fig 1d
+R00816_g01,R00816,23.08,9.39,SD,percentage of corrected infarct volume / corrected cerebral volume (%),6,text,text; Fig 3
+R00861_g02,R00861,43.9,3.1,SEM,% contralateral hemisphere,9,text,Fig 2B; text
+R00861_g03,R00861,34.9,3.9,SEM,% contralateral hemisphere,9,text,Fig 2B; text
+R00861_g06,R00861,47.16,3.54,SEM,% contralateral hemisphere,7,text,Fig 2C; text
+R00861_g07,R00861,31.48,4.31,SEM,% contralateral hemisphere,7,text,Fig 2C; text
+R00861_g10,R00861,53.7,1.6,SEM,% contralateral hemisphere,4,text,Fig 6B; text
+R00861_g11,R00861,46.3,3.3,SEM,% contralateral hemisphere,4,text,Fig 6B; text
+R00924_g02,R00924,42.6,2.2,SEM,mm3,6,text,Fig 5A
+R00938_g01,R00938,340,21,SEM,mm3,8,text,Fig 2A
+R00939_g01,R00939,341,20,SD,mm3,8,text,Fig. 3A; Results text
+R00949_g02,R00949,28.91,1.428,SEM,mm3,8,text,Fig 8
+R00951_g02,R00951,33,7,SEM,% of ipsilateral cortex (edema-corrected); Fig 2c volume in mm3 is figure only,7,text,Results text; Fig 2c
+R00972_g01,R00972,15.2,1.9,SEM,not stated,10,text,Fig 1B; Table 1
+R00972_g02,R00972,15.9,1.2,SEM,not stated,15,text,Fig 1E; Table 1
+R00981_g02,R00981,42.7,6.11,SEM,% (mean direct infarct volume),8,text,Fig 2
+R01005_g01,R01005,42.9,4.8,SD,% (infarct size; (contralateral hemisphere volume - non-infarcted ipsilateral volume)/contralateral hemisphere volume),10,text,Fig 3b
+R01024_g03,R01024,21.03,3.54,SD,"relative infarct volume (%), [RV - (LV - MV)]/RV x 100",3,text,Results text; Fig 3c
+R01051_g02,R01051,43.7,11.0,SD,%,8,text,Fig 6I
+R01051_g04,R01051,20.5,5.4,SD,%,9,text,Suppl Fig 2
+R01074_g03,R01074,84.4,3.9,SEM,mm3,9,text,Fig. 2a
+R01106_g01,R01106,20.1,2.3,SEM,mm3,9,text,Fig 3B
+R01146_g01,R01146,92,6,SEM,mm3,8,text,Fig. 2A
+R01178_g01,R01178,157,10,SEM,mm3 (corrected for edema),7,text,Fig. 2
+R01224_g01,R01224,34.9,3.7,SD,% (ipsilateral infarct volume / contralateral hemisphere volume),15,text,Fig 2 (TTC image)
+R01228_g01,R01228,37.9,6.2,SD,% of contralateral hemisphere,5,text,Fig 1A-B
+R01246_g01,R01246,22.77,0.61,SEM,"% of contralateral hemisphere, edema-corrected",29,text,Fig 1b
+R01246_g03,R01246,22.33,0.98,SEM,"% of contralateral hemisphere, edema-corrected",12,text,Fig 8b
+R01267_g01,R01267,32.96,4.52,SD,% of total volume,3,text,Fig 1b; Table 2
+R01272_g01,R01272,30.99,1.77,SEM,%,7,text,Fig 1b
+R01315_g01,R01315,45.92,4.3,SEM,corrected percent infarcted area,7,text,Fig 1C
+R01370_g03,R01370,35.64,8.93,SD,% of left (contralateral) hemisphere volume,13,text,Fig. 1B
+R01381_g01,R01381,57.9,3.7,SD,% (ipsilateral hemisphere),9,text,Fig 1A
+R01417_g01,R01417,52,12,SEM,% (infarct percentage; cumulated as percentage of total volume),12,text,Fig 1B
+R01441_g02,R01441,65.85,4.37,SD,mm3,5,text,Fig 7
+R01441_g03,R01441,37.44,3.49,SD,mm3,5,text,Fig 7
+R01534_g01,R01534,224.99,45.77,SD,mm3,8,text,Fig. 1 / text
+R01648_g01,R01648,23.13,4.26,SEM,infarct volume (%),8,text,Fig 5B
+R01723_g01,R01723,25.1,1.4,SD,%,7,text,Fig 2a
+R01723_g02,R01723,20.4,1.0,SD,%,7,text,Fig 2a
+R01723_g03,R01723,14.2,2.1,SD,%,7,text,Fig 2a
+R01732_g01,R01732,28.46,0.63,SD,mm3,40,text,Fig 3
+R01857_g01,R01857,42.55,11.43,SD,"% (corrected infarct volume, Swanson's correction)",10,text,Fig 4D
+R01900_g02,R01900,40.63,2.45,SEM,"% (corrected infarct volume, toluidine blue)",8,text,Fig. 1H-I
+R01971_g02,R01971,38.7,1.8,SEM,% of left hemisphere (infarction rate),10,text,Fig 3C
+R01986_g02,R01986,6.69,0.46,SEM,% (infarct/(contra+ipsi+infarct)),8,text,Figure 1c'

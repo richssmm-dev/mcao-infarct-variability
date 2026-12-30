@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00674",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse MCAO onion extract study with saline vehicle group, but outcomes are brain water content, Evans blue, MDA, enzymes; no infarct volume measured.",
+ "ft_where": "Methods and Results; Figs 1-5",
+ "study": {
+  "doi": "10.1016/j.nut.2012.02.017",
+  "first_author": "Hyun",
+  "year": 2013,
+  "country": "Republic of Korea",
+  "journal": "Nutrition",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

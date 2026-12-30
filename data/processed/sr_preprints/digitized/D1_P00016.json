@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00016",
+ "groups": [
+  {
+   "group_id": "P00016_g01",
+   "figure_id": "Fig 1A",
+   "panel": "pMCAO, 24 hours",
+   "image": "data/raw/preprint_figures/P00016_p05.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 879,
+    "v0": 0,
+    "p1": 433,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 722,
+   "err_px": 57,
+   "dispersion_type": "SEM",
+   "n": 5,
+   "unit": "mm3 (lesion volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "Scatter with mean and error bars; caption states mean +/- SEM, n = 5. Separate cohorts were killed at 6 h, 24 h, 2 d, 5 d and 7 d, so each is its own group; the 24 h cohort is taken as the standard timepoint, matching the main sample's convention."
+  }
+ ]
+}

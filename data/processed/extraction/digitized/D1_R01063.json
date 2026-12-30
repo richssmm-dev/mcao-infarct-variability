@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01063",
+ "groups": [
+  {
+   "group_id": "R01063_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C, MCAO/R bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01063_1C_D1.png",
+   "page": 30,
+   "calibration": {
+    "axis": "y",
+    "p0": 391,
+    "v0": 0,
+    "p1": 46,
+    "v1": 180,
+    "scale": "linear"
+   },
+   "mean_px": 87,
+   "err_px": 76,
+   "mean": 158.6,
+   "dispersion_value": 5.7,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "error bar drawn upward only"
+  },
+  {
+   "group_id": "R01063_g02",
+   "figure_id": "Fig 4C",
+   "panel": "C, MCAO/R bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01063_4C_D1.png",
+   "page": 34,
+   "calibration": {
+    "axis": "y",
+    "p0": 487,
+    "v0": 0,
+    "p1": 32,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 67,
+   "err_px": 61,
+   "mean": 184.6,
+   "dispersion_value": 2.7,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "small error bar; legend dispersion type assumed SEM per batch"
+  }
+ ]
+}

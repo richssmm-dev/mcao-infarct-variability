@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01985",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation not stated"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Age and sex given; weights and between-group comparison not reported"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "ImageJ measurement; no blinding described"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Group N given as ranges; allocated numbers, deaths and exclusions not reported"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have reported results"
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "F1 offspring analysed as independent units; litter clustering not addressed"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 0,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "bioRxiv preprint. Separate F0, F1 male and F1 female control groups."
+}

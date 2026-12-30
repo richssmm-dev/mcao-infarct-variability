@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00387",
+ "groups": [
+  {
+   "group_id": "R00387_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B (Vehicle, Total black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00387_f1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 229,
+    "v0": 0,
+    "p1": 15,
+    "v1": 45,
+    "scale": "linear"
+   },
+   "mean_px": 41,
+   "err_px": 19,
+   "mean": 39.53,
+   "dispersion_value": 4.63,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 12,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Total infarct volume (black bar) in vehicle group; n=12 from Methods; upper error bar only"
+  }
+ ]
+}

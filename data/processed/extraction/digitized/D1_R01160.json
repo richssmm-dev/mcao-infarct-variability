@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01160",
+ "groups": [
+  {
+   "group_id": "R01160_g01",
+   "figure_id": "Fig 5c (rostral)",
+   "panel": "C rostral",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01160_5C_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 245,
+    "v0": 0,
+    "p1": 24,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 92,
+   "err_px": 86,
+   "mean": 69.23,
+   "dispersion_value": 2.72,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% ischemic area",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean line and SEM bar read from scatter plot."
+  },
+  {
+   "group_id": "R01160_g02",
+   "figure_id": "Fig 5c (caudal)",
+   "panel": "C caudal",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01160_5C_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 245,
+    "v0": 0,
+    "p1": 24,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 95,
+   "err_px": 89,
+   "mean": 67.87,
+   "dispersion_value": 2.72,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% ischemic area",
+   "confidence_0_to_1": 0.65,
+   "note": "Mean line and SEM bar read from scatter plot."
+  }
+ ]
+}

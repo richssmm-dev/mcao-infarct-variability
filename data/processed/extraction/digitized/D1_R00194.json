@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00194",
+ "groups": [
+  {
+   "group_id": "R00194_g01",
+   "figure_id": "Fig 2A",
+   "panel": "A transient vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00194_f2a_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 458,
+    "v0": 0,
+    "p1": 62,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 255,
+   "err_px": 229,
+   "mean": 128.2,
+   "dispersion_value": 16.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "baseline 0"
+  },
+  {
+   "group_id": "R00194_g02",
+   "figure_id": "Fig 2A",
+   "panel": "A permanent vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00194_f2a_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 458,
+    "v0": 0,
+    "p1": 62,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 136,
+   "err_px": 82,
+   "mean": 203.3,
+   "dispersion_value": 34.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "baseline 0"
+  }
+ ]
+}

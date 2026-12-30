@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00949",
+ "groups": [
+  {
+   "group_id": "R00949_g02",
+   "figure_id": "Fig 8",
+   "image": "fig_R00949_V.png",
+   "calibration": {
+    "p0": 709,
+    "v0": 0,
+    "p1": 107,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 274,
+   "err_px": 253,
+   "mean": 28.9,
+   "dispersion_value": 1.4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "err bar assumed upper cap; dispersion = cap minus mean"
+  }
+ ]
+}

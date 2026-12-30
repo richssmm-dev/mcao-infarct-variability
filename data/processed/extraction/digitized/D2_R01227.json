@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01227",
+ "groups": [
+  {
+   "group_id": "R01227_g01",
+   "figure_id": "Fig 6B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01227_Fig6z_D2.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 246,
+    "v0": 0,
+    "p1": 59,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 125,
+   "err_px": 117,
+   "mean": 32.35,
+   "dispersion_value": 2.14,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "Ischemic Area (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle bar (second bar, grey); error bar drawn upward only; baseline zero."
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "batch": "pk_P00191",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00191",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "nylon filament",
+   "occlusion_duration_min": 120,
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO/R",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "unit_reported": "cerebral infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00192",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "MCAO",
+   "occlusion_duration_min": 180,
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO",
+     "control_type": "untreated MCAO",
+     "infarct_mean": 37.21,
+     "dispersion_value": 0.77,
+     "dispersion_type": "SEM",
+     "unit_reported": "% (infarct area / total brain area)",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 1B",
+     "table_or_figure_id": "Fig 1B",
+     "ambiguity_flag": "a dispersion of 0.77 on a mean of 37.21 is implausibly tight for a control group; confirm against Fig 1B and against the treated group's 29.67 +/- 5.2 before use"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00193",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Treadmill exercise and cognitive function study; infarct area appears only in citations, not measured for any group"
+  },
+  {
+   "screen_id": "P00194",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "MCAO",
+   "occlusion_duration_min": 60,
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "M + 21% O2 (room air)",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarction",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00195",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "MCAO",
+   "anesthetic_agent": "pentobarbital sodium",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAO + AAV-sh-ctr",
+     "control_type": "vehicle",
+     "unit_reported": "cerebral infarction area",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "dispersion not declared in the text"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00196",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "No infarct volume or area quantified; the brain measure is the right/left brain weight ratio at 28 days, an atrophy measure, not an infarct volume"
+  },
+  {
+   "screen_id": "P00197",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC and MRI",
+   "groups": [
+    {
+     "group_label": "vehicle",
+     "control_type": "vehicle",
+     "n_analyzed": 6,
+     "unit_reported": "infarction size over 6 coronal sections",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "TTC at 3 days with n = 6; MRI infarct volume tracked at 1, 3 and 7 days with n = 4. Take the TTC panel"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00198",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "MCAO",
+   "anesthetic_agent": "pentobarbital",
+   "infarct_method": "TTC",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "MCAO model",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 6,
+     "unit_reported": "cerebral infarction volume",
+     "value_source": "figure",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00199",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "nylon thread with silicone tip",
+   "occlusion_duration_min": 120,
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "ischaemia 2 h",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "dispersion not declared in the text"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00200",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "nylon filament",
+   "occlusion_duration_min": 120,
+   "infarct_method": "TTC",
+   "edema_correction": "yes",
+   "assessment_timepoint_h": 24,
+   "groups": [
+    {
+     "group_label": "tMCAO (no alcohol)",
+     "control_type": "untreated MCAO",
+     "unit_reported": "% of non-ischaemic hemisphere (oedema-corrected)",
+     "value_source": "figure",
+     "dispersion_type": "SEM",
+     "note": "long-term alcohol is the exposure; the plain tMCAO arm is the control"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00201",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "sex": "male",
+   "weight_g": "230-260",
+   "age_weeks": 7,
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture (Longa)",
+   "occlusion_duration_min": 90,
+   "anesthetic_agent": "chloral hydrate",
+   "infarct_method": "MRI T2WI",
+   "groups": [
+    {
+     "group_label": "M (MCAO) group, day 1",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 5,
+     "infarct_mean": 0.33,
+     "dispersion_value": 0.069,
+     "dispersion_type": "SEM",
+     "unit_reported": "lesion volume ratio",
+     "value_source": "text",
+     "page_or_section": "Results; Fig on lesion volume ratios",
+     "note": "lesion volume measured at 1, 7 and 14 days; the day 1 value is taken"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00202",
+   "eligible": true,
+   "species": "rat",
+   "strain": "Sprague-Dawley",
+   "sex": "male",
+   "weight_g": "300-350",
+   "permanence": "transient",
+   "occlusion_method": "monofilament",
+   "anesthetic_agent": "sevoflurane",
+   "groups": [
+    {
+     "group_label": "control diet, no physical activity",
+     "control_type": "untreated MCAO",
+     "unit_reported": "infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "SEM"
+    }
+   ]
+  }
+ ]
+}

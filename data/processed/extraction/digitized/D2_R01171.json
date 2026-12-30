@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01171",
+ "groups": [
+  {
+   "group_id": "R01171_g01",
+   "figure_id": "Fig 1d",
+   "panel": "d (hemisphere)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01171_Fig1_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 482,
+    "v0": 0,
+    "p1": 314,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 393.5,
+   "err_px": 389.2,
+   "mean": 52.68,
+   "dispersion_value": 2.56,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct area (hemisphere, % of contralateral)",
+   "confidence_0_to_1": 0.75,
+   "note": "WT = left (finer checker) bar of Hemisphere cluster; cortex (~58) and striatum (~74) bars also present, hemisphere chosen as total infarct."
+  },
+  {
+   "group_id": "R01171_g02",
+   "figure_id": "Fig 5d",
+   "panel": "d (hemisphere)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01171_Fig5_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 449.5,
+    "v0": 0,
+    "p1": 311.75,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 358.2,
+   "err_px": 353.5,
+   "mean": 53.02,
+   "dispersion_value": 2.73,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct area (hemisphere, % of contralateral)",
+   "confidence_0_to_1": 0.75,
+   "note": "WT = left bar of Hemisphere cluster; cortex (~52) and striatum (~66) also present, hemisphere chosen as total infarct."
+  }
+ ]
+}

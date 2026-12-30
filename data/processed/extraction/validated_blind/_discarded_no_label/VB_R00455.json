@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00455",
+ "groups": [
+  {
+   "group_id": "R00455_g04",
+   "figure_id": "Fig 2A",
+   "image": "fig_R00455_g04_V.png",
+   "calibration": {
+    "p0": 634,
+    "v0": 0,
+    "p1": 94,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 226,
+   "err_px": 210,
+   "mean": 105.8,
+   "dispersion_value": 4.1,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "group_label blank; took 4th bar in order (first black bar of 28-day survival); error bar upper cap"
+  }
+ ]
+}

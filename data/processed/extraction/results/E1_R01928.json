@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01928",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO study with sham, MCAO and sh-NC groups, but outcomes are mNSS, Morris water maze, cytokines, MDA/CAT; no infarct volume reported.",
+ "ft_where": "Results sections 1, 3, 4; Figs 1, 3, 4",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "yes",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "yes",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "yes",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

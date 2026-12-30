@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00781",
+ "groups": [
+  {
+   "group_id": "R00781_g01",
+   "figure_id": "Fig 1G",
+   "panel": "WT -RSG (vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00781_1G_D1z.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 960,
+    "v0": 0,
+    "p1": 55,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 153,
+   "err_px": 98,
+   "mean": 17.83,
+   "dispersion_value": 1.22,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero. Legend states n=16/group (batch says 6); error-bar type not stated in legend."
+  }
+ ]
+}

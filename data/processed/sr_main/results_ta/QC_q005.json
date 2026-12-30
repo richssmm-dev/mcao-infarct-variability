@@ -1,0 +1,77 @@
+{
+ "label": "QC:q005@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00101",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photochemical thrombotic occlusion, not filament MCAO"
+  },
+  {
+   "id": "R00318",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Fetal sheep only"
+  },
+  {
+   "id": "R00334",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia"
+  },
+  {
+   "id": "R00337",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombosis model"
+  },
+  {
+   "id": "R00395",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Retinal injury only, no brain tissue assessed"
+  },
+  {
+   "id": "R00598",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Lung injury outcomes only, no brain outcome"
+  },
+  {
+   "id": "R00780",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Arthritis outcomes only, no brain outcome"
+  },
+  {
+   "id": "R01025",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Bladder function outcomes only, no brain tissue"
+  },
+  {
+   "id": "R01128",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Book chapter"
+  },
+  {
+   "id": "R01135",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Book chapter"
+  },
+  {
+   "id": "R01154",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombotic ischaemia model"
+  },
+  {
+   "id": "R01748",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Myocardial outcomes only, no brain tissue assessed"
+  }
+ ]
+}

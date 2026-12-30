@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00165",
+ "groups": [
+  {
+   "group_id": "R00165_g01",
+   "figure_id": "Fig 1B",
+   "panel": "Model (vehicle)",
+   "image": "data/raw/pdf_pages/fig_R00165_f1b_D1.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 815,
+    "v0": 0,
+    "p1": 300,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 303,
+   "err_px": 213,
+   "mean": 139.2,
+   "dispersion_value": 24.5,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": null,
+   "unit": "axis 'Infarct volume' 0-180 (units not stated)",
+   "confidence_0_to_1": 0.4,
+   "note": "Axis is labelled Infarct volume with no unit, values up to 180, yet Methods say percentage of ipsilateral hemisphere; tick labels near the top are garbled (180,100,140). Calibrated on ticks 0 and 140 (tick 20 spacing ~74 px). Methods say data are mean+-s (SD). Low-resolution scan, n not stated in figure."
+  }
+ ]
+}

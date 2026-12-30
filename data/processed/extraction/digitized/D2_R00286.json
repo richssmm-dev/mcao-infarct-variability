@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00286",
+ "groups": [
+  {
+   "group_id": "R00286_g03",
+   "figure_id": "Fig 3",
+   "panel": "180 min vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00286_f3a_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 429,
+    "v0": 0,
+    "p1": 69,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 184,
+   "err_px": 162,
+   "mean": 68.06,
+   "dispersion_value": 6.11,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00286_g04",
+   "figure_id": "Fig 3",
+   "panel": "240 min vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00286_f3a_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 429,
+    "v0": 0,
+    "p1": 69,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 144,
+   "err_px": 119,
+   "mean": 79.17,
+   "dispersion_value": 6.94,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00286_g07",
+   "figure_id": "Fig 4",
+   "panel": "240 min control, total damage (core+penumbra) bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00286_f4_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 586,
+    "v0": 0,
+    "p1": 99,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 99,
+   "err_px": 70,
+   "mean": 400,
+   "dispersion_value": 23.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Primary = total (core+penumbra). Control necrosis (core) bar: mean 297.3, SEM 29.6 (bar top px 224, err px 188)."
+  }
+ ]
+}

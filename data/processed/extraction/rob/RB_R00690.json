@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00690",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation to anaesthetic groups not described; post-hoc analysis."
+  },
+  "baseline_characteristics": {
+   "judgement": "high",
+   "support": "\"Minor differences\" in pO2, pCO2 and blood pressure between isoflurane and halothane groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Damaged area calculated \"with the investigation made blindly\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths and exclusions not mentioned in the pooled cohort."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described flow parameters, infarct size and edema are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Post-hoc pooling of control rats from multiple, mostly unpublished pilot studies."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Volatile anaesthetic with 70% N2O. Bimodal cortical infarct distribution affects control variability."
+}

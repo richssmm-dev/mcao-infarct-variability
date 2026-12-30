@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01240",
+ "groups": [
+  {
+   "group_id": "R01240_g02",
+   "figure_id": "Fig 5A (I/R24h bar)",
+   "panel": "A I/R24h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01240_5A_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 733,
+    "v0": 0,
+    "p1": 148,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 293,
+   "err_px": 199,
+   "mean": 26.32,
+   "dispersion_value": 5.63,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "infarct size (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; error bar upper end only; type not stated in legend (text mentions S.D. rats only)."
+  },
+  {
+   "group_id": "R01240_g03",
+   "figure_id": "Fig 5A (I/R12h bar)",
+   "panel": "A I/R12h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01240_5A_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 733,
+    "v0": 0,
+    "p1": 148,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 386,
+   "err_px": 322,
+   "mean": 20.76,
+   "dispersion_value": 3.83,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "infarct size (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; error bar upper end only; type not stated in legend (text mentions S.D. rats only)."
+  },
+  {
+   "group_id": "R01240_g04",
+   "figure_id": "Fig 5A (I/R6h bar)",
+   "panel": "A I/R6h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01240_5A_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 733,
+    "v0": 0,
+    "p1": 148,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 560,
+   "err_px": 482,
+   "mean": 10.35,
+   "dispersion_value": 4.67,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "infarct size (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; error bar upper end only; type not stated in legend (text mentions S.D. rats only)."
+  },
+  {
+   "group_id": "R01240_g05",
+   "figure_id": "Fig 5A (I/R0h bar)",
+   "panel": "A I/R0h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01240_5A_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 733,
+    "v0": 0,
+    "p1": 148,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 659,
+   "err_px": 628,
+   "mean": 4.427,
+   "dispersion_value": 1.86,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "infarct size (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; error bar upper end only; type not stated in legend (text mentions S.D. rats only)."
+  }
+ ]
+}

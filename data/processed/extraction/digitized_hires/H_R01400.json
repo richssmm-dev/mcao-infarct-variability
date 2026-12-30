@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01400",
+ "groups": [
+  {
+   "group_id": "R01400_g01",
+   "figure_id": "Fig 10B",
+   "image": "fig_R01400_full.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 112.3,
+    "v0": 0,
+    "p1": 34.3,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 47.8,
+   "err_px": 44.0,
+   "mean": 33.08,
+   "dispersion_value": 1.95,
+   "dispersion_type": "error bar (upper cap)",
+   "px_per_errorbar": 3.8,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": true,
+   "note": "Source is a native raster figure (not a PDF); 600 dpi rendering adds no resolution, so pixel positions were measured by intensity analysis on the original image (line-centre convention for ticks, bar top and cap). MCAO+RA red bar; bar only ~3.8 px, below the ~4 px threshold, so dispersion is uncertain (+/-0.5 px = +/-0.25 units)."
+  }
+ ]
+}

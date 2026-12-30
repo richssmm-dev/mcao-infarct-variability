@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01696",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"A total of 240 rats were randomized into four groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Physiological indices including blood pressure, temperature, gases: \"No difference was observed between the four groups\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of the assignment step not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "MCAO model established \"by researchers blinded to experimental grouping\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described how animals were picked for each assay."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct analysed \"by operator blinded to groups\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "MCAO group: \"18 rats were dead and 2 rats were excluded\"."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Methods say MRI infarct size was analysed, but no MRI results are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Infarct n = 10 per group stated, but ANOVA F(3,20) implies 24 animals in total."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Pentobarbital anaesthesia. Methods describe suture from left CCA after exposing right CCA. Exclusion reasons not explicitly stated."
+}

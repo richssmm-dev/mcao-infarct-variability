@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01877",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation method or randomisation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 10-12 weeks, 27-30 g; group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Only SPF housing stated."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "n = 12 behaviour, n = 6 infarct; subset selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths, exclusions and allocated numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results presented for described outcomes, including infarct volume and brain oedema."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct volume measured by MRI and TTC; which one gives the plotted values is unclear."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Ischaemia shortened to 50 min in rHMGB1 experiments to improve survival; mortality numbers not reported."
+}

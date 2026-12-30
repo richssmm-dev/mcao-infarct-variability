@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00440",
+ "groups": [
+  {
+   "group_id": "R00440_g01",
+   "figure_id": "Fig 4 bar graph (labelled B on image, C in legend)",
+   "image": "fig_R00440_g01_H2.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 233,
+    "v0": 80,
+    "p1": 414,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 252,
+   "err_px": 211,
+   "mean": 77.9,
+   "dispersion_value": 4.53,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 41,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Outer edge of cap used; low-res raster. Dispersion 4.5 vs previous 4.75 (slightly smaller)."
+  }
+ ]
+}

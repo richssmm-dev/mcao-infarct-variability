@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01986",
+ "groups": [
+  {
+   "group_id": "R01986_g02",
+   "figure_id": "Fig 1c'",
+   "image": "fig_R01986_g02_V.png",
+   "calibration": {
+    "p0": 745,
+    "v0": 0,
+    "p1": 228,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 512,
+   "err_px": 474,
+   "mean": 6.76,
+   "dispersion_value": 1.76,
+   "unit": "%",
+   "confidence_0_to_1": 0.8,
+   "note": "Box-and-whisker plot (Stroke females, first box); value is the median line. Box Q3 7.86, Q1 5.48, whiskers 8.33-4.90. dispersion_value = IQR/1.35 (SD-equivalent); n points visible ~8."
+  }
+ ]
+}

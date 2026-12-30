@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00685",
+ "groups": [
+  {
+   "group_id": "R00685_g04",
+   "figure_id": "Fig. 4N",
+   "image": "fig_R00685_g04_V.png",
+   "calibration": {
+    "p0": 572,
+    "v0": 0,
+    "p1": 65,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 165,
+   "err_px": 128,
+   "mean": 40.1,
+   "dispersion_value": 3.7,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "WT bar; error bar assumed upper whisker (SEM/SD unknown)"
+  }
+ ]
+}

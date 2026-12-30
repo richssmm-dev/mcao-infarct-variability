@@ -1,0 +1,55 @@
+{
+ "screen_id": "P00089",
+ "groups": [
+  {
+   "group_id": "P00089_g01",
+   "figure_id": "Fig 6C",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00089_p26.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 1641,
+    "v0": 0,
+    "p1": 1152,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "median_px": 1309,
+   "q1_px": 1338,
+   "q3_px": 1276,
+   "lo_px": 1353,
+   "hi_px": 1265,
+   "dispersion_type": "IQR (box plot)",
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Figure 6C is a box plot, not a bar with whiskers: no mean and no SD are drawn, so the five-number summary is recorded as it appears. Cross-check: the caption states 27.2% for the MCAO group and the median line reads 27.2. Panel A (n = 15) is the behavioural measure; the TTC panels use n = 5."
+  },
+  {
+   "group_id": "P00089_g02",
+   "figure_id": "Fig 6C",
+   "panel": "MCAO + DMSO",
+   "image": "data/raw/preprint_figures/P00089_p26.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 1641,
+    "v0": 0,
+    "p1": 1152,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "median_px": 1317,
+   "q1_px": 1341,
+   "q3_px": 1285,
+   "lo_px": 1353,
+   "hi_px": 1272,
+   "dispersion_type": "IQR (box plot)",
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Vehicle control. The caption states 25.1% for this group but the median line reads 26.5, while for the MCAO group the caption's 27.2% and the median 27.16 agree almost exactly. The caption is most likely quoting means, which for this group sits below the median - a left-skewed distribution. Flagged for D2."
+  }
+ ]
+}

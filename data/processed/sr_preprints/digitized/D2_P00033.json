@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00033",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00033_g01",
+   "figure_id": "Fig 7b",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00033_p46.png",
+   "page": 46,
+   "calibration": {
+    "axis": "y",
+    "p0": 695.5,
+    "v0": 0,
+    "p1": 355.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 436,
+   "err_px": 64.5,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Second reading. Six arms: sham, MCAO, edaravone and three TSPN doses; the plain MCAO bar is the control. The caption gives n = 6 and means plus or minus SD. Ticks at 355.5, 440.5, 525.5, 611 and 695.5, eighty-five pixels per fifteen per cent. The row profile separates the hash marks above the bar from the error cap at 371.5 and the bar top at 436. The whole figure and its caption appear twice on this page, identical both times."
+  }
+ ]
+}

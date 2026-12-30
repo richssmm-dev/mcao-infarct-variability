@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00612",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Rats were randomly divided'; method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "'adult (280–300 g) male Sprague-Dawley rats'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'All data were analyzed in a blinded manner.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mortality 14% to 18% per group; replacement and allocation of 160 rats not accounted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, blood gases in supplement."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Identical means, F statistics across supposedly separate experiments suggest reused control and treatment data."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "MCAO anaesthetic not reported. Rats came from two suppliers (USA and China)."
+}

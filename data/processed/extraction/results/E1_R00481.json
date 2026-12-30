@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00481",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 30 min filament MCAO with vehicle control, but outcomes are cell counts and western blots; no infarct volume or size reported.",
+ "ft_where": "Results; Figs 1-5",
+ "study": {
+  "doi": "10.1038/jcbfm.2009.228",
+  "first_author": "Zhang",
+  "year": 2010,
+  "country": "China",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "NBRP of China (2006CB504100, 2006CB943702), NSF of China (30770660), SMF (04DZ14005, 07DZ14005)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

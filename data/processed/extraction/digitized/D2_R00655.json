@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00655",
+ "groups": [
+  {
+   "group_id": "R00655_g01",
+   "figure_id": "Fig 10A",
+   "panel": "infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00655_f10A_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 423,
+    "v0": 0,
+    "p1": 117,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 194,
+   "err_px": 182,
+   "mean": 37.42,
+   "dispersion_value": 1.96,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% (infarct volume)",
+   "confidence_0_to_1": 0.8,
+   "note": "Image upscaled 4x before gridding; vehicle bar of Fig 10A; error bar type not given in figure (unclear); bar from zero baseline."
+  }
+ ]
+}

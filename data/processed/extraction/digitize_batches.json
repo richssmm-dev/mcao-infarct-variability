@@ -1,0 +1,3776 @@
+{
+ "D1_main_001": [
+  {
+   "screen_id": "R01857",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01857.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01857.pdf",
+   "groups": [
+    {
+     "group_id": "R01857_g02",
+     "group_label": "Longa: temporary CCA ligation + short-tip filament, 60 min fMCAo",
+     "figure_id": "Fig 4D (and 4C mm3)",
+     "unit_reported": "% (corrected infarct volume, Swanson's correction)",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p13 Fig 4"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01857.json"
+  },
+  {
+   "screen_id": "R01860",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01860.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01860.pdf",
+   "groups": [
+    {
+     "group_id": "R01860_g01",
+     "group_label": "MCAO model group, no treatment (restrained only), TTC at end of 7-day intervention",
+     "figure_id": "Fig 2B",
+     "unit_reported": "% (infarct volume / whole brain volume)",
+     "n_analyzed": "9",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p4 Fig 2B; p3 methods"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01860.json"
+  },
+  {
+   "screen_id": "R01868",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01868",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01868_PMC11720997.txt",
+   "groups": [
+    {
+     "group_id": "R01868_g01",
+     "group_label": "MCAO model group (vehicle) 72 h TTC",
+     "figure_id": "Fig 2C",
+     "unit_reported": "%",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results, EA Attenuated Ischemic Injury"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01868.json"
+  },
+  {
+   "screen_id": "R01869",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01869.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01869.pdf",
+   "groups": [
+    {
+     "group_id": "R01869_g01",
+     "group_label": "MCAO/R + empty vector lentivirus, TTC",
+     "figure_id": "Fig 7C",
+     "unit_reported": "%",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p10 Fig 7C; p6 Results"
+    },
+    {
+     "group_id": "R01869_g02",
+     "group_label": "MCAO/R untreated (no vector) TTC",
+     "figure_id": "Fig 7C",
+     "unit_reported": "%",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p10 Fig 7C; p6 Results"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01869.json"
+  }
+ ],
+ "D1_main_002": [
+  {
+   "screen_id": "R01872",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01872.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01872.pdf",
+   "groups": [
+    {
+     "group_id": "R01872_g01",
+     "group_label": "MCAO/R + 0.1% DMSO vehicle, 7 d, TTC",
+     "figure_id": "Fig 6C",
+     "unit_reported": "infarct area/total area (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p9 (Fig 6C); methods p4"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01872.json"
+  },
+  {
+   "screen_id": "R01873",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01873",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01873_PMC11771350.txt",
+   "groups": [
+    {
+     "group_id": "R01873_g01",
+     "group_label": "vehicle, MCAO at ZT4-7 (daytime), 24 h MRI",
+     "figure_id": "Fig 1A / 1D",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results; Fig 1"
+    },
+    {
+     "group_id": "R01873_g02",
+     "group_label": "vehicle, MCAO at ZT13-16 (night), 24 h MRI",
+     "figure_id": "Fig 1D",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results; Fig 1D"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01873.json"
+  },
+  {
+   "screen_id": "R01874",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01874.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01874.pdf",
+   "groups": [
+    {
+     "group_id": "R01874_g01",
+     "group_label": "MCAO untreated, 72 h TTC",
+     "figure_id": "Fig 1E",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p4"
+    },
+    {
+     "group_id": "R01874_g02",
+     "group_label": "MCAO + sham electroacupuncture (tail root), 72 h TTC",
+     "figure_id": "Fig 1E",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p4"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01874.json"
+  },
+  {
+   "screen_id": "R01883",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01883",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01883_PMC11855186.txt",
+   "groups": [
+    {
+     "group_id": "R01883_g01",
+     "group_label": "MCAo 1 h + 24 h reperfusion, untreated, TTC",
+     "figure_id": "Fig 3B",
+     "unit_reported": "corrected infarct volume ratio to contralateral hemisphere",
+     "n_analyzed": "2",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods (in vivo); Results 2.2"
+    },
+    {
+     "group_id": "R01883_g02",
+     "group_label": "MCAo 90 min + 24 h reperfusion, untreated, TTC",
+     "figure_id": "Fig 3B",
+     "unit_reported": "corrected infarct volume ratio to contralateral hemisphere",
+     "n_analyzed": "2",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods (in vivo); Results 2.2"
+    },
+    {
+     "group_id": "R01883_g03",
+     "group_label": "MCAo 2 h + 24 h reperfusion, untreated, TTC",
+     "figure_id": "Fig 3B",
+     "unit_reported": "corrected infarct volume ratio to contralateral hemisphere",
+     "n_analyzed": "2",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods (in vivo); Results 2.2"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01883.json"
+  }
+ ],
+ "D1_main_003": [
+  {
+   "screen_id": "R01885",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01885.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01885.pdf",
+   "groups": [
+    {
+     "group_id": "R01885_g01",
+     "group_label": "Vehicle (saline + 10% DMSO) 72 h TTC",
+     "figure_id": "Fig 1c",
+     "unit_reported": "Infarction volume (%)",
+     "n_analyzed": "8",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p5 (Fig 1), p3 (Methods)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01885.json"
+  },
+  {
+   "screen_id": "R01890",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01890",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01890_PMC12637104.txt",
+   "groups": [
+    {
+     "group_id": "R01890_g01",
+     "group_label": "M (MCAO, untreated) TTC",
+     "figure_id": "Fig 2B",
+     "unit_reported": "percentage of cerebral infarction area (infarct area / total brain area x 100%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "Results 3.2; Methods 2.2, 2.7"
+    },
+    {
+     "group_id": "R01890_g02",
+     "group_label": "MCAO + control mimic (negative control adenovirus) TTC",
+     "figure_id": "Fig 2B",
+     "unit_reported": "percentage of cerebral infarction area (infarct area / total brain area x 100%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "Results 3.2; Methods 2.2, 2.3"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01890.json"
+  },
+  {
+   "screen_id": "R01894",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01894",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01894_PMC12101888.txt",
+   "groups": [
+    {
+     "group_id": "R01894_g01",
+     "group_label": "pooled vehicle controls (caADAMTS13, TNK, r-tPA vehicles) 24 h MRI lesion volume",
+     "figure_id": "Fig 2C",
+     "unit_reported": "",
+     "n_analyzed": "19",
+     "dispersion_type": "SD",
+     "page_or_section": "Results"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01894.json"
+  },
+  {
+   "screen_id": "R01895",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01895",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01895_PMC12289824.txt",
+   "groups": [
+    {
+     "group_id": "R01895_g01",
+     "group_label": "MCAO + saline, 24 h TTC infarction area",
+     "figure_id": "Fig 2b",
+     "unit_reported": "",
+     "n_analyzed": "12",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: Evaluation of the Neurological Protection"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01895.json"
+  }
+ ],
+ "D1_main_004": [
+  {
+   "screen_id": "R01901",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01901",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_pmc/R01901_PMC13211827.txt",
+   "groups": [
+    {
+     "group_id": "R01901_g01",
+     "group_label": "tMCAO (no exercise)",
+     "figure_id": "Fig. 1B (T2WI infarct volume, tMCAO group)",
+     "unit_reported": "",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results section 1; Figure 1 legend"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01901.json"
+  },
+  {
+   "screen_id": "R01902",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01902",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01902_PMC12043492.txt",
+   "groups": [
+    {
+     "group_id": "R01902_g02",
+     "group_label": "Iso Ab (isotype IgG)",
+     "figure_id": "Fig. 1c",
+     "unit_reported": "% infarct area / total brain",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "Results section 1"
+    },
+    {
+     "group_id": "R01902_g03",
+     "group_label": "MCAO/R (DPBS)",
+     "figure_id": "Fig. 3b",
+     "unit_reported": "MRI infarction area",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results MRI section"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01902.json"
+  },
+  {
+   "screen_id": "R01908",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01908.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01908.pdf",
+   "groups": [
+    {
+     "group_id": "R01908_g01",
+     "group_label": "I/R group, saline vehicle iv, 24 h TTC",
+     "figure_id": "Fig 1D",
+     "unit_reported": "infarct area (%)",
+     "n_analyzed": "8",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p2-3 (Methods), p3 Fig 1"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01908.json"
+  },
+  {
+   "screen_id": "R01910",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01910.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01910.pdf",
+   "groups": [
+    {
+     "group_id": "R01910_g01",
+     "group_label": "MCAO + saline, experiment 1 (Kir dose-response), TTC day 7",
+     "figure_id": "Fig 1B",
+     "unit_reported": "infarction volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p6-7 methods; p25 Fig 1"
+    },
+    {
+     "group_id": "R01910_g02",
+     "group_label": "MCAO + saline, experiment 2 (ITSA-1/SAHA), TTC day 7",
+     "figure_id": "Fig 5B",
+     "unit_reported": "cerebral infarct volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p14 text; p29 Fig 5"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01910.json"
+  }
+ ],
+ "D1_main_005": [
+  {
+   "screen_id": "R01911",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01911",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01911_PMC12134340.txt",
+   "groups": [
+    {
+     "group_id": "R01911_g01",
+     "group_label": "MCAO model group (24 h), TTC",
+     "figure_id": "Fig 2C",
+     "unit_reported": "infarct volume ratio",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "Results; Methods (Model establishment, Cerebral infarction volume assessment)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01911.json"
+  },
+  {
+   "screen_id": "R01912",
+   "source": "",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01912_PMC12599254.txt",
+   "groups": [
+    {
+     "group_id": "R01912_g01",
+     "group_label": "NS (saline) group, MCAO, 24 h TTC",
+     "figure_id": "Fig 6C",
+     "unit_reported": "infarct volume percentage (total infarct volume / total brain volume x 100)",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Methods; Results (Elevated plasma PAGln aggravates brain infarction)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01912.json"
+  },
+  {
+   "screen_id": "R01913",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01913.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01913.pdf",
+   "groups": [
+    {
+     "group_id": "R01913_g01",
+     "group_label": "tMCAO + 0.5% CMC-Na vehicle, 72 h TTC",
+     "figure_id": "Fig 2a",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p8 (Fig 2); p2-3 methods"
+    },
+    {
+     "group_id": "R01913_g02",
+     "group_label": "dMCAO (permanent distal electrocoagulation) vehicle, 72 h TTC",
+     "figure_id": "Fig 3a",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p9 (Fig 3); p3 methods"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01913.json"
+  },
+  {
+   "screen_id": "R01917",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01917",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01917_PMC12174416.txt",
+   "groups": [
+    {
+     "group_id": "R01917_g01",
+     "group_label": "water gavage control, 72 h cresyl violet",
+     "figure_id": "Fig 4A",
+     "unit_reported": "% of hemisphere volume",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: Cerebral I/R injury; Methods: Cresyl violet"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01917.json"
+  }
+ ],
+ "D1_main_006": [
+  {
+   "screen_id": "R01918",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01918.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01918.pdf",
+   "groups": [
+    {
+     "group_id": "R01918_g01",
+     "group_label": "untreated I/R group, 24 h TTC",
+     "figure_id": "Fig 1 (infarct volume panel)",
+     "unit_reported": "% (infarct volume / whole brain volume x 100)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p3-4: Methods, Results, Fig 1"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01918.json"
+  },
+  {
+   "screen_id": "R01921",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01921.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01921.pdf",
+   "groups": [
+    {
+     "group_id": "R01921_g01",
+     "group_label": "model group (MCAO/R, no intervention), TTC after 3-day intervention",
+     "figure_id": "Fig 2",
+     "unit_reported": "% (contralateral hemisphere volume - non-infarcted ipsilateral volume)/contralateral volume",
+     "n_analyzed": "4",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p3-6"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01921.json"
+  },
+  {
+   "screen_id": "R01925",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01925.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01925.pdf",
+   "groups": [
+    {
+     "group_id": "R01925_g01",
+     "group_label": "tMCAO/R + shNC AAV9 (control virus), 24 h TTC",
+     "figure_id": "Fig 2E-F",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p2-4, 6"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01925.json"
+  },
+  {
+   "screen_id": "R01927",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs_oa/R01927.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs_oa/R01927.pdf",
+   "groups": [
+    {
+     "group_id": "R01927_g01",
+     "group_label": "MCAO untreated, MRI day 7",
+     "figure_id": "Fig 2B",
+     "unit_reported": "cerebral infarct volume (axis unit not stated; ~20-32)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p6"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01927.json"
+  }
+ ],
+ "D1_main_007": [
+  {
+   "screen_id": "R01929",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01929.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01929.pdf",
+   "groups": [
+    {
+     "group_id": "R01929_g01",
+     "group_label": "PMCAO + saline, 24 h TTC",
+     "figure_id": "Fig. 1C",
+     "unit_reported": "infarct volume ratio (%) = infarct area / total brain area x 100",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.3 (Methods), p.5-6 (Results, Fig 1 legend)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01929.json"
+  },
+  {
+   "screen_id": "R01933",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01933.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01933.pdf",
+   "groups": [
+    {
+     "group_id": "R01933_g01",
+     "group_label": "MCAO + empty lentivirus vector (oe-NC), 90 min, 72 h TTC",
+     "figure_id": "Fig 1A (bar chart)",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-5"
+    },
+    {
+     "group_id": "R01933_g02",
+     "group_label": "MCAO untreated (no vector), 90 min, 72 h TTC",
+     "figure_id": "Fig 1A (bar chart)",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-5"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01933.json"
+  },
+  {
+   "screen_id": "R01934",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01934.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01934.pdf",
+   "groups": [
+    {
+     "group_id": "R01934_g01",
+     "group_label": "MCAO untreated, 1 h filament, MRI day 2",
+     "figure_id": "Fig 1d (yellow bars, day 2)",
+     "unit_reported": "infarct volume ratio (%)",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-3"
+    },
+    {
+     "group_id": "R01934_g02",
+     "group_label": "MCAO untreated, 1 h filament, MRI day 4",
+     "figure_id": "Fig 1d (yellow bars, day 4)",
+     "unit_reported": "infarct volume ratio (%)",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-3"
+    },
+    {
+     "group_id": "R01934_g03",
+     "group_label": "MCAO untreated, 1 h filament, MRI day 7",
+     "figure_id": "Fig 1d (yellow bars, day 7)",
+     "unit_reported": "infarct volume ratio (%)",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-3"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01934.json"
+  },
+  {
+   "screen_id": "R01935",
+   "source": "",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01935_PMC12351801.txt",
+   "groups": [
+    {
+     "group_id": "R01935_g01",
+     "group_label": "CKIIa-miR-141/200c double transgenic, oil vehicle, 1 h MCAO, 24 h TTC",
+     "figure_id": "Fig 3a",
+     "unit_reported": "",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "Results; Methods"
+    },
+    {
+     "group_id": "R01935_g02",
+     "group_label": "CKIIa-miR-181a/b-1 double transgenic, oil vehicle, 1 h MCAO, 24 h TTC",
+     "figure_id": "Fig 4a",
+     "unit_reported": "",
+     "n_analyzed": "7",
+     "dispersion_type": "SD",
+     "page_or_section": "Results; Methods"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01935.json"
+  }
+ ],
+ "D1_main_008": [
+  {
+   "screen_id": "R01937",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01937.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01937.pdf",
+   "groups": [
+    {
+     "group_id": "R01937_g01",
+     "group_label": "MCAO/R + LV-NC (lentiviral negative control), 60 min, 72 h TTC",
+     "figure_id": "Fig 1D",
+     "unit_reported": "infarct volume (%), percentage of ipsilateral hemisphere area",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p.2, 5"
+    },
+    {
+     "group_id": "R01937_g02",
+     "group_label": "MCAO/R untreated, 60 min, 72 h TTC",
+     "figure_id": "Fig 1D",
+     "unit_reported": "infarct volume (%), percentage of ipsilateral hemisphere area",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p.2, 5"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01937.json"
+  },
+  {
+   "screen_id": "R01940",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01940.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01940.pdf",
+   "groups": [
+    {
+     "group_id": "R01940_g03",
+     "group_label": "MCAO 1 h + vehicle i.v., 24 h TTC",
+     "figure_id": "Fig 2C",
+     "unit_reported": "Infarct Volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2, 4 (Results 2.2)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01940.json"
+  },
+  {
+   "screen_id": "R01941",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01941",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01941_PMC12370833.txt",
+   "groups": [
+    {
+     "group_id": "R01941_g01",
+     "group_label": "MCAO untreated (no acupuncture), 90 min filament, 7 d TTC",
+     "figure_id": "Fig 2D",
+     "unit_reported": "% (infarct area / total brain area)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods; Results (Neurological Deficits)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01941.json"
+  },
+  {
+   "screen_id": "R01942",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01942",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01942_PMC12365930.txt",
+   "groups": [
+    {
+     "group_id": "R01942_g01",
+     "group_label": "IRI saline control day 1 TTC",
+     "figure_id": "Fig 3C (text cites Fig 2C,D)",
+     "unit_reported": "infarct volume ratio (unit not stated)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: Effect of G-Rb1 on recovery of neurological function"
+    },
+    {
+     "group_id": "R01942_g02",
+     "group_label": "IRI saline control day 3 TTC",
+     "figure_id": "Fig 3C (text cites Fig 2C,D)",
+     "unit_reported": "infarct volume ratio (unit not stated)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: Effect of G-Rb1 on recovery of neurological function"
+    },
+    {
+     "group_id": "R01942_g03",
+     "group_label": "IRI saline control day 7 TTC",
+     "figure_id": "Fig 3C (text cites Fig 2C,D)",
+     "unit_reported": "infarct volume ratio (unit not stated)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: Effect of G-Rb1 on recovery of neurological function"
+    },
+    {
+     "group_id": "R01942_g04",
+     "group_label": "IRI saline control day 14 TTC",
+     "figure_id": "Fig 3C (text cites Fig 2C,D)",
+     "unit_reported": "infarct volume ratio (unit not stated)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: Effect of G-Rb1 on recovery of neurological function"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01942.json"
+  }
+ ],
+ "D1_main_009": [
+  {
+   "screen_id": "R01945",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01945",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01945_PMC12382698.txt",
+   "groups": [
+    {
+     "group_id": "R01945_g01",
+     "group_label": "I/R model, saline pre-treatment, 2 h MCAO, 24 h TTC",
+     "figure_id": "Fig 5B",
+     "unit_reported": "% of infarcted tissue relative to sham group",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "Results 3.7"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01945.json"
+  },
+  {
+   "screen_id": "R01946",
+   "source": "",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01946_PMC12387063.txt",
+   "groups": [
+    {
+     "group_id": "R01946_g01",
+     "group_label": "Model (MCAO + saline nasal) 72 h TTC",
+     "figure_id": "Fig 1G,H",
+     "unit_reported": "infarct area (unit not stated)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results 2.1; Methods 4.3-4.4"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01946.json"
+  },
+  {
+   "screen_id": "R01947",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01947.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01947.pdf",
+   "groups": [
+    {
+     "group_id": "R01947_g01",
+     "group_label": "Control (MCAO + saline), T2 MRI 2 weeks (before treatment)",
+     "figure_id": "Fig 5F",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p7 (journal p1626)"
+    },
+    {
+     "group_id": "R01947_g02",
+     "group_label": "Control (MCAO + saline), T2 MRI 3 weeks (after treatment)",
+     "figure_id": "Fig 5F",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p7 (journal p1626)"
+    },
+    {
+     "group_id": "R01947_g03",
+     "group_label": "Control (MCAO + saline), TTC 3 weeks",
+     "figure_id": "Fig 5E",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "IQR",
+     "page_or_section": "PDF p7 (journal p1626)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01947.json"
+  },
+  {
+   "screen_id": "R01949",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01949.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01949.pdf",
+   "groups": [
+    {
+     "group_id": "R01949_g01",
+     "group_label": "MCAO model (vehicle)",
+     "figure_id": "Fig. 3B",
+     "unit_reported": "infarct ratio (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p2 methods; p7 Fig 3"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01949.json"
+  }
+ ],
+ "D1_main_010": [
+  {
+   "screen_id": "R01951",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01951.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01951.pdf",
+   "groups": [
+    {
+     "group_id": "R01951_g01",
+     "group_label": "model (saline vehicle) 24 h TTC",
+     "figure_id": "Fig 1B",
+     "unit_reported": "Infarct volumes (%)",
+     "n_analyzed": "8",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p5"
+    },
+    {
+     "group_id": "R01951_g02",
+     "group_label": "model (saline) SR-717 experiment",
+     "figure_id": "Fig 3F",
+     "unit_reported": "Infarct volumes (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p7"
+    },
+    {
+     "group_id": "R01951_g03",
+     "group_label": "model (saline) sulfasalazine experiment",
+     "figure_id": "Fig 3H",
+     "unit_reported": "Infarct volumes (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p7"
+    },
+    {
+     "group_id": "R01951_g04",
+     "group_label": "model (saline) RU.521 experiment",
+     "figure_id": "Fig 3J",
+     "unit_reported": "Infarct volumes (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p7"
+    },
+    {
+     "group_id": "R01951_g05",
+     "group_label": "model (saline) Tmem173gt experiment",
+     "figure_id": "Fig 3L",
+     "unit_reported": "Infarct volumes (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p7"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01951.json"
+  },
+  {
+   "screen_id": "R01954",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01954",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01954_PMC12471253.txt",
+   "groups": [
+    {
+     "group_id": "R01954_g01",
+     "group_label": "vehicle (0.9% NaCl i.c.v.) MRI day 1",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 3.1; Figure 3"
+    },
+    {
+     "group_id": "R01954_g02",
+     "group_label": "vehicle (0.9% NaCl i.c.v.) MRI day 7",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 3.1; Figure 3"
+    },
+    {
+     "group_id": "R01954_g03",
+     "group_label": "vehicle (0.9% NaCl i.c.v.) MRI day 14",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 3.1; Figure 3"
+    },
+    {
+     "group_id": "R01954_g04",
+     "group_label": "vehicle (0.9% NaCl i.c.v.) MRI day 21",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 3.1; Figure 3"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01954.json"
+  },
+  {
+   "screen_id": "R01958",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01958.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01958.pdf",
+   "groups": [
+    {
+     "group_id": "R01958_g01",
+     "group_label": "Model (untreated I/R, saline + Kolliphor HS15 vehicle) 24 h TTC",
+     "figure_id": "Fig 2b",
+     "unit_reported": "Infarct area (%)",
+     "n_analyzed": "4",
+     "dispersion_type": "unclear",
+     "page_or_section": "p3-4 methods; p5, p7 Results/Fig 2"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01958.json"
+  },
+  {
+   "screen_id": "R01961",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01961.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01961.pdf",
+   "groups": [
+    {
+     "group_id": "R01961_g01",
+     "group_label": "MCAO (no treatment) T2WI ischemic volume",
+     "figure_id": "Fig 2A",
+     "unit_reported": "ischemic volume (%)",
+     "n_analyzed": "",
+     "dispersion_type": "SD",
+     "page_or_section": "p2 methods; p4 Fig 2A (image checked)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01961.json"
+  }
+ ],
+ "D1_main_011": [
+  {
+   "screen_id": "R01962",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01962",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01962_PMC12627229.txt",
+   "groups": [
+    {
+     "group_id": "R01962_g01",
+     "group_label": "MCAO/R + saline, TTC day 3",
+     "figure_id": "Fig 1E",
+     "unit_reported": "infarct volume (unit not stated in text)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "Materials and Methods; Results section 1"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01962.json"
+  },
+  {
+   "screen_id": "R01965",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01965",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01965_PMC12781254.txt",
+   "groups": [
+    {
+     "group_id": "R01965_g01",
+     "group_label": "Young (3-6 mo) stroke, water vehicle, 24 h infarct area",
+     "figure_id": "Fig 6D (left)",
+     "unit_reported": "unstained area / total brain area (% of whole brain slice)",
+     "n_analyzed": "4",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: NR improves stroke induced motor deficits and infarct area"
+    },
+    {
+     "group_id": "R01965_g02",
+     "group_label": "Aged (18-20 mo) stroke, water vehicle, 24 h infarct area",
+     "figure_id": "Fig 6D (right)",
+     "unit_reported": "unstained area / total brain area (% of whole brain slice)",
+     "n_analyzed": "4",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: NR improves stroke induced motor deficits and infarct area"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01965.json"
+  },
+  {
+   "screen_id": "R01966",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01966.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01966.pdf",
+   "groups": [
+    {
+     "group_id": "R01966_g01",
+     "group_label": "MCAO/R (no drug) 24 h TTC",
+     "figure_id": "Fig 1B",
+     "unit_reported": "mm3",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "p2 Methods; p5 Fig 1B (image checked)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01966.json"
+  },
+  {
+   "screen_id": "R01968",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01968.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01968.pdf",
+   "groups": [
+    {
+     "group_id": "R01968_g01",
+     "group_label": "tMCAO-vehicle, 60 min, TTC day 3",
+     "figure_id": "Fig 5B",
+     "unit_reported": "% (contralateral minus non-infarcted ipsilateral area)/(2 x contralateral area)",
+     "n_analyzed": "",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p9"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01968.json"
+  }
+ ],
+ "D1_main_012": [
+  {
+   "screen_id": "R01970",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01970",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01970_PMC12693047.txt",
+   "groups": [
+    {
+     "group_id": "R01970_g01",
+     "group_label": "pMCAO vehicle 1 d TTC",
+     "figure_id": "Fig 1B",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 2.1; Fig 1 legend"
+    },
+    {
+     "group_id": "R01970_g02",
+     "group_label": "pMCAO vehicle 3 d TTC",
+     "figure_id": "Fig 1E",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 2.1; Fig 1 legend"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01970.json"
+  },
+  {
+   "screen_id": "R01975",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01975.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01975.pdf",
+   "groups": [
+    {
+     "group_id": "R01975_g01",
+     "group_label": "Mild ischemia 45 min, 48 h TTC",
+     "figure_id": "Fig 2A",
+     "unit_reported": "% of total brain volume (edema corrected)",
+     "n_analyzed": "6",
+     "dispersion_type": "unclear",
+     "page_or_section": "PDF p4"
+    },
+    {
+     "group_id": "R01975_g02",
+     "group_label": "Moderate ischemia 60 min, 48 h TTC",
+     "figure_id": "Fig 2A",
+     "unit_reported": "% of total brain volume (edema corrected)",
+     "n_analyzed": "6",
+     "dispersion_type": "unclear",
+     "page_or_section": "PDF p4"
+    },
+    {
+     "group_id": "R01975_g03",
+     "group_label": "Mild ischemia 45 min, 15 d TTC",
+     "figure_id": "Fig 2A",
+     "unit_reported": "% of total brain volume (edema corrected)",
+     "n_analyzed": "",
+     "dispersion_type": "unclear",
+     "page_or_section": "PDF p4"
+    },
+    {
+     "group_id": "R01975_g04",
+     "group_label": "Moderate ischemia 60 min, 15 d TTC",
+     "figure_id": "Fig 2A",
+     "unit_reported": "% of total brain volume (edema corrected)",
+     "n_analyzed": "",
+     "dispersion_type": "unclear",
+     "page_or_section": "PDF p4"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01975.json"
+  },
+  {
+   "screen_id": "R01976",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01976",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01976_PMC12819193.txt",
+   "groups": [
+    {
+     "group_id": "R01976_g01",
+     "group_label": "MCAO + DMSO vehicle, 90 min, 24 h TTC",
+     "figure_id": "Fig 2C",
+     "unit_reported": "% of contralateral hemisphere (edema corrected)",
+     "n_analyzed": "8",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: Impact of hypericin on neurological function, brain water content, and infarct volume"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01976.json"
+  },
+  {
+   "screen_id": "R01982",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01982.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01982.pdf",
+   "groups": [
+    {
+     "group_id": "R01982_g01",
+     "group_label": "vehicle-injected MCAO 24 h TTC",
+     "figure_id": "Fig 1C (+Vehicle)",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p4 (Fig 1C), p2 methods"
+    },
+    {
+     "group_id": "R01982_g02",
+     "group_label": "untreated MCAO 24 h TTC",
+     "figure_id": "Fig 1C (MCAO)",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p4 (Fig 1C)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01982.json"
+  }
+ ],
+ "D1_main_013": [
+  {
+   "screen_id": "R01983",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01983.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01983.pdf",
+   "groups": [
+    {
+     "group_id": "R01983_g01",
+     "group_label": "model group (drinking water) 24 h TTC",
+     "figure_id": "Fig 1B",
+     "unit_reported": "Infarcted volume (%) (infarct volume/whole brain volume x100)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p3 (Fig 1B)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01983.json"
+  },
+  {
+   "screen_id": "R01984",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01984.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01984.pdf",
+   "groups": [
+    {
+     "group_id": "R01984_g01",
+     "group_label": "NS (saline) SHR permanent MCAO, infarct day 35",
+     "figure_id": "Fig 2G (NS)",
+     "unit_reported": "Infarct Volume (mm3)",
+     "n_analyzed": "",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p2 (Fig 2G)"
+    },
+    {
+     "group_id": "R01984_g02",
+     "group_label": "EPC-GFP control cells SHR permanent MCAO, infarct day 35",
+     "figure_id": "Fig 2G (EPC-GFP)",
+     "unit_reported": "Infarct Volume (mm3)",
+     "n_analyzed": "",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p2 (Fig 2G)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01984.json"
+  },
+  {
+   "screen_id": "R01985",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01985.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01985.pdf",
+   "groups": [
+    {
+     "group_id": "R01985_g01",
+     "group_label": "F0 normoxic (21% O2) tMCAO 48 h",
+     "figure_id": "Fig 1C",
+     "unit_reported": "mm3",
+     "n_analyzed": "20",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p7 (Fig 1)"
+    },
+    {
+     "group_id": "R01985_g02",
+     "group_label": "F1 male normoxic-parent offspring tMCAO 48 h",
+     "figure_id": "Fig 1E",
+     "unit_reported": "mm3",
+     "n_analyzed": "11",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p7 (Fig 1)"
+    },
+    {
+     "group_id": "R01985_g03",
+     "group_label": "F1 female normoxic-parent offspring tMCAO 48 h",
+     "figure_id": "Fig 1G",
+     "unit_reported": "mm3",
+     "n_analyzed": "14",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p7 (Fig 1)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01985.json"
+  },
+  {
+   "screen_id": "R01999",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01999.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01999.pdf",
+   "groups": [
+    {
+     "group_id": "R01999_g01",
+     "group_label": "I/R (MCAO, no intervention) 24 h TTC",
+     "figure_id": "Fig 1d",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "3",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p3 (Fig 1d), p4 methods"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01999.json"
+  }
+ ],
+ "D2_main_001": [
+  {
+   "screen_id": "R01795",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01795",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01795_PMC11130722.txt",
+   "groups": [
+    {
+     "group_id": "R01795_g01",
+     "group_label": "MCAO/Reperfusion (untreated model) TTC 24 h",
+     "figure_id": "Fig 1D",
+     "unit_reported": "infarct volume ratio (%)",
+     "n_analyzed": "8",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: CIR/I shown in the MCAO/reperfusion rats"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01795.json"
+  },
+  {
+   "screen_id": "R01796",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01796.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01796.pdf",
+   "groups": [
+    {
+     "group_id": "R01796_g01",
+     "group_label": "MCAO+Vehicle TTC 24 h",
+     "figure_id": "Fig 5b",
+     "unit_reported": "infarct volume (%) = infarct/whole brain x100",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p6"
+    },
+    {
+     "group_id": "R01796_g02",
+     "group_label": "MCAO (untreated) TTC 24 h",
+     "figure_id": "Fig 5b",
+     "unit_reported": "infarct volume (%) = infarct/whole brain x100",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p6"
+    },
+    {
+     "group_id": "R01796_g03",
+     "group_label": "MCAO(WT) MRI 24 h (C3aR KO study)",
+     "figure_id": "Fig 2c",
+     "unit_reported": "corrected infarct volume, % of whole brain",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p3 (Fig 2 legend), p5 (MRI methods)"
+    },
+    {
+     "group_id": "R01796_g04",
+     "group_label": "MCAO+Vehicle MRI 24 h (dose screening)",
+     "figure_id": "Fig 4b",
+     "unit_reported": "infarct area/volume (axis not read)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p5 (Fig 4)"
+    },
+    {
+     "group_id": "R01796_g05",
+     "group_label": "MCAO (untreated) MRI 24 h (dose screening)",
+     "figure_id": "Fig 4b",
+     "unit_reported": "infarct area/volume (axis not read)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p5 (Fig 4)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01796.json"
+  },
+  {
+   "screen_id": "R01797",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01797.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01797.pdf",
+   "groups": [
+    {
+     "group_id": "R01797_g01",
+     "group_label": "pMCAo rats, Exp 1, MRI day 8 +/-1 (no therapeutic intervention)",
+     "figure_id": "Fig 7A (y-axis, 9 points)",
+     "unit_reported": "infarct volume ratio per ipsilateral hemisphere volume",
+     "n_analyzed": "9",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p3 (Methods), p8 (Fig 7)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01797.json"
+  },
+  {
+   "screen_id": "R01799",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01799",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01799_PMC11182500.txt",
+   "groups": [
+    {
+     "group_id": "R01799_g01",
+     "group_label": "MCAO/R saline control 24 h TTC (exp 1)",
+     "figure_id": "Fig 1D",
+     "unit_reported": "",
+     "n_analyzed": "8",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods; Fig 1 legend"
+    },
+    {
+     "group_id": "R01799_g02",
+     "group_label": "AAV-Ctrl shRNA control 24 h TTC (exp 2)",
+     "figure_id": "Fig 6B",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods; Fig 6 legend"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01799.json"
+  }
+ ],
+ "D2_main_002": [
+  {
+   "screen_id": "R01800",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01800.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01800.pdf",
+   "groups": [
+    {
+     "group_id": "R01800_g01",
+     "group_label": "MCAO saline control 24 h TTC (Step 1)",
+     "figure_id": "Fig 1B",
+     "unit_reported": "mm3",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p. 3 (methods), p. 5 (Fig 1)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01800.json"
+  },
+  {
+   "screen_id": "R01802",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01802",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01802_PMC11223377.txt",
+   "groups": [
+    {
+     "group_id": "R01802_g01",
+     "group_label": "MCAO group (untreated) 2 h MCAO, 24 h TTC",
+     "figure_id": "Fig 7A",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: Evaluation of in vivo anti-AIS efficacy"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01802.json"
+  },
+  {
+   "screen_id": "R01804",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01804.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01804.pdf",
+   "groups": [
+    {
+     "group_id": "R01804_g01",
+     "group_label": "Model group (I/R, saline) 2 h MCAO, 24 h TTC",
+     "figure_id": "Fig 1F",
+     "unit_reported": "corrected infarct volume % [(contralateral - (ipsilateral - infarct))/contralateral x 100]",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-5 (Methods; Results; Fig 1 legend)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01804.json"
+  },
+  {
+   "screen_id": "R01805",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01805.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01805.pdf",
+   "groups": [
+    {
+     "group_id": "R01805_g01",
+     "group_label": "MCAO/R untreated, 90 min, 24 h reperfusion, TTC (Fig 1)",
+     "figure_id": "Fig 1D",
+     "unit_reported": "% of contralateral (intact) hemisphere",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-5"
+    },
+    {
+     "group_id": "R01805_g02",
+     "group_label": "MCAO/R + control lentivirus (LV-NC), 90 min, TTC (Fig 3)",
+     "figure_id": "Fig 3D",
+     "unit_reported": "% of contralateral (intact) hemisphere",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2, 7"
+    },
+    {
+     "group_id": "R01805_g03",
+     "group_label": "MCAO/R untreated, 90 min, TTC (Fig 4 SAG experiment)",
+     "figure_id": "Fig 4E",
+     "unit_reported": "% of contralateral (intact) hemisphere",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2, 7-9"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01805.json"
+  }
+ ],
+ "D2_main_003": [
+  {
+   "screen_id": "R01806",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01806.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01806.pdf",
+   "groups": [
+    {
+     "group_id": "R01806_g01",
+     "group_label": "Model group (MCAO/R, purified water), 1 h MCAO, TTC",
+     "figure_id": "Fig 2A",
+     "unit_reported": "% infarct volume / (infarct + non-infarct volume)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.3-4, 7 (Fig 2 legend)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01806.json"
+  },
+  {
+   "screen_id": "R01809",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01809",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01809_PMC11624881.txt",
+   "groups": [
+    {
+     "group_id": "R01809_g01",
+     "group_label": "MCAO sedentary group, 90 min, TTC",
+     "figure_id": "Fig 1C",
+     "unit_reported": "% infarcted tissue (contralateral-ipsilateral red area)/contralateral red area",
+     "n_analyzed": "3",
+     "dispersion_type": "SEM",
+     "page_or_section": "Methods: Experimental design; Results first section"
+    },
+    {
+     "group_id": "R01809_g02",
+     "group_label": "MCAO saline-injected group, 90 min, TTC",
+     "figure_id": "Fig 3D",
+     "unit_reported": "% infarcted tissue (contralateral-ipsilateral red area)/contralateral red area",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "Methods: Experimental design; Results section 2"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01809.json"
+  },
+  {
+   "screen_id": "R01810",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01810.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01810.pdf",
+   "groups": [
+    {
+     "group_id": "R01810_g01",
+     "group_label": "MCAO model, saline gavage, 7 d dosing, TTC",
+     "figure_id": "Fig 4C",
+     "unit_reported": "infarction rate (%)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "p9 (Fig 4); p5-6 methods"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01810.json"
+  },
+  {
+   "screen_id": "R01812",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01812.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01812.pdf",
+   "groups": [
+    {
+     "group_id": "R01812_g01",
+     "group_label": "MCAO/R + 10% DMSO (Model), 24 h reperfusion, TTC",
+     "figure_id": "Fig 4B",
+     "unit_reported": "infarct volume %",
+     "n_analyzed": "3",
+     "dispersion_type": "SEM",
+     "page_or_section": "p9-10 (methods, Fig 4)"
+    },
+    {
+     "group_id": "R01812_g02",
+     "group_label": "MCAO/R + empty lentivirus (LV-NC), 24 h reperfusion, TTC",
+     "figure_id": "Fig 4B",
+     "unit_reported": "infarct volume %",
+     "n_analyzed": "3",
+     "dispersion_type": "SEM",
+     "page_or_section": "p9-10 (methods, Fig 4)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01812.json"
+  }
+ ],
+ "D2_main_004": [
+  {
+   "screen_id": "R01813",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01813",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01813_PMC11445363.txt",
+   "groups": [
+    {
+     "group_id": "R01813_g01",
+     "group_label": "MCAO/R model (no minocycline), 72 h TTC",
+     "figure_id": "Fig 1C",
+     "unit_reported": "infarct volume percentage (%) of total brain tissue",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods; Results; Fig 1"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01813.json"
+  },
+  {
+   "screen_id": "R01815",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01815.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01815.pdf",
+   "groups": [
+    {
+     "group_id": "R01815_g01",
+     "group_label": "WT MCAO + olive oil, 24 h TTC",
+     "figure_id": "Fig 1c",
+     "unit_reported": "infarcted volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "unclear",
+     "page_or_section": "p5 (Fig 1), p3 methods"
+    },
+    {
+     "group_id": "R01815_g02",
+     "group_label": "GPR30 KO MCAO + olive oil, 24 h TTC",
+     "figure_id": "Fig 2a",
+     "unit_reported": "infarct volume percentage",
+     "n_analyzed": "5",
+     "dispersion_type": "unclear",
+     "page_or_section": "p6 (Fig 2)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01815.json"
+  },
+  {
+   "screen_id": "R01816",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01816",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01816_PMC11325383.txt",
+   "groups": [
+    {
+     "group_id": "R01816_g01",
+     "group_label": "MCAO/R model (no EA), TTC",
+     "figure_id": "Fig 2B-C",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods; Results; Fig 2"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01816.json"
+  },
+  {
+   "screen_id": "R01820",
+   "source": "",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01820_PMC11354536.txt",
+   "groups": [
+    {
+     "group_id": "R01820_g01",
+     "group_label": "Model Control tMCAO 24 h TTC (no ShSPI)",
+     "figure_id": "Fig 5A",
+     "unit_reported": "",
+     "n_analyzed": "4",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods 4.7, Results 2.5"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01820.json"
+  }
+ ],
+ "D2_main_005": [
+  {
+   "screen_id": "R01822",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01822",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01822_PMC11366937.txt",
+   "groups": [
+    {
+     "group_id": "R01822_g01",
+     "group_label": "I/R 24 h untreated MCAO 24 h TTC",
+     "figure_id": "Fig 7B,C",
+     "unit_reported": "%",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods (Infarct volume analysis); Results (last section)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01822.json"
+  },
+  {
+   "screen_id": "R01828",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01828.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01828.pdf",
+   "groups": [
+    {
+     "group_id": "R01828_g01",
+     "group_label": "MCAO (embolic, no tPA, no PCE) 24 h TTC",
+     "figure_id": "Fig 2G",
+     "unit_reported": "Infarct Volume (%)",
+     "n_analyzed": "7",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p4 (Fig 2G), p3 (methods)"
+    },
+    {
+     "group_id": "R01828_g02",
+     "group_label": "tPA + Vehicle (0.5% CMC-Na) 24 h TTC",
+     "figure_id": "Fig 2G",
+     "unit_reported": "Infarct Volume (%)",
+     "n_analyzed": "7",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p4 (Fig 2G)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01828.json"
+  },
+  {
+   "screen_id": "R01829",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01829.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01829.pdf",
+   "groups": [
+    {
+     "group_id": "R01829_g01",
+     "group_label": "MCAO/R + Vec (scramble shRNA AAV) 3 d TTC",
+     "figure_id": "Fig 6G",
+     "unit_reported": "%",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p3 (methods), p10 (Fig 6)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01829.json"
+  },
+  {
+   "screen_id": "R01831",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01831.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01831.pdf",
+   "groups": [
+    {
+     "group_id": "R01831_g01",
+     "group_label": "Model (MCAO/R + purified water), 24 h TTC",
+     "figure_id": "Fig 1B",
+     "unit_reported": "infarction volume (%) = infarct/(infarct + non-infarct) x 100",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p5 (Fig 1B)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01831.json"
+  }
+ ],
+ "D2_main_006": [
+  {
+   "screen_id": "R01832",
+   "source": "",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01832_PMC11460776.txt",
+   "groups": [
+    {
+     "group_id": "R01832_g01",
+     "group_label": "MCAO + PBS, 24 h TTC",
+     "figure_id": "Fig 1b",
+     "unit_reported": "infarct volume ratio (sum infarct area / sum total slice area)",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results; Fig 1 legend"
+    },
+    {
+     "group_id": "R01832_g02",
+     "group_label": "MCAO + PBS, 72 h TTC",
+     "figure_id": "Fig 1b",
+     "unit_reported": "infarct volume ratio (sum infarct area / sum total slice area)",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results; Fig 1 legend"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01832.json"
+  },
+  {
+   "screen_id": "R01833",
+   "source": "",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01833_PMC11515348.txt",
+   "groups": [
+    {
+     "group_id": "R01833_g01",
+     "group_label": "WT tMCAO 60 min (genotype comparison)",
+     "figure_id": "Fig 1D",
+     "unit_reported": "",
+     "n_analyzed": "",
+     "dispersion_type": "SD",
+     "page_or_section": "Results; Methods (Measurement of infarct volume)"
+    },
+    {
+     "group_id": "R01833_g02",
+     "group_label": "WT + PBS intranasal, normal diet",
+     "figure_id": "Fig 3B",
+     "unit_reported": "",
+     "n_analyzed": "",
+     "dispersion_type": "SD",
+     "page_or_section": "Results"
+    },
+    {
+     "group_id": "R01833_g03",
+     "group_label": "WT/WT bone marrow chimera",
+     "figure_id": "Fig 4D",
+     "unit_reported": "",
+     "n_analyzed": "",
+     "dispersion_type": "SD",
+     "page_or_section": "Results"
+    },
+    {
+     "group_id": "R01833_g04",
+     "group_label": "WT recipients of WT macrophages after clodronate",
+     "figure_id": "Fig 5C",
+     "unit_reported": "",
+     "n_analyzed": "",
+     "dispersion_type": "SD",
+     "page_or_section": "Results"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01833.json"
+  },
+  {
+   "screen_id": "R01836",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01836",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_pmc/R01836_PMC11539414.txt",
+   "groups": [
+    {
+     "group_id": "R01836_g01",
+     "group_label": "scr-control (scrambled sgammaPNA NPs, i.p. 4 h post-MCAo), 3 d TTC",
+     "figure_id": "Fig 3D",
+     "unit_reported": "% infarct volume (percentage of contralateral hemisphere, Swanson-corrected)",
+     "n_analyzed": "11",
+     "dispersion_type": "SD",
+     "page_or_section": "Results (sgammaPNA-141 post-stroke reduces stroke injury); Fig 3D legend"
+    },
+    {
+     "group_id": "R01836_g02",
+     "group_label": "scr-control, 30 d tissue loss (chronic cohort)",
+     "figure_id": "Fig 6B",
+     "unit_reported": "tissue loss (cresyl violet)",
+     "n_analyzed": "7",
+     "dispersion_type": "SD",
+     "page_or_section": "Results (brain tissue atrophy); Fig 6B legend"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01836.json"
+  },
+  {
+   "screen_id": "R01839",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01839.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01839.pdf",
+   "groups": [
+    {
+     "group_id": "R01839_g01",
+     "group_label": "Model (MCAO + saline) TTC",
+     "figure_id": "Fig. 2B",
+     "unit_reported": "Infarct volume (%) = sum of white ischemic area / sum of brain section area x 100",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-5 (Methods 2.2, 2.7; Results 3.1; Fig 2)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01839.json"
+  }
+ ],
+ "D2_main_007": [
+  {
+   "screen_id": "R01840",
+   "source": "",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_pmc/R01840_PMC11645206.txt",
+   "groups": [
+    {
+     "group_id": "R01840_g01",
+     "group_label": "Vehicle, stroke at ZT06, 48 h TTC",
+     "figure_id": "Fig. 1C",
+     "unit_reported": "percent infarction area",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: Effects of SR9009 on stroke volume"
+    },
+    {
+     "group_id": "R01840_g02",
+     "group_label": "Vehicle, stroke at ZT18, 48 h TTC",
+     "figure_id": "Fig. 1C",
+     "unit_reported": "percent infarction area",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: Effects of SR9009 on stroke volume"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01840.json"
+  },
+  {
+   "screen_id": "R01841",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01841",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01841_PMC11590287.txt",
+   "groups": [
+    {
+     "group_id": "R01841_g01",
+     "group_label": "MCAO/R non-diabetic untreated, 24 h TTC",
+     "figure_id": "Fig. 2J-K",
+     "unit_reported": "infarct size (unit not stated in text)",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: Downregulation of miR-148a-3p aggravates cerebral ischemic injury"
+    },
+    {
+     "group_id": "R01841_g02",
+     "group_label": "MCAO/R non-diabetic untreated, T2WI MRI",
+     "figure_id": "Fig. 2H-I",
+     "unit_reported": "infarct volume (unit not stated in text)",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: Downregulation of miR-148a-3p aggravates cerebral ischemic injury"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01841.json"
+  },
+  {
+   "screen_id": "R01844",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01844",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01844_PMC11622655.txt",
+   "groups": [
+    {
+     "group_id": "R01844_g01",
+     "group_label": "MCAO/R + Vehicle (3% DMSO in dH2O, oral gavage)",
+     "figure_id": "Fig. 1C-D",
+     "unit_reported": "infarct percentage (infarct volume / contralateral hemisphere x 100)",
+     "n_analyzed": "8",
+     "dispersion_type": "SD",
+     "page_or_section": "Results, first section; Methods TTC staining"
+    },
+    {
+     "group_id": "R01844_g02",
+     "group_label": "MCAO/R (untreated)",
+     "figure_id": "Fig. 1C-D",
+     "unit_reported": "infarct percentage (infarct volume / contralateral hemisphere x 100)",
+     "n_analyzed": "8",
+     "dispersion_type": "SD",
+     "page_or_section": "Results, first section; Methods TTC staining"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01844.json"
+  },
+  {
+   "screen_id": "R01847",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01847",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01847_PMC11636551.txt",
+   "groups": [
+    {
+     "group_id": "R01847_g01",
+     "group_label": "tMCAO untreated (time course)",
+     "figure_id": "Fig. 1C",
+     "unit_reported": "infarct area as percent of total section area (both hemispheres)",
+     "n_analyzed": "9",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results, CP lymphatics undergo lymphangiogenesis"
+    },
+    {
+     "group_id": "R01847_g02",
+     "group_label": "tMCAO untreated (time course)",
+     "figure_id": "Fig. 1C",
+     "unit_reported": "infarct area as percent of total section area (both hemispheres)",
+     "n_analyzed": "9",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results, CP lymphatics undergo lymphangiogenesis"
+    },
+    {
+     "group_id": "R01847_g03",
+     "group_label": "tMCAO untreated (time course)",
+     "figure_id": "Fig. 1C",
+     "unit_reported": "infarct area as percent of total section area (both hemispheres)",
+     "n_analyzed": "9",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results, CP lymphatics undergo lymphangiogenesis"
+    },
+    {
+     "group_id": "R01847_g04",
+     "group_label": "tMCAO + DMSO (MAZ51 control)",
+     "figure_id": "Fig. 5E",
+     "unit_reported": "infarct area as percent of total section area (both hemispheres)",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results, VEGFR-3 inhibition reduces brain infarct"
+    },
+    {
+     "group_id": "R01847_g05",
+     "group_label": "tMCAO + PBS via CCA (VEGF-C156S control)",
+     "figure_id": "Fig. 6C",
+     "unit_reported": "infarct area as percent of total section area (both hemispheres)",
+     "n_analyzed": "3",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results, Immediate VEGF-C delivery"
+    },
+    {
+     "group_id": "R01847_g06",
+     "group_label": "tMCAO + PBS via CCA (VEGF-C156S control)",
+     "figure_id": "Fig. 6C",
+     "unit_reported": "infarct area as percent of total section area (both hemispheres)",
+     "n_analyzed": "3",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results, Immediate VEGF-C delivery"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01847.json"
+  }
+ ],
+ "D2_main_008": [
+  {
+   "screen_id": "R01857",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01857.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01857.pdf",
+   "groups": [
+    {
+     "group_id": "R01857_g02",
+     "group_label": "Longa: temporary CCA ligation + short-tip filament, 60 min fMCAo",
+     "figure_id": "Fig 4D (and 4C mm3)",
+     "unit_reported": "% (corrected infarct volume, Swanson's correction)",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p13 Fig 4"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01857.json"
+  },
+  {
+   "screen_id": "R01860",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01860.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01860.pdf",
+   "groups": [
+    {
+     "group_id": "R01860_g01",
+     "group_label": "MCAO model group, no treatment (restrained only), TTC at end of 7-day intervention",
+     "figure_id": "Fig 2B",
+     "unit_reported": "% (infarct volume / whole brain volume)",
+     "n_analyzed": "9",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p4 Fig 2B; p3 methods"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01860.json"
+  },
+  {
+   "screen_id": "R01868",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01868",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01868_PMC11720997.txt",
+   "groups": [
+    {
+     "group_id": "R01868_g01",
+     "group_label": "MCAO model group (vehicle) 72 h TTC",
+     "figure_id": "Fig 2C",
+     "unit_reported": "%",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results, EA Attenuated Ischemic Injury"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01868.json"
+  },
+  {
+   "screen_id": "R01869",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01869.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01869.pdf",
+   "groups": [
+    {
+     "group_id": "R01869_g01",
+     "group_label": "MCAO/R + empty vector lentivirus, TTC",
+     "figure_id": "Fig 7C",
+     "unit_reported": "%",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p10 Fig 7C; p6 Results"
+    },
+    {
+     "group_id": "R01869_g02",
+     "group_label": "MCAO/R untreated (no vector) TTC",
+     "figure_id": "Fig 7C",
+     "unit_reported": "%",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p10 Fig 7C; p6 Results"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01869.json"
+  }
+ ],
+ "D2_main_009": [
+  {
+   "screen_id": "R01872",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01872.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01872.pdf",
+   "groups": [
+    {
+     "group_id": "R01872_g01",
+     "group_label": "MCAO/R + 0.1% DMSO vehicle, 7 d, TTC",
+     "figure_id": "Fig 6C",
+     "unit_reported": "infarct area/total area (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p9 (Fig 6C); methods p4"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01872.json"
+  },
+  {
+   "screen_id": "R01873",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01873",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01873_PMC11771350.txt",
+   "groups": [
+    {
+     "group_id": "R01873_g01",
+     "group_label": "vehicle, MCAO at ZT4-7 (daytime), 24 h MRI",
+     "figure_id": "Fig 1A / 1D",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results; Fig 1"
+    },
+    {
+     "group_id": "R01873_g02",
+     "group_label": "vehicle, MCAO at ZT13-16 (night), 24 h MRI",
+     "figure_id": "Fig 1D",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results; Fig 1D"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01873.json"
+  },
+  {
+   "screen_id": "R01874",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01874.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01874.pdf",
+   "groups": [
+    {
+     "group_id": "R01874_g01",
+     "group_label": "MCAO untreated, 72 h TTC",
+     "figure_id": "Fig 1E",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p4"
+    },
+    {
+     "group_id": "R01874_g02",
+     "group_label": "MCAO + sham electroacupuncture (tail root), 72 h TTC",
+     "figure_id": "Fig 1E",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p4"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01874.json"
+  },
+  {
+   "screen_id": "R01883",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01883",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01883_PMC11855186.txt",
+   "groups": [
+    {
+     "group_id": "R01883_g01",
+     "group_label": "MCAo 1 h + 24 h reperfusion, untreated, TTC",
+     "figure_id": "Fig 3B",
+     "unit_reported": "corrected infarct volume ratio to contralateral hemisphere",
+     "n_analyzed": "2",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods (in vivo); Results 2.2"
+    },
+    {
+     "group_id": "R01883_g02",
+     "group_label": "MCAo 90 min + 24 h reperfusion, untreated, TTC",
+     "figure_id": "Fig 3B",
+     "unit_reported": "corrected infarct volume ratio to contralateral hemisphere",
+     "n_analyzed": "2",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods (in vivo); Results 2.2"
+    },
+    {
+     "group_id": "R01883_g03",
+     "group_label": "MCAo 2 h + 24 h reperfusion, untreated, TTC",
+     "figure_id": "Fig 3B",
+     "unit_reported": "corrected infarct volume ratio to contralateral hemisphere",
+     "n_analyzed": "2",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods (in vivo); Results 2.2"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01883.json"
+  }
+ ],
+ "D2_main_010": [
+  {
+   "screen_id": "R01885",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01885.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01885.pdf",
+   "groups": [
+    {
+     "group_id": "R01885_g01",
+     "group_label": "Vehicle (saline + 10% DMSO) 72 h TTC",
+     "figure_id": "Fig 1c",
+     "unit_reported": "Infarction volume (%)",
+     "n_analyzed": "8",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p5 (Fig 1), p3 (Methods)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01885.json"
+  },
+  {
+   "screen_id": "R01890",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01890",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01890_PMC12637104.txt",
+   "groups": [
+    {
+     "group_id": "R01890_g01",
+     "group_label": "M (MCAO, untreated) TTC",
+     "figure_id": "Fig 2B",
+     "unit_reported": "percentage of cerebral infarction area (infarct area / total brain area x 100%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "Results 3.2; Methods 2.2, 2.7"
+    },
+    {
+     "group_id": "R01890_g02",
+     "group_label": "MCAO + control mimic (negative control adenovirus) TTC",
+     "figure_id": "Fig 2B",
+     "unit_reported": "percentage of cerebral infarction area (infarct area / total brain area x 100%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "Results 3.2; Methods 2.2, 2.3"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01890.json"
+  },
+  {
+   "screen_id": "R01894",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01894",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01894_PMC12101888.txt",
+   "groups": [
+    {
+     "group_id": "R01894_g01",
+     "group_label": "pooled vehicle controls (caADAMTS13, TNK, r-tPA vehicles) 24 h MRI lesion volume",
+     "figure_id": "Fig 2C",
+     "unit_reported": "",
+     "n_analyzed": "19",
+     "dispersion_type": "SD",
+     "page_or_section": "Results"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01894.json"
+  },
+  {
+   "screen_id": "R01895",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01895",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01895_PMC12289824.txt",
+   "groups": [
+    {
+     "group_id": "R01895_g01",
+     "group_label": "MCAO + saline, 24 h TTC infarction area",
+     "figure_id": "Fig 2b",
+     "unit_reported": "",
+     "n_analyzed": "12",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: Evaluation of the Neurological Protection"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01895.json"
+  }
+ ],
+ "D2_main_011": [
+  {
+   "screen_id": "R01901",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01901",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_pmc/R01901_PMC13211827.txt",
+   "groups": [
+    {
+     "group_id": "R01901_g01",
+     "group_label": "tMCAO (no exercise)",
+     "figure_id": "Fig. 1B (T2WI infarct volume, tMCAO group)",
+     "unit_reported": "",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results section 1; Figure 1 legend"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01901.json"
+  },
+  {
+   "screen_id": "R01902",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01902",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01902_PMC12043492.txt",
+   "groups": [
+    {
+     "group_id": "R01902_g02",
+     "group_label": "Iso Ab (isotype IgG)",
+     "figure_id": "Fig. 1c",
+     "unit_reported": "% infarct area / total brain",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "Results section 1"
+    },
+    {
+     "group_id": "R01902_g03",
+     "group_label": "MCAO/R (DPBS)",
+     "figure_id": "Fig. 3b",
+     "unit_reported": "MRI infarction area",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results MRI section"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01902.json"
+  },
+  {
+   "screen_id": "R01908",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01908.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01908.pdf",
+   "groups": [
+    {
+     "group_id": "R01908_g01",
+     "group_label": "I/R group, saline vehicle iv, 24 h TTC",
+     "figure_id": "Fig 1D",
+     "unit_reported": "infarct area (%)",
+     "n_analyzed": "8",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p2-3 (Methods), p3 Fig 1"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01908.json"
+  },
+  {
+   "screen_id": "R01910",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01910.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01910.pdf",
+   "groups": [
+    {
+     "group_id": "R01910_g01",
+     "group_label": "MCAO + saline, experiment 1 (Kir dose-response), TTC day 7",
+     "figure_id": "Fig 1B",
+     "unit_reported": "infarction volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p6-7 methods; p25 Fig 1"
+    },
+    {
+     "group_id": "R01910_g02",
+     "group_label": "MCAO + saline, experiment 2 (ITSA-1/SAHA), TTC day 7",
+     "figure_id": "Fig 5B",
+     "unit_reported": "cerebral infarct volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p14 text; p29 Fig 5"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01910.json"
+  }
+ ],
+ "D2_main_012": [
+  {
+   "screen_id": "R01911",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01911",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01911_PMC12134340.txt",
+   "groups": [
+    {
+     "group_id": "R01911_g01",
+     "group_label": "MCAO model group (24 h), TTC",
+     "figure_id": "Fig 2C",
+     "unit_reported": "infarct volume ratio",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "Results; Methods (Model establishment, Cerebral infarction volume assessment)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01911.json"
+  },
+  {
+   "screen_id": "R01912",
+   "source": "",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01912_PMC12599254.txt",
+   "groups": [
+    {
+     "group_id": "R01912_g01",
+     "group_label": "NS (saline) group, MCAO, 24 h TTC",
+     "figure_id": "Fig 6C",
+     "unit_reported": "infarct volume percentage (total infarct volume / total brain volume x 100)",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Methods; Results (Elevated plasma PAGln aggravates brain infarction)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01912.json"
+  },
+  {
+   "screen_id": "R01913",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01913.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01913.pdf",
+   "groups": [
+    {
+     "group_id": "R01913_g01",
+     "group_label": "tMCAO + 0.5% CMC-Na vehicle, 72 h TTC",
+     "figure_id": "Fig 2a",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p8 (Fig 2); p2-3 methods"
+    },
+    {
+     "group_id": "R01913_g02",
+     "group_label": "dMCAO (permanent distal electrocoagulation) vehicle, 72 h TTC",
+     "figure_id": "Fig 3a",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p9 (Fig 3); p3 methods"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01913.json"
+  },
+  {
+   "screen_id": "R01917",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01917",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01917_PMC12174416.txt",
+   "groups": [
+    {
+     "group_id": "R01917_g01",
+     "group_label": "water gavage control, 72 h cresyl violet",
+     "figure_id": "Fig 4A",
+     "unit_reported": "% of hemisphere volume",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: Cerebral I/R injury; Methods: Cresyl violet"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01917.json"
+  }
+ ],
+ "D2_main_013": [
+  {
+   "screen_id": "R01918",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01918.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01918.pdf",
+   "groups": [
+    {
+     "group_id": "R01918_g01",
+     "group_label": "untreated I/R group, 24 h TTC",
+     "figure_id": "Fig 1 (infarct volume panel)",
+     "unit_reported": "% (infarct volume / whole brain volume x 100)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p3-4: Methods, Results, Fig 1"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01918.json"
+  },
+  {
+   "screen_id": "R01921",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01921.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01921.pdf",
+   "groups": [
+    {
+     "group_id": "R01921_g01",
+     "group_label": "model group (MCAO/R, no intervention), TTC after 3-day intervention",
+     "figure_id": "Fig 2",
+     "unit_reported": "% (contralateral hemisphere volume - non-infarcted ipsilateral volume)/contralateral volume",
+     "n_analyzed": "4",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p3-6"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01921.json"
+  },
+  {
+   "screen_id": "R01925",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01925.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01925.pdf",
+   "groups": [
+    {
+     "group_id": "R01925_g01",
+     "group_label": "tMCAO/R + shNC AAV9 (control virus), 24 h TTC",
+     "figure_id": "Fig 2E-F",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p2-4, 6"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01925.json"
+  },
+  {
+   "screen_id": "R01927",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs_oa/R01927.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs_oa/R01927.pdf",
+   "groups": [
+    {
+     "group_id": "R01927_g01",
+     "group_label": "MCAO untreated, MRI day 7",
+     "figure_id": "Fig 2B",
+     "unit_reported": "cerebral infarct volume (axis unit not stated; ~20-32)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p6"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01927.json"
+  }
+ ],
+ "D2_main_014": [
+  {
+   "screen_id": "R01929",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01929.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01929.pdf",
+   "groups": [
+    {
+     "group_id": "R01929_g01",
+     "group_label": "PMCAO + saline, 24 h TTC",
+     "figure_id": "Fig. 1C",
+     "unit_reported": "infarct volume ratio (%) = infarct area / total brain area x 100",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.3 (Methods), p.5-6 (Results, Fig 1 legend)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01929.json"
+  },
+  {
+   "screen_id": "R01933",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01933.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01933.pdf",
+   "groups": [
+    {
+     "group_id": "R01933_g01",
+     "group_label": "MCAO + empty lentivirus vector (oe-NC), 90 min, 72 h TTC",
+     "figure_id": "Fig 1A (bar chart)",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-5"
+    },
+    {
+     "group_id": "R01933_g02",
+     "group_label": "MCAO untreated (no vector), 90 min, 72 h TTC",
+     "figure_id": "Fig 1A (bar chart)",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-5"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01933.json"
+  },
+  {
+   "screen_id": "R01934",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01934.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01934.pdf",
+   "groups": [
+    {
+     "group_id": "R01934_g01",
+     "group_label": "MCAO untreated, 1 h filament, MRI day 2",
+     "figure_id": "Fig 1d (yellow bars, day 2)",
+     "unit_reported": "infarct volume ratio (%)",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-3"
+    },
+    {
+     "group_id": "R01934_g02",
+     "group_label": "MCAO untreated, 1 h filament, MRI day 4",
+     "figure_id": "Fig 1d (yellow bars, day 4)",
+     "unit_reported": "infarct volume ratio (%)",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-3"
+    },
+    {
+     "group_id": "R01934_g03",
+     "group_label": "MCAO untreated, 1 h filament, MRI day 7",
+     "figure_id": "Fig 1d (yellow bars, day 7)",
+     "unit_reported": "infarct volume ratio (%)",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2-3"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01934.json"
+  },
+  {
+   "screen_id": "R01935",
+   "source": "",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01935_PMC12351801.txt",
+   "groups": [
+    {
+     "group_id": "R01935_g01",
+     "group_label": "CKIIa-miR-141/200c double transgenic, oil vehicle, 1 h MCAO, 24 h TTC",
+     "figure_id": "Fig 3a",
+     "unit_reported": "",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "Results; Methods"
+    },
+    {
+     "group_id": "R01935_g02",
+     "group_label": "CKIIa-miR-181a/b-1 double transgenic, oil vehicle, 1 h MCAO, 24 h TTC",
+     "figure_id": "Fig 4a",
+     "unit_reported": "",
+     "n_analyzed": "7",
+     "dispersion_type": "SD",
+     "page_or_section": "Results; Methods"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01935.json"
+  }
+ ],
+ "D2_main_015": [
+  {
+   "screen_id": "R01937",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01937.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01937.pdf",
+   "groups": [
+    {
+     "group_id": "R01937_g01",
+     "group_label": "MCAO/R + LV-NC (lentiviral negative control), 60 min, 72 h TTC",
+     "figure_id": "Fig 1D",
+     "unit_reported": "infarct volume (%), percentage of ipsilateral hemisphere area",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p.2, 5"
+    },
+    {
+     "group_id": "R01937_g02",
+     "group_label": "MCAO/R untreated, 60 min, 72 h TTC",
+     "figure_id": "Fig 1D",
+     "unit_reported": "infarct volume (%), percentage of ipsilateral hemisphere area",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p.2, 5"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01937.json"
+  },
+  {
+   "screen_id": "R01940",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01940.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01940.pdf",
+   "groups": [
+    {
+     "group_id": "R01940_g03",
+     "group_label": "MCAO 1 h + vehicle i.v., 24 h TTC",
+     "figure_id": "Fig 2C",
+     "unit_reported": "Infarct Volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p.2, 4 (Results 2.2)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01940.json"
+  },
+  {
+   "screen_id": "R01941",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01941",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01941_PMC12370833.txt",
+   "groups": [
+    {
+     "group_id": "R01941_g01",
+     "group_label": "MCAO untreated (no acupuncture), 90 min filament, 7 d TTC",
+     "figure_id": "Fig 2D",
+     "unit_reported": "% (infarct area / total brain area)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Methods; Results (Neurological Deficits)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01941.json"
+  },
+  {
+   "screen_id": "R01942",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01942",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01942_PMC12365930.txt",
+   "groups": [
+    {
+     "group_id": "R01942_g01",
+     "group_label": "IRI saline control day 1 TTC",
+     "figure_id": "Fig 3C (text cites Fig 2C,D)",
+     "unit_reported": "infarct volume ratio (unit not stated)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: Effect of G-Rb1 on recovery of neurological function"
+    },
+    {
+     "group_id": "R01942_g02",
+     "group_label": "IRI saline control day 3 TTC",
+     "figure_id": "Fig 3C (text cites Fig 2C,D)",
+     "unit_reported": "infarct volume ratio (unit not stated)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: Effect of G-Rb1 on recovery of neurological function"
+    },
+    {
+     "group_id": "R01942_g03",
+     "group_label": "IRI saline control day 7 TTC",
+     "figure_id": "Fig 3C (text cites Fig 2C,D)",
+     "unit_reported": "infarct volume ratio (unit not stated)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: Effect of G-Rb1 on recovery of neurological function"
+    },
+    {
+     "group_id": "R01942_g04",
+     "group_label": "IRI saline control day 14 TTC",
+     "figure_id": "Fig 3C (text cites Fig 2C,D)",
+     "unit_reported": "infarct volume ratio (unit not stated)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: Effect of G-Rb1 on recovery of neurological function"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01942.json"
+  }
+ ],
+ "D2_main_016": [
+  {
+   "screen_id": "R01945",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01945",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01945_PMC12382698.txt",
+   "groups": [
+    {
+     "group_id": "R01945_g01",
+     "group_label": "I/R model, saline pre-treatment, 2 h MCAO, 24 h TTC",
+     "figure_id": "Fig 5B",
+     "unit_reported": "% of infarcted tissue relative to sham group",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "Results 3.7"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01945.json"
+  },
+  {
+   "screen_id": "R01946",
+   "source": "",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01946_PMC12387063.txt",
+   "groups": [
+    {
+     "group_id": "R01946_g01",
+     "group_label": "Model (MCAO + saline nasal) 72 h TTC",
+     "figure_id": "Fig 1G,H",
+     "unit_reported": "infarct area (unit not stated)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "Results 2.1; Methods 4.3-4.4"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01946.json"
+  },
+  {
+   "screen_id": "R01947",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01947.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01947.pdf",
+   "groups": [
+    {
+     "group_id": "R01947_g01",
+     "group_label": "Control (MCAO + saline), T2 MRI 2 weeks (before treatment)",
+     "figure_id": "Fig 5F",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p7 (journal p1626)"
+    },
+    {
+     "group_id": "R01947_g02",
+     "group_label": "Control (MCAO + saline), T2 MRI 3 weeks (after treatment)",
+     "figure_id": "Fig 5F",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p7 (journal p1626)"
+    },
+    {
+     "group_id": "R01947_g03",
+     "group_label": "Control (MCAO + saline), TTC 3 weeks",
+     "figure_id": "Fig 5E",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "IQR",
+     "page_or_section": "PDF p7 (journal p1626)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01947.json"
+  },
+  {
+   "screen_id": "R01949",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01949.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01949.pdf",
+   "groups": [
+    {
+     "group_id": "R01949_g01",
+     "group_label": "MCAO model (vehicle)",
+     "figure_id": "Fig. 3B",
+     "unit_reported": "infarct ratio (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p2 methods; p7 Fig 3"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01949.json"
+  }
+ ],
+ "D2_main_017": [
+  {
+   "screen_id": "R01951",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01951.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01951.pdf",
+   "groups": [
+    {
+     "group_id": "R01951_g01",
+     "group_label": "model (saline vehicle) 24 h TTC",
+     "figure_id": "Fig 1B",
+     "unit_reported": "Infarct volumes (%)",
+     "n_analyzed": "8",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p5"
+    },
+    {
+     "group_id": "R01951_g02",
+     "group_label": "model (saline) SR-717 experiment",
+     "figure_id": "Fig 3F",
+     "unit_reported": "Infarct volumes (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p7"
+    },
+    {
+     "group_id": "R01951_g03",
+     "group_label": "model (saline) sulfasalazine experiment",
+     "figure_id": "Fig 3H",
+     "unit_reported": "Infarct volumes (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p7"
+    },
+    {
+     "group_id": "R01951_g04",
+     "group_label": "model (saline) RU.521 experiment",
+     "figure_id": "Fig 3J",
+     "unit_reported": "Infarct volumes (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p7"
+    },
+    {
+     "group_id": "R01951_g05",
+     "group_label": "model (saline) Tmem173gt experiment",
+     "figure_id": "Fig 3L",
+     "unit_reported": "Infarct volumes (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p7"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01951.json"
+  },
+  {
+   "screen_id": "R01954",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01954",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01954_PMC12471253.txt",
+   "groups": [
+    {
+     "group_id": "R01954_g01",
+     "group_label": "vehicle (0.9% NaCl i.c.v.) MRI day 1",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 3.1; Figure 3"
+    },
+    {
+     "group_id": "R01954_g02",
+     "group_label": "vehicle (0.9% NaCl i.c.v.) MRI day 7",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 3.1; Figure 3"
+    },
+    {
+     "group_id": "R01954_g03",
+     "group_label": "vehicle (0.9% NaCl i.c.v.) MRI day 14",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 3.1; Figure 3"
+    },
+    {
+     "group_id": "R01954_g04",
+     "group_label": "vehicle (0.9% NaCl i.c.v.) MRI day 21",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 3.1; Figure 3"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01954.json"
+  },
+  {
+   "screen_id": "R01958",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01958.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01958.pdf",
+   "groups": [
+    {
+     "group_id": "R01958_g01",
+     "group_label": "Model (untreated I/R, saline + Kolliphor HS15 vehicle) 24 h TTC",
+     "figure_id": "Fig 2b",
+     "unit_reported": "Infarct area (%)",
+     "n_analyzed": "4",
+     "dispersion_type": "unclear",
+     "page_or_section": "p3-4 methods; p5, p7 Results/Fig 2"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01958.json"
+  },
+  {
+   "screen_id": "R01961",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01961.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01961.pdf",
+   "groups": [
+    {
+     "group_id": "R01961_g01",
+     "group_label": "MCAO (no treatment) T2WI ischemic volume",
+     "figure_id": "Fig 2A",
+     "unit_reported": "ischemic volume (%)",
+     "n_analyzed": "",
+     "dispersion_type": "SD",
+     "page_or_section": "p2 methods; p4 Fig 2A (image checked)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01961.json"
+  }
+ ],
+ "D2_main_018": [
+  {
+   "screen_id": "R01962",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01962",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01962_PMC12627229.txt",
+   "groups": [
+    {
+     "group_id": "R01962_g01",
+     "group_label": "MCAO/R + saline, TTC day 3",
+     "figure_id": "Fig 1E",
+     "unit_reported": "infarct volume (unit not stated in text)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "Materials and Methods; Results section 1"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01962.json"
+  },
+  {
+   "screen_id": "R01965",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01965",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01965_PMC12781254.txt",
+   "groups": [
+    {
+     "group_id": "R01965_g01",
+     "group_label": "Young (3-6 mo) stroke, water vehicle, 24 h infarct area",
+     "figure_id": "Fig 6D (left)",
+     "unit_reported": "unstained area / total brain area (% of whole brain slice)",
+     "n_analyzed": "4",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: NR improves stroke induced motor deficits and infarct area"
+    },
+    {
+     "group_id": "R01965_g02",
+     "group_label": "Aged (18-20 mo) stroke, water vehicle, 24 h infarct area",
+     "figure_id": "Fig 6D (right)",
+     "unit_reported": "unstained area / total brain area (% of whole brain slice)",
+     "n_analyzed": "4",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results: NR improves stroke induced motor deficits and infarct area"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01965.json"
+  },
+  {
+   "screen_id": "R01966",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01966.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01966.pdf",
+   "groups": [
+    {
+     "group_id": "R01966_g01",
+     "group_label": "MCAO/R (no drug) 24 h TTC",
+     "figure_id": "Fig 1B",
+     "unit_reported": "mm3",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "p2 Methods; p5 Fig 1B (image checked)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01966.json"
+  },
+  {
+   "screen_id": "R01968",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01968.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01968.pdf",
+   "groups": [
+    {
+     "group_id": "R01968_g01",
+     "group_label": "tMCAO-vehicle, 60 min, TTC day 3",
+     "figure_id": "Fig 5B",
+     "unit_reported": "% (contralateral minus non-infarcted ipsilateral area)/(2 x contralateral area)",
+     "n_analyzed": "",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p9"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01968.json"
+  }
+ ],
+ "D2_main_019": [
+  {
+   "screen_id": "R01970",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01970",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01970_PMC12693047.txt",
+   "groups": [
+    {
+     "group_id": "R01970_g01",
+     "group_label": "pMCAO vehicle 1 d TTC",
+     "figure_id": "Fig 1B",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 2.1; Fig 1 legend"
+    },
+    {
+     "group_id": "R01970_g02",
+     "group_label": "pMCAO vehicle 3 d TTC",
+     "figure_id": "Fig 1E",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results 2.1; Fig 1 legend"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01970.json"
+  },
+  {
+   "screen_id": "R01975",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01975.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01975.pdf",
+   "groups": [
+    {
+     "group_id": "R01975_g01",
+     "group_label": "Mild ischemia 45 min, 48 h TTC",
+     "figure_id": "Fig 2A",
+     "unit_reported": "% of total brain volume (edema corrected)",
+     "n_analyzed": "6",
+     "dispersion_type": "unclear",
+     "page_or_section": "PDF p4"
+    },
+    {
+     "group_id": "R01975_g02",
+     "group_label": "Moderate ischemia 60 min, 48 h TTC",
+     "figure_id": "Fig 2A",
+     "unit_reported": "% of total brain volume (edema corrected)",
+     "n_analyzed": "6",
+     "dispersion_type": "unclear",
+     "page_or_section": "PDF p4"
+    },
+    {
+     "group_id": "R01975_g03",
+     "group_label": "Mild ischemia 45 min, 15 d TTC",
+     "figure_id": "Fig 2A",
+     "unit_reported": "% of total brain volume (edema corrected)",
+     "n_analyzed": "",
+     "dispersion_type": "unclear",
+     "page_or_section": "PDF p4"
+    },
+    {
+     "group_id": "R01975_g04",
+     "group_label": "Moderate ischemia 60 min, 15 d TTC",
+     "figure_id": "Fig 2A",
+     "unit_reported": "% of total brain volume (edema corrected)",
+     "n_analyzed": "",
+     "dispersion_type": "unclear",
+     "page_or_section": "PDF p4"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01975.json"
+  },
+  {
+   "screen_id": "R01976",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01976",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R01976_PMC12819193.txt",
+   "groups": [
+    {
+     "group_id": "R01976_g01",
+     "group_label": "MCAO + DMSO vehicle, 90 min, 24 h TTC",
+     "figure_id": "Fig 2C",
+     "unit_reported": "% of contralateral hemisphere (edema corrected)",
+     "n_analyzed": "8",
+     "dispersion_type": "SD",
+     "page_or_section": "Results: Impact of hypericin on neurological function, brain water content, and infarct volume"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01976.json"
+  },
+  {
+   "screen_id": "R01982",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01982.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01982.pdf",
+   "groups": [
+    {
+     "group_id": "R01982_g01",
+     "group_label": "vehicle-injected MCAO 24 h TTC",
+     "figure_id": "Fig 1C (+Vehicle)",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p4 (Fig 1C), p2 methods"
+    },
+    {
+     "group_id": "R01982_g02",
+     "group_label": "untreated MCAO 24 h TTC",
+     "figure_id": "Fig 1C (MCAO)",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p4 (Fig 1C)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01982.json"
+  }
+ ],
+ "D2_main_020": [
+  {
+   "screen_id": "R01983",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01983.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01983.pdf",
+   "groups": [
+    {
+     "group_id": "R01983_g01",
+     "group_label": "model group (drinking water) 24 h TTC",
+     "figure_id": "Fig 1B",
+     "unit_reported": "Infarcted volume (%) (infarct volume/whole brain volume x100)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p3 (Fig 1B)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01983.json"
+  },
+  {
+   "screen_id": "R01984",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01984.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01984.pdf",
+   "groups": [
+    {
+     "group_id": "R01984_g01",
+     "group_label": "NS (saline) SHR permanent MCAO, infarct day 35",
+     "figure_id": "Fig 2G (NS)",
+     "unit_reported": "Infarct Volume (mm3)",
+     "n_analyzed": "",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p2 (Fig 2G)"
+    },
+    {
+     "group_id": "R01984_g02",
+     "group_label": "EPC-GFP control cells SHR permanent MCAO, infarct day 35",
+     "figure_id": "Fig 2G (EPC-GFP)",
+     "unit_reported": "Infarct Volume (mm3)",
+     "n_analyzed": "",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p2 (Fig 2G)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01984.json"
+  },
+  {
+   "screen_id": "R01985",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01985.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01985.pdf",
+   "groups": [
+    {
+     "group_id": "R01985_g01",
+     "group_label": "F0 normoxic (21% O2) tMCAO 48 h",
+     "figure_id": "Fig 1C",
+     "unit_reported": "mm3",
+     "n_analyzed": "20",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p7 (Fig 1)"
+    },
+    {
+     "group_id": "R01985_g02",
+     "group_label": "F1 male normoxic-parent offspring tMCAO 48 h",
+     "figure_id": "Fig 1E",
+     "unit_reported": "mm3",
+     "n_analyzed": "11",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p7 (Fig 1)"
+    },
+    {
+     "group_id": "R01985_g03",
+     "group_label": "F1 female normoxic-parent offspring tMCAO 48 h",
+     "figure_id": "Fig 1G",
+     "unit_reported": "mm3",
+     "n_analyzed": "14",
+     "dispersion_type": "individual_points",
+     "page_or_section": "PDF p7 (Fig 1)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01985.json"
+  },
+  {
+   "screen_id": "R01999",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01999.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01999.pdf",
+   "groups": [
+    {
+     "group_id": "R01999_g01",
+     "group_label": "I/R (MCAO, no intervention) 24 h TTC",
+     "figure_id": "Fig 1d",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "3",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p3 (Fig 1d), p4 methods"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01999.json"
+  }
+ ],
+ "D1_sensitivity_001": [
+  {
+   "screen_id": "R01592",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01592",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_pmc/R01592_PMC9620710.txt",
+   "groups": [
+    {
+     "group_id": "R01592_g01",
+     "group_label": "vehicle (65% ethanol/35% saline i.v. 2 h after reperfusion), 72 h TTC",
+     "figure_id": "Fig 7B",
+     "unit_reported": "",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "Results; Figure 7"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01592.json"
+  },
+  {
+   "screen_id": "R01612",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01612.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01612.pdf",
+   "groups": [
+    {
+     "group_id": "R01612_g01",
+     "group_label": "MCAO untreated, 24 h TTC (Fig 2)",
+     "figure_id": "Fig 2D",
+     "unit_reported": "Cerebral infarction volume (%)",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "p9 (journal p510)"
+    },
+    {
+     "group_id": "R01612_g02",
+     "group_label": "MCAO untreated, 24 h TTC (Fig 5, GPX4/COX-2 experiment)",
+     "figure_id": "Fig 5G",
+     "unit_reported": "Cerebral infarction volume (%)",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "p12 (journal p513)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01612.json"
+  },
+  {
+   "screen_id": "R01660",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01660.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01660.pdf",
+   "groups": [
+    {
+     "group_id": "R01660_g01",
+     "group_label": "MCAO untreated, day 7 TTC",
+     "figure_id": "Fig 4B (infarct volume bar chart)",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "8",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p10 (Fig 4); methods p5-7"
+    },
+    {
+     "group_id": "R01660_g02",
+     "group_label": "MCAO + RVG-vector-EVs, day 7 TTC",
+     "figure_id": "Fig 4B (infarct volume bar chart)",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "8",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p10 (Fig 4); methods p5-7"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01660.json"
+  },
+  {
+   "screen_id": "R01677",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01677.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01677.pdf",
+   "groups": [
+    {
+     "group_id": "R01677_g01",
+     "group_label": "Vehicle MCAO, pre-ischemic protocol, 72 h TTC",
+     "figure_id": "Fig 4A2",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p7-8 (Fig 4)"
+    },
+    {
+     "group_id": "R01677_g02",
+     "group_label": "Vehicle MCAO, post-ischemic protocol, 72 h TTC",
+     "figure_id": "Fig 4B2",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p7-8 (Fig 4)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01677.json"
+  }
+ ],
+ "D1_sensitivity_002": [
+  {
+   "screen_id": "R01808",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01808.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01808.pdf",
+   "groups": [
+    {
+     "group_id": "R01808_g01",
+     "group_label": "MCAO untreated, FtL knockdown experiment, 24 h TTC",
+     "figure_id": "Fig 2D",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "p6 (Fig 2)"
+    },
+    {
+     "group_id": "R01808_g02",
+     "group_label": "MCAO + ASO-NC (scrambled), FtL experiment, 24 h TTC",
+     "figure_id": "Fig 2D",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "p6 (Fig 2)"
+    },
+    {
+     "group_id": "R01808_g03",
+     "group_label": "MCAO untreated, HIF1a knockdown experiment, 24 h TTC",
+     "figure_id": "Fig 7C",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "p11 (Fig 7)"
+    },
+    {
+     "group_id": "R01808_g04",
+     "group_label": "MCAO + ASO-NC (scrambled), HIF1a experiment, 24 h TTC",
+     "figure_id": "Fig 7C",
+     "unit_reported": "infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "p11 (Fig 7)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01808.json"
+  },
+  {
+   "screen_id": "R01814",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01814.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01814.pdf",
+   "groups": [
+    {
+     "group_id": "R01814_g01",
+     "group_label": "MCAO/R + sh-NC 24 h TTC",
+     "figure_id": "Fig 1D",
+     "unit_reported": "Infarct value (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p6"
+    },
+    {
+     "group_id": "R01814_g02",
+     "group_label": "MCAO/R untreated 24 h TTC",
+     "figure_id": "Fig 1D",
+     "unit_reported": "Infarct value (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p6"
+    },
+    {
+     "group_id": "R01814_g03",
+     "group_label": "MCAO/R + oe-NC + oe-NC 24 h TTC",
+     "figure_id": "Fig 4E",
+     "unit_reported": "Infarct value (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p10"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01814.json"
+  },
+  {
+   "screen_id": "R01835",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01835.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01835.pdf",
+   "groups": [
+    {
+     "group_id": "R01835_g01",
+     "group_label": "tMCAO model (vehicle 0.5% CMC-saline) 24 h TTC",
+     "figure_id": "Fig 2b",
+     "unit_reported": "Ischemic volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p4"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01835.json"
+  },
+  {
+   "screen_id": "R01851",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01851.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01851.pdf",
+   "groups": [
+    {
+     "group_id": "R01851_g01",
+     "group_label": "MCAO untreated 24 h TTC",
+     "figure_id": "Fig 6B",
+     "unit_reported": "Infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p10"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01851.json"
+  }
+ ],
+ "D1_sensitivity_003": [
+  {
+   "screen_id": "R01876",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01876.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01876.pdf",
+   "groups": [
+    {
+     "group_id": "R01876_g01",
+     "group_label": "MCAO/R control",
+     "figure_id": "Figure 1B",
+     "unit_reported": "% of non-ischemic hemisphere",
+     "n_analyzed": "10",
+     "dispersion_type": "SEM",
+     "page_or_section": "p5 (Fig 1)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01876.json"
+  },
+  {
+   "screen_id": "R01877",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01877.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01877.pdf",
+   "groups": [
+    {
+     "group_id": "R01877_g01",
+     "group_label": "WT/tMCAO",
+     "figure_id": "Figure 2D",
+     "unit_reported": "% of total brain volume",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "p7 (Fig 2)"
+    },
+    {
+     "group_id": "R01877_g02",
+     "group_label": "WT/Vehicle",
+     "figure_id": "Figure 4D",
+     "unit_reported": "% of total brain volume",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "p9 (Fig 4)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01877.json"
+  },
+  {
+   "screen_id": "R01882",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01882.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01882.pdf",
+   "groups": [
+    {
+     "group_id": "R01882_g01",
+     "group_label": "Vehicle (saline 5% ethanol)",
+     "figure_id": "Figure 3D",
+     "unit_reported": "% atrophy (100 - lesioned/contralesional volume x100)",
+     "n_analyzed": "8",
+     "dispersion_type": "SEM",
+     "page_or_section": "p6 (Fig 3D)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01882.json"
+  },
+  {
+   "screen_id": "R01887",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01887.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01887.pdf",
+   "groups": [
+    {
+     "group_id": "R01887_g01",
+     "group_label": "MCAO+CaMKIIa-hM4Di+Vehicle",
+     "figure_id": "Figure 1e",
+     "unit_reported": "% infarcted volume relative to contralateral side",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "p3, Fig 1 (p5)"
+    },
+    {
+     "group_id": "R01887_g02",
+     "group_label": "MCAO+GAD67-hM4Di+Vehicle",
+     "figure_id": "Figure 1e",
+     "unit_reported": "% infarcted volume relative to contralateral side",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "p3, Fig 1 (p5)"
+    },
+    {
+     "group_id": "R01887_g03",
+     "group_label": "MCAO+RVG-NC-EVs",
+     "figure_id": "Figure 7b",
+     "unit_reported": "% infarct volume",
+     "n_analyzed": "10",
+     "dispersion_type": "SD",
+     "page_or_section": "p10, Fig 7 (p13)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01887.json"
+  }
+ ],
+ "D1_sensitivity_004": [
+  {
+   "screen_id": "R01889",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01889.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01889.pdf",
+   "groups": [
+    {
+     "group_id": "R01889_g01",
+     "group_label": "MCAO + AAV2/9-shNC",
+     "figure_id": "Figure 1a",
+     "unit_reported": "corrected infarct volume (%)",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "p5 (Fig 1)"
+    },
+    {
+     "group_id": "R01889_g02",
+     "group_label": "MCAO (saline)",
+     "figure_id": "Figure 7a",
+     "unit_reported": "corrected infarct volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "p12 (Fig 7)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01889.json"
+  },
+  {
+   "screen_id": "R01899",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01899.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01899.pdf",
+   "groups": [
+    {
+     "group_id": "R01899_g01",
+     "group_label": "AAV-CON + MCAO",
+     "figure_id": "Figure 2E",
+     "unit_reported": "% of contralateral (infarction volume)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "p8 (Fig 2)"
+    },
+    {
+     "group_id": "R01899_g02",
+     "group_label": "MCAO/R (24 h) untreated",
+     "figure_id": "Figure 8C",
+     "unit_reported": "% of contralateral (infarction volume)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "p15 (Fig 8)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01899.json"
+  },
+  {
+   "screen_id": "R01906",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01906.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01906.pdf",
+   "groups": [
+    {
+     "group_id": "R01906_g01",
+     "group_label": "tMCAO + PBS vehicle, dose-response experiment",
+     "figure_id": "Fig 2H (vehicle bar)",
+     "unit_reported": "relative infarct volume index (%): ipsilateral infarct volume/contralateral entire volume x 100",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p.3 (methods), p.7 (Fig 2)"
+    },
+    {
+     "group_id": "R01906_g02",
+     "group_label": "tMCAO + PBS vehicle, control-peptide/inactivated protein experiment",
+     "figure_id": "Fig 2K (vehicle bar)",
+     "unit_reported": "relative infarct volume index (%): ipsilateral infarct volume/contralateral entire volume x 100",
+     "n_analyzed": "5",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p.7 (Fig 2)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01906.json"
+  },
+  {
+   "screen_id": "R01920",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01920.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01920.pdf",
+   "groups": [
+    {
+     "group_id": "R01920_g01",
+     "group_label": "MCAO control, 1% CMC vehicle, 2 h MCAO + 22 h reperfusion",
+     "figure_id": "Fig 2c (Group II)",
+     "unit_reported": "mm3",
+     "n_analyzed": "6",
+     "dispersion_type": "SEM",
+     "page_or_section": "PDF p.2-5"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01920.json"
+  }
+ ],
+ "D1_sensitivity_005": [
+  {
+   "screen_id": "R01931",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01931.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01931.pdf",
+   "groups": [
+    {
+     "group_id": "R01931_g01",
+     "group_label": "NC agomir i.c.v. + t/MCAO, 24 h TTC",
+     "figure_id": "Fig 3C (infarction volume, Control MCAO)",
+     "unit_reported": "infarction volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "p7-8 Fig 3C"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01931.json"
+  },
+  {
+   "screen_id": "R01938",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01938.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01938.pdf",
+   "groups": [
+    {
+     "group_id": "R01938_g01",
+     "group_label": "MCAO Model group (saline gavage x7 d), 24 h TTC",
+     "figure_id": "Fig 7B (Model)",
+     "unit_reported": "cerebral infarction area (%)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "p10 Fig 7B"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01938.json"
+  },
+  {
+   "screen_id": "R01939",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01939",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_pmc/R01939_PMC12364484.txt",
+   "groups": [
+    {
+     "group_id": "R01939_g01",
+     "group_label": "MCAO 60 min, no intervention, TTC infarct (Fig 5C)",
+     "figure_id": "Fig 5C",
+     "unit_reported": "",
+     "n_analyzed": "3",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results, Fig 5"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01939.json"
+  },
+  {
+   "screen_id": "R01953",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01953.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01953.pdf",
+   "groups": [
+    {
+     "group_id": "R01953_g01",
+     "group_label": "MCAO/R (saline)",
+     "figure_id": "Fig 1C right bar chart, MCAO/R bar",
+     "unit_reported": "Infarct ratio (%) = infarct volume/total brain volume x 100",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "p3 Fig 1; Methods 2.1, 2.3"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01953.json"
+  }
+ ],
+ "D1_sensitivity_006": [
+  {
+   "screen_id": "R01963",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01963.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01963.pdf",
+   "groups": [
+    {
+     "group_id": "R01963_g01",
+     "group_label": "CIR (MCAO/R, no treatment) TTC day 7",
+     "figure_id": "Fig 6b",
+     "unit_reported": "% infarct area (infarct area / contralateral hemisphere area)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p3 (methods), p10 (Fig 6)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01963.json"
+  },
+  {
+   "screen_id": "R01981",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01981.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01981.pdf",
+   "groups": [
+    {
+     "group_id": "R01981_g01",
+     "group_label": "MCAO control, normal saline, 60 min, TTC 24 h (total stroke volume)",
+     "figure_id": "Fig 8a (Total, Control bar)",
+     "unit_reported": "unlabelled y-axis (Fig 8a); text says percentage of total stroke volume",
+     "n_analyzed": "5",
+     "dispersion_type": "unclear",
+     "page_or_section": "PDF p12"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D1_R01981.json"
+  }
+ ],
+ "D2_sensitivity_001": [
+  {
+   "screen_id": "R01931",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01931.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01931.pdf",
+   "groups": [
+    {
+     "group_id": "R01931_g01",
+     "group_label": "NC agomir i.c.v. + t/MCAO, 24 h TTC",
+     "figure_id": "Fig 3C (infarction volume, Control MCAO)",
+     "unit_reported": "infarction volume (%)",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "p7-8 Fig 3C"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01931.json"
+  },
+  {
+   "screen_id": "R01938",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01938.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01938.pdf",
+   "groups": [
+    {
+     "group_id": "R01938_g01",
+     "group_label": "MCAO Model group (saline gavage x7 d), 24 h TTC",
+     "figure_id": "Fig 7B (Model)",
+     "unit_reported": "cerebral infarction area (%)",
+     "n_analyzed": "3",
+     "dispersion_type": "SD",
+     "page_or_section": "p10 Fig 7B"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01938.json"
+  },
+  {
+   "screen_id": "R01939",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01939",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_pmc/R01939_PMC12364484.txt",
+   "groups": [
+    {
+     "group_id": "R01939_g01",
+     "group_label": "MCAO 60 min, no intervention, TTC infarct (Fig 5C)",
+     "figure_id": "Fig 5C",
+     "unit_reported": "",
+     "n_analyzed": "3",
+     "dispersion_type": "SEM",
+     "page_or_section": "Results, Fig 5"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01939.json"
+  },
+  {
+   "screen_id": "R01953",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01953.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01953.pdf",
+   "groups": [
+    {
+     "group_id": "R01953_g01",
+     "group_label": "MCAO/R (saline)",
+     "figure_id": "Fig 1C right bar chart, MCAO/R bar",
+     "unit_reported": "Infarct ratio (%) = infarct volume/total brain volume x 100",
+     "n_analyzed": "6",
+     "dispersion_type": "SD",
+     "page_or_section": "p3 Fig 1; Methods 2.1, 2.3"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01953.json"
+  }
+ ],
+ "D2_sensitivity_002": [
+  {
+   "screen_id": "R01963",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01963.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01963.pdf",
+   "groups": [
+    {
+     "group_id": "R01963_g01",
+     "group_label": "CIR (MCAO/R, no treatment) TTC day 7",
+     "figure_id": "Fig 6b",
+     "unit_reported": "% infarct area (infarct area / contralateral hemisphere area)",
+     "n_analyzed": "5",
+     "dispersion_type": "SD",
+     "page_or_section": "PDF p3 (methods), p10 (Fig 6)"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01963.json"
+  },
+  {
+   "screen_id": "R01981",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01981.pdf",
+   "text_file": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01981.pdf",
+   "groups": [
+    {
+     "group_id": "R01981_g01",
+     "group_label": "MCAO control, normal saline, 60 min, TTC 24 h (total stroke volume)",
+     "figure_id": "Fig 8a (Total, Control bar)",
+     "unit_reported": "unlabelled y-axis (Fig 8a); text says percentage of total stroke volume",
+     "n_analyzed": "5",
+     "dispersion_type": "unclear",
+     "page_or_section": "PDF p12"
+    }
+   ],
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/digitized/D2_R01981.json"
+  }
+ ]
+}

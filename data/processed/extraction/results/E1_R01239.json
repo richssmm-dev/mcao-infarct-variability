@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01239",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse 90 min MCAO only used for qPCR; TTC infarct reported as 30-40% 'data not shown', no quantified value, dispersion or n per group.",
+ "ft_where": "Methods 2.5; Results (Fig 7 text)",
+ "study": {
+  "doi": "10.1002/cne.24669",
+  "first_author": "Rastegar",
+  "year": 2019,
+  "country": "France",
+  "journal": "Journal of Comparative Neurology",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

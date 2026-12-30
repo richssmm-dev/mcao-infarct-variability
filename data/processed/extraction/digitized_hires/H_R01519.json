@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01519",
+ "groups": [
+  {
+   "group_id": "R01519_g01",
+   "figure_id": "Fig 3b",
+   "image": "fig_R01519_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 367.5,
+    "v0": 0,
+    "p1": 241.7,
+    "v1": 0.5,
+    "scale": "linear"
+   },
+   "mean_px": 272,
+   "err_px": 269.5,
+   "mean": 0.38,
+   "dispersion_value": null,
+   "dispersion_type": null,
+   "px_per_errorbar": 2.5,
+   "confidence_0_to_1": 0.3,
+   "agrees_with_previous": false,
+   "note": "Source is a 572x1110 px JPG; the error bar above the red bar is about 2.5 px (cap barely above bar top), below the 4 px limit, so dispersion left null (rough reading 0.010 vs previous 0.015). Mean 0.380 vs previous 0.374 is consistent."
+  }
+ ]
+}

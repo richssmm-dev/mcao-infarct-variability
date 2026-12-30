@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00406",
+ "groups": [
+  {
+   "group_id": "R00406_g01",
+   "figure_id": "Fig 3C",
+   "panel": "C, Infarct only bar",
+   "image": "fig_R00406_g01_S.png",
+   "page": 6,
+   "calibration": {
+    "p0": 1117,
+    "v0": 60,
+    "p1": 103,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean": 16.13,
+   "dispersion_value": 3.07,
+   "dispersion_type": "SEM",
+   "unit": "Cortical area of the infarct site as a fraction of the area of the contralateral hemisphere (%)",
+   "value_source": "figure",
+   "verdict": "corrected",
+   "what_was_wrong": "plotted bar is REMAINING cortex (83.9%); infarct = 100 minus that",
+   "confidence_0_to_1": 0.8,
+   "note": "Plotted value 83.87 +/-3.07 SEM (axis truncated 60-100) is remaining cortical tissue; caption calls it tissue loss. Loss = 100-83.87 = 16.13% of contralateral cortical area; dispersion unchanged."
+  }
+ ]
+}

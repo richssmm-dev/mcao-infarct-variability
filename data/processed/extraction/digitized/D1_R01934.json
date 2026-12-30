@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01934",
+ "groups": [
+  {
+   "group_id": "R01934_g01",
+   "figure_id": "Fig 1d (yellow bars, day 2)",
+   "panel": "d MCAO day 2",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01934_1d_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 297,
+    "v0": 0,
+    "p1": 47,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 171,
+   "err_px": 117,
+   "mean": 40.32,
+   "dispersion_value": 17.28,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "infarct volume ratio (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Yellow MCAO bar; upper error bar only drawn."
+  },
+  {
+   "group_id": "R01934_g02",
+   "figure_id": "Fig 1d (yellow bars, day 4)",
+   "panel": "d MCAO day 4",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01934_1d_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 297,
+    "v0": 0,
+    "p1": 47,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 176,
+   "err_px": 112,
+   "mean": 38.72,
+   "dispersion_value": 20.48,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "infarct volume ratio (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Yellow MCAO bar; upper error bar only drawn."
+  },
+  {
+   "group_id": "R01934_g03",
+   "figure_id": "Fig 1d (yellow bars, day 7)",
+   "panel": "d MCAO day 7",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01934_1d_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 297,
+    "v0": 0,
+    "p1": 47,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 198,
+   "err_px": 139,
+   "mean": 31.68,
+   "dispersion_value": 18.88,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "infarct volume ratio (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Yellow MCAO bar; upper error bar only drawn."
+  }
+ ]
+}

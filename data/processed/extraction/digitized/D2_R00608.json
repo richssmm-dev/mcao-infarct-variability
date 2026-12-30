@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00608",
+ "groups": [
+  {
+   "group_id": "R00608_g01",
+   "figure_id": "Fig 4B (hemisphere)",
+   "panel": "B, Hemisphere, WT (black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00608_g004B_D2.png",
+   "page": "image",
+   "calibration": {
+    "axis": "y",
+    "p0": 296,
+    "v0": 0,
+    "p1": 47,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 238,
+   "err_px": 234,
+   "mean": 18.63,
+   "dispersion_value": 1.29,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "percent infarct volume",
+   "confidence_0_to_1": 0.55,
+   "note": "Low-resolution JPG (498 px wide); error bar read approximately."
+  }
+ ]
+}

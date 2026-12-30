@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01056",
+ "groups": [
+  {
+   "group_id": "R01056_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C (MCAO bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01056_f1c_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 210.5,
+    "v0": 0,
+    "p1": 36,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 56,
+   "err_px": 52.5,
+   "mean": 141.7,
+   "dispersion_value": 3.2,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Pixels in tight crop f1c (box 0.6,0.27,0.9,0.38 of page 3); bar from zero baseline; upper error bar only."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "screen_id": "R01564",
+ "groups": [
+  {
+   "group_id": "R01564_g01",
+   "figure_id": "Fig 6G",
+   "panel": "Model Day 3",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01564_6Gh_D2.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 1511,
+    "v0": 0,
+    "p1": 63,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 464,
+   "err_px": 428,
+   "mean": 57.85,
+   "dispersion_value": 1.9,
+   "dispersion_type": "SD",
+   "points": [
+    59.72,
+    57.96,
+    56.96
+   ],
+   "n": 3,
+   "unit": "%",
+   "confidence_0_to_1": 0.5,
+   "note": "Error-bar cap hidden behind data points; err_px approximate."
+  },
+  {
+   "group_id": "R01564_g02",
+   "figure_id": "Fig 6G",
+   "panel": "Model Day 5",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01564_6Gh_D2.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 1511,
+    "v0": 0,
+    "p1": 63,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 598,
+   "err_px": 583,
+   "mean": 50.44,
+   "dispersion_value": 0.8,
+   "dispersion_type": "SD",
+   "points": [
+    49.89,
+    51.22,
+    50.66
+   ],
+   "n": 3,
+   "unit": "%",
+   "confidence_0_to_1": 0.45,
+   "note": "Error-bar cap hidden behind data points; err_px approximate (points-based)."
+  }
+ ]
+}

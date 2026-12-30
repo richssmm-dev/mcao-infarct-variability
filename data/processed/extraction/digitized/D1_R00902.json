@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00902",
+ "groups": [
+  {
+   "group_id": "R00902_g01",
+   "figure_id": "Fig 4b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00902_f4b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 604,
+    "v0": 0,
+    "p1": 72,
+    "v1": 1,
+    "scale": "linear"
+   },
+   "mean_px": 290,
+   "err_px": 173,
+   "mean": 0.59,
+   "dispersion_value": 0.22,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 12,
+   "unit": "fraction (cerebral infarction volume rate, 0-1)",
+   "confidence_0_to_1": 0.8,
+   "note": "Model bar, baseline 0; error bar upward only; axis is a 0-1 rate (x100 for %). 3x upscaled crop."
+  },
+  {
+   "group_id": "R00902_g02",
+   "figure_id": "Fig 4b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00902_f4b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 604,
+    "v0": 0,
+    "p1": 72,
+    "v1": 1,
+    "scale": "linear"
+   },
+   "mean_px": 328,
+   "err_px": 221,
+   "mean": 0.519,
+   "dispersion_value": 0.201,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 12,
+   "unit": "fraction (cerebral infarction volume rate, 0-1)",
+   "confidence_0_to_1": 0.8,
+   "note": "Control bar, baseline 0; error bar upward only; axis is a 0-1 rate. 3x upscaled crop."
+  }
+ ]
+}

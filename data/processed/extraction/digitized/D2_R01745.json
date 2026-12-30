@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01745",
+ "groups": [
+  {
+   "group_id": "R01745_g01",
+   "figure_id": "Fig 1E",
+   "panel": "MCAO/R",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01745_1E_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 310,
+    "v0": 0,
+    "p1": 36,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 104,
+   "err_px": 92,
+   "mean": 37.59,
+   "dispersion_value": 2.19,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Bar from zero; upper error bar read; individual points overlap."
+  }
+ ]
+}

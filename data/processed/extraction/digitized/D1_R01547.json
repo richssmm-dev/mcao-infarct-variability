@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01547",
+ "groups": [
+  {
+   "group_id": "R01547_g01",
+   "figure_id": "Figure 1B",
+   "panel": "MCAO (untreated), cerebral infarction area",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01547_1B_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 480,
+    "v0": 0,
+    "p1": 65,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 158,
+   "err_px": 139,
+   "mean": 38.8,
+   "dispersion_value": 2.28,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.8,
+   "note": "One-sided (upward) error bar; legend does not state SD/SEM."
+  },
+  {
+   "group_id": "R01547_g02",
+   "figure_id": "Figure 2D",
+   "panel": "MCAO+si-NC",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01547_2D_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 390,
+    "v0": 0,
+    "p1": 55,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 225,
+   "err_px": 215,
+   "mean": 39.4,
+   "dispersion_value": 2.39,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.75,
+   "note": "First bar (dark grey). Legend does not state SD/SEM."
+  },
+  {
+   "group_id": "R01547_g03",
+   "figure_id": "Figure 2D",
+   "panel": "MCAO+pAAV-MC",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01547_2D_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 390,
+    "v0": 0,
+    "p1": 55,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 218,
+   "err_px": 208,
+   "mean": 41.07,
+   "dispersion_value": 2.39,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "%",
+   "confidence_0_to_1": 0.75,
+   "note": "Third bar (checkered). Legend does not state SD/SEM."
+  }
+ ]
+}

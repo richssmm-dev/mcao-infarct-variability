@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00781",
+ "groups": [
+  {
+   "group_id": "R00781_g01",
+   "figure_id": "Fig 1G",
+   "image": "fig_R00781_Hng.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 721.5,
+    "v0": 0,
+    "p1": 40.5,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 114.5,
+   "err_px": 73.5,
+   "mean": 17.83,
+   "dispersion_value": 1.2,
+   "dispersion_type": "error bar, upper arm (SEM/SD as stated in article)",
+   "px_per_errorbar": 41,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Pixel positions from intensity profiles of the rendered crop; calibration from axis tick rows; error bar end = cap centre; mean = bar top outline centre. WT vehicle bar."
+  }
+ ]
+}

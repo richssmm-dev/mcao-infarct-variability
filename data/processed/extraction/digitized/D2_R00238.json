@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00238",
+ "groups": [
+  {
+   "group_id": "R00238_g04",
+   "figure_id": "Fig 9A",
+   "panel": "Vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00238_fig9A_D2.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 323,
+    "v0": 0,
+    "p1": 75,
+    "v1": 1.5,
+    "scale": "linear"
+   },
+   "mean_px": 161,
+   "err_px": 137,
+   "mean": 0.98,
+   "dispersion_value": 0.145,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm2/field",
+   "confidence_0_to_1": 0.85,
+   "note": "Grey vehicle bar from zero baseline, upper error bar only"
+  }
+ ]
+}

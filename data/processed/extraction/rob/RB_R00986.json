@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00986",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"The animals were randomly assigned to three separate groups\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Same sex, age, weight; 48 h lesion volumes \"not different between groups\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "MRI T2 threshold used; assessor blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "34 mice used but group sizes total 31; only cortico-striatal lesions kept, exclusions uncounted."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "mNDS measured every 2 days; group results not reported, only correlation."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Lesion volumes pooled across protocols; group n for these values not given."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Post-MCAO MRI selection restricted to cortico-striatal lesions, which may narrow control infarct variability."
+}

@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01440",
+ "groups": [
+  {
+   "group_id": "R01440_g01",
+   "figure_id": "Fig 3c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01440_f3c2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 502,
+    "v0": 0,
+    "p1": 104,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 230,
+   "err_px": 203,
+   "mean": 17.09,
+   "dispersion_value": 1.69,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct ratio (% whole brain volume)",
+   "confidence_0_to_1": 0.5,
+   "note": "Vehicle bar; image from 4x upscaled 778px source JPG (low resolution); error bar upward. Upscaled copy in scratchpad."
+  },
+  {
+   "group_id": "R01440_g02",
+   "figure_id": "Fig 3e",
+   "panel": "e",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01440_f3e2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 468,
+    "v0": 0,
+    "p1": 158,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 241,
+   "err_px": 213,
+   "mean": 14.65,
+   "dispersion_value": 1.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct ratio (% whole brain volume)",
+   "confidence_0_to_1": 0.5,
+   "note": "Vehicle bar; low-resolution source; error bar upward."
+  },
+  {
+   "group_id": "R01440_g03",
+   "figure_id": "Fig 7c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01440_f7c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 385,
+    "v0": 0,
+    "p1": 32,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 155,
+   "err_px": 135,
+   "mean": 16.29,
+   "dispersion_value": 1.42,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct ratio (% whole brain volume)",
+   "confidence_0_to_1": 0.5,
+   "note": "Scr siRNA bar (third bar); low-resolution source."
+  },
+  {
+   "group_id": "R01440_g04",
+   "figure_id": "Fig 8c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01440_f8c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 332,
+    "v0": 0,
+    "p1": 50,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 142,
+   "err_px": 120,
+   "mean": 16.84,
+   "dispersion_value": 1.95,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct ratio (% whole brain volume)",
+   "confidence_0_to_1": 0.4,
+   "note": "Vehicle bar (first MCAO bar); error cap partly hidden by data points, estimate uncertain; low-resolution source."
+  }
+ ]
+}

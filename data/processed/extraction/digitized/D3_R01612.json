@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01612",
+ "groups": [
+  {
+   "group_id": "R01612_g01",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "scratchpad 600 dpi render of R01612.pdf page 9",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 1404,
+    "v0": 0,
+    "p1": 880,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1064,
+   "err_px": 1018,
+   "mean": 32.44,
+   "dispersion_value": 4.39,
+   "dispersion_type": "SD",
+   "n": 10,
+   "unit": "%",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D2 used low-resolution page render; D1 close",
+   "note": "MCAO red bar; only upper cap visible; 600 dpi page frame"
+  },
+  {
+   "group_id": "R01612_g02",
+   "figure_id": "Fig 5G",
+   "panel": "G",
+   "image": "scratchpad 600 dpi render of R01612.pdf page 12",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 1813,
+    "v0": 0,
+    "p1": 1413,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1555,
+   "err_px": 1519,
+   "mean": 32.25,
+   "dispersion_value": 4.5,
+   "dispersion_type": "SD",
+   "n": 10,
+   "unit": "%",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D2 used low-resolution page render; D1 close",
+   "note": "MCAO red bar; only upper cap visible; 600 dpi page frame"
+  }
+ ]
+}

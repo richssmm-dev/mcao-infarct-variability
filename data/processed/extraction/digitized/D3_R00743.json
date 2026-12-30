@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00743",
+ "groups": [
+  {
+   "group_id": "R00743_g01",
+   "figure_id": "Figure 1 (ischemia bar)",
+   "panel": "Figure 1",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00743_g01_D3.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 917,
+    "v0": 0,
+    "p1": 42,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 290.5,
+   "err_px": 277.5,
+   "mean": 179.0,
+   "dispersion_value": 3.7,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D1",
+   "why_they_differed": "Tiny error bar on low-res raster; +/-2 px resolution",
+   "note": "Upper cap 277.5, lower cap 303.5 (symmetric); 4px pixel blocks; error type not stated in legend (SD per batch metadata)."
+  }
+ ]
+}

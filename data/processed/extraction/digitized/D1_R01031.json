@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01031",
+ "groups": [
+  {
+   "group_id": "R01031_g01",
+   "figure_id": "Fig. 4b",
+   "panel": "b I/R bar (5th, diagonal hatch)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01031_p7_4b_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 635,
+    "v0": 0,
+    "p1": 58,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 345,
+   "err_px": 320,
+   "mean": 30.2,
+   "dispersion_value": 2.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 30,
+   "unit": "%",
+   "confidence_0_to_1": 0.8,
+   "note": "Upper error bar only; bar order by legend: bars 5=I/R, 7=I/R+LV-control."
+  },
+  {
+   "group_id": "R01031_g02",
+   "figure_id": "Fig. 4b",
+   "panel": "b I/R+LV-control bar (7th, grid)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01031_p7_4b_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 635,
+    "v0": 0,
+    "p1": 58,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 348,
+   "err_px": 320,
+   "mean": 29.8,
+   "dispersion_value": 2.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 30,
+   "unit": "%",
+   "confidence_0_to_1": 0.8,
+   "note": "Upper error bar only. Legend lists 8 groups but only 7 bars drawn? bars 1-3 at left (x~350-570) appear to correspond to I/R+VNS groups; blank slots for sham groups (value 0 bars not drawn); mapping of I/R and LV-control to the 5th/6th-position bars assumed from legend order and from hatch patterns (diagonal and grid)."
+  }
+ ]
+}

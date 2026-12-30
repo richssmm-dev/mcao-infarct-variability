@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00169",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "File contains only title and abstract; no methods, control groups, infarct volume or n available. Abstract describes sPLA2-IIA expression after 60-min transient MCAO in rats.",
+ "ft_where": "Page 1 (abstract only)",
+ "study": {
+  "doi": "",
+  "first_author": "Lin",
+  "year": null,
+  "country": "",
+  "journal": "",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

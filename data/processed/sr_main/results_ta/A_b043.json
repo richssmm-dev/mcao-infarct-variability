@@ -1,0 +1,251 @@
+{
+ "label": "A:b043@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01950",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, hydrogen water doses, TTC infarct volume"
+  },
+  {
+   "id": "R01951",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, cGAMP treatment, lesion size"
+  },
+  {
+   "id": "R01952",
+   "d": "include",
+   "code": "INC",
+   "why": "Transient focal ischemia mice, sham and ischemia, genotype comparison"
+  },
+  {
+   "id": "R01953",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R mice, lycorine, cerebral infarction"
+  },
+  {
+   "id": "R01954",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO rats, EV treatment, MRI infarct volume"
+  },
+  {
+   "id": "R01955",
+   "d": "include",
+   "code": "INC",
+   "why": "Permanent MCAO mice, NFPS doses, infarct volume"
+  },
+  {
+   "id": "R01956",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat focal ischemia by CCA clamping only; MCAO not stated"
+  },
+  {
+   "id": "R01957",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO diabetic rats, drug groups vs IR"
+  },
+  {
+   "id": "R01958",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, mirificin, TTC infarct size"
+  },
+  {
+   "id": "R01959",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, herbal pair treatment"
+  },
+  {
+   "id": "R01960",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO plus CUMS rats, treatment groups"
+  },
+  {
+   "id": "R01961",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, electroacupuncture, MRI infarct volume"
+  },
+  {
+   "id": "R01962",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, jolkinolide B, TTC infarction"
+  },
+  {
+   "id": "R01963",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R male rats, electroacupuncture, TFEB knockdown"
+  },
+  {
+   "id": "R01964",
+   "d": "include",
+   "code": "INC",
+   "why": "Distal MCAO mice, stroke-alone control, infarct outcomes"
+  },
+  {
+   "id": "R01965",
+   "d": "include",
+   "code": "INC",
+   "why": "Distal MCAO young and aged mice, infarct size"
+  },
+  {
+   "id": "R01966",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, CC treatment, infarct size"
+  },
+  {
+   "id": "R01967",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with model group, beta-escin, TTC"
+  },
+  {
+   "id": "R01968",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, methylnissolin, infarct volume"
+  },
+  {
+   "id": "R01969",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO in offspring rats, sedentary vs exercise, infarct size"
+  },
+  {
+   "id": "R01970",
+   "d": "include",
+   "code": "INC",
+   "why": "pMCAO mice, NXC736, brain infarction"
+  },
+  {
+   "id": "R01971",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, intranasal mitochondria, infarct size"
+  },
+  {
+   "id": "R01972",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO Wistar rats, extract vs edaravone, infarct volume"
+  },
+  {
+   "id": "R01973",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO rats, Yinchen extract"
+  },
+  {
+   "id": "R01974",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO vs sham rats, model characterisation (elements)"
+  },
+  {
+   "id": "R01975",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model, ischemia duration comparison, infarct volume"
+  },
+  {
+   "id": "R01976",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, hypericin vs untreated I/R, infarct volume"
+  },
+  {
+   "id": "R01977",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rat model evaluation of carvacrol nanoemulsion"
+  },
+  {
+   "id": "R01978",
+   "d": "include",
+   "code": "INC",
+   "why": "Transient MCAO rats, MCAO control group, TTC infarct"
+  },
+  {
+   "id": "R01979",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mainly bioinformatics; MCAO rat validation vs sham, outcome unclear"
+  },
+  {
+   "id": "R01980",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Imaging method paper; MCAO mouse validation, comparison unclear"
+  },
+  {
+   "id": "R01981",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO Wistar rats, control group, stroke volume"
+  },
+  {
+   "id": "R01982",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, NaHS treatment, infarct volume"
+  },
+  {
+   "id": "R01983",
+   "d": "include",
+   "code": "INC",
+   "why": "Embolic MCAO rats, model vs EGb761, infarct volume"
+  },
+  {
+   "id": "R01984",
+   "d": "include",
+   "code": "INC",
+   "why": "Permanent MCAO SHR, control EPC comparison, infarct volume"
+  },
+  {
+   "id": "R01985",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice, normoxic controls, infarct volume"
+  },
+  {
+   "id": "R01986",
+   "d": "include",
+   "code": "INC",
+   "why": "Distal tMCAO mice, stroke group vs RIC, infarct volume"
+  },
+  {
+   "id": "R01987",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, CI group vs probiotic group"
+  },
+  {
+   "id": "R01988",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, model group, TTC infarct volume"
+  },
+  {
+   "id": "R01989",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, model vs nuciferine, transcriptome"
+  },
+  {
+   "id": "R01990",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, IS model group vs enrichment groups"
+  }
+ ]
+}

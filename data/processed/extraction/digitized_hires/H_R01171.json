@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01171",
+ "groups": [
+  {
+   "group_id": "R01171_g01",
+   "figure_id": "Fig 1d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01171_g01_full0.png",
+   "page": null,
+   "dpi": "native (source JPG 632 px wide; no extra detail at 600 dpi)",
+   "calibration": {
+    "p0": 481.7,
+    "v0": 0,
+    "p1": 314,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 393.6,
+   "err_px": 389.1,
+   "mean": 52.53,
+   "dispersion_value": 2.69,
+   "dispersion_type": "SD or SEM not stated in reading; upper error bar end minus bar top",
+   "px_per_errorbar": 4.5,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Hemisphere WT bar. Upper edge of thin cap used; bar top = centre of outline. Source raster is low resolution, bar ~4.5 px; ticks located from pixel profiles (upscaled by my own script)."
+  },
+  {
+   "group_id": "R01171_g02",
+   "figure_id": "Fig 5d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01171_g02_full0.png",
+   "page": null,
+   "dpi": "native (source JPG 567 px wide)",
+   "calibration": {
+    "p0": 449,
+    "v0": 0,
+    "p1": 312.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 358.3,
+   "err_px": 353.3,
+   "mean": 53.16,
+   "dispersion_value": 2.93,
+   "dispersion_type": "SD or SEM not stated in reading; upper error bar end minus bar top",
+   "px_per_errorbar": 5.0,
+   "confidence_0_to_1": 0.65,
+   "agrees_with_previous": true,
+   "note": "Hemisphere WT bar. Cap centre used. Low-resolution source; bar ~5 px. Mean 0.6 below previous (calibration pixel differences)."
+  }
+ ]
+}

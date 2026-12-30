@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01117",
+ "groups": [
+  {
+   "group_id": "R01117_g02",
+   "figure_id": "Fig 3d (MCAO PBS bar)",
+   "image": "fig_R01117_g02_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 627,
+    "v0": 0,
+    "p1": 101,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 207,
+   "err_px": 173,
+   "mean": 159.7,
+   "dispersion_value": 12.9,
+   "dispersion_type": "SEM (upper whisker, outer cap edge)",
+   "px_per_errorbar": 34,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Vector PDF rendered at 600 dpi; outer edges used for tick top, bar top and cap."
+  }
+ ]
+}

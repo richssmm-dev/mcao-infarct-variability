@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00596",
+ "groups": [
+  {
+   "group_id": "R00596_g01",
+   "figure_id": "Fig 1C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00596_g01_V.png",
+   "calibration": {
+    "p0": 541,
+    "v0": 0,
+    "p1": 125,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 118,
+   "err_px": 90,
+   "mean": 203.4,
+   "dispersion_value": 13.4,
+   "unit": "relative difference in infarct volume (axis units, as plotted; not mm3)",
+   "confidence_0_to_1": 0.8,
+   "note": "Veh bar. Axis is relative difference in infarct volume, not mm3 as hinted."
+  }
+ ]
+}

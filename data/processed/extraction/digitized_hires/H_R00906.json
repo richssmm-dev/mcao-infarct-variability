@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00906",
+ "groups": [
+  {
+   "group_id": "R00906_g01",
+   "figure_id": "Fig 1A (lower panel)",
+   "image": "data/raw/pdf_pages/fig_R00906_g01_H.png",
+   "page": 2,
+   "dpi": 600,
+   "calibration": {
+    "p0": 815.5,
+    "v0": 0,
+    "p1": 58.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 381,
+   "err_px": 369,
+   "mean": 22.96,
+   "dispersion_value": 0.63,
+   "dispersion_type": "unspecified (error bar, upper arm)",
+   "px_per_errorbar": 12,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Control bar. Centre-line convention for bar top (381), cap (369) and ticks. Vector figure; cap line ~7 px thick."
+  }
+ ]
+}

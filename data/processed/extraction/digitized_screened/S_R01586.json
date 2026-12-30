@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01586",
+ "groups": [
+  {
+   "group_id": "R01586_g01",
+   "figure_id": "Fig 1c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01586_S0.png",
+   "page": null,
+   "calibration": {
+    "p0": 118.3,
+    "v0": 0,
+    "p1": 22.8,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 325.9,
+   "dispersion_value": 13.4,
+   "dispersion_type": "SD (caption: mean±SD)",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.55,
+   "note": "Panel c axis 'Infarct volume (mm3)', Group II (MCAO) bar ~326; error bar only ~3 px so dispersion uncertain. Source image low resolution."
+  }
+ ]
+}

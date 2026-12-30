@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00043",
+ "groups": [
+  {
+   "group_id": "R00043_g03",
+   "figure_id": "Results text; Fig 2",
+   "image": "fig_R00043_g03_Vb.png",
+   "calibration": {
+    "p0": 677,
+    "v0": 0,
+    "p1": 104,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 282,
+   "err_px": 210,
+   "mean": 206.8,
+   "dispersion_value": 37.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "group_label empty; assumed Fig 2 = lower figure on p5 (DMSO/C8-ceramide x3 timings) and g03 = DMSO 24 h before MCAO (3rd bar). Upper figure on p5 (DMSO vs C2-ceramide) not measured. Error bar is upper-only, taken as SD/SEM as published."
+  }
+ ]
+}

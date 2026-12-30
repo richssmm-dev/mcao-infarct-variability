@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00012",
+ "groups": [
+  {
+   "group_id": "R00012_g01",
+   "figure_id": "Fig 2A",
+   "panel": "A, SHR Blood Embolus untreated",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00012_Sfull.png",
+   "page": 4,
+   "calibration": {
+    "p0": 369,
+    "v0": 0,
+    "p1": 96,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean": 343,
+   "dispersion_value": 59,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Infarct volume panel; matches Fig 3A scatter range 260-510 mm3"
+  },
+  {
+   "group_id": "R00012_g03",
+   "figure_id": "Fig 2A",
+   "panel": "A, SHR Filament RP",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00012_Sfull.png",
+   "page": 4,
+   "calibration": {
+    "p0": 369,
+    "v0": 0,
+    "p1": 96,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean": 390,
+   "dispersion_value": 51,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Infarct volume panel; axis in mm3"
+  }
+ ]
+}

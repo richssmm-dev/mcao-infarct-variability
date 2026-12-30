@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00733",
+ "groups": [
+  {
+   "group_id": "R00733_g02",
+   "figure_id": "Fig 6C (vehicle)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00733_g02_D3.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 703,
+    "v0": 0,
+    "p1": 104,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 383,
+   "err_px": 362,
+   "mean": 16.03,
+   "dispersion_value": 1.05,
+   "dispersion_type": "SEM",
+   "n": 12,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D1",
+   "why_they_differed": "D2 read error bar end too far (117px vs 121px)",
+   "note": "Symmetric bars 362/404 around 383; 600 dpi crop."
+  }
+ ]
+}

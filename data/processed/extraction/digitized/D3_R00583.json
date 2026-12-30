@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00583",
+ "groups": [
+  {
+   "group_id": "R00583_g02",
+   "figure_id": "Fig 1D (day 1)",
+   "panel": "D day 1 bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00583_1D_D3.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 855,
+    "v0": 0,
+    "p1": 121,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 231,
+   "err_px": 208,
+   "mean": 212.5,
+   "dispersion_value": 7.8,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "closer_to": "neither",
+   "why_they_differed": "Low-res crops; calibration and error-bar end pixel differences.",
+   "note": "Hatched bar from zero; upper error bar only."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01673",
+ "groups": [
+  {
+   "group_id": "R01673_g01",
+   "figure_id": "Figure 6b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01673_fig6b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 556,
+    "v0": 0,
+    "p1": 125,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 354,
+   "err_px": 193,
+   "mean": 14.06,
+   "dispersion_value": 11.21,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": null,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.6,
+   "note": "Source image is a figure JPG (upscaled 4x in scratch for reading). Median line 14.06; Q3 whisker 25.27, Q1 whisker 4.94 (IQR 20.3). dispersion_value = Q3-median. n not read (about 15 dots)."
+  },
+  {
+   "group_id": "R01673_g02",
+   "figure_id": "Figure 6c",
+   "panel": "c",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01673_fig6c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 464,
+    "v0": 0,
+    "p1": 137,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 340,
+   "err_px": 290,
+   "mean": 56.88,
+   "dispersion_value": 22.94,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Image upscaled 4x. Mean line 56.9; upper SD bar 79.8, lower 33.5. Unit on axis is mm3 (low-res label, may be mm2); legend says mean +/- SD; histological lesion size day 21. n not read (about 14 dots)."
+  }
+ ]
+}

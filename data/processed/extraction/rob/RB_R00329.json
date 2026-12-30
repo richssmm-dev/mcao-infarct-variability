@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00329",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation to ischemia or sham described."
+  },
+  "baseline_characteristics": {
+   "judgement": "high",
+   "support": "Age-matched males, but WKY heavier than SHR (400.9 vs 341.1 g, P<0.001)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "12:12 h cycle stated; housing order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Image-analysis system used; no blinding reported."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Infarct n (11 WKY, 12 SHR) given; deaths and exclusions not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume, blood pressure and vascular outcomes described in Methods are reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis or pooling problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Comorbidity: spontaneously hypertensive rats. Infarct values reported as mean ± SE."
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00913",
+ "ft_decision": "exclude",
+ "ft_code": "E3",
+ "ft_why": "Mouse cylinder-test protocol using endothelin-1 cortical injections, not MCA occlusion.",
+ "ft_where": "Protocol section 7; Representative Results",
+ "study": {
+  "doi": "10.3791/52701",
+  "first_author": "Roome",
+  "year": 2015,
+  "country": "Canada",
+  "journal": "Journal of Visualized Experiments",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

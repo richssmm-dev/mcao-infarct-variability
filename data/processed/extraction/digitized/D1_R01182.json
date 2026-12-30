@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01182",
+ "groups": [
+  {
+   "group_id": "R01182_g01",
+   "figure_id": "Fig 3D",
+   "panel": "D MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01182_fig3DF_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 275,
+    "v0": 0,
+    "p1": 88,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 122,
+   "err_px": 103,
+   "mean": 409.1,
+   "dispersion_value": 50.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3 (unit as on axis)",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R01182_g02",
+   "figure_id": "Fig 3F",
+   "panel": "F MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01182_fig3DF_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 524,
+    "v0": 0,
+    "p1": 327,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 381,
+   "err_px": 368,
+   "mean": 290.4,
+   "dispersion_value": 26.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3 (unit as on axis)",
+   "confidence_0_to_1": 0.75,
+   "note": ""
+  },
+  {
+   "group_id": "R01182_g03",
+   "figure_id": "Fig 1F",
+   "panel": "F MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01182_fig1FH2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 136,
+    "v0": 0,
+    "p1": 28,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 63,
+   "err_px": 51,
+   "mean": 270.4,
+   "dispersion_value": 44.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3 (unit as on axis)",
+   "confidence_0_to_1": 0.5,
+   "note": "Very small source image; panel F (TTC 5 d) bar read at low resolution."
+  },
+  {
+   "group_id": "R01182_g04",
+   "figure_id": "Fig 1H",
+   "panel": "H MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01182_fig1FH2_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 136,
+    "v0": 0,
+    "p1": 28,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 56,
+   "err_px": 52,
+   "mean": 296.3,
+   "dispersion_value": 14.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3 (unit as on axis)",
+   "confidence_0_to_1": 0.5,
+   "note": "Very small source image; panel H (28 d MAP-2) read at low resolution."
+  }
+ ]
+}

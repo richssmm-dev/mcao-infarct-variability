@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01517",
+ "groups": [
+  {
+   "group_id": "R01517_g01",
+   "figure_id": "Fig 2B",
+   "panel": "2B MCAO (green)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01517_f2b_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 898,
+    "v0": 0,
+    "p1": 58,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 319,
+   "err_px": 238,
+   "mean": 68.93,
+   "dispersion_value": 9.64,
+   "dispersion_type": "range",
+   "points": [],
+   "n": 8,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Median line; error bars drawn as caps (point cloud exceeds caps so likely IQR, legend says median with range); dispersion = upper cap - median"
+  },
+  {
+   "group_id": "R01517_g02",
+   "figure_id": "Fig 2B",
+   "panel": "2B N-EA+MCAO (purple)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01517_f2b_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 898,
+    "v0": 0,
+    "p1": 58,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 347,
+   "err_px": 297,
+   "mean": 65.6,
+   "dispersion_value": 5.95,
+   "dispersion_type": "range",
+   "points": [],
+   "n": 8,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Median line; error bars drawn as caps (point cloud exceeds caps so likely IQR, legend says median with range); dispersion = upper cap - median"
+  }
+ ]
+}

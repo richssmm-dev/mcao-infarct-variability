@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00231",
+ "groups": [
+  {
+   "group_id": "R00231_g05",
+   "figure_id": "Fig 2C",
+   "panel": "Permanent MCAO (1h) cluster",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00231_fig2C_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 339,
+    "v0": 0,
+    "p1": 47,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.0,
+   "note": "Unclear which modality (T1, T2 or ADC) corresponds to the group 'MR lesion area'; left null. Readings for reference: T1 76.7 (err end 86.3), T2 6.7, ADC 99.7 (err end 119.9)."
+  }
+ ]
+}

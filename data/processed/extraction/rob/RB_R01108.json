@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01108",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "36 SD rats \"randomly divided\" into three groups; knockout group added separately. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "8 weeks, 250-300 g; physiological indexes prior to surgery showed no statistical difference."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Quiet environment at 25 C; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "12 per group allocated; analysed n, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Blood pressure monitoring described but no values reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Control (chloral hydrate) group had a different surgical anaesthetic and injected, not inhaled, pretreatment."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Anaesthetic item judged on chloral hydrate control; other groups received neuroprotective sevoflurane. Infarct reported as area percentage."
+}

@@ -1,0 +1,51 @@
+{
+ "screen_id": "R01160",
+ "groups": [
+  {
+   "group_id": "R01160_g01",
+   "figure_id": "Fig 5c (rostral)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01160_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 706,
+    "v0": 60,
+    "p1": 662,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 685.5,
+   "err_px": 6.5,
+   "mean": 69.32,
+   "dispersion_value": 2.95,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 6.5,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": false,
+   "note": "Ctrl rostral; caps at 679 and 692 px (cap line centres), mean line 685.5; native raster JPG ~2.2 px/unit. Previous SEM 2.72 vs 2.95 (8% higher)."
+  },
+  {
+   "group_id": "R01160_g02",
+   "figure_id": "Fig 5c (caudal)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01160_g02_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 708.5,
+    "v0": 60,
+    "p1": 664.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 688,
+   "err_px": 5,
+   "mean": 69.32,
+   "dispersion_value": 2.27,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 5,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": false,
+   "note": "Ctrl caudal (previous record used the shared 2.72 SEM). Caps at 683 and 693 px, mean line 688; lower cap partly merged with a data point. Mean 69.3 differs from previous 67.8; SEM 2.27 vs 2.72."
+  }
+ ]
+}

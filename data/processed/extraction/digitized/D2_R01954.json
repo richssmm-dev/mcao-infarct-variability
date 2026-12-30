@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01954",
+ "groups": [
+  {
+   "group_id": "R01954_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3Bz_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 830,
+    "v0": 0,
+    "p1": 125,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 235,
+   "err_px": null,
+   "mean": 337.6,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Low-res image (upscaled x4). Mean = horizontal bar of vehicle scatter, left axis cm3 converted to mm3. SEM bars belong to a connected-line series with a different mean, so dispersion not readable."
+  },
+  {
+   "group_id": "R01954_g02",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3Bz_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 830,
+    "v0": 0,
+    "p1": 125,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 301,
+   "err_px": null,
+   "mean": 300.1,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Low-res image (upscaled x4). Mean = horizontal bar of vehicle scatter, left axis cm3 converted to mm3. SEM bars belong to a connected-line series with a different mean, so dispersion not readable."
+  },
+  {
+   "group_id": "R01954_g03",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3Bz_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 830,
+    "v0": 0,
+    "p1": 125,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 366,
+   "err_px": null,
+   "mean": 263.3,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Low-res image (upscaled x4). Mean = horizontal bar of vehicle scatter, left axis cm3 converted to mm3. SEM bars belong to a connected-line series with a different mean, so dispersion not readable."
+  },
+  {
+   "group_id": "R01954_g04",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3Bz_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 830,
+    "v0": 0,
+    "p1": 125,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 413,
+   "err_px": null,
+   "mean": 236.6,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "note": "Low-res image (upscaled x4). Mean = horizontal bar of vehicle scatter, left axis cm3 converted to mm3. SEM bars belong to a connected-line series with a different mean, so dispersion not readable."
+  }
+ ]
+}

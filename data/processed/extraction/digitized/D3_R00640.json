@@ -1,0 +1,57 @@
+{
+ "screen_id": "R00640",
+ "groups": [
+  {
+   "group_id": "R00640_g01",
+   "figure_id": "Fig 2 upper graph, DMSO group",
+   "panel": "upper",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_g01_D3.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 1058,
+    "v0": 0,
+    "p1": 242,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 548,
+   "err_px": null,
+   "mean": 312.5,
+   "dispersion_value": 62.2,
+   "dispersion_type": "SD",
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D2",
+   "why_they_differed": "Means agree; D1 gave no dispersion, D2 estimated SD from overlapping dots.",
+   "note": "Mean = drawn bar at px 548. SD computed from 11 estimated dot positions (overlapping), approximate."
+  },
+  {
+   "group_id": "R00640_g05",
+   "figure_id": "Fig 6 upper graph, saline group",
+   "panel": "upper",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00640_g05_D3.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 446,
+    "v0": 0,
+    "p1": 79,
+    "v1": 600,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.2,
+   "closer_to": "D2",
+   "why_they_differed": "Mean line hidden by overlapping squares; D1 inferred a stub, D2 gave none.",
+   "note": "No mean line distinguishable at 1500 dpi; squares overlap. Box median ~389, Q1 ~339, Q3 ~407 mm3. Unreadable."
+  }
+ ]
+}

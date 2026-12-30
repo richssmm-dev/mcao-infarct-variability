@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01508",
+ "groups": [
+  {
+   "group_id": "R01508_g01",
+   "figure_id": "Fig 1B (MCAO bar, 24 h)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01508_1B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 290,
+    "v0": 0,
+    "p1": 30,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 113,
+   "err_px": 90,
+   "mean": 20.42,
+   "dispersion_value": 2.66,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.7,
+   "note": ""
+  },
+  {
+   "group_id": "R01508_g02",
+   "figure_id": "Fig 1B (MCAO bar, 48 h)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01508_1B_D1.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 290,
+    "v0": 0,
+    "p1": 30,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 106,
+   "err_px": 92,
+   "mean": 21.23,
+   "dispersion_value": 1.62,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0.7,
+   "note": ""
+  }
+ ]
+}

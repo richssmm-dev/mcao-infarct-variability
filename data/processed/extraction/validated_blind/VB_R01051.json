@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01051",
+ "groups": [
+  {
+   "group_id": "R01051_g02",
+   "figure_id": "Fig 6I",
+   "image": "data/raw/pdf_pages/fig_R01051_g02_V.png",
+   "calibration": {
+    "p0": 960,
+    "v0": 0.0,
+    "p1": 283,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 559,
+   "err_px": 478,
+   "mean": 0.474,
+   "dispersion_value": 0.096,
+   "unit": "fraction of hemisphere (axis 0-0.8; x100 = %)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar I/R+vehicle; error bar upward, SD/SEM not stated in figure."
+  }
+ ]
+}

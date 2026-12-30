@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01634",
+ "groups": [
+  {
+   "group_id": "R01634_g01",
+   "figure_id": "Fig 3B",
+   "image": "data/raw/pdf_pages/fig_R01634_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 258,
+    "v0": 40,
+    "p1": 68,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 193,
+   "err_px": 165.4,
+   "mean": 46.84,
+   "dispersion_value": 2.91,
+   "dispersion_type": "SEM/SD not stated; error bar (cap top)",
+   "px_per_errorbar": 27.6,
+   "confidence_0_to_1": 0.55,
+   "agrees_with_previous": true,
+   "note": "I/R bar; cap outer (top) edge used; cap line is thick (~10 px), cap-centre convention would give 2.38. Embedded raster in PDF is low-res so 27.6 px is rendered px, effective resolution lower. Previous 2.62."
+  }
+ ]
+}

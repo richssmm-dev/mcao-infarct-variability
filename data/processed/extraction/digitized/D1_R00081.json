@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00081",
+ "groups": [
+  {
+   "group_id": "R00081_g01",
+   "figure_id": "Fig 4A",
+   "panel": "thermocoagulation, day 1 closed circle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00081_f4a_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 479,
+    "v0": 0,
+    "p1": 21,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 261,
+   "err_px": 227,
+   "mean": 14.28,
+   "dispersion_value": 2.23,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% of cerebrum (infarction)",
+   "confidence_0_to_1": 0.75,
+   "note": "Y-axis labelled Infarction (% of cerebrums); upper error end used; value is % of cerebrum, not edema/atrophy-corrected necrotic ratio necessarily."
+  }
+ ]
+}

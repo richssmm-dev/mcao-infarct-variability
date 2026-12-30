@@ -1,0 +1,119 @@
+{
+ "screen_id": "R00861",
+ "groups": [
+  {
+   "group_id": "R00861_g02",
+   "figure_id": "Fig 2B",
+   "image": "fig_R00861_V2B.png",
+   "calibration": {
+    "p0": 449,
+    "v0": 0,
+    "p1": 68,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 283,
+   "err_px": 270,
+   "mean": 43.57,
+   "dispersion_value": 3.41,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "err bar assumed upper cap; dispersion = cap minus mean"
+  },
+  {
+   "group_id": "R00861_g03",
+   "figure_id": "Fig 2B",
+   "image": "fig_R00861_V2B.png",
+   "calibration": {
+    "p0": 449,
+    "v0": 0,
+    "p1": 68,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 317,
+   "err_px": 301,
+   "mean": 34.65,
+   "dispersion_value": 4.2,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "err bar assumed upper cap; dispersion = cap minus mean"
+  },
+  {
+   "group_id": "R00861_g06",
+   "figure_id": "Fig 2C",
+   "image": "fig_R00861_V2C.png",
+   "calibration": {
+    "p0": 487,
+    "v0": 0,
+    "p1": 32,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 272,
+   "err_px": 257,
+   "mean": 47.25,
+   "dispersion_value": 3.3,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "err bar assumed upper cap; dispersion = cap minus mean"
+  },
+  {
+   "group_id": "R00861_g07",
+   "figure_id": "Fig 2C",
+   "image": "fig_R00861_V2C.png",
+   "calibration": {
+    "p0": 487,
+    "v0": 0,
+    "p1": 32,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 344,
+   "err_px": 323,
+   "mean": 31.43,
+   "dispersion_value": 4.62,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "err bar assumed upper cap; dispersion = cap minus mean"
+  },
+  {
+   "group_id": "R00861_g10",
+   "figure_id": "Fig 6B",
+   "image": "fig_R00861_V6B.png",
+   "calibration": {
+    "p0": 412,
+    "v0": 0,
+    "p1": 25,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 207,
+   "err_px": 198,
+   "mean": 52.97,
+   "dispersion_value": 2.33,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "err bar assumed upper cap; dispersion = cap minus mean"
+  },
+  {
+   "group_id": "R00861_g11",
+   "figure_id": "Fig 6B",
+   "image": "fig_R00861_V6B.png",
+   "calibration": {
+    "p0": 412,
+    "v0": 0,
+    "p1": 25,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 236,
+   "err_px": 221,
+   "mean": 45.48,
+   "dispersion_value": 3.88,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "err bar assumed upper cap; dispersion = cap minus mean"
+  }
+ ]
+}

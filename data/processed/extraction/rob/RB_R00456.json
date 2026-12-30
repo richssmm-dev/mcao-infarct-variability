@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00456",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Groups defined by genotype; no random method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult littermates aged 6-8 weeks; weight and sex not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgeon and caregiver blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'All histological analyses were performed blind to genotypes'; adult analysis 'as described' for neonatal."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Adult tMCAO: infarct WT n=4 but neurological score WT n=6; unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described methods."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Unequal adult group sizes (TG n=7, WT n=4) without explanation."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Temperature and isoflurane reported only for neonatal hypoxia-ischaemia; adult tMCAO anaesthetic unnamed, no temperature control described."
+}

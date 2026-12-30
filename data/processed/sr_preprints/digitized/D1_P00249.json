@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00249",
+ "groups": [
+  {
+   "group_id": "P00249_g01",
+   "figure_id": "Fig 1C",
+   "panel": "PBS (n=15)",
+   "image": "data/raw/preprint_figures/P00249_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 2445,
+    "v0": 0,
+    "p1": 2056,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 2195,
+   "err_px": 81,
+   "dispersion_type": "SD",
+   "n": 15,
+   "unit": "infarct volume, axis unlabelled; the methods quantify T2-weighted MRI in ImageJ and the scale runs 0 to 40, so most likely per cent of hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "The caption says mean +/- SEM with n = 3, but the panel's own x-axis reads PBS (n=15) and ManN (n=12), and fifteen points are plotted over the PBS arm, which I counted. The bars reach from about 17.4 to about 34.1 around a mean of 25.7; an SEM on fifteen animals would be near 2.1 and could not span that, while an SD of 8.3 matches the spread of the points, which run from about 6.7 to about 37.7. The methods also say bar graphs show the mean with standard deviation. Recorded as SD with n = 15 against the caption. Read from a 14x crop."
+  }
+ ]
+}

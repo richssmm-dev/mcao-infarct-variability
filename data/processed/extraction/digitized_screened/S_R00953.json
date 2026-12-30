@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00953",
+ "groups": [
+  {
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "value_source": "figure",
+   "group_id": "R00953_g01",
+   "figure_id": "Fig 4C",
+   "panel": "C, control siRNA mean line",
+   "image": "zns9991581010004.jpg",
+   "page": 1,
+   "calibration": {
+    "p0": 763,
+    "v0": 0,
+    "p1": 540,
+    "v1": 240,
+    "scale": "linear"
+   },
+   "mean": 153.5,
+   "dispersion_value": 13.55,
+   "dispersion_type": "SEM",
+   "unit": "Infarct volume (mm3)",
+   "confidence_0_to_1": 0.8,
+   "note": "Scatter with mean line at ~153 mm3; axis printed in mm3 (earlier unit was unstated)."
+  }
+ ]
+}

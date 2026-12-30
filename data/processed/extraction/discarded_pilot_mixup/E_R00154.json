@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00154",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Mouse 15-min tMCAO, untreated; infarct stated as 25% of section area at 24 h, but dispersion and n only in supplementary Fig S1 (not provided).",
+ "ft_where": "Results first section; Additional file 1 Fig S1a-c",
+ "study": {
+  "doi": "",
+  "first_author": "Huang",
+  "year": 2020,
+  "country": "Germany",
+  "journal": "Acta Neuropathologica Communications",
+  "funding_source": "DFG, Saarland University, CAPES",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

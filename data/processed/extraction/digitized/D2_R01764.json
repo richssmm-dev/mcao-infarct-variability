@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01764",
+ "groups": [
+  {
+   "group_id": "R01764_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C (I/R, grey bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01764_2C_D2t.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 248,
+    "v0": 0,
+    "p1": 45,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 105,
+   "err_px": 83,
+   "mean": 42.27,
+   "dispersion_value": 6.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "%",
+   "confidence_0_to_1": 0.65,
+   "note": "Legend identifies grey bar as I/R; n not stated in legend"
+  }
+ ]
+}

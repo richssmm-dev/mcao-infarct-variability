@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01432",
+ "groups": [
+  {
+   "group_id": "R01432_g01",
+   "figure_id": "Fig 1a",
+   "panel": "a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01432_1a_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 181,
+    "v0": 0,
+    "p1": 48,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 99,
+   "err_px": 86,
+   "mean": 49.32,
+   "dispersion_value": 7.82,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "%",
+   "confidence_0_to_1": 0.55,
+   "note": "Very small low-resolution figure; Stroke bar; bar from zero; y-axis label Mean±SD."
+  }
+ ]
+}

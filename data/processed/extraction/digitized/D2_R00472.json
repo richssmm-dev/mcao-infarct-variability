@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00472",
+ "groups": [
+  {
+   "group_id": "R00472_g01",
+   "figure_id": "Fig 1",
+   "panel": "B, 0% isoflurane (MCAO only)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00472_f1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 625,
+    "v0": 0,
+    "p1": 48,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 255,
+   "err_px": 85,
+   "mean": 32.06,
+   "dispersion_value": 14.73,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Image upscaled 4x from nihms138741f1.jpg (crop of panel B); n not in legend."
+  },
+  {
+   "group_id": "R00472_g02",
+   "figure_id": "Fig 3",
+   "panel": "B, Total, MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00472_f3B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1302,
+    "v0": 0,
+    "p1": 153,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 823,
+   "err_px": 396,
+   "mean": 16.68,
+   "dispersion_value": 14.86,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 22,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Image upscaled 5x from nihms138741f3.jpg; bar from zero baseline."
+  }
+ ]
+}

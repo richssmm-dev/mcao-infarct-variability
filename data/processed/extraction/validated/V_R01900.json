@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01900",
+ "groups": [
+  {
+   "group_id": "R01900_g02",
+   "figure_id": "Fig. 1I",
+   "image": "data/raw/pdf_pages/fig_R01900_V.png",
+   "calibration": {
+    "p0": 641,
+    "v0": 0,
+    "p1": 105,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 282,
+   "err_px": 258,
+   "mean": 40.2,
+   "dispersion_value": 2.7,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bars appear to be SEM; dispersion = upper whisker minus mean."
+  }
+ ]
+}

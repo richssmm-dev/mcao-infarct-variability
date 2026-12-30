@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01056",
+ "groups": [
+  {
+   "group_id": "R01056_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01056_p3C_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 527,
+    "v0": 0,
+    "p1": 92,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 142,
+   "err_px": 131,
+   "mean": 141.6,
+   "dispersion_value": 4.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; SEM per legend."
+  }
+ ]
+}

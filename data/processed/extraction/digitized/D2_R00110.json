@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00110",
+ "groups": [
+  {
+   "group_id": "R00110_g02",
+   "figure_id": "Fig 2",
+   "panel": "Fig 2 24 h point",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00110_f2_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 348,
+    "v0": 0,
+    "p1": 133,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 132,
+   "err_px": 143,
+   "mean": 401.9,
+   "dispersion_value": 20.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 2,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Read the 24 h point (figure_id and n=2 refer to 24 h) although group label says 4 h; text gives 4 h values HR 406.89+-112.17, NR 140.95+-65.49. Upper error bar hidden by marker, lower end used; n=2."
+  },
+  {
+   "group_id": "R00110_g04",
+   "figure_id": "Fig 2",
+   "panel": "Fig 2 24 h point",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00110_f2_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 348,
+    "v0": 0,
+    "p1": 133,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 241,
+   "err_px": 192,
+   "mean": 199.1,
+   "dispersion_value": 90.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Read the 24 h point (figure_id) although group label says 4 h; text gives 4 h NR 140.95+-65.49."
+  }
+ ]
+}

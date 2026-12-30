@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00129",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00129_g01",
+   "figure_id": "Fig 3D",
+   "panel": "PBS",
+   "image": "data/raw/preprint_figures/P00129_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 1040,
+    "v0": 0,
+    "p1": 710,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 792.0,
+   "err_px": 8.5,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "% infarct volume at 3 days",
+   "confidence_0_to_1": 0.75,
+   "note": "D3 adjudication, from the D1 reading. The two profiled readings put the cap in the same place and the bar top one pixel apart: D1 read 793 and 8.5, D2 read 792 and 7.5, a 12.5 per cent gap on a whisker only eight pixels long. Re-measured. The cap is the four-row run at 782 to 785 centred on 783.5 and the bar's red fill begins at 791 and is solid by 793, so its edge is 792; both features carry about two pixels of anti-aliasing and taking the midpoint of each gives a whisker of 8.5 pixels, which is D1's figure on D2's bar top. The disagreement was pixel quantisation on a short whisker, not a difference of method."
+  }
+ ]
+}

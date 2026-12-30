@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01133",
+ "groups": [
+  {
+   "group_id": "R01133_g01",
+   "figure_id": "Fig 4 (right graph)",
+   "image": "fig_R01133_g01_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 37,
+    "v0": 40,
+    "p1": 393,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 265,
+   "err_px": 177,
+   "mean": 33.6,
+   "dispersion_value": 2.47,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 88,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap centre line used; vehicle control bar."
+  }
+ ]
+}

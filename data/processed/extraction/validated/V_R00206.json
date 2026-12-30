@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00206",
+ "groups": [
+  {
+   "group_id": "R00206_g01",
+   "figure_id": "Fig 3C",
+   "image": "fig_R00206_g01_V.png",
+   "calibration": {
+    "p0": 1303,
+    "v0": 0,
+    "p1": 789,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 899,
+   "err_px": 830,
+   "mean": 78.6,
+   "dispersion_value": 13.42,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Err bar end 92.02; caption states SEM. Vehicle bar. Panel unit labelled 'Mean Infarction'."
+  }
+ ]
+}

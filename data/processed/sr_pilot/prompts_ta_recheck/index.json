@@ -1,0 +1,19 @@
+[
+ {
+  "label": "QC:q001@71e8c97f9e9574febcc8d1a48a36894e587258a9bc300563c5180fb38864b76d",
+  "context": {
+   "review_id": "62662465-197e-4dff-adbd-603b41e8ed41",
+   "dataset": "e8f5ad2d4bc96009acb0bcb11d44386c13d41aae631d6ad3fc2009caad1e2108",
+   "stage": "ta",
+   "protocol_hash": "e289bf489bf63aebe424cf82f151d485fbc78d991db2f8af913a9140362cf9b1",
+   "config_hash": "4a2926a63f3f53d3e7d9a49c4fb9aea70b0c3d8fa08d3a33d255d30dd94b5dcb",
+   "content_id": "593ab98b6165bb8cf2f8081f997192ed4dab2682e42caa7b542291e821e5088b",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "C:\\Users\\06444876907\\Documents\\mcao meta\\protocol\\screening\\screening_protocol.md",
+   "context_id": "71e8c97f9e9574febcc8d1a48a36894e587258a9bc300563c5180fb38864b76d"
+  },
+  "prompt_file": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/prompts_ta_recheck/QC_q001.txt",
+  "model": "sonnet"
+ }
+]

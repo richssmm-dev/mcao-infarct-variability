@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01006",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Animals were randomized to treatment groups'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Strain and sex given; age, weight and group comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only analyses stated as blinded; surgery and care not mentioned."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'all analyses were performed by investigators blinded to group allocation'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths excluded (<5%, ~10% mortality), but no numbers per group or allocated n."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes, including infarct volume and cylinder test, have reported results."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Control infarct mean pooled across experiments; group n given as ranges."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Two models: permanent distal (fentanyl/midazolam/medetomidine) and transient filament (isoflurane/N2O)."
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00076",
+ "groups": [
+  {
+   "group_id": "R00076_g02",
+   "figure_id": "Fig 1",
+   "image": "fig_R00076_g02_V.png",
+   "calibration": {
+    "p0": 916,
+    "v0": 0,
+    "p1": 90,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 866,
+   "err_px": null,
+   "mean": 8.5,
+   "dispersion_value": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.3,
+   "note": "Total-infarct circle in time-course; early points crowded and overlapping, x-axis time of this point (about 3-5 h by pixel position) uncertain; error bar not resolvable."
+  }
+ ]
+}

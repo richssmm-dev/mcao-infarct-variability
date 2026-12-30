@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01494",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Rats were randomly assigned to four groups'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 7–8 weeks, 280–320 g; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Individually caged; arrangement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described; cage-side severity monitoring not stated as blind."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only tissue sections described as randomly chosen, not animals."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'The infarction area was calculated in a blinded manner'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "'A few rats' with severe paralysis euthanised and not used; numbers and groups unreported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described outcomes."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "92 rats purchased, 20 per group stated; allocation to assays (n=3–5) cannot be reconciled."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Infarct area measured in only 4 rats per group. Severity-based removal would trim the largest infarcts."
+}

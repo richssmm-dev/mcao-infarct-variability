@@ -1,0 +1,39 @@
+{
+ "screen_id": "R01357",
+ "groups": [
+  {
+   "group_id": "R01357_g01",
+   "figure_id": "Figure 5B",
+   "panel": "B WT",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01357_f5b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1233,
+    "v0": 0,
+    "p1": 327,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 663,
+   "err_px": null,
+   "mean": 37.8,
+   "dispersion_value": null,
+   "dispersion_type": "individual_points",
+   "points": [
+    60.3,
+    51.7,
+    45.4,
+    39.4,
+    39.4,
+    32.5,
+    22.9,
+    15.6
+   ],
+   "n": 9,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar from zero baseline; no error bar visible for WT bar (hidden/not drawn). 8 of 9 points distinguishable (ninth likely overlapped, ~32.7 implied by bar mean). Dispersion left null; SEM could be computed from points."
+  }
+ ]
+}

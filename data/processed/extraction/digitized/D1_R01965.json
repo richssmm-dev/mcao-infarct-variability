@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01965",
+ "groups": [
+  {
+   "group_id": "R01965_g01",
+   "figure_id": "Fig 6D (left)",
+   "panel": "6D young",
+   "image": "data/raw/pdf_pages/fig_R01965_6D_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 214,
+    "v0": 0,
+    "p1": 57,
+    "v1": 5000000,
+    "scale": "linear"
+   },
+   "mean_px": 117,
+   "err_px": 112,
+   "mean": 3089000,
+   "dispersion_value": 159000,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "um2 (area, not % as in text)",
+   "confidence_0_to_1": 0.4,
+   "note": "Low-resolution image; y-axis is Area (um2), not %. Control bar from zero baseline."
+  },
+  {
+   "group_id": "R01965_g02",
+   "figure_id": "Fig 6D (right)",
+   "panel": "6D aged",
+   "image": "data/raw/pdf_pages/fig_R01965_6D_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 214,
+    "v0": 0,
+    "p1": 57,
+    "v1": 5000000,
+    "scale": "linear"
+   },
+   "mean_px": 118,
+   "err_px": 105,
+   "mean": 3057000,
+   "dispersion_value": 414000,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "um2 (area, not % as in text)",
+   "confidence_0_to_1": 0.4,
+   "note": "Low-resolution image; y-axis is Area (um2). Control bar from zero baseline."
+  }
+ ]
+}

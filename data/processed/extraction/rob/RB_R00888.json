@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00888",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Groups defined by genotype; no random allocation or selection described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 2-3 months; body weight and baseline comparability not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Surgeon and caregiver blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for adhesive removal test, not lesion volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=9 versus 11 analysed; initial numbers, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes, including lesion volume and function, are reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No clear unit-of-analysis problem for lesion volume; disclosure none."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 3,
+ "notes": "Blinded assessment credited for functional test only. Anaesthetic, temperature and ethics approval absent from the PMC text."
+}

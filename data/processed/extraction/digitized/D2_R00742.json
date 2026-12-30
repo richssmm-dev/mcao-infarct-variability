@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00742",
+ "groups": [
+  {
+   "group_id": "R00742_g01",
+   "figure_id": "Fig. 5A",
+   "panel": "vehicle, total",
+   "image": "data/raw/pdf_pages/fig_R00742_5A_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 400,
+    "v0": 0,
+    "p1": 25,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 153,
+   "err_px": 107,
+   "mean": 16.47,
+   "dispersion_value": 3.06,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 14,
+   "unit": "% damage",
+   "confidence_0_to_1": 0.8,
+   "note": "low-resolution page image; pixel reading +/-2 px"
+  },
+  {
+   "group_id": "R00742_g02",
+   "figure_id": "Fig. 5B",
+   "panel": "vehicle, total",
+   "image": "data/raw/pdf_pages/fig_R00742_5B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 421,
+    "v0": 0,
+    "p1": 22,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 120,
+   "err_px": 89,
+   "mean": 18.86,
+   "dispersion_value": 1.94,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 16,
+   "unit": "% damage",
+   "confidence_0_to_1": 0.8,
+   "note": "low-resolution page image; pixel reading +/-2 px"
+  }
+ ]
+}

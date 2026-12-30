@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01715",
+ "groups": [
+  {
+   "group_id": "R01715_g01",
+   "figure_id": "Fig. 5F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01715_5F_D3.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 619,
+    "v0": 0,
+    "p1": 86,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 450,
+   "err_px": 438,
+   "mean": 31.71,
+   "dispersion_value": 2.25,
+   "dispersion_type": "SEM",
+   "n": 3,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D1",
+   "why_they_differed": "small error bar, resolution noise",
+   "note": "MCAO/R first bar; zero baseline; 600 dpi."
+  },
+  {
+   "group_id": "R01715_g02",
+   "figure_id": "Fig. 5F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01715_5F_D3.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 619,
+    "v0": 0,
+    "p1": 86,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 443,
+   "err_px": 427,
+   "mean": 33.02,
+   "dispersion_value": 3.0,
+   "dispersion_type": "SEM",
+   "n": 3,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D1",
+   "why_they_differed": "small error bar, resolution noise",
+   "note": "Scramble second bar; zero baseline; 600 dpi."
+  }
+ ]
+}

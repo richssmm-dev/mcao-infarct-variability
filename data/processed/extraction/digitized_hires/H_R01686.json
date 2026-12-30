@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01686",
+ "groups": [
+  {
+   "group_id": "R01686_g02",
+   "figure_id": "Fig 5c (NM-Lipo)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01686_g02_H.png",
+   "page": null,
+   "dpi": 0,
+   "calibration": {
+    "p0": 1232,
+    "v0": 0,
+    "p1": 322,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 510,
+   "err_px": 455,
+   "mean": 47.6,
+   "dispersion_value": 3.63,
+   "dispersion_type": "SD/SEM as previous",
+   "px_per_errorbar": 55,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source is a 764x814 JPEG (gr5.jpg); panel upscaled 8x, so the bar spans ~7 native pixels (55 px in the upscaled image). Cap centre used. Blue bar (Leo@NM-Lipo / NM-Lipo)."
+  }
+ ]
+}

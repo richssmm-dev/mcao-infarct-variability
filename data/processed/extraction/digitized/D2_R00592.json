@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00592",
+ "groups": [
+  {
+   "group_id": "R00592_g01",
+   "figure_id": "Fig 4g",
+   "panel": "g, day 4 +/+",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00592_f4g_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 170,
+    "v0": 0,
+    "p1": 8,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 131,
+   "err_px": 113,
+   "mean": 38.52,
+   "dispersion_value": 17.78,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Image small; error bar top on shared axis"
+  },
+  {
+   "group_id": "R00592_g02",
+   "figure_id": "Fig 4g",
+   "panel": "g, day 14 +/+",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00592_f4g_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 170,
+    "v0": 0,
+    "p1": 8,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 123,
+   "err_px": 108,
+   "mean": 46.42,
+   "dispersion_value": 14.81,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": ""
+  },
+  {
+   "group_id": "R00592_g03",
+   "figure_id": "Fig 4g",
+   "panel": "g, day 28 +/+",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00592_f4g_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 170,
+    "v0": 0,
+    "p1": 8,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 135,
+   "err_px": 125,
+   "mean": 34.57,
+   "dispersion_value": 9.87,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": ""
+  },
+  {
+   "group_id": "R00592_g04",
+   "figure_id": "Fig 6b",
+   "panel": "b, DMSO +/+",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00592_f6b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 181,
+    "v0": 0,
+    "p1": 5,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 128,
+   "err_px": 118,
+   "mean": 42.16,
+   "dispersion_value": 7.95,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Low resolution; pixel coordinates read on full figure image"
+  }
+ ]
+}

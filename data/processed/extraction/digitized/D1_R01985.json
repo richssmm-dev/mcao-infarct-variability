@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01985",
+ "groups": [
+  {
+   "group_id": "R01985_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C (Normoxic)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01985_1C_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 942,
+    "v0": 0,
+    "p1": 80,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 488,
+   "err_px": 393,
+   "mean": 52.67,
+   "dispersion_value": 11.02,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 20,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Caption says mean+/-SEM but error bar half-width (~11, n=20) is consistent with SD; points too dense to read individually. Bar-top at outline centre."
+  },
+  {
+   "group_id": "R01985_g02",
+   "figure_id": "Fig 1E",
+   "panel": "E (Normoxic, F1 male)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01985_1E_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 1100,
+    "v0": 0,
+    "p1": 188,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 498,
+   "err_px": 351,
+   "mean": 39.61,
+   "dispersion_value": 9.67,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Error bar width consistent with SD (n=11); type not stated in caption; points overlapping."
+  },
+  {
+   "group_id": "R01985_g03",
+   "figure_id": "Fig 1G",
+   "panel": "G (Normoxic, F1 female)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01985_1G_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 1100,
+    "v0": 0,
+    "p1": 188,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 515,
+   "err_px": 352,
+   "mean": 51.32,
+   "dispersion_value": 14.29,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 14,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Error bar width consistent with SD (n=14); type not stated in caption; points overlapping."
+  }
+ ]
+}

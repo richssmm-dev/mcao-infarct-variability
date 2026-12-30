@@ -1,0 +1,51 @@
+{
+ "screen_id": "P00245",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00245_g01",
+   "figure_id": "Fig 4f",
+   "panel": "Untreated",
+   "image": "data/raw/preprint_figures/P00245_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "x",
+    "p0": 1825,
+    "v0": 0,
+    "p1": 2161,
+    "v1": 60000,
+    "scale": "linear"
+   },
+   "mean_px": 2117,
+   "dispersion_type": "none_reported",
+   "n": 1,
+   "unit": "px2 (infarcted area on one section)",
+   "confidence_0_to_1": 0.85,
+   "note": "D3 adjudication, excluded. The caption says only one representative section per group was analysed, so the bar chart has no error bars and there is no group size. Excluded from the synthesis. With one section per group there is no dispersion to report and no n greater than one, which fails the protocol's requirement for a central value, a dispersion and a number of animals. The unit compounds it: the quantity is squared pixels of a photograph, which is not comparable with any area or volume in the stratum.",
+   "excluded": true
+  },
+  {
+   "group_id": "P00245_g02",
+   "figure_id": "Fig 4f",
+   "panel": "Sham",
+   "image": "data/raw/preprint_figures/P00245_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "x",
+    "p0": 1825.5,
+    "v0": 0,
+    "p1": 2106,
+    "v1": 50000,
+    "scale": "linear"
+   },
+   "mean_px": 2100,
+   "err_px": null,
+   "dispersion_type": "none_reported",
+   "n": 1,
+   "unit": "px2 (infarcted area)",
+   "confidence_0_to_1": 0.8,
+   "note": "D3 adjudication, excluded. Same study, the sham-stimulated stroke arm: one representative section, no error bars, no group size. Excluded for the same reasons. One section per group gives no dispersion and no usable n, and the unit is squared pixels of a photograph.",
+   "excluded": true
+  }
+ ]
+}

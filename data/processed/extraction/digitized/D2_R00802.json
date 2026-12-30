@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00802",
+ "groups": [
+  {
+   "group_id": "R00802_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B (PBS bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00802_3B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 413.5,
+    "v0": 0,
+    "p1": 57,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 179,
+   "err_px": 130.5,
+   "mean": 78.93,
+   "dispersion_value": 16.33,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar from zero baseline."
+  }
+ ]
+}

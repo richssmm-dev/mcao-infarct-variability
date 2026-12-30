@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01400",
+ "groups": [
+  {
+   "group_id": "R01400_g01",
+   "figure_id": "Fig 10B",
+   "panel": "Fig 10B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01400_Fig10B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 111,
+    "v0": 0,
+    "p1": 34,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 48,
+   "err_px": 44,
+   "mean": 32.73,
+   "dispersion_value": 2.08,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% cerebral infarction",
+   "confidence_0_to_1": 0.7,
+   "note": "Control = MCAO room-air (red) bar; small image, error bar short."
+  }
+ ]
+}

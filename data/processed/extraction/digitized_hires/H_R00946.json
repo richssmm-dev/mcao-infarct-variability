@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00946",
+ "groups": [
+  {
+   "group_id": "R00946_g01",
+   "figure_id": "Fig 3B (MCAO bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00946_g01_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1338,
+    "v0": 0,
+    "p1": 92,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 407,
+   "err_px": 346,
+   "mean": 44.83,
+   "dispersion_value": 2.94,
+   "dispersion_type": "SD (per caption)",
+   "px_per_errorbar": 61,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Centre of bar-top line and cap line."
+  }
+ ]
+}

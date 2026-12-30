@@ -1,0 +1,39 @@
+{
+ "screen_id": "R01278",
+ "groups": [
+  {
+   "group_id": "R01278_g01",
+   "figure_id": "Fig 1a",
+   "panel": "a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01278_Fig1a_D1z.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 908,
+    "v0": 0,
+    "p1": 87,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 416,
+   "err_px": 310,
+   "mean": 59.93,
+   "dispersion_value": 12.91,
+   "dispersion_type": "SD",
+   "points": [
+    85.02,
+    71.86,
+    58.95,
+    60.54,
+    55.54,
+    52.13,
+    50.91,
+    43.97
+   ],
+   "n": 8,
+   "unit": "mm2",
+   "confidence_0_to_1": 0.9,
+   "note": "Vehicle column; mean line and SD bars drawn with individual points (8 read). Upper SD 72.84, lower 47.02."
+  }
+ ]
+}

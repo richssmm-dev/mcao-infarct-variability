@@ -1,0 +1,39 @@
+{
+ "screen_id": "R00982",
+ "groups": [
+  {
+   "group_id": "R00982_g03",
+   "figure_id": "Fig 6A",
+   "panel": "A WT",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00982_p8A_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 348,
+    "v0": 40,
+    "p1": 58,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 269,
+   "err_px": 244,
+   "mean": 45.45,
+   "dispersion_value": 1.72,
+   "dispersion_type": "SD",
+   "points": [
+    53,
+    50,
+    47,
+    46,
+    45,
+    44,
+    40,
+    39
+   ],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Legend says mean+/-SD but plotted bars (+/-1.7) are small relative to point spread (SD of points ~4.5), so they look like SEM; dispersion_type kept as stated, flag for review. Axis starts at 35."
+  }
+ ]
+}

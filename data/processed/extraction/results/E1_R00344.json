@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00344",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Rat filament MCAO study with untreated non-transgenic MCAO group, but infarct volumes given only as pooled cortex/striatum means with unlabelled +/-; no per-genotype value or n.",
+ "ft_where": "Results paragraph 2; Methods experimental groups",
+ "study": {
+  "doi": "10.1038/sj.jcbfm.9600529",
+  "first_author": "Makinen",
+  "year": 2008,
+  "country": "Finland",
+  "journal": "Journal of Cerebral Blood Flow & Metabolism",
+  "funding_source": "Finnish Funding Agency for Technology and Innovation (TEKES)",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

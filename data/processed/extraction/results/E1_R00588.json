@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00588",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat permanent filament MCAO with saline vehicle group, but outcomes are HE histology, brain water content, IgG area, MMP-9; no infarct volume reported.",
+ "ft_where": "Results; Figs 1-5",
+ "study": {
+  "doi": "10.1007/s11064-011-0526-y",
+  "first_author": "Tu",
+  "year": 2011,
+  "country": "China",
+  "journal": "Neurochemical Research",
+  "funding_source": "Key Laboratory (Neurosurgical Department) Funding, Union Hospital of Fujian Medical University",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "NIH guide followed",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

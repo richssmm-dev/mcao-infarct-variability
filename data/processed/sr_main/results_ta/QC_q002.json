@@ -1,0 +1,107 @@
+{
+ "label": "QC:q002@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00086",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Global ischaemia by bilateral carotid occlusion"
+  },
+  {
+   "id": "R00096",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Bilateral carotid ligation, not MCAO"
+  },
+  {
+   "id": "R00268",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Cell coculture in vitro only"
+  },
+  {
+   "id": "R00278",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia, not MCAO"
+  },
+  {
+   "id": "R00287",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Narrative review"
+  },
+  {
+   "id": "R00443",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Intracerebral haemorrhage model"
+  },
+  {
+   "id": "R00478",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Review article"
+  },
+  {
+   "id": "R00725",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Review article"
+  },
+  {
+   "id": "R00881",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Correction notice, no abstract"
+  },
+  {
+   "id": "R00894",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Cultured neurons and HEK cells, in vitro only"
+  },
+  {
+   "id": "R00898",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Neonatal hypoxia-ischaemia model"
+  },
+  {
+   "id": "R00919",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia, not MCAO"
+  },
+  {
+   "id": "R01306",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Liver microsome kinetics only; no brain tissue outcome"
+  },
+  {
+   "id": "R01311",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Review article"
+  },
+  {
+   "id": "R01474",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Glutamate excitotoxicity model, not ischaemia"
+  },
+  {
+   "id": "R01490",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Retinal outcomes after MCAO; no brain tissue assessed"
+  },
+  {
+   "id": "R01707",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombotic stroke model"
+  }
+ ]
+}

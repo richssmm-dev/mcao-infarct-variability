@@ -1,0 +1,97 @@
+{
+ "screen_id": "R01182",
+ "groups": [
+  {
+   "group_id": "R01182_g01",
+   "figure_id": "Fig 3D",
+   "panel": "D",
+   "image": "fig_R01182_g3_full.png",
+   "page": 1,
+   "calibration": {
+    "p0": 722,
+    "v0": 0,
+    "p1": 535,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean": 408.9,
+   "dispersion_value": 49.75,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Axis Infarct Volume (mm3), MCAO bar at 3 d; panel and unit match legend; large 90-min rat MCAO volume, genuine."
+  },
+  {
+   "group_id": "R01182_g02",
+   "figure_id": "Fig 3F",
+   "panel": "F",
+   "image": "fig_R01182_g3_full.png",
+   "page": 1,
+   "calibration": {
+    "p0": 973,
+    "v0": 0,
+    "p1": 748,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean": 290.3,
+   "dispersion_value": 27.7,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.9,
+   "note": "Axis Infarct Volume (mm3), MCAO bar at 28 d (MAP-2 tissue loss)."
+  },
+  {
+   "group_id": "R01182_g03",
+   "figure_id": "Fig 1F",
+   "panel": "F",
+   "image": "fig_R01182_g1_full.png",
+   "page": 1,
+   "calibration": {
+    "p0": null,
+    "v0": 0,
+    "p1": null,
+    "v1": null,
+    "scale": "linear"
+   },
+   "mean": 333.0,
+   "dispersion_value": 56.3,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Axis Infarct Volume (mm3), MCAO bar at 5 d. Previous hires/adjudicated reading retained; panel and axis unit checked visually."
+  },
+  {
+   "group_id": "R01182_g04",
+   "figure_id": "Fig 1H",
+   "panel": "H",
+   "image": "fig_R01182_g1_full.png",
+   "page": 1,
+   "calibration": {
+    "p0": null,
+    "v0": 0,
+    "p1": null,
+    "v1": null,
+    "scale": "linear"
+   },
+   "mean": 298.1,
+   "dispersion_value": 12.2,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Axis Infarct Volume (mm3), MCAO bar at 28 d; legend calls it brain tissue loss. Previous hires/adjudicated reading retained; panel and axis unit checked visually."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00365",
+ "groups": [
+  {
+   "group_id": "R00365_g02",
+   "figure_id": "Fig 2 (infarct lesion and total lesion; nonalcohol, isoflurane)",
+   "image": "fig_R00365_g02_H5.png (5x upscale of source jpg)",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 441,
+    "v0": 50,
+    "p1": 216,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 233,
+   "err_px": 170,
+   "mean": 59.24,
+   "dispersion_value": 2.8,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 13,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": false,
+   "note": "Source jpg is only 677x481 px, so 600 dpi is not attainable; image upscaled 5x from native (bar is 63 px upscaled = ~12.6 native px). Pixels in upscaled coords. Dispersion 8% below previous (3.045). Total Lesion, nonalcohol isoflurane bar (grey). Upper edge of cap (centre of line); mean = centre of bar-top line."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00234",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat filament MCAO with saline control, but infarct volume not quantified; only semiquantitative Evans blue and MMP-9 grades (infarct size described as minor differences).",
+ "ft_where": "Results p3-4; Figs 1-2",
+ "study": {
+  "doi": "10.1016/j.vph.2005.07.008",
+  "first_author": "Kahles",
+  "year": 2005,
+  "country": "Germany",
+  "journal": "Vascular Pharmacology",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,101 @@
+EXTRACTION BATCH pk_P00045 -- 4 preprints: P00045 .. P00048
+
+### P00045 | 2020 | Research Square | 10.21203/rs.3.rs-136214/v1
+TI: Comparative Evaluation of Korean White Ginseng and Red Ginseng Efficacies in a Mouse Model of Ischemia/Reperfusion-Induced Stroke
+
+[species]
+  @1243 mouse model and confirmed the underlying mechanisms of action.
+  @4957 employed to establish a stroke model in mice.
+  @6889 IgG pAb, goat anti-mouse IgG, and pAb were purchased from Enzo Life Sciences Inc.
+[occlusion]
+  @37264 craniectomy in rats.
+[duration]
+  @1403 occlusion (MCAO) for 2 h; the size of the infarct area was measured 24 h after MCAO.
+  @11104 24 h of MCAO induction, the mice were sacrificed to perform several assays.
+  @45108 Experimental design in 2 h transient middle cerebral artery occlusion (tMCAO) model.
+[permanence]
+  @9998 the predetermined occlusion time ended in the present experiment (2 h tMCAO).
+  @10319 UK) to detect rCBF and confirm successful occlusion and reperfusion.
+  @26261 reperfusion diseases [48,49].
+[dispersion]
+  @16908 expressed as the mean ± standard deviation (SD), and a p < 0.
+[infarct_values]
+  @926 oxygen supply due to blocked blood vessels, and 80% of all strokes are classified as cerebral infarction.
+  @1403 occlusion (MCAO) for 2 h; the size of the infarct area was measured 24 h after MCAO.
+  @5974 Cresyl violet (CV) and 2,3,5-triphenyl-tetrazolium chloride (TTC) were purchased from Sigma-Aldrich (St.
+  @11678 coronal sections (1 mm thickness) were stained with 2% TTC solution to assess infarct volume.
+  @18152 of the total infarct volume in the ipsilateral hemisphere of the brain was 41.
+  @32545 middle cerebral artery occlusion; TTC, 2,3,5-triphenyl-tetrazolium chloride.
+
+### P00046 | 2020 | Research Square | 10.21203/rs.3.rs-15781/v1
+TI: Microglia-derived FGF21 as a modulator of astrocytic phenotype and cerebral ischemia injury
+
+[species]
+  @11553 mice were assessed for motor, reflex and sensory performance.
+  @11898 made with an angle of 30° using two cardboard pieces, and then mice entered the corner spontaneously.
+  @12210 Forelimb grip strength of mice was tested by a recording grip meter according to reported [30].
+[occlusion]
+  @8456 rubber-coated nylon monofilament was inserted into the right middle cerebral artery (MCA).
+  @15583 Astrocytes were dissected and reseeded on poly-L-lysine-coated plates.
+[duration]
+  @8758 was withdrawn after 80 min to allow reperfusion.
+[permanence]
+  @7193 ameliorate brain damage induced by ischemia/reperfusion.
+  @8758 was withdrawn after 80 min to allow reperfusion.
+  @9116 of reperfusion, and were administered at 24 h intervals for 7 d.
+[groups_and_n]
+  @53219 001 vs the sham group (Striatum) (one-way ANOVA); n=6.
+  @53399 the sham group (one-way ANOVA); n=8.
+  @55404 group (t-test); n=9 for the sham group, n=9 for the WT group, and n=11 for the FGF21 KO group.
+[infarct_values]
+  @54300 GFAP-positive) and microglia (red, Iba1-positive) in the ischemic core (J) and in the boundary zone (K).
+  @54801 assayed by TTC staining at 3 d after MCAO/reperfusion.
+
+### P00047 | 2020 | Research Square | 10.21203/rs.3.rs-19235/v1
+TI: Poly(I:C) preconditioning ameliorates cognitive dysfunction after cerebral I/R injury by inhibiting TRAF6 signaling
+
+[species]
+  @1321 The mice were injected i.
+  @7122 inflammatory injury in a mouse model of intracerebral hemorrhage [20].
+  @7324 neurons from a rat model of cerebral I/R [21].
+[occlusion]
+  @9755 the ﬁlament was withdrawn, the collar suture was tightened, and the skin incision was closed.
+  @41392 craniectomy in rats.
+[duration]
+  @46792 Mice were subjected to cerebral ischemia (60 min) followed by reperfusion (24 h).
+[permanence]
+  @1478 measured after cerebral ischemia-reperfusion.
+  @3492 ischemia/reperfusion (I/R) injury accounts for ~83% of all stroke cases [1].
+  @5316 cerebral ischemia-reperfusion injury.
+[anaesthesia]
+  @9233 isoflurane (3% for induction and 1.
+  @18582 with isoflurane (3% for induction and 1.
+[unit]
+  @15621 of infarct volume = 100 × (unstained volume (mm3)/edema index)/total volume (mm3).
+[dispersion]
+  @19247 The data are shown as the mean ± SD.
+[infarct_values]
+  @15621 of infarct volume = 100 × (unstained volume (mm3)/edema index)/total volume (mm3).
+  @47197 infarct volume (n = 9).
+
+### P00048 | 2020 | Research Square | 10.21203/rs.3.rs-21816/v1
+TI: Root of Angelica gigas Nakai ameliorates ischemic stroke-induced brain injury in mice through the activation of the PI3K/AKT/mTOR and MAPK pathways
+
+[species]
+  @6463 mg/kg bw/day AGmex, which can be converted to 300 mg/kg bw/day for mice.
+  @13526 To study the effect of AGmex, the mice were pre-treated with AGmex before induction of ischemic stroke.
+  @14444 mg/kg bw/day, was administered to the mice in this study at an equivalent dose of 60 mg/kg bw.
+[duration]
+  @34736 Experimental schedule of the 120 min transient middle cerebral artery occlusion (tMCAO) model.
+[permanence]
+  @1315 artery (tMCAO) for 120 min, and the effect of AGmex on the amount of infarction was measured.
+  @7754 AGmex either 24 h prior and/or 1 h prior to the tMCAO surgery.
+  @7816 tMCAO was then performed for 120 min.
+[unit]
+  @14822 33 mm3) and twice at 1,000 mg/kg bw/day (2.
+[dispersion]
+  @35709 All data are expressed as mean ± SD (n = 3).
+  @38366 mean ± SD (n = 3).
+[infarct_values]
+  @1315 artery (tMCAO) for 120 min, and the effect of AGmex on the amount of infarction was measured.
+  @35072 TTC; 2,3,5-triphenyl-tetrazolium chloride; EB; Evans blue.

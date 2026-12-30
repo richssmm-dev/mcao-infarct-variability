@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01051",
+ "groups": [
+  {
+   "group_id": "R01051_g02",
+   "figure_id": "Fig 6I",
+   "image": "fig_R01051_g02_V.png",
+   "calibration": {
+    "p0": 317,
+    "v0": 0,
+    "p1": 63,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 117,
+   "err_px": 76,
+   "mean": 0.472,
+   "dispersion_value": 0.097,
+   "unit": "fraction (hemisphere infarct volume, axis 0-0.6)",
+   "confidence_0_to_1": 0.75,
+   "note": "I/R+vehicle bar; dispersion = upper error-bar length"
+  }
+ ]
+}

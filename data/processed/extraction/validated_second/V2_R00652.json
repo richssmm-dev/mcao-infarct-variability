@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00652",
+ "groups": [
+  {
+   "group_id": "R00652_g01",
+   "figure_id": "Fig. 1b",
+   "image": "fig_R00652_g01_V.png",
+   "calibration": {
+    "p0": 439,
+    "v0": 0,
+    "p1": 102,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 166,
+   "err_px": 159,
+   "mean": 56.71,
+   "dispersion_value": 1.45,
+   "unit": "% of non-ischemic side (hemispheric infarct volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "upper error-bar arm only; dispersion = bar top to cap"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00976",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No allocation method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male C57BL6, 20-25 g; 'animal weight [was] not different between groups'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described for surgery or care."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded observer stated for behavioural assessments only, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths 5 and 2 reported; unclear if n includes them; hemorrhage and low-call exclusions uncounted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, some only narratively or as 'data not shown'."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "TTC performed 9 days post-MCAO, which may bias infarct volume measurement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Blinded assessment credited for behaviour only. Reported group n (10, 14) versus deaths is ambiguous."
+}

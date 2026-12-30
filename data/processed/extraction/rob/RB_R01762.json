@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01762",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described; groups defined by genotype."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male and female, 7 months, 25–35 g; per-group comparison for stroke not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded MRI imaging stated for Dtx ventricle studies; infarct measurement blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Infarct n = 4–6 per group; allocated numbers, deaths and exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for described outcomes."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Stroke methods largely in supplement; exact WT group n not given."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 0,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 2,
+ "notes": "File is the bioRxiv preprint version (PMC10849542); a PNAS version exists but was not judged. MCAO anaesthetic not in main text."
+}

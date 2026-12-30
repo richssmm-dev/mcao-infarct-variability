@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00216",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random method for allocation to CVF or saline is described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult weights 250–553 g; group weights and ages not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"performed by an investigator (L.E.G.) who was blinded to the treatment\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Sex subtotals match group n (12, 11); deaths and exclusions never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume and atrophy, the stated outcomes, are both reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Both sexes and very wide weight range pooled in control group."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Temperature control not reported for adult MCAO; 37.5 °C refers only to neonatal hypoxia chamber."
+}

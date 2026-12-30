@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01288",
+ "groups": [
+  {
+   "group_id": "R01288_g02",
+   "figure_id": "Fig 1B",
+   "panel": "B, WT IR bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01288_1B_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 268,
+    "v0": 0,
+    "p1": 33,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 145,
+   "err_px": 128,
+   "mean": 62.81,
+   "dispersion_value": 8.68,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; WT IR (saline control, no GSNO). Low-resolution image."
+  },
+  {
+   "group_id": "R01288_g03",
+   "figure_id": "Fig 3B",
+   "panel": "B, IR bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01288_3B_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 282,
+    "v0": 0,
+    "p1": 32,
+    "v1": 90,
+    "scale": "linear"
+   },
+   "mean_px": 139,
+   "err_px": 114,
+   "mean": 51.48,
+   "dispersion_value": 9.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero; blurry image."
+  }
+ ]
+}

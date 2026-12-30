@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01501",
+ "groups": [
+  {
+   "group_id": "R01501_g02",
+   "figure_id": "Fig 1B",
+   "panel": "B, untreated MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01501_D3b.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 793,
+    "v0": 0,
+    "p1": 47,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 250,
+   "err_px": 216,
+   "mean": 36.39,
+   "dispersion_value": 2.28,
+   "dispersion_type": "unclear",
+   "n": 3,
+   "unit": "% infarct",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D2",
+   "why_they_differed": "Low-res JPG blur; error-bar end pixel differs.",
+   "note": "Source JPG upscaled 5x; only upper error bar drawn; legend gives no error-bar type."
+  }
+ ]
+}

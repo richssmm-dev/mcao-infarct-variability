@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01828",
+ "groups": [
+  {
+   "group_id": "R01828_g01",
+   "figure_id": "Fig 2G",
+   "panel": "G (MCAO)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01828_G3_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 541,
+    "v0": 0,
+    "p1": 70,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 245,
+   "err_px": 209,
+   "mean": 50.3,
+   "dispersion_value": 6.1,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean line and SD caps read from scatter plot (dot plot with mean+/-SD); legend n=7-8."
+  },
+  {
+   "group_id": "R01828_g02",
+   "figure_id": "Fig 2G",
+   "panel": "G (tPA+Vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01828_G3_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 541,
+    "v0": 0,
+    "p1": 70,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 229,
+   "err_px": 170,
+   "mean": 53.0,
+   "dispersion_value": 10.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "note": "Third scatter group (label truncated '+Vehicle'); mean line and SD caps read; legend n=7-8."
+  }
+ ]
+}

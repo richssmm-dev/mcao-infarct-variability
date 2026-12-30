@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00181",
+ "groups": [
+  {
+   "group_id": "R00181_g01",
+   "figure_id": "Fig 2a",
+   "image": "fig_R00181_g01_V.png",
+   "calibration": {
+    "p0": 357,
+    "v0": 0,
+    "p1": 107,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 245,
+   "err_px": null,
+   "mean": 13.4,
+   "dispersion_value": 7.1,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Dot plot, n=6 WKY dots; mean = horizontal line (13.4; dots average 13.3). Dispersion = SD computed from the 6 dot positions (no error bars drawn)."
+  }
+ ]
+}

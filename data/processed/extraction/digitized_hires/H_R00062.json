@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00062",
+ "groups": [
+  {
+   "group_id": "R00062_g01",
+   "figure_id": "Fig. 3, NG 24 h bar",
+   "image": "fig_R00062_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1229,
+    "v0": 0,
+    "p1": 383,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 520,
+   "err_px": 498.5,
+   "mean": 25.14,
+   "dispersion_value": 0.76,
+   "dispersion_type": "SEM (assumed; cap centre convention, read at 1200 dpi)",
+   "px_per_errorbar": 21.5,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Bar top line centre to cap centre."
+  }
+ ]
+}

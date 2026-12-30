@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01965",
+ "groups": [
+  {
+   "group_id": "R01965_g01",
+   "figure_id": "Fig 6D (left)",
+   "panel": "Young, vehicle (orange bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01965_6Dy_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1368,
+    "v0": 0,
+    "p1": 75,
+    "v1": 5000000,
+    "scale": "linear"
+   },
+   "mean_px": 538,
+   "err_px": 483,
+   "mean": 3210000,
+   "dispersion_value": 212000,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "infarct area (um2); axis labelled Area (um2), not % of slice",
+   "confidence_0_to_1": 0.75,
+   "note": "Upscaled 8x; bar from zero; points overlap so not read. Unit differs from text (% of slice)."
+  },
+  {
+   "group_id": "R01965_g02",
+   "figure_id": "Fig 6D (right)",
+   "panel": "Aged, vehicle (red bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01965_6Da_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1368,
+    "v0": 0,
+    "p1": 80,
+    "v1": 5000000,
+    "scale": "linear"
+   },
+   "mean_px": 552,
+   "err_px": 460,
+   "mean": 3168000,
+   "dispersion_value": 357000,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "infarct area (um2); axis labelled Area (um2), not % of slice",
+   "confidence_0_to_1": 0.75,
+   "note": "Upscaled 8x; bar from zero; points overlap so not read. Unit differs from text (% of slice)."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01438",
+ "groups": [
+  {
+   "group_id": "R01438_g02",
+   "figure_id": "Fig 3C",
+   "image": "fig_R01438_g02_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 133.84,
+    "v0": 50,
+    "p1": 887.73,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 225.27,
+   "err_px": 183.11,
+   "mean": 43.94,
+   "dispersion_value": 2.79,
+   "dispersion_type": "SEM (per Methods: mean ± SEM)",
+   "px_per_errorbar": 42.2,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Rendered from PDF page 5 at 600 dpi (embedded figure is raster, ~300 dpi equivalent). I/R+HG bar with a thick outline: mean read at the centre of the top outline stroke, error end at the centre of the cap stroke (cap outer edge would give 2.92). Error bar is long (42 px at 600 dpi), well resolved."
+  }
+ ]
+}

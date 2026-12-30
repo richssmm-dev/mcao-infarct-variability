@@ -1,0 +1,105 @@
+{
+ "screen_id": "R00322",
+ "groups": [
+  {
+   "group_id": "R00322_g01",
+   "figure_id": "Fig 1A (saline bar)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00322_1A_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 331,
+    "v0": 0,
+    "p1": 86,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 130.5,
+   "err_px": 109,
+   "mean": 32.73,
+   "dispersion_value": 3.51,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "upper error bar only"
+  },
+  {
+   "group_id": "R00322_g02",
+   "figure_id": "Fig 1B (saline)",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00322_1B_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 332.5,
+    "v0": 0,
+    "p1": 43,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 119.5,
+   "err_px": 112,
+   "mean": 58.86,
+   "dispersion_value": 2.07,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% area of fifth coronal section",
+   "confidence_0_to_1": 0.85,
+   "note": "upper error bar only"
+  },
+  {
+   "group_id": "R00322_g03",
+   "figure_id": "Fig 1C (WT saline)",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00322_1C_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 330,
+    "v0": 0,
+    "p1": 17,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 103.5,
+   "err_px": 95.5,
+   "mean": 43.42,
+   "dispersion_value": 1.53,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "upper error bar only"
+  },
+  {
+   "group_id": "R00322_g04",
+   "figure_id": "Fig 5 (saline + aCSF bar)",
+   "panel": "5",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00322_5_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 472.5,
+    "v0": 0,
+    "p1": 23,
+    "v1": 45,
+    "scale": "linear"
+   },
+   "mean_px": 263,
+   "err_px": 247,
+   "mean": 20.97,
+   "dispersion_value": 1.61,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": "upper error bar only"
+  }
+ ]
+}

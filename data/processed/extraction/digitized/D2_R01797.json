@@ -1,0 +1,40 @@
+{
+ "screen_id": "R01797",
+ "groups": [
+  {
+   "group_id": "R01797_g01",
+   "figure_id": "Fig 7A (y-axis)",
+   "panel": "A striatum",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01797_Fig7A_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 293,
+    "v0": 0,
+    "p1": 58,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": 0.2729,
+   "dispersion_value": 0.1414,
+   "dispersion_type": "individual_points",
+   "points": [
+    0.4749,
+    0.3166,
+    0.3268,
+    0.3013,
+    0.4596,
+    0.2221,
+    0.1557,
+    0.1328,
+    0.0664
+   ],
+   "n": 9,
+   "unit": "infarct volume ratio (ipsilateral hemisphere)",
+   "confidence_0_to_1": 0.8,
+   "note": "Nine scatter points read individually (y-axis of correlation plot); mean and sample SD computed from points."
+  }
+ ]
+}

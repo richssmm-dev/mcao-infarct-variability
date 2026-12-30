@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01943",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"using an online randomization tool, the rats were randomly selected\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Female dams, broad age range; baseline weights not reported in text."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described for surgery or husbandry."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"A single researcher blinded to the group measured the infarcted brain regions\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Exclusions reported by group with reasons."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, edema, blood flow and biomarkers reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Only 1 h reperfusion before TTC; no sample size justification."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Comorbid arm (experimental pre-eclampsia, high cholesterol) not counted; controls are healthy normal-pregnancy dams."
+}

@@ -1,0 +1,74 @@
+{
+ "screen_id": "R01392",
+ "groups": [
+  {
+   "group_id": "R01392_g01",
+   "figure_id": "Fig 1a",
+   "panel": "CD MCAo infarct volume",
+   "image": "nihms-1648168-f0001.jpg x2",
+   "page": null,
+   "calibration": {
+    "p0": 345,
+    "v0": 0,
+    "p1": 113,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean": 9.87,
+   "dispersion_value": "",
+   "dispersion_type": "",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Box plot; median ~9.7 mm3, matches."
+  },
+  {
+   "group_id": "R01392_g02",
+   "figure_id": "Fig 1b",
+   "panel": "CD MCAo infarct volume 72h",
+   "image": "nihms-1648168-f0001.jpg x2",
+   "page": null,
+   "calibration": {
+    "p0": 735,
+    "v0": 0,
+    "p1": 503,
+    "v1": 3000,
+    "scale": "linear"
+   },
+   "mean": 1469.0,
+   "dispersion_value": 618.0,
+   "dispersion_type": "IQR",
+   "unit": "µm3 (as printed; probably typo)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.7,
+   "note": "Median ~1457 on axis printed 'µm3'; not comparable with mm3 of 1a/1c without clarification; digitisation itself correct."
+  },
+  {
+   "group_id": "R01392_g03",
+   "figure_id": "Fig 1c",
+   "panel": "IgG infarct volume",
+   "image": "nihms-1648168-f0001.jpg x2",
+   "page": null,
+   "calibration": {
+    "p0": 1144,
+    "v0": 0,
+    "p1": 897,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean": 15.17,
+   "dispersion_value": 5.09,
+   "dispersion_type": "IQR",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Median ~15.2 mm3, matches."
+  }
+ ]
+}

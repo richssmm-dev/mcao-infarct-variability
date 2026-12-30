@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01968",
+ "groups": [
+  {
+   "group_id": "R01968_g01",
+   "figure_id": "Fig 5B",
+   "image": "data/raw/pdf_pages/fig_R01968_g01_H2.png",
+   "page": 9,
+   "dpi": 1500,
+   "calibration": {
+    "p0": 88,
+    "v0": 40,
+    "p1": 567,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 552,
+   "err_px": 508,
+   "mean": 30.31,
+   "dispersion_value": 0.92,
+   "dispersion_type": "SEM/SD (type not re-verified; as previously extracted)",
+   "px_per_errorbar": 44,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Embedded raster limits resolution (about 48 px/unit at 1500 dpi); measured in crop pixels. Ticks 40 and 30; bar top = outer edge of orange fill; error end = centre of cap (upper cap only). Agrees with previous (30.18 / 0.9)."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "screen_id": "P00089",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00089_g01",
+   "figure_id": "Fig 6C",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00089_p26.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 1641,
+    "v0": 0,
+    "p1": 1152,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "q1_px": 1338,
+   "q3_px": 1276,
+   "lo_px": 1353,
+   "hi_px": 1265,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "D3 adjudication, from the D1 reading. A box plot, so the record held the five-number summary and no mean or SD, and the caption's 27.2 per cent for this group matches the drawn median almost exactly while its 25.1 for the vehicle group does not match that group's median of 26.5. Converted with the Wan 2014 estimator for the full five-number summary at n = 5. From 23.558, 24.785, 27.157, 29.857 and 30.757 the mean comes to 27.24 and the SD to 4.08, a CV of 0.150. The caption's own numbers are left aside: they agree with the median here and with neither the median nor the mean in the vehicle group, so what they are is not established, and the estimator uses the whole box rather than one line of it.",
+   "mean_value": 27.239,
+   "dispersion_value": 4.075
+  },
+  {
+   "group_id": "P00089_g02",
+   "figure_id": "Fig 6C",
+   "panel": "MCAO+DMSO",
+   "image": "data/raw/preprint_figures/P00089_p26.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 1650.5,
+    "v0": 0,
+    "p1": 1154,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "q1_px": 1351.5,
+   "q3_px": 1291.5,
+   "lo_px": 1357,
+   "hi_px": 1263.5,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "D3 adjudication, from the D2 reading. Same box plot, vehicle arm: the caption states 25.1 per cent while the drawn median is 26.5. Converted the same way, from 23.646, 24.089, 27.029, 28.922 and 31.178, giving a mean of 26.86 and an SD of 4.03, a CV of 0.150. The two arms of this figure come out at the same CV to three decimals, which is the check that the conversion is behaving.",
+   "mean_value": 26.863,
+   "dispersion_value": 4.027
+  }
+ ]
+}

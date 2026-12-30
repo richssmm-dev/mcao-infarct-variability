@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00685",
+ "groups": [
+  {
+   "group_id": "R00685_g04",
+   "figure_id": "Fig. 4N",
+   "image": "data/raw/pdf_pages/fig_R00685_g04_V.png",
+   "calibration": {
+    "p0": 330,
+    "v0": 0,
+    "p1": 13,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 77,
+   "err_px": 52,
+   "mean": 39.91,
+   "dispersion_value": 3.94,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "group_label empty; measured WT (first) bar; error bar is upper whisker only, dispersion=err top minus mean"
+  }
+ ]
+}

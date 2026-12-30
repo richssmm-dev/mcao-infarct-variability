@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00750",
+ "groups": [
+  {
+   "group_id": "R00750_g02",
+   "figure_id": "Fig 4B (ffSHRSP vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00750_g02_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 142.5,
+    "v0": 200,
+    "p1": 442.5,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 346.5,
+   "err_px": null,
+   "mean": 166.0,
+   "dispersion_value": null,
+   "dispersion_type": "SD (per legend), not drawn",
+   "px_per_errorbar": 0,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Only a horizontal mean line is drawn on the dot plot; no error bar or caps in this panel (legend says mean +/- s.d.). Dispersion cannot be read from the figure. Previous dispersion 9.65 must have come from elsewhere or from the points; not verifiable here."
+  }
+ ]
+}

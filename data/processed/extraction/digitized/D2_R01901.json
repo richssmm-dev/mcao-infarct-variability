@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01901",
+ "groups": [
+  {
+   "group_id": "R01901_g01",
+   "figure_id": "Fig. 1B",
+   "panel": "MRI infarct volume, tMCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01901_f1B_D2.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 628,
+    "v0": 0,
+    "p1": 157,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 270,
+   "err_px": 293,
+   "mean": 114.0,
+   "dispersion_value": 7.3,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Image is an upscaled crop (4x) of the original JPG; pixel values refer to that. Bars show individual points (about 10 dots; legend n=3-10, text n=3 for tMCAO). Only the lower SD cap is visible (293 px); upper cap hidden by points. Pixel positions in upscaled crop R01901_f1B_D2."
+  }
+ ]
+}

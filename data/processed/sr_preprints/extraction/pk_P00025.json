@@ -1,0 +1,63 @@
+{
+ "batch": "pk_P00025",
+ "extractor": "E1",
+ "note": "Core variability fields only. Closes the extraction pass over every retrievable preprint.",
+ "studies": [
+  {
+   "screen_id": "P00025",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 90,
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "TTC",
+   "groups": [
+    {
+     "group_label": "MCAo, 6 h reperfusion",
+     "control_type": "untreated MCAO",
+     "infarct_mean": 39.26,
+     "dispersion_value": 1.51,
+     "dispersion_type": "SEM",
+     "unit_reported": "infarct size (%)",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 2B,C",
+     "table_or_figure_id": "Fig 2B,C",
+     "ambiguity_flag": "paper states results as mean +/- SEM and N = 12-14 per group; the exact n for the infarct panel is not given",
+     "n_analyzed": "12-14"
+    },
+    {
+     "group_label": "MCAo, 72 h reperfusion",
+     "control_type": "untreated MCAO",
+     "infarct_mean": 47.11,
+     "dispersion_value": 1.14,
+     "dispersion_type": "SEM",
+     "unit_reported": "infarct size (%)",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 2E,F",
+     "table_or_figure_id": "Fig 2E,F",
+     "ambiguity_flag": "paper states results as mean +/- SEM and N = 12-14 per group; the exact n for the infarct panel is not given. The same animals may contribute to both timepoints - keep only one in the primary synthesis",
+     "n_analyzed": "12-14"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00085",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "MCAO",
+   "infarct_method": "histology",
+   "groups": [
+    {
+     "group_label": "MCAO model",
+     "control_type": "untreated MCAO",
+     "unit_reported": "cerebral infarct area",
+     "value_source": "figure",
+     "dispersion_type": "unclear",
+     "note": "Research Square posting whose body is image-only: 10 pages carrying just the cover, abstract and figure captions as text. The abstract confirms the infarct area was measured and reduced by treatment. Needs page rendering at digitisation"
+    }
+   ]
+  }
+ ]
+}

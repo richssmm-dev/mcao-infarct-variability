@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00663",
+ "groups": [
+  {
+   "group_id": "R00663_g01",
+   "figure_id": "Fig. 1B",
+   "image": "data/raw/pdf_pages/fig_R00663_g01_V.png",
+   "calibration": {
+    "p0": 871,
+    "v0": 0,
+    "p1": 94,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 218,
+   "err_px": 159,
+   "mean": 42.0,
+   "dispersion_value": 3.8,
+   "unit": "% of total area of brain section",
+   "confidence_0_to_1": 0.9,
+   "note": ""
+  }
+ ]
+}

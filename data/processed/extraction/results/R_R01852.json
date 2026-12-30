@@ -1,0 +1,54 @@
+{
+ "screen_id": "R01852",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse tMCAO with miR-NC/inhibitor-NC controls, but TTC infarct is shown only as representative photographs (Fig 10F); no infarct quantification or dispersion reported.",
+ "ft_where": "Results: MiR-125a-5p inhibition; Fig 10F legend",
+ "study": {
+  "doi": "10.1038/s42003-024-07425-6",
+  "first_author": "",
+  "year": 2024,
+  "country": "China",
+  "journal": "Communications Biology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": [],
+ "n_primary_groups": 0,
+ "reconciliation": [
+  {
+   "field": "ft_decision",
+   "group": "",
+   "E1": "include",
+   "E2": "exclude",
+   "final": "exclude",
+   "basis": "Fig 10F legend: only representative TTC photographs; text states infarct larger/smaller without any quantification, n or dispersion for infarct"
+  },
+  {
+   "field": "ft_code",
+   "group": "",
+   "E1": "INC",
+   "E2": "E5",
+   "final": "E5",
+   "basis": "Representative images without quantification do not count (criterion 5)"
+  },
+  {
+   "field": "n_primary_groups",
+   "group": "",
+   "E1": 2,
+   "E2": 0,
+   "final": 0,
+   "basis": "No quantified infarct value for the miR-NC/inhibitor-NC groups"
+  }
+ ]
+}

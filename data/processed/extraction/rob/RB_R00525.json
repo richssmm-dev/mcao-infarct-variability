@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00525",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "'All the baseline data (for stroke severity) were balanced (p>=0.50)'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for functional testing."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for behaviour tests, not for lesion volume measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=9 per group; deaths, exclusions and analysed n for lesion volume not reported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Neurospheres from 7-day MCAo rats described in Methods; their gene results missing."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Patent application filed for the finding; test compound supplied by RegeneRx."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Embolic MCAo; anaesthetic not reported; lesion volume at 56 days; PMC author manuscript."
+}

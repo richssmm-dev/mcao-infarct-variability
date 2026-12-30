@@ -1,0 +1,119 @@
+{
+ "screen_id": "R00861",
+ "groups": [
+  {
+   "group_id": "R00861_g02",
+   "figure_id": "Fig 2B",
+   "image": "data/raw/pdf_pages/fig_R00861_g02_V.png",
+   "calibration": {
+    "p0": 507,
+    "v0": 0,
+    "p1": 49,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 307,
+   "err_px": 292,
+   "mean": 43.7,
+   "dispersion_value": 3.3,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Results text of the article was glimpsed while locating figure pages (page thumbnails); measured from the figure."
+  },
+  {
+   "group_id": "R00861_g03",
+   "figure_id": "Fig 2B",
+   "image": "data/raw/pdf_pages/fig_R00861_g02_V.png",
+   "calibration": {
+    "p0": 507,
+    "v0": 0,
+    "p1": 49,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 348,
+   "err_px": 329,
+   "mean": 34.7,
+   "dispersion_value": 4.1,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Results text of the article was glimpsed while locating figure pages (page thumbnails); measured from the figure."
+  },
+  {
+   "group_id": "R00861_g06",
+   "figure_id": "Fig 2C",
+   "image": "data/raw/pdf_pages/fig_R00861_g06_V.png",
+   "calibration": {
+    "p0": 550,
+    "v0": 0,
+    "p1": 8,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 295,
+   "err_px": 275,
+   "mean": 47.0,
+   "dispersion_value": 3.7,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Results text of the article was glimpsed while locating figure pages (page thumbnails); measured from the figure."
+  },
+  {
+   "group_id": "R00861_g07",
+   "figure_id": "Fig 2C",
+   "image": "data/raw/pdf_pages/fig_R00861_g06_V.png",
+   "calibration": {
+    "p0": 550,
+    "v0": 0,
+    "p1": 8,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 380,
+   "err_px": 356,
+   "mean": 31.4,
+   "dispersion_value": 4.4,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Results text of the article was glimpsed while locating figure pages (page thumbnails); measured from the figure."
+  },
+  {
+   "group_id": "R00861_g10",
+   "figure_id": "Fig 6B",
+   "image": "data/raw/pdf_pages/fig_R00861_g10_V.png",
+   "calibration": {
+    "p0": 486,
+    "v0": 0,
+    "p1": 52,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 155,
+   "err_px": 142,
+   "mean": 53.4,
+   "dispersion_value": 2.1,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Results text of the article was glimpsed while locating figure pages (page thumbnails); measured from the figure."
+  },
+  {
+   "group_id": "R00861_g11",
+   "figure_id": "Fig 6B",
+   "image": "data/raw/pdf_pages/fig_R00861_g10_V.png",
+   "calibration": {
+    "p0": 486,
+    "v0": 0,
+    "p1": 52,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 200,
+   "err_px": 178,
+   "mean": 46.1,
+   "dispersion_value": 3.5,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Results text of the article was glimpsed while locating figure pages (page thumbnails); measured from the figure."
+  }
+ ]
+}

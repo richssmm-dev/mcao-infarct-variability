@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01407",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Hyperglycaemic rat MCAO/Re study of melatonin; only biochemical markers and histopathology/immunohistochemistry reported, no infarct volume or size quantified.",
+ "ft_where": "Results; Methods (Cerebral artery occlusion and reperfusion)",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "Egypt",
+  "journal": "",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

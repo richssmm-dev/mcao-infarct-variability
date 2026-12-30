@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00165",
+ "groups": [
+  {
+   "group_id": "R00165_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B Model bar",
+   "image": "fig_R00165_g01_S.png",
+   "page": 2,
+   "calibration": {
+    "p0": 500,
+    "v0": 0,
+    "p1": 55,
+    "v1": 180,
+    "scale": "linear"
+   },
+   "mean": 138.3,
+   "dispersion_value": 24.3,
+   "dispersion_type": "SD (x±s)",
+   "unit": "Infarct volume (no unit printed on axis)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar 138.3, error top 162.6; no unit on axis though Methods say % of ipsilateral hemisphere; value >100 so axis is not a true percentage. 3-NPA bar ~106 matches text 23.3% reduction."
+  }
+ ]
+}

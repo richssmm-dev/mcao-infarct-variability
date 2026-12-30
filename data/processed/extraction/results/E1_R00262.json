@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00262",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Strain comparison of filament complications and ICA kinking; infarct volume not measured (MCAO possible in only one Fischer rat; no comparison performed).",
+ "ft_where": "Discussion; Results 3.2",
+ "study": {
+  "doi": "10.1016/j.jneumeth.2006.02.003",
+  "first_author": "Dittmar",
+  "year": 2006,
+  "country": "Germany",
+  "journal": "Journal of Neuroscience Methods",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

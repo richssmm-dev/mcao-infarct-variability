@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00198",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00198_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00198_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 840,
+    "v0": 0,
+    "p1": 499,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 613.0,
+   "err_px": 41.0,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarction volume ratio",
+   "confidence_0_to_1": 0.9,
+   "note": "Hand re-reading of the whisker; the automatic pass found the TTC photographs of panel B first. The black MCAO bar in panel B's chart is at x 2007 to 2091, top 613; cap rows 570 to 574 centred on 572, 39 pixels wide and on the bar's own centre at x 2049, over a four-pixel stem running 38 rows. The marks at 553 to 562 are the two asterisks and those at 540 to 542 a significance bracket. This confirms the first reading rather than changing it. Calibration unchanged."
+  }
+ ]
+}

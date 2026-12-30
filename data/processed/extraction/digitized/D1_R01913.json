@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01913",
+ "groups": [
+  {
+   "group_id": "R01913_g01",
+   "figure_id": "Fig 2a",
+   "panel": "a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01913_Fig2a_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 250.5,
+    "v0": 0,
+    "p1": 50.5,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 101.5,
+   "err_px": 89.5,
+   "mean": 59.6,
+   "dispersion_value": 4.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "tMCAO vehicle bar (second bar); upper whisker cap read; baseline 0"
+  },
+  {
+   "group_id": "R01913_g02",
+   "figure_id": "Fig 3a",
+   "panel": "a",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01913_Fig3a_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 102.5,
+    "v0": 20,
+    "p1": 196.5,
+    "v1": 16,
+    "scale": "linear"
+   },
+   "mean_px": 120.5,
+   "err_px": 84.5,
+   "mean": 19.23,
+   "dispersion_value": 1.54,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "dMCAO vehicle bar (first bar); y-axis starts at 12, not zero (bars drawn from 12); upper whisker cap read; lower cap symmetric"
+  }
+ ]
+}

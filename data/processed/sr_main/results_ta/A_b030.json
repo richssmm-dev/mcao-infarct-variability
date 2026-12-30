@@ -1,0 +1,263 @@
+{
+ "label": "A:b030@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01382",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model with comparison groups, histology"
+  },
+  {
+   "id": "R01383",
+   "d": "include",
+   "code": "INC",
+   "why": "SD rats MCAO vs treated, TTC infarct volume"
+  },
+  {
+   "id": "R01384",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO in vivo with treatment comparison"
+  },
+  {
+   "id": "R01385",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 60-min MCAO with anti-CD4 treatment"
+  },
+  {
+   "id": "R01386",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat permanent MCAO, extract vs no treatment, TTC"
+  },
+  {
+   "id": "R01387",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90-min MCAO, RIC vs control, MRI infarct"
+  },
+  {
+   "id": "R01388",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model group, TTC infarct volume"
+  },
+  {
+   "id": "R01389",
+   "d": "include",
+   "code": "INC",
+   "why": "tMCAO mice with overexpression vs vector"
+  },
+  {
+   "id": "R01390",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Garbled record; mouse filament focal ischemia plausible, design unclear"
+  },
+  {
+   "id": "R01391",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats in vivo knockdown, infarct area"
+  },
+  {
+   "id": "R01392",
+   "d": "include",
+   "code": "INC",
+   "why": "Aged mice 60-min MCAo, infarct volume vs control"
+  },
+  {
+   "id": "R01393",
+   "d": "include",
+   "code": "INC",
+   "why": "Mice pMCAO, vehicle vs drug, infarct volume"
+  },
+  {
+   "id": "R01394",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat MCAO only for miRNA sequencing; mostly PC12 cell work"
+  },
+  {
+   "id": "R01395",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat distal MCAO, vehicle vs FPS-ZM1, TTC"
+  },
+  {
+   "id": "R01396",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats with treatment groups"
+  },
+  {
+   "id": "R01397",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse permanent MCAO, cell therapy comparison"
+  },
+  {
+   "id": "R01398",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO filament, drug groups, infarct volume"
+  },
+  {
+   "id": "R01399",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, vinpocetine vs vehicle, infarct size"
+  },
+  {
+   "id": "R01400",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats in vivo with isoflurane comparison"
+  },
+  {
+   "id": "R01401",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat MCAo cavity used for cell delivery; control group unclear"
+  },
+  {
+   "id": "R01402",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2 h MCAO, drug doses, infarct volume"
+  },
+  {
+   "id": "R01403",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse dMCAO characterization with infarct size"
+  },
+  {
+   "id": "R01404",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R model group vs decoction"
+  },
+  {
+   "id": "R01405",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "MCAO/R rats mentioned but mostly PC-12 cell work"
+  },
+  {
+   "id": "R01406",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, agonist in vivo, infarct lesion"
+  },
+  {
+   "id": "R01407",
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic rats MCAO/Re with melatonin comparison"
+  },
+  {
+   "id": "R01408",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, nanoparticle treatment, infarct size"
+  },
+  {
+   "id": "R01409",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/reperfusion, infarction volume manipulated"
+  },
+  {
+   "id": "R01410",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rat MCAO TTC infarct software method; control group unclear"
+  },
+  {
+   "id": "R01411",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat thread-method ischemia, BMMC treatment"
+  },
+  {
+   "id": "R01412",
+   "d": "include",
+   "code": "INC",
+   "why": "Hyperlipidemic rats MCAO model vs treatment"
+  },
+  {
+   "id": "R01413",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model group, TTC infarct volume"
+  },
+  {
+   "id": "R01414",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model vs sham, time course DTI"
+  },
+  {
+   "id": "R01415",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 60-min MCAO model group, infarct size"
+  },
+  {
+   "id": "R01416",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R groups with comparison"
+  },
+  {
+   "id": "R01417",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO stroke model, PTX treatment, infarct size"
+  },
+  {
+   "id": "R01418",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with BA treatment, infarct size"
+  },
+  {
+   "id": "R01419",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO group vs simvastatin"
+  },
+  {
+   "id": "R01420",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO infarction group vs preconditioning"
+  },
+  {
+   "id": "R01421",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO IR group vs HBO groups"
+  },
+  {
+   "id": "R01422",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO I/R group vs EA preconditioning"
+  },
+  {
+   "id": "R01423",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, saline I/R control vs treatments"
+  },
+  {
+   "id": "R01424",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rat model group vs Naotaifang II"
+  }
+ ]
+}

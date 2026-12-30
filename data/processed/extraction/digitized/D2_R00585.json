@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00585",
+ "groups": [
+  {
+   "group_id": "R00585_g01",
+   "figure_id": "Fig. 6h right",
+   "panel": "h right (WT bar)",
+   "image": "data/raw/pdf_pages/fig_R00585_h_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 157,
+    "v0": 0,
+    "p1": 28,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 55,
+   "err_px": 35,
+   "mean": 23.72,
+   "dispersion_value": 4.65,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of ischemic hemisphere",
+   "confidence_0_to_1": 0.6,
+   "note": "Small panel at native resolution; total infarct % WT bar. Left panel (mm3 by level) not used."
+  }
+ ]
+}

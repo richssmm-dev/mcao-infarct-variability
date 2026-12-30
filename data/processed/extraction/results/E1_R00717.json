@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00717",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO NMR plasma metabolomics of Naomaitong extract; brain HE histology is qualitative only, no infarct volume reported.",
+ "ft_where": "Methods 2.4, Results 3.4, Fig 3",
+ "study": {
+  "doi": "",
+  "first_author": "Chen",
+  "year": 2012,
+  "country": "China",
+  "journal": "Chinese Traditional and Herbal Drugs",
+  "funding_source": "NSFC",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

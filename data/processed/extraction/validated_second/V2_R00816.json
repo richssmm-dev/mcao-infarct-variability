@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00816",
+ "groups": [
+  {
+   "group_id": "R00816_g01",
+   "figure_id": "Fig 3",
+   "image": "fig_R00816_g01_V.png",
+   "calibration": {
+    "p0": 756,
+    "v0": 0,
+    "p1": 99,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 321,
+   "err_px": 140,
+   "mean": 23.2,
+   "dispersion_value": 9.6,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.85,
+   "note": "control group bar"
+  }
+ ]
+}

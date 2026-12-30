@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00085",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No allocation method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Rats 260-300 g; physiology compared only between infusion groups, not controls."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Same facility, 12-hour light/dark cycle; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described for animals; random counting applies to vessel regions."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'The histological analyses were performed in a blinded fashion.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Neurological ANOVA error df (3,22) implies 26 of 39 rats; unexplained; deaths unreported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis or conflict problem apparent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Infarct ANOVA df (3,35) matches all 39 rats, so the control infarct estimate appears complete."
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00204",
+ "groups": [
+  {
+   "group_id": "P00204_g01",
+   "figure_id": "Fig 1F",
+   "panel": "MCAO/R",
+   "image": "data/raw/preprint_figures/P00204_p19.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 1663,
+    "v0": 0,
+    "p1": 1118,
+    "v1": 0.2,
+    "scale": "linear"
+   },
+   "mean_px": 1294,
+   "err_px": 108,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "fraction of cerebral infarction (axis reads 'Volume of cerebral infarction(100%)' but runs 0 to 0.20, so 0.135 means 13.5%)",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO/R is the untreated control. Fifth study in this stratum whose axis label implies percent while the scale is a fraction. Caption gives n = 6 for the TTC panels (n = 12 for the behavioural ones) and the methods say all experimental data were presented as mean +/- SD. Read from an 8x crop."
+  }
+ ]
+}

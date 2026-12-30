@@ -1,0 +1,36 @@
+{
+ "screen_id": "R01662",
+ "groups": [
+  {
+   "group_id": "R01662_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01662_1B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 172,
+    "v0": 250,
+    "p1": 61,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 121,
+   "err_px": 108,
+   "mean": 318.9,
+   "dispersion_value": null,
+   "dispersion_type": "IQR",
+   "points": [
+    271.6,
+    297.3,
+    318.9,
+    336.5,
+    356.8
+   ],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Box plot (vehicle); mean field = median. points = whisker low, Q1, median, Q3, whisker high. Axis broken between 10 and 200; calibrated on upper segment only. Legend gives SD in extraction but figure is box plot."
+  }
+ ]
+}

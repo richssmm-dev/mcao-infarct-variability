@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01051",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"All mice were randomized\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, age-matched; \"similar values for physiologic variables\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Caregiver or surgeon blinding not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded observer stated for neurologic score only, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "rCBF exclusions uncounted; 50% control mortality by day 7, infarct n unstated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes reported, some in supplements."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Sample size taken from previous study; per-experiment allocation of 400 mice unclear."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Blinded assessment covers neuroscore only. Sevoflurane (itself the studied preconditioner) used for MCAO anaesthesia."
+}

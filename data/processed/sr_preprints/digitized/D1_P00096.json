@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00096",
+ "groups": [
+  {
+   "group_id": "P00096_g01",
+   "figure_id": "Fig 2b",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00096_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 2185,
+    "v0": 0,
+    "p1": 1416,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1654,
+   "err_px": 50,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO is the untreated control. Six points are drawn but they sit on top of the bar edge and each other, so the whisker was read instead: the midpoint of the two caps was taken as the mean and half the span as the SD, which is steadier than the bar top when the caps are asymmetric on the page. Caption gives n = 6 and mean +/- SD. Read from a 5x crop."
+  }
+ ]
+}

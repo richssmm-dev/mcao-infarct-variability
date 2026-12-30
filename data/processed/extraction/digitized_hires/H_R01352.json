@@ -1,0 +1,97 @@
+{
+ "screen_id": "R01352",
+ "groups": [
+  {
+   "group_id": "R01352_g02",
+   "figure_id": "Figure 1E",
+   "image": "data/raw/pdf_pages/fig_R01352_1E_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 658,
+    "v0": 0,
+    "p1": 58,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 174,
+   "err_px": 150,
+   "mean": 80.67,
+   "dispersion_value": 4.0,
+   "dispersion_type": "upper error bar",
+   "px_per_errorbar": 24,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": false,
+   "note": "Source is a 726 px JPG upscaled 8x, bar is about 3 native px; 4.00 vs previous 4.43."
+  },
+  {
+   "group_id": "R01352_g03",
+   "figure_id": "Figure 1E",
+   "image": "data/raw/pdf_pages/fig_R01352_1E_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 658,
+    "v0": 0,
+    "p1": 58,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 179,
+   "err_px": 152,
+   "mean": 79.83,
+   "dispersion_value": 4.5,
+   "dispersion_type": "upper error bar",
+   "px_per_errorbar": 27,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": true,
+   "note": "Low-resolution JPG upscaled 8x (about 3 native px)."
+  },
+  {
+   "group_id": "R01352_g04",
+   "figure_id": "Figure 1E",
+   "image": "data/raw/pdf_pages/fig_R01352_1E_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 658,
+    "v0": 0,
+    "p1": 58,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 133,
+   "err_px": 108,
+   "mean": 87.5,
+   "dispersion_value": 4.17,
+   "dispersion_type": "upper error bar",
+   "px_per_errorbar": 25,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": true,
+   "note": "Low-resolution JPG upscaled 8x (about 3 native px)."
+  },
+  {
+   "group_id": "R01352_g06",
+   "figure_id": "Figure 2O",
+   "image": "data/raw/pdf_pages/fig_R01352_2O_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1473,
+    "v0": 0,
+    "p1": 777,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 916,
+   "err_px": 872,
+   "mean": 16.01,
+   "dispersion_value": 1.26,
+   "dispersion_type": "upper error bar",
+   "px_per_errorbar": 44,
+   "confidence_0_to_1": 0.45,
+   "agrees_with_previous": true,
+   "note": "Assumed p-MCAO 1 day red bar as in previous reading; JPG upscaled 8x."
+  }
+ ]
+}

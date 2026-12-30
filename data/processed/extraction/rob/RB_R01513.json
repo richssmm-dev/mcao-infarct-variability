@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01513",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Randomisation said to be reported in Supplement, not provided."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Young and aged, male and female mice; within-stratum baseline not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding said to be in Supplement, not provided."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding said to be in Supplement, not provided."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=9-11 per group; dropouts and exclusions deferred to Supplement."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes named in Methods are reported, some in supplementary figures."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Authors hold an extracellular vesicle patent; advisory/founding roles disclosed."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Research letter; sample size, randomisation, blinding, exclusions only in unavailable Supplement, so not credited."
+}

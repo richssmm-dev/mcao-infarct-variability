@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01360",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Mice were randomly assigned to the experimental groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8-10 weeks; no baseline weight comparison between groups reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random cage placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated for quantification only."
+  },
+  "random_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"4 mice randomly selected from the DX- or saline-treated groups\""
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"quantified by investigators blinded to treatment\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Survival reported, but procedural exclusions not counted; infarct measured in survivors only."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, some in supplement."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "High control mortality (survival 36% at day 42) leaves survivor-selected infarcts."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Excluded: anaesthetic/procedural deaths and mice without deficit (numbers not given). Infarct n=4 per group at day 7."
+}

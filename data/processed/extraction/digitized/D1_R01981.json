@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01981",
+ "groups": [
+  {
+   "group_id": "R01981_g01",
+   "figure_id": "Fig 8a (Total, Control bar)",
+   "panel": "a",
+   "image": "data/raw/pdf_pages/fig_R01981_f8a_D1.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 587,
+    "v0": 0,
+    "p1": 156,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 258,
+   "err_px": 187,
+   "mean": 305.3,
+   "dispersion_value": 65.9,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 5,
+   "unit": "unlabelled (text: percentage of total stroke volume)",
+   "confidence_0_to_1": 0.7,
+   "note": "Upper error bar only; error type not stated in legend. Bar drawn from zero. Dispersion = 371.2-305.3."
+  }
+ ]
+}

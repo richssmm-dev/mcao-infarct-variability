@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00161",
+ "groups": [
+  {
+   "group_id": "R00161_g02",
+   "figure_id": "Fig 2 (non-transplanted bar, 3 h)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00161_g02_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 893,
+    "v0": 0,
+    "p1": 482,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 398,
+   "err_px": 370,
+   "mean": 240.9,
+   "dispersion_value": 13.6,
+   "dispersion_type": "not stated (SD)",
+   "px_per_errorbar": 28,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Axis ticks not equally spaced (0-100: 253 px, 100-200: 232 px in axis crop); 0/200 calibration used; with 100/200 ticks values ~1% higher, dispersion ~6% higher."
+  },
+  {
+   "group_id": "R00161_g05",
+   "figure_id": "Fig 2 (non-transplanted bar, 24 h)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00161_g02_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 893,
+    "v0": 0,
+    "p1": 482,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 378,
+   "err_px": 352,
+   "mean": 250.6,
+   "dispersion_value": 12.7,
+   "dispersion_type": "not stated (SD)",
+   "px_per_errorbar": 26,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Same axis-spacing caveat as g02."
+  },
+  {
+   "group_id": "R00161_g06",
+   "figure_id": "Fig 2 (non-transplanted bar, 72 h)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00161_g02_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 893,
+    "v0": 0,
+    "p1": 482,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 361,
+   "err_px": 329,
+   "mean": 258.9,
+   "dispersion_value": 15.6,
+   "dispersion_type": "not stated (SD)",
+   "px_per_errorbar": 32,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Same axis-spacing caveat as g02."
+  }
+ ]
+}

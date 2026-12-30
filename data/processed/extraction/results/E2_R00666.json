@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00666",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Mouse 90 min MCAO HDAC expression and shRNA study; outcomes are mRNA/protein levels and in vitro OGD viability; no infarct volume reported.",
+ "ft_where": "Whole article (Methods, Results, Figs 1-5)",
+ "study": {
+  "doi": "10.1111/j.1440-1681.2012.05729.x",
+  "first_author": "Chen",
+  "year": 2012,
+  "country": "China",
+  "journal": "Clinical and Experimental Pharmacology and Physiology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "yes",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

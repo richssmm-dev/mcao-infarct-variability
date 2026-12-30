@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01485",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Heat-coagulation MCAO rats with model control, but no infarct volume or size reported; outcomes are neuro scores, HE, TUNEL, RT-PCR, IHC.",
+ "ft_where": "Results; Table 2; Figures 1-5",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "Natural Science Foundation of Guangdong Province; Zhuang Lixing Guangdong Famous TCM Inheritance Studio",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

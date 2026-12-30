@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01173",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Mouse distal MCA electrocoagulation (3-VO), no-treatment mice; infarct volume 24.1 mm3 given as single value without dispersion or n.",
+ "ft_where": "Results, Detection of Infarcted Lesion (p5)",
+ "study": {
+  "doi": "10.1007/s12035-018-1073-1",
+  "first_author": "Nakajo",
+  "year": 2018,
+  "country": "Japan",
+  "journal": "Molecular Neurobiology",
+  "funding_source": "Japan Cardiovascular Research Foundation",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "Animal Care and Use Committee, National Cerebral and Cardiovascular Center, Approval ID 17022",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

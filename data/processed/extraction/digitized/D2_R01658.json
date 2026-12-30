@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01658",
+ "groups": [
+  {
+   "group_id": "R01658_g01",
+   "figure_id": "Fig 5A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01658_5A_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 626,
+    "v0": 0,
+    "p1": 135,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 199,
+   "err_px": 177,
+   "mean": 52.18,
+   "dispersion_value": 2.69,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% ratio ipsilateral/contralateral hemisphere volume",
+   "confidence_0_to_1": 0.85,
+   "note": "tMCAO+vehicle red bar, from zero baseline, one-sided error bar."
+  }
+ ]
+}

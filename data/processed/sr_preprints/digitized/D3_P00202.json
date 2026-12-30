@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00202",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00202_g01",
+   "figure_id": "Fig 2F (BASAL)",
+   "panel": "CTRL",
+   "image": "data/raw/preprint_figures/P00202_p26.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 1351,
+    "v0": 120,
+    "p1": 1185.5,
+    "v1": 320,
+    "scale": "linear"
+   },
+   "mean_px": 1245.0,
+   "err_px": 26.5,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "mm3 (infarct volume by MRI)",
+   "confidence_0_to_1": 0.7,
+   "note": "D3 adjudication, from the D2 reading. Panel F repeats the four arms at five times: BASAL, then 3, 7, 14 and 28 days. The protocol's rule of the time nearest 24 hours picks BASAL, zero hours away against 72, and the two give very different dispersions: 264 plus or minus 11 against 248 plus or minus 32. The three-day T2 is taken, against the letter of the rule, and the deviation is declared. BASAL is not a measurement of the outcome this review is about: the paper's own methods say the diffusion-weighted scan was acquired once the artery occlusion was successfully achieved, which is model verification, and an acute diffusion lesion is not an infarct. Its tight dispersion reflects how reproducible the occlusion was, not how variable the lesion is. The three-day T2 is the first measurement of an established infarct and the one comparable with every other study in this stratum. Cap 1218.5, bar top 1245."
+  }
+ ]
+}

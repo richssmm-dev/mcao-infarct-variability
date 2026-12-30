@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01942",
+ "groups": [
+  {
+   "group_id": "R01942_g01",
+   "figure_id": "Fig 3C",
+   "panel": "Area ration of cerebral infarction (%), IRI (teal) bar at 1d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01942_3C_D1.png",
+   "page": "fnagi-17-1555067-g003.jpg",
+   "calibration": {
+    "axis": "y",
+    "p0": 471,
+    "v0": 0,
+    "p1": 118,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 236,
+   "err_px": 219,
+   "mean": 53.26,
+   "dispersion_value": 3.85,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.55,
+   "note": "IRI (saline control) = teal bar; low-res source upscaled 3x; error bars small; upper error cap only"
+  },
+  {
+   "group_id": "R01942_g02",
+   "figure_id": "Fig 3C",
+   "panel": "Area ration of cerebral infarction (%), IRI (teal) bar at 3d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01942_3C_D1.png",
+   "page": "fnagi-17-1555067-g003.jpg",
+   "calibration": {
+    "axis": "y",
+    "p0": 471,
+    "v0": 0,
+    "p1": 118,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 227,
+   "err_px": 213,
+   "mean": 55.3,
+   "dispersion_value": 3.17,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.55,
+   "note": "IRI (saline control) = teal bar; low-res source upscaled 3x; error bars small; upper error cap only"
+  },
+  {
+   "group_id": "R01942_g03",
+   "figure_id": "Fig 3C",
+   "panel": "Area ration of cerebral infarction (%), IRI (teal) bar at 7d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01942_3C_D1.png",
+   "page": "fnagi-17-1555067-g003.jpg",
+   "calibration": {
+    "axis": "y",
+    "p0": 471,
+    "v0": 0,
+    "p1": 118,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 280,
+   "err_px": 263,
+   "mean": 43.29,
+   "dispersion_value": 3.85,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.55,
+   "note": "IRI (saline control) = teal bar; low-res source upscaled 3x; error bars small; upper error cap only"
+  },
+  {
+   "group_id": "R01942_g04",
+   "figure_id": "Fig 3C",
+   "panel": "Area ration of cerebral infarction (%), IRI (teal) bar at 14d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01942_3C_D1.png",
+   "page": "fnagi-17-1555067-g003.jpg",
+   "calibration": {
+    "axis": "y",
+    "p0": 471,
+    "v0": 0,
+    "p1": 118,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 342,
+   "err_px": 330,
+   "mean": 29.24,
+   "dispersion_value": 2.71,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.55,
+   "note": "IRI (saline control) = teal bar; low-res source upscaled 3x; error bars small; upper error cap only"
+  }
+ ]
+}

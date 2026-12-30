@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00444",
+ "groups": [
+  {
+   "group_id": "R00444_g01",
+   "figure_id": "Fig 7D",
+   "image": "fig_R00444_g01_H2.png",
+   "page": 9,
+   "dpi": 600,
+   "calibration": {
+    "p0": 190,
+    "v0": 20,
+    "p1": 350,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 143,
+   "err_px": 118,
+   "mean": 22.94,
+   "dispersion_value": 1.56,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 25,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Low-res raster; bar-top centre and cap top used; lower cap symmetric."
+  }
+ ]
+}

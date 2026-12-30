@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00610",
+ "groups": [
+  {
+   "group_id": "R00610_g01",
+   "figure_id": "Fig 2B",
+   "panel": "Total, Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00610_fig2B_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 363,
+    "v0": 0,
+    "p1": 28,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 147,
+   "err_px": 116,
+   "mean": 193.4,
+   "dispersion_value": 27.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

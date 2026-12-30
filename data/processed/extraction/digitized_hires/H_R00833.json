@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00833",
+ "groups": [
+  {
+   "group_id": "R00833_g04",
+   "figure_id": "Fig 6c (panel D, MCAO)",
+   "image": "C:/Users/06444876907/AppData/Local/Temp/claude/s/866623745113/scratchpad/g4.png",
+   "page": null,
+   "dpi": "upscaled 6x raster",
+   "calibration": {
+    "p0": 327,
+    "v0": 40,
+    "p1": 70,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 323,
+   "err_px": 250,
+   "mean": 40.16,
+   "dispersion_value": 2.84,
+   "dispersion_type": "SEM (upper arm, cap centre)",
+   "px_per_errorbar": 73,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Source is a low-resolution raster JPG (no PDF); upscaled 5-6x with Lanczos for reading, so px are upscaled px (~native px x factor). Bar top edge centre vs outer cap centre; error bar read to cap centre line (upper arm only). MCAO bar; panel labelled D in image."
+  }
+ ]
+}

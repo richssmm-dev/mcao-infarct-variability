@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00991",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Five reperfusion-time groups of 10; no allocation method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats 250–280 g; no comparison between groups reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Infarct assessed in n=5/group; selection method not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for mNSS and electron microscopy, not for infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "5 rats died, groups not given; infarct n=5 of 10 per group, unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Blood-gas measurement described (femoral catheter) but no blood-gas results reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Anaesthetic contradictory: pentobarbital for all surgery, yet halothane/N2O also stated."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Groups differ by occlusion duration (3–7 h); no untreated/treated comparison. Blinded assessment credited for mNSS and ultrastructure only."
+}

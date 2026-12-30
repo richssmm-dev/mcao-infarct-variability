@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01462",
+ "groups": [
+  {
+   "group_id": "R01462_g01",
+   "figure_id": "Fig 7J",
+   "panel": "Control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01462_7J_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 198,
+    "v0": 0,
+    "p1": 60,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 91,
+   "err_px": 81,
+   "mean": 23.26,
+   "dispersion_value": 2.17,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution jpg; unit per axis %"
+  },
+  {
+   "group_id": "R01462_g02",
+   "figure_id": "Fig 7L",
+   "panel": "beta-cyclodextrin",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01462_7L_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 143,
+    "v0": 0,
+    "p1": 8,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 33,
+   "err_px": 29,
+   "mean": 24.44,
+   "dispersion_value": 0.89,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "%",
+   "confidence_0_to_1": 0.55,
+   "note": "Low-resolution jpg"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00654",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Rats were randomly assigned to tMCAO, alone ... or with treatment\"; method not described. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male rats 260-330 g; no between-group weight or age comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random sections for histology only; animal selection for outcomes not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "138 rats; infarct n=8 per group; deaths, exclusions and per-experiment allocation not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results given for described outcomes (physiology, CBF, radicals, iron, infarct)."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Authors affiliated with, and funded by, GNT Pharma, developer of tested compound Neu2000."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Chloral hydrate anaesthesia. Control tMCAO: 43 allocated overall, 8 analysed for infarct, spread across experiments."
+}

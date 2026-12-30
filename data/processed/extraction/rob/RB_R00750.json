@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00750",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "\"randomly allocated ... by the toss of a coin\""
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 10 weeks; weights similar within each strain (Table 2)."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Coin toss on arrival; concealment from the allocator not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Masking described only for analysis."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"investigator was masked to animal identity during the analysis of ADC lesion, infarct size\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "No mortality; n=10 per group and 10 infarct data points per group (Figure 4)."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All outcomes described in Methods have results."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "Sample size calculated; public funding; no conflicts; no unit-of-analysis problem found."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 9,
+ "notes": "Comorbidity applies to fructose-fed SHRSP groups only; WKY controls are normotensive. Sample size calculation based on ADC lesion SD."
+}

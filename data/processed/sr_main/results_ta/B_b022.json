@@ -1,0 +1,281 @@
+{
+ "label": "B:b022@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01019",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO exosome therapy with PBS control"
+  },
+  {
+   "id": "R01020",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse MCAO used for cell tracing; comparison group unstated"
+  },
+  {
+   "id": "R01021",
+   "d": "include",
+   "code": "INC",
+   "why": "Rodent MCAO with vehicle groups, infarct volume"
+  },
+  {
+   "id": "R01022",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO treatment study"
+  },
+  {
+   "id": "R01023",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO DMF treatment, infarct volume"
+  },
+  {
+   "id": "R01024",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO exercise study with infarct volumes"
+  },
+  {
+   "id": "R01025",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO without treatment group present"
+  },
+  {
+   "id": "R01026",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO drug study, infarct volume"
+  },
+  {
+   "id": "R01027",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO herbal components, infarct volume"
+  },
+  {
+   "id": "R01028",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO with control group, infarct size"
+  },
+  {
+   "id": "R01029",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse intraluminal MCAO model characterisation"
+  },
+  {
+   "id": "R01030",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat thromboembolic MCAO treatment study"
+  },
+  {
+   "id": "R01031",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO VNS study, infarct volume"
+  },
+  {
+   "id": "R01032",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO drug study, infarct volume"
+  },
+  {
+   "id": "R01033",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO lentivirus treatment study"
+  },
+  {
+   "id": "R01034",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO preconditioning study, infarction measured"
+  },
+  {
+   "id": "R01035",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO vs MCAO plus exercise"
+  },
+  {
+   "id": "R01036",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO GTN study with control, infarct volume"
+  },
+  {
+   "id": "R01037",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse distal MCAO technique video; comparison unclear"
+  },
+  {
+   "id": "R01038",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO vs sham metabolomics model characterisation"
+  },
+  {
+   "id": "R01039",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO herbal study, infarct measured"
+  },
+  {
+   "id": "R01040",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Meta-analysis"
+  },
+  {
+   "id": "R01041",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO ischemic control vs resveratrol, TTC"
+  },
+  {
+   "id": "R01042",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO control vs rehabilitation, infarct volume"
+  },
+  {
+   "id": "R01043",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model vs electroacupuncture"
+  },
+  {
+   "id": "R01044",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photochemical (photothrombotic) ischaemia model"
+  },
+  {
+   "id": "R01045",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with saline control, TTC infarct"
+  },
+  {
+   "id": "R01046",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO cell therapy with infarct group"
+  },
+  {
+   "id": "R01047",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO reperfusion model with siRNA"
+  },
+  {
+   "id": "R01048",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia reperfusion model characterisation"
+  },
+  {
+   "id": "R01049",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO fenofibrate, TTC infarct"
+  },
+  {
+   "id": "R01050",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO saline control, infarct volume"
+  },
+  {
+   "id": "R01051",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO preconditioning, infarct volume"
+  },
+  {
+   "id": "R01052",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Erratum"
+  },
+  {
+   "id": "R01053",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO vehicle-controlled drug study"
+  },
+  {
+   "id": "R01054",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO normothermia controls, infarct volume"
+  },
+  {
+   "id": "R01055",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO strain comparison, infarct volumes"
+  },
+  {
+   "id": "R01056",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO controls vs drug, infarct measured"
+  },
+  {
+   "id": "R01057",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse MCAO protocol video; no comparison described"
+  },
+  {
+   "id": "R01058",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model vs acupuncture, infarct volume"
+  },
+  {
+   "id": "R01059",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO I/R group vs analogs, infarct volume"
+  },
+  {
+   "id": "R01060",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO vs intact transplant comparison"
+  },
+  {
+   "id": "R01061",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Astrocyte marker study; MCAO mice only as one setting"
+  },
+  {
+   "id": "R01062",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO S1P1 knockdown/drug study"
+  },
+  {
+   "id": "R01063",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO LED pretreatment, infarct volume"
+  },
+  {
+   "id": "R01064",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO vaccine study, infarct volume"
+  }
+ ]
+}

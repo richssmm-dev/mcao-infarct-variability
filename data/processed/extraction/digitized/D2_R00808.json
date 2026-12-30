@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00808",
+ "groups": [
+  {
+   "group_id": "R00808_g01",
+   "figure_id": "Fig 3F",
+   "panel": "F",
+   "image": "data/raw/pdf_pages/fig_R00808_3F_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 262,
+    "v0": 0.1,
+    "p1": 37,
+    "v1": 0.35,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 77,
+   "mean": 0.2911,
+   "dispersion_value": 0.0145,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (axis units, no unit printed; y-axis starts at 0.10, bar drawn from 0.10 baseline)",
+   "confidence_0_to_1": 0.7,
+   "note": "Control = Model bar. Axis truncated at 0.10; low-resolution crop, upper error bar only."
+  },
+  {
+   "group_id": "R00808_g02",
+   "figure_id": "Fig 4G",
+   "panel": "G",
+   "image": "data/raw/pdf_pages/fig_R00808_4G_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 254,
+    "v0": 0.2,
+    "p1": 19,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 121,
+   "err_px": 99,
+   "mean": 0.3132,
+   "dispersion_value": 0.0187,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (axis units, no unit printed; y-axis starts at 0.20, bar drawn from 0.20 baseline)",
+   "confidence_0_to_1": 0.7,
+   "note": "Control = Vehicle bar. Axis truncated at 0.20; upper error bar only."
+  }
+ ]
+}

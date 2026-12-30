@@ -1,0 +1,26 @@
+{
+ "screen_id": "P00037",
+ "groups": [
+  {
+   "group_id": "P00037_g01",
+   "figure_id": "Fig 9G",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00037_p56.png",
+   "page": 56,
+   "calibration": {
+    "axis": "y",
+    "p0": 1667,
+    "v0": 0,
+    "p1": 1154,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1335,
+   "err_px": 53,
+   "dispersion_type": "SD",
+   "unit": "% of stroke area",
+   "confidence_0_to_1": 0.85,
+   "note": "Three bars (sham, I/R, I/R+Mito); I/R is the untreated control. Caption states means +/- SD but gives no per-group n anywhere in the figure legend."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01286",
+ "groups": [
+  {
+   "group_id": "R01286_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01286_3B_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 288,
+    "v0": 0,
+    "p1": 36,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 68,
+   "err_px": 55,
+   "mean": 52.38,
+   "dispersion_value": 3.1,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% total ipsilateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar from zero; low-resolution figure; legend gives no error type, methods state mean+/-SD."
+  }
+ ]
+}

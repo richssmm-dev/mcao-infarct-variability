@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01553",
+ "groups": [
+  {
+   "group_id": "R01553_g01",
+   "figure_id": "Fig 1G",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01553_1G_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 347,
+    "v0": 0,
+    "p1": 45,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 99,
+   "err_px": 75,
+   "mean": 49.27,
+   "dispersion_value": 4.77,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.8,
+   "note": "Legend: mean ± SD, 8 rats/group. Bar from 0; sham has no bar."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01626",
+ "groups": [
+  {
+   "group_id": "R01626_g01",
+   "figure_id": "Fig 2 (core control)",
+   "panel": "core",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01626_S2.png",
+   "page": null,
+   "calibration": {
+    "p0": 352,
+    "v0": 0,
+    "p1": 20,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean": 115.1,
+   "dispersion_value": 11.75,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.7,
+   "note": "Axis 'Infarct volume (mm3)'; core control bar ~115. Penumbra (~83) and subcortex (~103) are separate regions, not summed in article."
+  }
+ ]
+}

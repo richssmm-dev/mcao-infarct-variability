@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01518",
+ "groups": [
+  {
+   "group_id": "R01518_g01",
+   "figure_id": "Fig 1B",
+   "image": "fig_R01518_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 419.2,
+    "v0": 0,
+    "p1": 252,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 254.7,
+   "err_px": 247.0,
+   "mean": 39.35,
+   "dispersion_value": 1.85,
+   "dispersion_type": "error bar (upper cap)",
+   "px_per_errorbar": 8,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source is a 708x451 px JPG; 600 dpi cannot add resolution (native pixels, read on 6x nearest-neighbour enlargement). Cap centre used; calibration from tick marks 5-40."
+  }
+ ]
+}

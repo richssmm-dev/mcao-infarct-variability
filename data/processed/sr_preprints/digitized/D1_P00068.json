@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00068",
+ "groups": [
+  {
+   "group_id": "P00068_g01",
+   "figure_id": "Fig 1c",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00068_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 2045.5,
+    "v0": 0,
+    "p1": 1484.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 1620,
+   "err_px": 109.5,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% infarct size",
+   "confidence_0_to_1": 0.9,
+   "note": "MCAO alone is the control and GUW the treatment. The reading comes out at 45.51 against the 45.6 per cent the results text states, which is the ninth study in this stratum whose figure could be checked against its own prose. Bar top and error cap located by colour threshold on the orange fill and by row profile; the cap is drawn only three pixels wider than the stem. The paper says data are mean plus or minus SD and the extraction recorded n = 5."
+  }
+ ]
+}

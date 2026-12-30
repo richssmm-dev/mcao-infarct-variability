@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00319",
+ "groups": [
+  {
+   "group_id": "R00319_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00319_f2c_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 238,
+    "v0": 0,
+    "p1": 23,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 112,
+   "err_px": 83,
+   "mean": 29.3,
+   "dispersion_value": 6.7,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% of contralateral hemisphere (corrected)",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle (0 nmol) bar from zero; upward error bar. Source: nihms20747f2.jpg. Legend dispersion type taken from extraction."
+  }
+ ]
+}

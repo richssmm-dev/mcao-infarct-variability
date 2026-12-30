@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00915",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random group allocation not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8–12 weeks, 26–35 g overall; no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random starting point for stereology sections only; animal selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinded examiner reported for stereology only, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Higher mortality claimed, no numbers; infarct n=8–10 without allocated n or exclusions."
+  },
+  "selective_reporting": {
+   "judgement": "unclear",
+   "support": "Mortality mentioned in summary but no data shown."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Permanent MCAO described yet discussed as transient; rat TNF-α kit used in mice."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "blinded_assessment credited for stereology only. Only room temperature (20°C) reported."
+}

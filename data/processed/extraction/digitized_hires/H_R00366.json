@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00366",
+ "groups": [
+  {
+   "group_id": "R00366_g02",
+   "figure_id": "Fig 2B",
+   "image": "fig_R00366_g02_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1220,
+    "v0": 0,
+    "p1": 428,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 418,
+   "err_px": 374,
+   "mean": 50.63,
+   "dispersion_value": 2.78,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 44,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Upper edge of cap (centre of line); mean = centre of bar-top line."
+  },
+  {
+   "group_id": "R00366_g03",
+   "figure_id": "Fig 4",
+   "image": "fig_R00366_g03_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 536,
+    "v0": 30,
+    "p1": 214,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 175,
+   "err_px": 130,
+   "mean": 52.42,
+   "dispersion_value": 2.8,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 45,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Upper edge of cap (centre of line); mean = centre of bar-top line."
+  },
+  {
+   "group_id": "R00366_g04",
+   "figure_id": "Fig 3B",
+   "image": "fig_R00366_g04_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1222,
+    "v0": 0,
+    "p1": 417,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 573,
+   "err_px": 552,
+   "mean": 40.31,
+   "dispersion_value": 1.3,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 21,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Upper edge of cap (centre of line); mean = centre of bar-top line."
+  }
+ ]
+}

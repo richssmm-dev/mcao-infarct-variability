@@ -1,0 +1,97 @@
+{
+ "screen_id": "R01808",
+ "groups": [
+  {
+   "group_id": "R01808_g01",
+   "figure_id": "Fig 2D",
+   "image": "fig_R01808_2D_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1271,
+    "v0": 0,
+    "p1": 62,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 478,
+   "err_px": null,
+   "mean": 16.4,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "px_per_errorbar": null,
+   "confidence_0_to_1": 0.2,
+   "agrees_with_previous": null,
+   "note": "Embedded raster is blurry; mean from bar top centre. Error bar hidden by data dots; faint caps at about 40 px above and 15 px below the bar top are inconsistent (would be 0.8 vs 0.3), so dispersion left unresolved. Previous 0.52 not confirmed."
+  },
+  {
+   "group_id": "R01808_g02",
+   "figure_id": "Fig 2D",
+   "image": "fig_R01808_2D_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1271,
+    "v0": 0,
+    "p1": 62,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 432,
+   "err_px": 377,
+   "mean": 17.35,
+   "dispersion_value": 1.14,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 55,
+   "confidence_0_to_1": 0.45,
+   "agrees_with_previous": true,
+   "note": "Upper cap line clearly visible; centre of cap line used; blurry raster. Dispersion 10% above previous (1.04)."
+  },
+  {
+   "group_id": "R01808_g03",
+   "figure_id": "Fig 7C",
+   "image": "fig_R01808_7C_H.png",
+   "page": 11,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1313,
+    "v0": 0,
+    "p1": 38,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 473,
+   "err_px": 433,
+   "mean": 16.47,
+   "dispersion_value": 0.79,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 40,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": true,
+   "note": "Upper cap and stem visible (zoomed), lower cap overlaps a data dot at 22 px, so asymmetric; upper cap used. Blurry raster."
+  },
+  {
+   "group_id": "R01808_g04",
+   "figure_id": "Fig 7C",
+   "image": "fig_R01808_7C_H.png",
+   "page": 11,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1313,
+    "v0": 0,
+    "p1": 38,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 440,
+   "err_px": 401,
+   "mean": 17.12,
+   "dispersion_value": 0.76,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 39,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Upper cap line clearly visible, centre used; blurry raster."
+  }
+ ]
+}

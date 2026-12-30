@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01598",
+ "groups": [
+  {
+   "group_id": "R01598_g01",
+   "figure_id": "Fig 2b",
+   "panel": "infarct volume, MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01598_f2b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 846,
+    "v0": 0,
+    "p1": 110,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 332,
+   "err_px": 310,
+   "mean": 55.87,
+   "dispersion_value": 2.39,
+   "dispersion_type": "unclear",
+   "points": [
+    61.3,
+    62.39,
+    58.48,
+    53.59,
+    51.52,
+    49.35
+   ],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Individual points shown (6); only upper error cap visible, type not stated in legend (probably SEM); upscaled 5x"
+  }
+ ]
+}

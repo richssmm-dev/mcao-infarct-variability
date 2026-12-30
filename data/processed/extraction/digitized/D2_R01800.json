@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01800",
+ "groups": [
+  {
+   "group_id": "R01800_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B (violin+box, MCAO)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01800_Fig1B_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 378,
+    "v0": 0,
+    "p1": 38,
+    "v1": 800,
+    "scale": "linear"
+   },
+   "mean_px": 184,
+   "err_px": 167,
+   "mean": 456.5,
+   "dispersion_value": 40.0,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Violin plot with inner box plot; mean_px is box median, err_px is upper quartile (Q1 ~426, Q3 ~497). Plot type is not mean+SD; legend says x+/-s. Low-resolution crop."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00219",
+ "groups": [
+  {
+   "group_id": "P00219_g01",
+   "figure_id": "Fig 5C",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00219_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 1007,
+    "v0": 0,
+    "p1": 519,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 646,
+   "err_px": 42,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% infarct rate",
+   "confidence_0_to_1": 0.85,
+   "note": "I/R is the untreated control. Methods say data are presented as mean +/- standard deviation, and the allocation is twenty-one rats split five to sham and eight to each of the two ischaemic groups, so n = 8 here. Read from an 8x crop."
+  }
+ ]
+}

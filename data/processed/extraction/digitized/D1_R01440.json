@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01440",
+ "groups": [
+  {
+   "group_id": "R01440_g01",
+   "figure_id": "Fig 3c",
+   "panel": "Vehicle 24h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01440_3c_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 468,
+    "v0": 0,
+    "p1": 72,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 196,
+   "err_px": 170,
+   "mean": 17.17,
+   "dispersion_value": 1.64,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "ratio (%)",
+   "confidence_0_to_1": 0.65,
+   "note": "Upscaled 4x from 778 px source figure; error bar end partly hidden by points"
+  },
+  {
+   "group_id": "R01440_g02",
+   "figure_id": "Fig 3e",
+   "panel": "Vehicle 72h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01440_3e_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 383,
+    "v0": 0,
+    "p1": 75,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 156,
+   "err_px": 130,
+   "mean": 14.74,
+   "dispersion_value": 1.69,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "ratio (%)",
+   "confidence_0_to_1": 0.65,
+   "note": "Upscaled 4x from 778 px source figure; error bar end partly hidden by points"
+  },
+  {
+   "group_id": "R01440_g03",
+   "figure_id": "Fig 7c",
+   "panel": "Scr siRNA 24h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01440_7c_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 401,
+    "v0": 0,
+    "p1": 51,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 173,
+   "err_px": 152,
+   "mean": 16.29,
+   "dispersion_value": 1.5,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "ratio (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Upscaled 4x from 778 px source figure; error bar end partly hidden by points"
+  },
+  {
+   "group_id": "R01440_g04",
+   "figure_id": "Fig 8c",
+   "panel": "Vehicle 24h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01440_8c_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 331,
+    "v0": 0,
+    "p1": 50,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 142,
+   "err_px": 118,
+   "mean": 16.81,
+   "dispersion_value": 2.14,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "ratio (%)",
+   "confidence_0_to_1": 0.55,
+   "note": "Upscaled 4x from 778 px source figure; error cap obscured by points; estimate"
+  }
+ ]
+}

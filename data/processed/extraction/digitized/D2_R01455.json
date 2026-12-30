@@ -1,0 +1,41 @@
+{
+ "screen_id": "R01455",
+ "groups": [
+  {
+   "group_id": "R01455_g01",
+   "figure_id": "Fig 1F",
+   "panel": "",
+   "image": "",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": null,
+   "unit": "%",
+   "confidence_0_to_1": 0,
+   "note": "Fig 1F shows only TTC photographs; no quantitative infarct chart exists in gr1.jpg (no axis)."
+  },
+  {
+   "group_id": "R01455_g02",
+   "figure_id": "Fig 7H",
+   "panel": "",
+   "image": "",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": null,
+   "unit": "%",
+   "confidence_0_to_1": 0,
+   "note": "Panel 7H is a scatter plot about 110 px wide in a 740x452 source; axis tick labels illegible, cannot calibrate or identify points reliably."
+  }
+ ]
+}

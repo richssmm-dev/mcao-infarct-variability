@@ -1,0 +1,281 @@
+{
+ "label": "QC:q003@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00111",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia, not MCAO"
+  },
+  {
+   "id": "R00113",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Retinal outcomes only, no brain tissue assessed"
+  },
+  {
+   "id": "R00127",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference paper, broad review of knockout mice"
+  },
+  {
+   "id": "R00133",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Cardiac arrest global ischaemia"
+  },
+  {
+   "id": "R00148",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Letter/comment without abstract"
+  },
+  {
+   "id": "R00153",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In vitro OGD cortical cultures"
+  },
+  {
+   "id": "R00200",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Methods book-chapter style RT-PCR protocol, no original data"
+  },
+  {
+   "id": "R00209",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Cats only"
+  },
+  {
+   "id": "R00221",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human SAH patients"
+  },
+  {
+   "id": "R00232",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Cultured endothelial cells, in vitro"
+  },
+  {
+   "id": "R00250",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Cardiac outcomes only, no brain tissue outcome"
+  },
+  {
+   "id": "R00369",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference paper"
+  },
+  {
+   "id": "R00370",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference paper"
+  },
+  {
+   "id": "R00376",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference paper; sheep model"
+  },
+  {
+   "id": "R00377",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference paper"
+  },
+  {
+   "id": "R00378",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference paper; endothelin model"
+  },
+  {
+   "id": "R00392",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photochemical thromboembolic stroke, not MCAO"
+  },
+  {
+   "id": "R00500",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Book chapter"
+  },
+  {
+   "id": "R00503",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Conference proceedings"
+  },
+  {
+   "id": "R00611",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Narrative review"
+  },
+  {
+   "id": "R00639",
+   "d": "exclude",
+   "code": "E9",
+   "why": "Patent, not a primary study article"
+  },
+  {
+   "id": "R00647",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Global ischaemia, four-vessel occlusion"
+  },
+  {
+   "id": "R00679",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Sheep model only"
+  },
+  {
+   "id": "R00710",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Common carotid artery occlusion, not MCAO"
+  },
+  {
+   "id": "R00746",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Marmosets only"
+  },
+  {
+   "id": "R00798",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Symposium proceedings"
+  },
+  {
+   "id": "R00799",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Meeting proceedings"
+  },
+  {
+   "id": "R00805",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Immature rats, endothelin-1 hippocampal ischaemia"
+  },
+  {
+   "id": "R00841",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia"
+  },
+  {
+   "id": "R00846",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombosis model"
+  },
+  {
+   "id": "R00850",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Primary cultured neurons, in vitro"
+  },
+  {
+   "id": "R00854",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Global ischaemia, four-vessel occlusion"
+  },
+  {
+   "id": "R01044",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photochemical ischaemia model"
+  },
+  {
+   "id": "R01052",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Erratum"
+  },
+  {
+   "id": "R01165",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Narrative review"
+  },
+  {
+   "id": "R01166",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia"
+  },
+  {
+   "id": "R01205",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Kidney outcomes only, no brain tissue assessed"
+  },
+  {
+   "id": "R01249",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In silico gene-set enrichment analysis"
+  },
+  {
+   "id": "R01257",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Perfusion imaging during MCAO only, no tissue outcome"
+  },
+  {
+   "id": "R01264",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Photothrombotic model"
+  },
+  {
+   "id": "R01270",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Sheep model only"
+  },
+  {
+   "id": "R01277",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 lesions"
+  },
+  {
+   "id": "R01283",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Pharmacokinetics only, no brain tissue outcome"
+  },
+  {
+   "id": "R01366",
+   "d": "exclude",
+   "code": "E2",
+   "why": "In silico analysis of GEO datasets"
+  },
+  {
+   "id": "R01524",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Retraction notice"
+  },
+  {
+   "id": "R01535",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Narrative review of model"
+  }
+ ]
+}

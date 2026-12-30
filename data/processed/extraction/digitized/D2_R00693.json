@@ -1,0 +1,41 @@
+{
+ "screen_id": "R00693",
+ "groups": [
+  {
+   "group_id": "R00693_g01",
+   "figure_id": "Fig. 5a",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00693_f5_D2.png",
+   "page": 7,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 18,
+   "unit": "mm3",
+   "confidence_0_to_1": 0,
+   "note": "Fig 5a bars are split by infarct pattern (striatal vs cortical) within each anesthesia, not by anesthesia overall; no pooled bar for the n=18 / n=11 group exists. Left null."
+  },
+  {
+   "group_id": "R00693_g02",
+   "figure_id": "Fig. 5a",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00693_f5_D2.png",
+   "page": 7,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0,
+   "note": "Fig 5a bars are split by infarct pattern (striatal vs cortical) within each anesthesia, not by anesthesia overall; no pooled bar for the n=18 / n=11 group exists. Left null."
+  }
+ ]
+}

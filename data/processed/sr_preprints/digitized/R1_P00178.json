@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00178",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00178_g01",
+   "figure_id": "Fig 2B",
+   "panel": "CIR",
+   "image": "data/raw/preprint_figures/P00178_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 818,
+    "v0": 0,
+    "p1": 350,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 481.0,
+   "err_px": 16.0,
+   "dispersion_type": "SEM",
+   "n": 4,
+   "unit": "TTC % of total (infarction)",
+   "confidence_0_to_1": 0.8,
+   "note": "Hand re-reading of the whisker; the automatic pass found the TTC photograph of panel a first. Panel b, the CIR bar, is white with a red outline: walls at x 1912 to 1915 and 2009 to 2012, bar top 481. Cap rows 462 to 468 centred on 465, 47 pixels wide against a bar of 101. The rows above the cap are the red triangles of the individual animals, which overlap the whisker, so the cap was taken as the one run whose width is about half the bar and whose centre, 1962, is the bar's own. The caption gives mean plus or minus SEM with N = 4 for this group. This confirms the first reading rather than changing it. Calibration unchanged."
+  }
+ ]
+}

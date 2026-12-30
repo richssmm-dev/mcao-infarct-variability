@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00998",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Retinal inflammation after 90-min MCAO in mice; no brain infarct volume or size reported for any ischaemic group (only qPCR, ophthalmoscopy, flow cytometry).",
+ "ft_where": "Abstract; Methods; Results (whole text searched)",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "",
+  "journal": "",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

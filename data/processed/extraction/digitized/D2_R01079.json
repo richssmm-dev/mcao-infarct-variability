@@ -1,0 +1,41 @@
+{
+ "screen_id": "R01079",
+ "groups": [
+  {
+   "group_id": "R01079_g01",
+   "figure_id": "Fig. 4e",
+   "panel": "day 1 TTC",
+   "image": "",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0,
+   "note": "Figure image not available (no PMC figure files fetched; text file has legend only); cannot digitise."
+  },
+  {
+   "group_id": "R01079_g02",
+   "figure_id": "Fig. 4e",
+   "panel": "day 4 TTC",
+   "image": "",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% of total brain volume",
+   "confidence_0_to_1": 0,
+   "note": "Figure image not available (no PMC figure files fetched; text file has legend only); cannot digitise."
+  }
+ ]
+}

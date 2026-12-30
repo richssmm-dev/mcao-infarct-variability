@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00047",
+ "groups": [
+  {
+   "group_id": "R00047_g01",
+   "figure_id": "Fig 1 bar",
+   "image": "fig_R00047_p3_V.png",
+   "calibration": {
+    "p0": 853,
+    "v0": 0,
+    "p1": 116,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 293,
+   "err_px": 219,
+   "mean": 91.2,
+   "dispersion_value": 103.2,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "C57Bl/6 transient control bar; error-bar end; duration not visible"
+  },
+  {
+   "group_id": "R00047_g02",
+   "figure_id": "Fig 2 bar",
+   "image": "fig_R00047_p4a_V.png",
+   "calibration": {
+    "p0": 583,
+    "v0": 0,
+    "p1": 179,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 216,
+   "err_px": 164,
+   "mean": 72.7,
+   "dispersion_value": 83.0,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "129SvEv transient control bar; error-bar end; duration not visible"
+  }
+ ]
+}

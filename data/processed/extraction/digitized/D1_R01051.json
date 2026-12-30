@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01051",
+ "groups": [
+  {
+   "group_id": "R01051_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B (WT I/R bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01051_f3b_D1.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 322,
+    "v0": 0,
+    "p1": 35.5,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 166.5,
+   "err_px": 131,
+   "mean": 0.4342,
+   "dispersion_value": 0.0991,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "hemisphere infarct volume (fraction)",
+   "confidence_0_to_1": 0.85,
+   "note": "Pixels in the tight crop f3b (box 0.15,0.26,0.45,0.42 of page 8); bar from zero baseline."
+  },
+  {
+   "group_id": "R01051_g03",
+   "figure_id": "Fig 6F",
+   "panel": "F (I/R bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01051_f6f_D1.png",
+   "page": 11,
+   "calibration": {
+    "axis": "y",
+    "p0": 203.5,
+    "v0": 0,
+    "p1": 33,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 104.3,
+   "err_px": 72.5,
+   "mean": 0.4655,
+   "dispersion_value": 0.1492,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "hemisphere infarct volume (fraction)",
+   "confidence_0_to_1": 0.7,
+   "note": "Pixels in tight crop f6f (box 0.69,0.47,0.89,0.58 of page 11); small low-res panel; first bar after sham is I/R; bar from zero baseline."
+  }
+ ]
+}

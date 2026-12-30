@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00523",
+ "groups": [
+  {
+   "group_id": "R00523_g01",
+   "figure_id": "Fig 8B",
+   "panel": "CMC bar",
+   "image": "data/raw/pdf_pages/fig_R00523_F8B_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 338,
+    "v0": 0,
+    "p1": 39,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 156,
+   "err_px": 120,
+   "mean": 60.9,
+   "dispersion_value": 12.0,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "ipsilateral/contralateral (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "legend n=4-5; bar from zero"
+  }
+ ]
+}

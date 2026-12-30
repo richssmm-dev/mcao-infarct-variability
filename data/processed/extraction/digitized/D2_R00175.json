@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00175",
+ "groups": [
+  {
+   "group_id": "R00175_g01",
+   "figure_id": "Fig 4",
+   "panel": "HG 3h bar",
+   "image": "data/raw/pdf_pages/fig_R00175_f4_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 329,
+    "v0": 0,
+    "p1": 50,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 54,
+   "mean": 25.7,
+   "dispersion_value": 3.87,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "area at risk (%)",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  },
+  {
+   "group_id": "R00175_g02",
+   "figure_id": "Fig 4",
+   "panel": "NG 3h bar",
+   "image": "data/raw/pdf_pages/fig_R00175_f4_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 329,
+    "v0": 0,
+    "p1": 50,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 7,
+   "unit": "area at risk (%)",
+   "confidence_0_to_1": 0.3,
+   "note": "No bar or error bar drawn for NG 3h (value presumably ~0); not readable."
+  }
+ ]
+}

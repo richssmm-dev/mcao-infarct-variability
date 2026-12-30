@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01836",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "73 mice \"were randomly allocated into two groups\". | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Both sexes, 2-3 months; no comparison of groups at baseline."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing conditions given; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated for behaviour and analysis only; surgeons not mentioned."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of animals for each assay not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct volume determination \"was carried out in a blinded manner\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mortality and exclusions deferred to Table S3, not available in article text."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported, some in supplementary figures."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Patent pending on the tested compound; dose stated inconsistently (15 versus 0.015 μg/kg)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Control group received scrambled PNA nanoparticles. All mice received daily saline; isoflurane anaesthesia."
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00227",
+ "groups": [
+  {
+   "group_id": "R00227_g01",
+   "figure_id": "Fig. 1A",
+   "image": "fig_R00227_g01_V.png",
+   "calibration": {
+    "p0": 658,
+    "v0": 0,
+    "p1": 92,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 186,
+   "err_px": 146,
+   "mean": 100.0,
+   "dispersion_value": 8.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.95,
+   "note": "Bar top on 100 gridline; error cap 108.5 (SE/SD presumed bar length 8.5)."
+  }
+ ]
+}

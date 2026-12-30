@@ -1,0 +1,109 @@
+{
+ "screen_id": "R01954",
+ "groups": [
+  {
+   "group_id": "R01954_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 963,
+    "v0": 0,
+    "p1": 257,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 328,
+   "err_px": 303,
+   "mean": 359.8,
+   "dispersion_value": 14.1,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.45,
+   "closer_to": "D1",
+   "why_they_differed": "D1 read line marker in cm3 unconverted; D2 read scatter horizontal bar.",
+   "note": "Axis cm3 converted x1000 to mm3. Line marker (mean+-SEM, caption n=6) used; scatter horizontal bar reads about 6 percent lower (day 1 ~338 mm3) and could be the alternative series (caption: left axis volume, right axis percent); series identity ambiguous at this resolution."
+  },
+  {
+   "group_id": "R01954_g02",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 963,
+    "v0": 0,
+    "p1": 257,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 400,
+   "err_px": 373,
+   "mean": 319.0,
+   "dispersion_value": 15.3,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.45,
+   "closer_to": "D1",
+   "why_they_differed": "D1 read line marker in cm3 unconverted; D2 read scatter horizontal bar.",
+   "note": "Axis cm3 converted x1000 to mm3. Line marker (mean+-SEM, caption n=6) used; scatter horizontal bar reads about 6 percent lower (day 7 ~300 mm3) and could be the alternative series (caption: left axis volume, right axis percent); series identity ambiguous at this resolution."
+  },
+  {
+   "group_id": "R01954_g03",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 963,
+    "v0": 0,
+    "p1": 257,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 468,
+   "err_px": 453,
+   "mean": 280.5,
+   "dispersion_value": 8.5,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.45,
+   "closer_to": "D1",
+   "why_they_differed": "D1 read line marker in cm3 unconverted; D2 read scatter horizontal bar.",
+   "note": "Axis cm3 converted x1000 to mm3. Line marker (mean+-SEM, caption n=6) used; scatter horizontal bar reads about 6 percent lower (day 14 ~264 mm3) and could be the alternative series (caption: left axis volume, right axis percent); series identity ambiguous at this resolution."
+  },
+  {
+   "group_id": "R01954_g04",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01954_3B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 963,
+    "v0": 0,
+    "p1": 257,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean_px": 520,
+   "err_px": 507,
+   "mean": 251.0,
+   "dispersion_value": 7.4,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.45,
+   "closer_to": "D1",
+   "why_they_differed": "D1 read line marker in cm3 unconverted; D2 read scatter horizontal bar.",
+   "note": "Axis cm3 converted x1000 to mm3. Line marker (mean+-SEM, caption n=6) used; scatter horizontal bar reads about 6 percent lower (day 21 ~237 mm3) and could be the alternative series (caption: left axis volume, right axis percent); series identity ambiguous at this resolution."
+  }
+ ]
+}

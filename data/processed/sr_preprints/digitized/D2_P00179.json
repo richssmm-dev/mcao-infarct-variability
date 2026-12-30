@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00179",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00179_g01",
+   "figure_id": "Fig 1H",
+   "panel": "dMCAO",
+   "image": "data/raw/preprint_figures/P00179_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 1754.5,
+    "v0": 0,
+    "p1": 1390.5,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 1564,
+   "err_px": 21.5,
+   "dispersion_type": "SEM",
+   "n": 3,
+   "unit": "mm3 (infarct volume)",
+   "confidence_0_to_1": 0.8,
+   "note": "Second reading. Two arms only: sham and dMCAO; the dMCAO bar is the control group, since the paper has no treatment arm in this figure. Ticks at 1390.5, 1481.5, 1572.5, 1663.5 and 1754.5, 91 pixels per five cubic millimetres. The bar top is the full-width run at 1564 and the cap the 52-pixel run at 1542.5; the rows just below it are markers, not part of the whisker, which is what makes this reading less than clean. The reading of 10.47 matches the 10.56 the paper's own text states."
+  }
+ ]
+}

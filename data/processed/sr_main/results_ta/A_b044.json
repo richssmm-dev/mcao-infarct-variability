@@ -1,0 +1,65 @@
+{
+ "label": "A:b044@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01991",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, model group vs rhein, TTC infarct"
+  },
+  {
+   "id": "R01992",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, NaCl control, TTC infarct volume"
+  },
+  {
+   "id": "R01993",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO mice, Hhcy comparison, infarct volume"
+  },
+  {
+   "id": "R01994",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R mice, hydrogen inhalation, TTC infarct size"
+  },
+  {
+   "id": "R01995",
+   "d": "include",
+   "code": "INC",
+   "why": "60-min MCAO female rats, stroke vs stroke/pregnant groups"
+  },
+  {
+   "id": "R01996",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Erratum notice"
+  },
+  {
+   "id": "R01997",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, model group, TTC infarct volume"
+  },
+  {
+   "id": "R01998",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO/R rats, model group vs exercise and inhibitor"
+  },
+  {
+   "id": "R01999",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats, electroacupuncture, TTC infarct volume"
+  },
+  {
+   "id": "R02000",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Human clinical trial in stroke patients"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00411",
+ "groups": [
+  {
+   "group_id": "R00411_g01",
+   "figure_id": "Fig 4F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00411_f4_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 539,
+    "v0": 0,
+    "p1": 425,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 453,
+   "err_px": 428,
+   "mean": 75.4,
+   "dispersion_value": 21.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution JPG; vehicle bar of total infarct volume panel F; units assumed mm3 (panel D axis in mm3)."
+  },
+  {
+   "group_id": "R00411_g02",
+   "figure_id": "Fig 6",
+   "panel": "",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00411_f6_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 372,
+    "v0": 0,
+    "p1": 75,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 80,
+   "err_px": 52,
+   "mean": 24.6,
+   "dispersion_value": 2.4,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% corrected infarct volume of hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle bar."
+  }
+ ]
+}

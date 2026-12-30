@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00202",
+ "groups": [
+  {
+   "group_id": "P00202_g01",
+   "figure_id": "Fig 2F (3 days)",
+   "panel": "CTRL",
+   "image": "data/raw/preprint_figures/P00202_p26.png",
+   "page": 26,
+   "calibration": {
+    "axis": "y",
+    "p0": 1348,
+    "v0": 120,
+    "p1": 1187,
+    "v1": 320,
+    "scale": "linear"
+   },
+   "mean_px": 1218,
+   "err_px": 14,
+   "dispersion_type": "SEM",
+   "n": 10,
+   "unit": "mm3 (infarct volume on T2-weighted MRI)",
+   "confidence_0_to_1": 0.7,
+   "note": "CTRL is the normal-diet, no-exercise control; DIET, PA and PA/DIET are the interventions. The panel reports five time points; the 3-day T2 measurement is taken as the first established infarct, since BASAL is the diffusion lesion acquired at occlusion rather than an infarct. Two cautions. The y-axis is truncated, starting at 120 rather than 0, so the calibration uses 120 and 320 as its two anchors. And the panel is tiny on the page - about 440 by 170 pixels for twenty bars - so even at 16x the reading is coarse; confidence is set accordingly. Methods give ten rats in the control group and data as mean +/- S.E.M."
+  }
+ ]
+}

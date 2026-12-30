@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00018",
+ "groups": [
+  {
+   "group_id": "R00018_g01",
+   "figure_id": "Fig. 4",
+   "panel": "mouse cortical infarct area, control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00018_S4d.png",
+   "page": 4,
+   "calibration": {
+    "p0": 344,
+    "v0": 0,
+    "p1": 121,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean": 21.0,
+   "dispersion_value": 1.2,
+   "dispersion_type": "SEM",
+   "unit": "mm2",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Mouse cortical area (mm2), different species/measure from rat volume of Fig 5; legend n=24-31"
+  },
+  {
+   "group_id": "R00018_g02",
+   "figure_id": "Fig. 5",
+   "panel": "rat total lesion, control",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00018_S5.png",
+   "page": 5,
+   "calibration": {
+    "p0": 346,
+    "v0": 0,
+    "p1": 121,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean": 135,
+   "dispersion_value": 6,
+   "dispersion_type": "SEM",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Rat total infarct volume, control bar; legend n=17-22"
+  }
+ ]
+}

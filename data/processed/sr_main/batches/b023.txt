@@ -1,0 +1,713 @@
+BATCH b023 -- 48 records: R01065 .. R01112
+
+### R01065 | 2017 | Journal Article | Lang: English
+TI: TDAG8 activation attenuates cerebral ischaemia-reperfusion injury via Akt signalling in rats.
+AB: BACKGROUND:  T-cell death-associated gene 8 (TDAG8), a member of the proton-sensitive G-protein-coupled receptor (GPCR) class with an
+    immune-specific expression profile, was recently shown to be expressed in the rat brain; however, its role in ischaemic stroke remains unknown.
+    METHODS:  We initially confirmed the time-dependent expression of TDAG8 in rat brain tissue after ischaemic stroke and reperfusion. Further
+    evaluations were performed to increase TDAG8 expression 6h prior to middle cerebral artery occlusion (MCAO) by injecting a specific agonist,
+    BTB09089, into the lateral ventricle to increase TDAG8 expression. Twenty-four hours before MCAO, a specific small interfering RNA (siRNA) was
+    introduced. The infarction volume, neurological deficit score and cleaved caspase-3 and Bcl-2 expression were used to assess the effects of TDAG8
+    on ischaemic stroke. Finally, the effects of TDAG8 on the development of primary cortical neurons exposed to oxygen-glucose deprivation (OGD) were
+    investigated. RESULTS:  TDAG8 expression increased both in vivo and in vitro. Pretreatment with BTB09089 up-regulated TDAG8 and Bcl-2 expression
+    and down-regulated cleaved caspase-3 expression, while the infarction volume was reduced, and neurological deficits were ameliorated 24 and 72h
+    after MCAO. However, the protective effects of TDAG8 were reversed when its level was reduced in TDAG8-deficient rats. More importantly, these
+    findings are consistent with data from neurons subjected to OGD. CONCLUSIONS:  TDAG8 plays an important neuroprotective role through inhibition of
+    neuronal apoptosis and alleviation of neurological deficits by activating the Akt signalling pathway in rats.
+
+### R01066 | 2017 | Journal Article | Lang: English
+TI: Buyang Huanwu Decoction Ameliorates Poststroke Depression via Promoting Neurotrophic Pathway Mediated Neuroprotection and Neurogenesis.
+AB: Objective. The aim of the present research is to investigate the therapeutic effect of Buyang Huanwu Decoction (BHD) in poststroke depression
+    (PSD) animal model and illustrate its underlying mechanism via promoting neurotrophic pathway mediated neuroprotection and neurogenesis. Methods.
+    To induce PSD rat model, isolation housed rats that received middle cerebral artery occlusion (MCAO) surgery successively suffered from chronic
+    mild stress (CMS) treatment for consecutive twenty-one days. Meanwhile, rats were correspondingly given vehicle, BHD, and fluoxetine. Then,
+    neurologic function was scored and depressive-like behaviors were assessed by sucrose preference test, locomotor activity, novelty-suppressed
+    feeding test, and forced swim test. Thereafter, the neuroprotection and neurogenesis related molecular markers and signaling were detected.
+    Results. We firstly observed a significant neurological function recovery and antidepressants effect of BHD after MCAO together with CMS
+    treatment. Our study also found that treatment with BHD and fluoxetine can significantly rescue neurons from apoptosis and promote neurogenesis in
+    the CA3 and DG regions in the hippocampus. Notably, BHD and fluoxetine treatment can activate BDNF/ERK/CREB signaling. Conclusion. The results
+    suggest that BHD is a promising candidate for treating PSD. Its curative effects can be attributed to neurotrophic pathway mediated
+    neuroprotection and neurogenesis.
+
+### R01067 | n/a | S15-dependent neuroprotection regulates inflammation-associated genes involved in phagosome specific resolution of tissue damage | Lang: chemotaxis and anti-inflammatory alternative activation of microglia. Altogether our transcriptome wide RNA sequencing and integrated pathway analysis provides new clues in the neuroprotective properties of a novel spirosteroid S15 or neuronal damage in rat brains subjected to ischemia
+TI: Semi-synthetic sapogenin exerts neuroprotective effects by skewing the brain ischemia reperfusion transcriptome towards inflammatory resolution.
+AB: Stroke represents one of the first causes of mortality and morbidity worldwide. We evaluated the therapeutic potential of a novel semi-synthetic
+    spirosteroid sapogenin derivative "S15"" in a transient middle cerebral artery occlusion (tMCAO) focal ischemia model in rat. S15-treated rats had
+    significantly reduced infarct volumes and improved neurological functions at 24h post-reperfusion
+
+### R01068 | 2017 | Journal Article | Lang: English
+TI: Isoquercetin activates the ERK1/2-Nrf2 pathway and protects against cerebral ischemia-reperfusion injury in vivo and in vitro.
+AB: Isoquercetin has exhibited a wide range of therapeutic properties, including antioxidant, anti-inflammatory and anti-allergic activities. The aim
+    of the present study was to investigate the effect of isoquercetin on rats with 2 h middle cerebral artery occlusion (MCAO) and evaluate the
+    neuroprotective effect of isoquercetin on a primary culture of rat hippocampal neuronal cells subjected to oxygen-glucose deprivation followed by
+    reoxygenation (OGD/R). In vivo, the rats treated with isoquercetin exhibited a lower degree of neurological dysfunction and smaller infarct volume
+    than the vehicle-treated rats. In vitro, it was found that isoquercetin prevented the OGD/R-induced increase in apoptosis, lactate dehydrogenase
+    release and reduction in cell viability. Additionally, isoquercetin induced the upregulation of nuclear factor erythroid 2-related factor 2 gene
+    and protein expression, and increased extracellular signal-regulated kinase 1 and 2 (ERK1/2) phosphorylation. This indicates that the ERK1/2
+    pathway may contribute to the neuroprotective effect of isoquercetin against OGD/R-induced oxidative damage in rat hippocampal neurons. These
+    findings suggest the potential importance of isoquercetin in the treatment of ischemia/reperfusion-related brain injury and associated diseases.
+
+### R01069 | 2017 | Journal Article | Lang: English
+TI: Global Transcriptomic Profiling of Cortex and Striatum: Cerebral Injury after Ischemia/Reperfusion in a Mouse Model.
+AB: OBJECTIVE:  This study aims to investigate the molecular mechanism of injury development in the cortex and the striatum after cerebral
+    ischemia/reperfusion (I/R). METHODS:  Gene expression data (GSE23160) in the cortex and the striatum of an intraluminal middle cerebral artery
+    occlusion-I/R mouse model (N = 12) and sham controls (N = 4) were downloaded from the Gene Expression Omnibus. Limma package was used to identify
+    the differentially expressed genes (DEGs) between the I/R (2, 8, and 24 hours) and control groups. Correlation analysis was then performed to
+    identify the highly correlated differentially expressed genes (HCDEGs). STRING and Cytoscape software were used to construct a protein-protein
+    interaction (PPI) network of HCDEGs. Furthermore, Venny 2.0 was used to identify common overlapped DEGs whose transcription factors (TFs) were
+    predicted using iRegulon in Cytoscape. RESULTS:  For the cortex and the striatum, 2295 and 2282 DEGs were respectively identified between the I/R
+    group and the controls, and were classified into 3 and 2 correlation modules. For each module, a PPI network was constructed, and Toll-like
+    receptor 2 (Tlr2, degree = 25), interleukin 1β (Il1b, degree = 21), and heme oxygenase-1 (Hmox1, degree = 17) had high connective degrees.
+    Furthermore, 29 common overlapped DEGs were found across time and tissue, which might be targeted by 13 TFs. Especially, Tlr2, Il1b, and Hmox1
+    were targeted by myeloblastosis protein (Myb, target count = 16) and FBJ osteosarcoma protein (Fos, target count = 15). Moreover, plasminogen
+    activator urokinase receptor (Plaur) was targeted by Fos, and it was an HCDEG in correlation modules of both cortex and striatum. Upregulation of
+    Tlr2, Il1b, Hmox1, and Plaur in I/R injury was confirmed using quantitative polymerase chain reaction and immunohistochemical staining.
+    CONCLUSION:  Tlr2, Il1b, Hmox1, and Plaur regulated by Myb and Fos might participate in cortex and striatum injury after cerebral I/R.
+
+### R01070 | 2017 | Journal Article | Lang: English
+TI: dl-3-n-butylphthalide promotes neuroplasticity and motor recovery in stroke rats.
+AB: BACKGROUNDS AND AIMS:  Racemic l-3-n-butylphthalide (dl-NBP), is able to achieve a functional recovery in animal models of cerebral ischemia,
+    vascular dementia, and Alzheimer's disease. In this study, we investigated the effect of dl-NBP on axonal growth, neurogenesis and behavioral
+    performances in rats with cerebral ischemia. METHODS:  Focal cerebral ischemia in rats was produced by intracerebral injection of endothelin-1.
+    Starting from postoperative day 7, the experimental rats were administered 70mg/kg dl-NBP by oral gavage for two weeks. Biotinylated dextran amine
+    (BDA) was injected into the contralateral sensorimotor cortex on day 14 after ischemia to trace the sprouting of corticospinal tract (CST) fibers
+    into the denervated cervical spinal cord. The expressions of Nogo-A, Nogo-R, Rho-A, and ROCK in the perilesional cortex, the expressions of BDA,
+    PSD-95, and vGlut1 in the denervated spinal cord, 5-bromo-20-deoxyuridine (BrdU)/DCX-positive cells in the subventricular zone (SVZ) of the
+    injured hemisphere were detected by immunofluorescence. The rats' behavioral abilities were measured on postoperative days 30-32 in the
+    beam-walking, cylinder and sticky label tests. RESULTS:  dl-NBP treatment significantly increased the number and length of crossing CST fibers,
+    enhanced significantly the expression levels of synapse-associated proteins including PSD95 and VGlut-1 in the denervated cervical spinal cord,
+    elevated the number of BrdU+/DCX+ cells in SVZ, and reduced markedly those of Rho-A+, ROCK+, Nogo-A+ and Nogo-R+ cells in perilesional cortex. In
+    addition, dl-NBP improved the behavioral performance of the ischemic rats. CONCLUSION:  dl-NBP enhanced the behavioral recovery after cerebral
+    ischemia in rats, possibly by increasing axonal growth and neurogenesis.
+
+### R01071 | 2017 | Journal Article | Lang: English
+TI: Treatment with Enriched Environment Reduces Neuronal Apoptosis in the Periinfarct Cortex after Cerebral Ischemia/Reperfusion Injury.
+AB: BACKGROUND/AIMS:  Enriched environment (EE) has been reported to exert neuroprotective effect in animal models of ischemic stroke. However, the
+    underlying mechanism remains unclear. The purpose of this study was to investigate the effect of EE treatment on neuronal apoptosis in the
+    periinfarct cortex after cerebral ischemia/reperfusion (I/R) injury. METHODS:  The cerebral I/R injury was established by middle cerebral artery
+    occlusion (MCAO). A set of behavioral tests including the modified neurological severity score (mNSS), limb-placing test and foot-fault test were
+    conducted. The infarct volume and the neuronal survival rate were evaluated by Nissl staining. The morphology and ultrastructure of ischemic
+    neurons was examined by transmission electron microscopy. Neuronal apoptosis was assessed by double labeling of TdT-mediated dUTP-biotin nick end
+    labeling (TUNEL) with NeuN. The expressions of apoptosis-related proteins were tested by western blotting and immunohistochemical labeling.
+    RESULTS:  EE treatment improved neurological function, reduced infarct volume, increased neuronal survival rate and alleviated the morphological
+    and ultrastructural damage of neurons (especially mitochondria) after I/R injury. EE treatment reduced the neuronal apoptosis, increased B cell
+    lymphoma/leukemia-2 (Bcl-2) protein levels while decreased Bcl-2-associated X protein (Bax), cytochrome c, caspase-3 expressions and Bax/Bcl-2
+    ratio in the periinfarct cortex after cerebral I/R injury. CONCLUSION:  Our findings suggest that EE treatment inhibits neuronal apoptosis in the
+    periinfarct cortex after focal cerebral I/R injury, which may be one of the possible mechanisms underlying the neuroprotective effects of EE.
+
+### R01072 | 2017 | Journal Article | Lang: English
+TI: Neuroprotective Effects of Lycium barbarum Polysaccharide on Focal Cerebral Ischemic Injury in Mice.
+AB: Increasing evidence demonstrates inflammation contributes to neuronal death following cerebral ischemia. Lycium barbarum polysaccharide (LBP) has
+    been reported to prevent scopolamine-induced cognitive and memory deficits. We recently indicated that LBP exerts neuroprotective effect against
+    focal cerebral ischemic injury in mice via attenuating the mitochondrial apoptosis pathway. The aim of this study was to investigate the
+    neuroprotective effects of LBP against the behavioral dysfunction induced by focal cerebral ischemia injury in mice. Following 7 successive days
+    of pretreatment with LBP (10, 20 and 40 mg/kg) and nimodipine (4 mg/kg) by intragastric gavage, mice were subjected to middle cerebral artery
+    occlusion (MCAO). Following reperfusion, cerebral blood flows, the total power of the spontaneous EEG, and morphological changes were estimated.
+    Learning and memory ability, and motor coordination were determined by Morris water maze task, rotarod and grip test. Western blot analysis,
+    Real-Time fluorogenic PCR assays, and immunofluorescence staining were used to examine the expression of proinflammatory mediators and activation
+    of microglia. The present study showed that LBP pretreatment significantly enhanced regional cortical blood flow and the total power of the
+    spontaneous EEG, improved memory and motor coordination impairments, and inhibited over-activation of microglia and astrocytes after MCAO. Further
+    study demonstrated LBP suppressed MCAO-induced activations of P65 NF-κB and P38 MAPK, and prevented up-regulations of proinflammatory mediators in
+    hippocampus. Our data suggest that LBP can exert functional recovery of memory and motor coordination deficits and neuroprotective effect against
+    cerebral ischemic injury in mice.
+
+### R01073 | 2017 | Journal Article | Lang: English
+TI: Optimization of time for neural stem cells transplantation for brain stroke in rats.
+AB: BACKGROUND:  Despite encouraging data in terms of neurological outcome, stem cell based therapy for ischemic stroke in experimental models and
+    human patients is still hampered by multiple as yet un-optimized variables, i.e., time of intervention, that significantly influence the
+    prognosis. The aim of the present study was to delineate the optimum time for neural stem cells (NSCs) transplantation after ischemic stroke.
+    METHODS:  The NSCs were isolated from 14 days embryo rat ganglion eminence and were cultured in NSA medium (neurobasal medium, 2% B27, 1% N2, bFGF
+    10 ng/mL, EGF 20 ng/mL and 1% pen/strep). The cells were characterized for tri-lineage differentiation by immunocytochemistry for tubulin-III,
+    Olig2 and GFAP expression for neurons, oligodendrocytes and astrocyte respectively. The NSCs at passage 3 were injected intraventricularly in a
+    rodent model of middle-cerebral artery occlusion (MCAO) on stipulated time points of 1 & 12 h, and 1, 3, 5 and 7 days after ischemic stroke. The
+    animals were euthanized on day 28 after their respective treatment. RESULTS:  dUTP nick end labeling (TUNEL) assay and Caspase assay showed
+    significantly reduced number of apoptotic cells on day 3 treated animals as compared to the other treatment groups of animals. The neurological
+    outcome showed that the group which received NSCs 3 days after brain ischemia had the best neurological performance. CONCLUSIONS:  The optimum
+    time for NSCs transplantation was day 3 after ischemic stroke in terms of attenuation of ischemic zone expansion and better preserved neurological
+    performance.
+
+### R01074 | 2017 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: B cells do not have a major pathophysiologic role in acute ischemic stroke in mice.
+AB: BACKGROUND:  Lymphocytes have been shown to play an important role in the pathophysiology of acute ischemic stroke, but the properties of B cells
+    remain controversial. The aim of this study was to unravel the role of B cells during acute cerebral ischemia using pharmacologic B cell
+    depletion, B cell transgenic mice, and adoptive B cell transfer experiments. METHODS:  Transient middle cerebral artery occlusion (60 min) was
+    induced in wild-type mice treated with an anti-CD20 antibody 24 h before stroke onset, JHD -/- mice and Rag1 -/- mice 24 h after adoptive B cell
+    transfer. Stroke outcome was assessed at days 1 and 3. Infarct volumes were calculated from 2,3,5-triphenyltetrazolium chloride (TTC)-stained
+    brain sections, and neurological scores were evaluated. The local inflammatory response was determined by real-time PCR and immunohistochemistry.
+    Apoptosis was analyzed by TUNEL staining, and astrocyte activation was revealed using immunohistochemistry and Western blot. RESULTS:
+    Pharmacologic depletion of B cells did not influence infarct volumes and functional outcome at day 1 after stroke. Additionally, lack of
+    circulating B cells in JHD -/- mice also failed to influence stroke outcome at days 1 and 3. Furthermore, reconstitution of Rag1 -/- mice with B
+    cells had no influence on infarct volumes. CONCLUSION:  Targeting B cells in experimental stroke did not influence lesion volume and functional
+    outcome during the acute phase. Our findings argue against a major pathophysiologic role of B cells during acute ischemic stroke.
+
+### R01075 | 2017 | Journal Article | Lang: English
+TI: Effect of different component ratio of Astragalus total saponins and Verbena total glycosides on the cerebral infarction area and serum
+    biochemical indicators in the focal cerebral ischemia-reperfusion rat model.
+AB: Our purpose is to study the effect of different component ratio of Astragalus Total Saponins (ATS) and Verbena Total Glycosides (VTG) on the
+    cerebral infarction area and the serum biochemical indicators in the focal cerebral ischemia-reperfusion rat model. Compared with the model group,
+    different component ratio of ATS and VTG could significantly improve the neurological deficit scores to the focal cerebral ischemia-reperfusion
+    rat model, and the group of 7:3, 6:4, 5:5 got the best results; it could reduce the mortality of rat model to a certain extent, and the group of
+    5:5 group got the best results; it can significantly reduce the cerebral infarction area, and the group of 7:3, 5:5, 4:6 got the best results; it
+    could significantly reduce the content of TNF-α, and the group of 8:2, 6:4 got the best results; it could significantly reduce the content of NO,
+    and the group of 7:3, 5:5 got the best results; it could significantly increase the content of SOD, and the group of 6:4, 5:5 got the best
+    results. This indicates that different component ratio of ATS and VTG may protect the damage of focal cerebral ischemia-reperfusion rat model to a
+    certain extent, which are compared using the comprehensive weight method and the ratio of 5:5 was proved to be the optimal active ratio.
+
+### R01076 | 2017 | Journal Article | Lang: English
+TI: Sustained Neurological Recovery After Stroke in Aged Rats Treated With a Novel Prostacyclin Analog.
+AB: BACKGROUND AND PURPOSE:  Targeting the prostaglandin I2 prostanoid (IP) receptor to reduce stroke injury has been hindered by the lack of
+    selective drugs. MRE-269 is the active metabolite of selexipag showing a high selectivity toward the IP receptor. Selexipag has been recently
+    approved for clinical use in pulmonary hypertension. We hypothesized that postischemic treatment with MRE-269 provides long-lasting
+    neuroprotection with improved neurological outcomes in a clinically relevant rat stroke model. METHODS:  Aged male Sprague-Dawley rats underwent
+    transient middle cerebral artery occlusion and were randomly selected to receive either vehicle or MRE-269 (0.25 mg/kg) intravenously starting at
+    4.5 hours post ischemia. Accelerating rotarod and adhesive removal tests were conducted before and at 3, 7, 14, and 21 days after stroke. Infarct
+    volume was quantified by magnetic resonance imaging at 48 hours and 21 days post middle cerebral artery occlusion. In parallel experiments,
+    cerebral cortex samples from stroke and nonstroke sides from vehicle- and MRE-269-treated groups were collected at 18 hours post middle cerebral
+    artery occlusion for molecular biology analyses. RESULTS:  Quantitative magnetic resonance imaging data showed that postischemic MRE-269 treatment
+    significantly reduced infarct volume compared with vehicle-treated rats at both 48 hours and 3 weeks after stroke. MRE-269 treatment resulted in a
+    significant long-term recovery in both locomotor and somatosensory functions after middle cerebral artery occlusion, which was associated with a
+    reduced weight loss in animals receiving the IP receptor agonist. Postischemic MRE-269 treatment reduced proinflammatory cytokines/chemokines and
+    oxidative stress. Damage to the blood-brain barrier, as assessed by extravasation of immunoglobulin G to the ischemic brain, was significantly
+    reduced by MRE-269, which was associated with a reduction in matrix metalloproteinase-9 activity in the brain of stroked aged rats given the IP
+    agonist at 4.5 hours after ischemia onset. CONCLUSIONS:  Our data suggest that targeting the IP receptor with MRE-269 is a novel strategy to
+    reduce cerebral ischemia injury and promote long-term neurological recovery in ischemic stroke.
+
+### R01077 | 2017 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Blockade and knock-out of CALHM1 channels attenuate ischemic brain damage.
+AB: Overactivation of purinergic receptors during cerebral ischemia results in a massive release of neurotransmitters, including adenosine
+    triphosphate (ATP), to the extracellular space which leads to cell death. Some hypothetical pathways of ATP release are large ion channels, such
+    as calcium homeostasis modulator 1 (CALHM1), a membrane ion channel that can permeate ATP. Since this transmitter contributes to postischemic
+    brain damage, we hypothesized that CALHM1 activation may be a relevant target to attenuate stroke injury. Here, we analyzed the contribution of
+    CALHM1 to postanoxic depolarization after ischemia in cultured neurons and in cortical slices. We observed that the onset of postanoxic currents
+    in neurons in those preparations was delayed after its blockade with ruthenium red or silencing of Calhm1 gene by short hairpin RNA, as well as in
+    slices from CALHM1 knockout mice. Subsequently, we used transient middle cerebral artery occlusion and found that ruthenium red, a blocker of
+    CALHM1, or the lack of CALHM1, substantially attenuated the motor symptoms and reduced significantly the infarct volume. These results show that
+    CALHM1 channels mediate postanoxic depolarization in neurons and brain damage after ischemia. Therefore, targeting CALHM1 may have a high
+    therapeutic potential for treating brain damage after ischemia.
+
+### R01078 | 2017 | Journal Article | Lang: Chinese
+TI: [Effects of Limb Ischemic Postconditioning on Behavioral Improvement and Proliferation of Neural Cells in Rats with Transient Cerebral Ischemia].
+AB: OBJECTIVES:  To determine the effects of non-invasive limb ischemic postconditioning (NLIP) on the behavioral performance and the expression and
+    distribution of neural cells in rats with ischemic cortex. METHODS:  Rats were randomly divided into 3 groups: sham group (n=10),
+    ischemia/reperfusion (I/R) group (n=50), and NLIP group (n=50). Focal cerebral ischemia was induced by intraluminal MCAO in the rats in the I/R
+    and NLIP groups, while no suture was inserted in the sham-operated rats. NLIP (reperfusion-10 min, ischemia-10 min, ×3 cycles) was conducted
+    immediately after reperfusion on bilateral femoral arteries by modified ischemicelastic bands. Body mass and behavioral performance of the rats
+    were assessed at 3 d, 7 d, 14 d, 21 d and 28 d post-ischemia (n=5-10). Doublecortin (DCX) and glial fibrillary acidic protein (GFAP) in the
+    ischemic cortex were detected by immunohistochemistry.The expression of microtubule associated protein 2 (MAP2) was detected by Western blot.
+    RESULTS:  The rats in the sham group showed mild body mass loss and minor neurological deficit 1-3 d post-ischemia and weakened muscle strength 1
+    d post-ischemia, which were alleviated gradually overtime. Compared with the sham group, neurological deficits were more obvious in the rats in
+    the I/R and NLIP groups, which were alleviated 3-21 d post-ischemia and reached a level close to that of the sham group at 28 d post-ischemia. No
+    significant difference was found betweenthe I/R and NLIP groups in neurologic deficit scores.NLIP significantly alleviated body mass loss 2-7 d
+    post-ischemia (P<0.05) and improved muscle strength 14-28 d post-ischemia (P<0.05).Compared with the sham group, rats in the I/R and NLP groups
+    had increased numbers of DCX and GFAP-labeled cells in the ischemic penumbra over time, increased hypotrophic cell bodies and longer and thickened
+    dendrites, and decreased expression of MAP2 (P>0.05) at 3 d post-ischemia prior to an up-regulation.Higher expression of MAP2 was found 14-21 d
+    post-ischemia (P<0.05) in the I/R group and 7-28 d post-ischemia in the NLIP group(P<0.05). Significant difference in MAP2 was found between the
+    I/R and NLIP groups at 7 d post-ischemia (P<0.05). CONCLUSIONS:  NLIP has the potential to improve neurological outcomes and promote increase of
+    neural cells in penumbral cortex after cerebral ischemia.
+
+### R01079 | 2017 | Journal Article | Lang: English
+TI: Sac-1004, a vascular leakage blocker, reduces cerebral ischemia-reperfusion injury by suppressing blood-brain barrier disruption and inflammation.
+AB: BACKGROUND:  Blood-brain barrier (BBB) breakdown and inflammation are critical events in ischemic stroke, contributing to aggravated brain damage.
+    The BBB mainly consists of microvascular endothelial cells sealed by tight junctions to protect the brain from blood-borne substances. Thus, the
+    maintenance of BBB integrity may be a potential target for neuroprotection. Sac-1004, a pseudo-sugar derivative of cholesterol, enhances the
+    endothelial barrier by the stabilization of the cortical actin ring. RESULTS:  Here, we report on the protective effects of Sac-1004 on cerebral
+    ischemia-reperfusion (I/R) injury. Treatment with Sac-1004 significantly blocked the interleukin-1β-induced monolayer hyperpermeability of human
+    brain microvascular endothelial cells (HBMECs), loss of tight junctions, and formation of actin stress fiber. Sac-1004 suppressed the expression
+    of adhesion molecules, adhesion of U937 cells, and activation of nuclear factor-κB in HBMECs. Using a rat model of transient focal cerebral
+    ischemia, it was shown that Sac-1004 effectively ameliorated neurological deficits and ischemic damage. In addition, Sac-1004 decreased BBB
+    leakage and rescued tight junction-related proteins. Moreover, the staining of CD11b and glial fibrillary acidic protein showed that Sac-1004
+    inhibited glial activation. CONCLUSIONS:  Taken together, these results demonstrate that Sac-1004 has neuroprotective activities through
+    maintaining BBB integrity, suggesting that it is a great therapeutic candidate for stroke.
+
+### R01080 | 2017 | Journal Article | Lang: English
+TI: Post-stroke angiotensin II type 2 receptor activation provides long-term neuroprotection in aged rats.
+AB: Activation of the angiotensin II type 2 receptor (AT2R) by administration of Compound 21 (C21), a selective AT2R agonist, induces neuroprotection
+    in models of ischemic stroke in young adult animals. The mechanisms of this neuroprotective action are varied, and may include direct and indirect
+    effects of AT2R activation. Our objectives were to assess the long-term protective effects of post-stroke C21 treatments in a clinically-relevant
+    model of stroke in aged rats and to characterize the cellular localization of AT2Rs in the mouse brain of transgenic reporter mice following
+    stroke. Intraperitoneal injections of C21 (0.03mg/kg) after ischemic stroke induced by transient monofilament middle cerebral artery occlusion
+    resulted in protective effects that were sustained for up to at least 3-weeks post-stroke. These included improved neurological function across
+    multiple assessments and a significant reduction in infarct volume as assessed by magnetic resonance imaging. We also found AT2R expression to be
+    on neurons, not astrocytes or microglia, in normal female and male mouse brains. Stroke did not induce altered cellular localization of AT2R when
+    assessed at 7 and 14 days post-stroke. These findings demonstrate that the neuroprotection previously characterized only during earlier time
+    points using stroke models in young animals is sustained long-term in aged rats, implying even greater clinical relevance for the study of AT2R
+    agonists for the acute treatment of ischemic stroke in human disease. Further, it appears that this sustained neuroprotection is likely due to a
+    mix of both direct and indirect effects stemming from selective activation of AT2Rs on neurons or other cells besides astrocytes and microglia.
+
+### R01081 | 2017 | Journal Article Research Support, N.I.H., Extramural Research Support, Non-U.S. Gov't | Lang: English
+TI: 9-cis retinoic acid induces neurorepair in stroke brain.
+AB: The purpose of this study was to examine the neurorestorative effect of delayed 9 cis retinoic acid (9cRA) treatment for stroke. Adult male rats
+    received a 90-min right distal middle cerebral artery occlusion (dMCAo). Animals were separated into two groups with similar infarction sizes,
+    based on magnetic resonance imaging on day 2 after dMCAo. 9cRA or vehicle was given via an intranasal route daily starting from day 3. Stroke rats
+    receiving 9cRA post-treatment showed an increase in brain 9cRA levels and greater recovery in motor function. 9cRA enhanced the proliferation of
+    bromodeoxyuridine (+) cells in the subventricular zone (SVZ) and lesioned cortex in the stroke brain. Using subventricular neurosphere and
+    matrigel cultures, we demonstrated that proliferation and migration of SVZ neuroprogenitor cells were enhanced by 9cRA. Our data support a delayed
+    and non-invasive drug therapy for stroke. Intranasal 9cRA can facilitate the functional recovery and endogenous repair in the ischemic brain.
+
+### R01082 | 2017 | Journal Article | Lang: English
+TI: Repeated Oral Administration of Human Serum Albumin Protects from the Cerebral Ischemia in Rat Brain Following MCAO.
+AB: Albumin is known to have neuroprotective effects. The protein has a long half-life circulation, and its effects can therefore persist for a long
+    time to aid in the recovery of brain ischemia. In the present study, we investigated the neuroprotective effects of human serum albumin (HSA) on
+    brain hemodynamics. Albumin is administrated using repeated oral gavage to the rodents. Sprague-Dawley rats underwent middle cerebral artery
+    occlusion procedures and served as a stroke model. Afterwards, 25% human serum albumin (1.25 g/kg) or saline (5 ml/kg) was orally administrated
+    for 2 weeks in alternating days. After 2 weeks, the rodents were assessed for levels of brain ischemia. Our testing battery consists of behavioral
+    tests and in vivo optical imaging sessions. Modified neurological severity scores (mNSS) were obtained to assess the levels of ischemia and the
+    effects of HSA oral administration. We found that the experimental group demonstrated larger hemodynamic responses following sensory stimulation
+    than controls that were administered with saline. HSA administration resulted in more significant changes in cerebral blood volume following
+    direct cortical electric stimulation. In addition, the mNSS of the treatment group was lower than the control group. In particular, brain tissue
+    staining revealed that the infarct size was also much smaller with HSA administration. This study provides support for the efficacy of HSA, and
+    that long-term oral administration of HSA may induce neuroprotective effects against brain ischemia.
+
+### R01083 | 2017 | Journal Article | Lang: English
+TI: Schisantherin A attenuates ischemia/reperfusion-induced neuronal injury in rats via regulation of TLR4 and C5aR1 signaling pathways.
+AB: Toll-like receptor 4 (TLR4) and C5aR1 (CD88) have been recognized as potential therapeutic targets for the reduction of inflammation and secondary
+    damage and improvement of outcome after ischemia and reperfusion (I/R). The inflammatory responses which induce cell apoptosis and necrosis after
+    I/R brain injury lead to a limited process of neural repair. To further comprehend how these targets function in I/R state, we investigated the
+    pathological changes and TLR4 and C5aR1 signaling pathways in vitro and in vivo models of I/R brain injury in this study. Meanwhile, we explored
+    the roles of schisantherin A on I/R brain injury, and whether it exerted neuroprotective effects by regulating the TLR4 and C5aR1 signaling
+    pathways or not. The results showed that schisantherin A significantly reduced the neuronal apoptosis induced by oxygen and glucose deprivation
+    and reperfusion (OGD/R) injury in primary culture of rat cortical neurons. Also, schisantherin A alleviated neurological deficits, reduced infarct
+    volume, attenuated oxidation stress, inflammation and apoptosis in ischemic parietal cortex of rats after middle cerebral artery occlusion and
+    reperfusion (MCAO/R) injury. Moreover, the activated TLR4 and C5aR1 signaling pathways were inhibited by schisantherin A treatment. In conclusion,
+    TLR4 and C5aR1 played a vital role during I/R brain injury in rats, and schisantherin A exhibited neuroprotective effects by TLR4 and C5aR1
+    signaling pathways. These findings also provided new insights that would aid in elucidating the effect of schisantherin A against cerebral I/R and
+    support the development of schisantherin A as a potential treatment for ischemic stroke.
+
+### R01084 | 2017 | Journal Article | Lang: English
+TI: Novel Therapeutic Effects of Leonurine On Ischemic Stroke: New Mechanisms of BBB Integrity.
+AB: Stroke is a leading cause of morbidity and mortality globally. Leonurine (also named SCM-198), a compound extracted from Herba leonuri, was
+    effective on the prevention of various cardiovascular and brain diseases. The purpose of this study was to explore the possible therapeutic
+    potential of SCM-198 against ischemia reperfusion injury and underlying mechanisms. In the in vivo transient middle cerebral artery occlusion
+    (tMCAO) rat model, we found that treatment with SCM-198 could decrease infarct volume and improve neurological deficit by protecting against
+    blood-brain barrier (BBB) breakdown. In the in vitro model of cell oxygen-glucose deprivation and reoxygenation (OGD/R), consistent results were
+    obtained with decreased reactive oxygen species (ROS) production and maintained the BBB integrity. Further study demonstrated that SCM-198
+    increased the expression of histone deacetylase- (HDAC-) 4 which could inhibit NADPH oxidase- (NOX-) 4 and matrix metalloproteinase- (MMP-) 9
+    expression, resulting in the elevation of tight junction proteins, including claudin-5, occludin, and zonula occluden- (ZO-) 1. These results
+    indicated SCM-198 protected BBB integrity by regulating the HDAC4/NOX4/MMP-9 tight junction pathway. Our findings provided novel insights into the
+    protective effects and mechanisms of SCM-198 on ischemic stroke, indicating SCM-198 as a new class of potential drug against acute onset of
+    ischemic stroke.
+
+### R01085 | 2017 | Journal Article | Lang: English
+TI: Neuroprotective Effects of Grape Seed Procyanidin Extract on Ischemia-Reperfusion Brain Injury.
+AB: Objective Oxidative stress (OS) plays a crucial role in ischemic stroke. Grape seed procyanidin extract (GSPE) was reported to be a critical
+    regulator of OS. We hypothesized that GSPE might also be protective in ischemia-reperfusion brain injury. This study aimed to explore whether GSPE
+    administration can protect mice from ischemia-reperfusion brain injury.Methods Transient middle cerebral artery occlusion (MCAO) was conducted
+    followed by reperfusion for 24 hours to make ischemia-reperfusion brain injury in mice that received GSPE (MCAOG, n=60) or normal saline (MCAONS,
+    n=60). Sham-operated mice (GSPE group and normal saline group) were set as controls. The neurological severity score (NSS) was used to evaluate
+    neural function impairment 1 hour, 24 hour, 3 days and 7 days after MCAO. Mice underwent brain T2WI imaging with a 3T animal MRI scanner 24 hours
+    after reperfusion, and the stroke volume of brains were calculated according to abnormal signal intensity. Immunohistopathological analysis of
+    brain tissues at 24 h after reperfusion was performed for neuronal nuclear antigen (NeuN), CD34, Bcl-2, and Bax. Glutathione peroxidation (GSH-Px)
+    activity and the level of malonaldehyde (MDA) of brain tissue were also examined. The above indexes were compared among the groups
+    statistically.Results Significant functional improvement was observed 24 hours after MCAO in MCAOG group compared to MCAONS group (P<0.05). MCAOG
+    group had smaller cerebral stroke volume (22.46 ± 11.45 mm3 vs. 47.84±9.06 mm3, P<0.05) than MCAONS group 24 hours after MCAO. More mature
+    NeuN-immunoreactive neurons and more CD34-positive cells in peri-infarct zones were observed in brain tissue of MCAOG mice 24 h after MCAO than
+    that of MCAONS mice (both P<0.05). MCAONS mice had significantly higher number of Bax-positive cells in brain tissue than MCAOG (P<0.05). The mean
+    MDA level was significantly lower (P<0.05) and the GSH-Px activity was significantly higher (P<0.05) in brains of MCAOG mice compared to those of
+    MCAONS mice.Conclusion GSPE administration protects mice from ischemia-reperfusion brain injury through attenuating oxidative stress and
+    apoptosis, promoting angiogenesis, and activating antioxidant enzyme GSH-Px. GSPE may represent a new therapeutical direction for the treatment of
+    ischemia-reperfusion brain injury.
+
+### R01086 | 2017 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Endothelial progenitor cells transplantation attenuated blood-brain barrier damage after ischemia in diabetic mice via HIF-1α.
+AB: BACKGROUND:  Blood-brain barrier impairment is a major indicator of endothelial dysfunction in diabetes. Studies showed that endothelial
+    progenitor cell (EPC) transplantation promoted angiogenesis and improved function recovery after hind limb ischemia in diabetic mice. The effect
+    of EPC transplantation on blood-brain barrier integrity after cerebral ischemia in diabetic animals is unknown. The aim of this study is to
+    explore the effect of EPC transplantation on the integrity of the blood-brain barrier after cerebral ischemia in diabetic mice. METHODS:  EPCs
+    were isolated by density gradient centrifugation and characterized by flow cytometry and immunostaining. Diabetes was induced in adult male
+    C57BL/6 mice by a single injection of streptozotocin at 4 weeks before surgery. Diabetic mice underwent 90-minute transient middle cerebral artery
+    occlusion surgery and received 1 × 106 EPCs transplantation immediately after reperfusion. Brain infarct volume, blood-brain barrier permeability,
+    tight junction protein expression, and hypoxia inducible factor-1α (HIF-1α) mRNA level were examined after treatment. RESULTS:  We demonstrated
+    that neurological deficits were attenuated and brain infarct volume was reduced in EPC-transplanted diabetic mice after transient cerebral
+    ischemia compared to the controls (p < 0.05). Blood-brain barrier leakage and tight junction protein degradation were reduced in EPC-transplanted
+    mice (p <0.05). EPCs upregulated HIF-1α expression while HIF-1α inhibitor PX-478 abolished the beneficial effect of EPCs. CONCLUSIONS:  We
+    conclude that EPCs protected blood-brain barrier integrity after focal ischemia in diabetic mice through upregulation of HIF-1α signaling.
+
+### R01087 | 2017 | Journal Article | Lang: English
+TI: cPKCγ-mediated down-regulation of UCHL1 alleviates ischaemic neuronal injuries by decreasing autophagy via ERK-mTOR pathway.
+AB: Stroke is one of the leading causes of death in the world, but its underlying mechanisms remain unclear. Both conventional protein kinase C
+    (cPKC)γ and ubiquitin C-terminal hydrolase L1 (UCHL1) are neuron-specific proteins. In the models of 1-hr middle cerebral artery occlusion
+    (MCAO)/24-hr reperfusion in mice and 1-hr oxygen-glucose deprivation (OGD)/24-hr reoxygenation in cortical neurons, we found that cPKCγ gene
+    knockout remarkably aggravated ischaemic injuries and simultaneously increased the levels of cleaved (Cl)-caspase-3 and LC3-I proteolysis product
+    LC3-II, and the ratio of TUNEL-positive cells to total neurons. Moreover, cPKCγ gene knockout could increase UCHL1 protein expression via
+    elevating its mRNA level regulated by the nuclear factor κB inhibitor alpha (IκB-α)/nuclear factor κB (NF-κB) pathway in cortical neurons. Both
+    inhibitor and shRNA of UCHL1 significantly reduced the ratio of LC3-II/total LC3, which contributed to neuronal survival after ischaemic stroke,
+    but did not alter the level of Cl-caspase-3. In addition, UCHL1 shRNA reversed the effect of cPKCγ on the phosphorylation levels of mTOR and ERK
+    rather than that of AMPK and GSK-3β. In conclusion, our results suggest that cPKCγ activation alleviates ischaemic injuries of mice and cortical
+    neurons through inhibiting UCHL1 expression, which may negatively regulate autophagy through ERK-mTOR pathway.
+
+### R01088 | 2017 | Journal Article | Lang: English
+TI: Gemst: a taylor-made combination that reverts neuroanatomical changes in stroke.
+AB: In a single transient middle cerebral artery occlusion model of stroke and using immunohistochemical techniques, the effects of a new therapeutic
+    approach named Gemst (a member of the Poly-L-Lysine innovative therapies) have been studied in the rat brain. The expression of inflammatory
+    (CD45, CD11b), oxidative (NO-tryptophan, NO2-tyrosine) and indoleamine 2, 3-dioxygenase pathway (kynurenic acid, 3-hydroxy anthranilic acid)
+    markers has been evaluated in early and late phases of stroke. For this purpose, we have developed eight highly specific monoclonal antibodies
+    directed against some of these markers. In the early phase (3 and 5 days of the stroke, we observed no effect of Gemst treatment (7.5 mg/day,
+    subcutaneously for 3, 5 days). In the late phase (21 days) of stroke and exclusively in the ipsilateral side of non-treated animals an
+    overexpression of kynurenic acid, 3-hydroxy anthranilic acid, CD45, CD11b, GFAP and ionized calcium-binding adapter molecule 1 (IBA-1) was found.
+    In treated animals, the overexpression of the four former markers was completely abolished whereas the overexpression of the two latter ones was
+    decreased down to normal levels. Gemst reversed the pathological conditions of stroke to normal situations. Gemst exerts a multifunctional action:
+    down-regulates the indoleamine 2, 3-dioxygenase pathway and abolishes brain infiltration, microglial activation and gliosis. Moreover, Gemst has
+    no effect on the expression of doublecortin, a protein involved in neuronal migration. Gemst could be a new drug for the treatment of stroke since
+    it reverses the pathological findings of stroke and normalizes brain tissue conditions following the ischemic insult.
+
+### R01089 | 2017 | Journal Article Published Erratum | Lang: English
+TI: Erratum to: Exogenous Adipokine Peptide Resistin Protects Against Focal Cerebral Ischemia/Reperfusion Injury in Mice.
+AB: The original version of this article unfortunately contained a mistake. The presentation of x-axis coordinates of Fig. 5A (ATP level) is wrong.
+    The corrected Fig. 5 is given below.
+
+### R01090 | 2017 | Journal Article | Lang: English
+TI: Hyperglycemia decreases preoxiredoxin-2 expression in a middle cerebral artery occlusion model.
+AB: Diabetes is a major risk factor for stroke and is also associated with worsened outcomes following a stroke. Peroxiredoxin-2 exerts potent
+    neuroprotective effects against oxidative stress. In the present study, we identified altered peroxiredoxin-2 expression in an ischemic stroke
+    model under hyperglycemic conditions. Adult male rats were administrated streptozotocin (40 mg/kg) via intraperitoneal injection to induce
+    diabetes. Middle cerebral artery occlusion (MCAO) was induced surgically 4 weeks after streptozotocin treatment and cerebral cortex tissues were
+    isolated 24 hours after MCAO. Peroxiredoxin-2 expression was evaluated in the cerebral cortex of MCAO-operated animals using a proteomics
+    approach, and was found to be decreased. In addition, the reduction in peroxiredoxin-2 levels was more severe in cerebral ischemia with diabetes
+    compared to animals without diabetes. Reverse-transcriptase PCR and Western blot analyses confirmed the significantly reduced peroxiredoxin-2
+    expression in MCAO-operated animals under hyperglycemic conditions. It is an accepted fact that peroxiredoxin-2 has antioxidative activity against
+    ischemic injury. Thus, the findings of this study suggest that a more severe reduction in peroxiredoxin-2 under hyperglycemic conditions leads to
+    worsened brain damage during cerebral ischemia with diabetes.
+
+### R01091 | 2017 | Journal Article | Lang: English
+TI: Duration of isoflurane-based surgical anesthesia determines severity of brain injury and neurological deficits after a transient focal ischemia in
+    young adult rats.
+AB: Tremendous efforts and funds invested in discovery of novel drug treatments for ischemic stroke have so far failed to deliver clinically
+    efficacious therapies. The reasons for these failures are not fully understood. An indiscriminate use of isoflurane-based surgical anesthesia with
+    or without nitrous oxide may act as an unconstrained, untraceable source of data variability, potentially causing false-positive or false-negative
+    results. To test this hypothesis, a common transient suture middle cerebral artery occlusion (tMCAO) model of ischemic stroke in young adult male
+    rats was used to determine the impact of a typical range of anesthesia durations required for this model on data variability (i.e., infarct volume
+    and neurological deficits). The animals were maintained on spontaneous ventilation. The study results indicated that: (1) Variable duration of
+    isoflurane anesthesia prior, during and after tMCAO is a significant source of data variability as evidenced by measurements of infarct volume and
+    neurological deficits; and (2) Severity of brain injury and neurological deficits after tMCAO is inversely related to the duration of isoflurane
+    anesthesia: e.g., in our study, a 90min isoflurane anesthesia nearly completely protected brain tissues from tMCAO-induced injury and thus, would
+    be expected to obscure the effects of stroke treatments in pre-clinical trials. To elevate transparency, rigor and reproducibility of stroke
+    research and minimize undesirable effects of isoflurane on the outcome of novel drug testing, we propose to monitor, minimize and standardize
+    isoflurane anesthesia in experimental surgeries and make anesthesia duration a required reportable parameter in pre-clinical studies.
+    Specifically, we propose to adopt 20-30min as an optimal anesthesia duration that both minimizes neuroprotective effects of isoflurane and permits
+    a successful completion of surgical procedures in a suture tMCAO model of ischemic stroke in rodents. As the mechanisms and neuroprotective,
+    metabolic and immune effects of general anesthesia are not fully understood, the results of this study cannot be blindly generalized to other
+    anesthetics, animal species and experimental models.
+
+### R01092 | 2017 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Salvianolic acids enhance cerebral angiogenesis and neurological recovery by activating JAK2/STAT3 signaling pathway after ischemic stroke in
+    mice.
+AB: Post-stroke angiogenesis facilitates neurovascular remodeling process and promotes neurological recovery. Proangiogenic effects of Salvianolic
+    acids (Sals) have been reported in various ischemic disorders. However, the underlying mechanisms are still poorly understood. Previous studies of
+    our laboratory have demonstrated that activating Janus kinase 2/signal transducer and activator of transcription 3 (JAK2/STAT3) signaling pathway
+    is involved in the protection against cerebral ischemia/reperfusion injury. In this study, we investigated the impacts of Sals on angiogenesis and
+    long-term neurological recovery after ischemic stroke as well as the potential mechanisms. Male mice subjected to permanent distal middle cerebral
+    artery occlusion were administrated with Sals, 5-bromo-2'-deoxyuridine, and JAK2 inhibitor AG490 once daily from day 1 to day 14 after distal
+    middle cerebral artery occlusion. Compared with the control group, Sals treatment significantly improved neurological recovery at day 14 and 28
+    after ischemic stroke. Sals enhanced post-stroke angiogenesis, pericytes and astrocytic endfeet covered ratio in the peri-infarct area. The
+    JAK2/STAT3 signaling pathway was activated by Sals in the angiogenesis process, and inhibition of JAK2/STAT3 signaling blocked the effects of Sals
+    on post-stroke angiogenesis and neurological recovery as well as abolished the mediation of proangiogenic factors. In summary, these data suggest
+    that Sals administration enhances cerebral angiogenesis and promotes neurological recovery after ischemic stroke, mediated by the activation of
+    JAK2/STAT3 signaling pathway.
+
+### R01093 | 2017 | Journal Article | Lang: English
+TI: Neuroprotection by Propofol Post-Conditioning: Focus on PKMζ/KCC2 Pathway Activity.
+AB: Critical and major operations are often accompanied by brain ischemic complications. Previous studies found that propofol post-conditioning
+    provided neuroprotective functions through upregulating the expression of potassium chloride cotransporter 2 (KCC2) in gamma-aminobutyric acid
+    (GABA) interneurons. Membrane expression and phosphorylation represents KCC2 activity, which were modulated by a protein kinase C (PKC)-dependent
+    mechanism. However, the role of propofol in increasing KCC2 phosphorylation and the involvement of protein kinase Mζ (PKMζ), a major subtype of
+    PKC, in the KCC2 pathway remained unclear. In this study, we established middle cerebral artery occlusion model in rats to evaluate the long-term
+    recovery of brain functions using behavioral experiments. KCC2 and PKMζ were assessed via western blot. We used the selective inhibitor, zeta
+    inhibitory peptide (ZIP), to investigate the relationship between KCC2 and PKMζ. Intracellular chloride concentration in the hippocampal CA1 area
+    was measured to determine KCC2 activity. We found that propofol, infused at a speed of 20 mg kg-1 h-1 for 2 h at the onset of reperfusion,
+    improved neurological deficits and cognitive dysfunction following ischemia/reperfusion injury. PKMζ expression was significantly upregulated,
+    which improved KCC2 membrane expression and phosphorylation in the ischemic hippocampal CA1 area, and these effects could last up to 28 days. But
+    ZIP inhibited this process. Ultimately, we showed that propofol increased KCC2 phosphorylation and PKMζ was the upstream of KCC2. Propofol led to
+    long-term recovery of brain functions by upregulating the activity of the PKMζ/KCC2 pathway.
+
+### R01094 | 2017 | English Abstract Journal Article | Lang: Chinese
+TI: [Yiqihuoxue prescription promotes nerve regeneration by miR-124-mediated regulation of Wnt signaling in rats].
+AB: OBJECTIVE:  To investigate the effect of Yiqihuoxue prescription (NLXT) on nerve regeneration in MCAO-R rat models of qi deficiency and blood
+    stasis syndrome and explore the underlying mechanisms. METHODS:  The rats were randomized into 4 groups, namely the control group, model group,
+    NLXT group and TXL group. The rats in NLXT group and TXL group were treated with gavage of NLXT and TXL solutions, respectively. The NFDS, QDSS
+    and BSSS of the rats were evaluated. The regional cerebral blood flow (rCBF) were dynamically monitored with laser Doppler scanning, and the
+    volume of cerebral infarction was detected with TTC-dye; the expression levels of nestin and BrdU were assayed with immunohistochemistry and
+    mmunofluorescent staining. The expressions of miRNA-124, Wnt3a, GSK3β and β-catenin in the rat brain tissue were detected with PCR or Western
+    blotting. RESULTS:  NLXT and TXL both improved the neurological functions of the model rats, reduced NFDS, QDSS, and BSSS scores, decreased the
+    volume of cerebral infarction, and promoted the recovery of the rCBF (P<0.01). Nestin and BrdU expression levels were significantly increased in
+    the rat brain tissue in NLXT group and TXL group. NLXT significantly inhibited high expressions of miRNA-124 and Wnt3a in response to stress, and
+    increased β-catenin expression level (P<0.01). NLXT and TXL produced no obvious effect on GSK3β expression in the model rats (P>0.05). CONCLUSION:
+    NLXT can activate Wnt signaling by affecting miRNA-124 expression to offer neuroprotection and promote nerve regeneration in rats with cerebral
+    ischemia with qi deficiency and blood stasis syndrome.
+
+### R01095 | 2017 | Journal Article | Lang: Chinese
+TI: [Mechanism of treatment effect of Huanglian-Huangqin herb pairs on cerebral ischemia rats based on metabolomic approach].
+AB: The metabolic effect of Huanglian-Huangqin herb pairs on cerebral ischemia rats was studied by using metabolomic method. The rat model of ischemia
+    reperfusion injury induced by introduction of transient middle cerebral artery occlusion (MCAO) followed by reperfusion. Ultra high performance
+    liquid chromatography-series four pole time of flight mass spectrometry method（UPLC-Q-TOF/MS）, Markerlynx software, and principal component
+    analysis and partial least-squares discriminant analysis were used to analyze the different endogenous metabolites among the urine samples of sham
+    rats, cerebral ischemia model rats, Huanglian groups (HL), Huangqin groups (HQ) and Huanglian-Huangqin herb pairs groups (LQ) was achieved,
+    combined with accurate information about the endogenous metabolites level and secondary fragment ions, retrieval and identification of possible
+    biological markers, metabolic pathway which build in MetPA database. The 20 potential biomarkers were found in the urine of rats with cerebral
+    ischemia, which mainly involved in the neurotransmitter regulation, amino acid metabolism, energy metabolism, lipid metabolism and so on. Those
+    metabolic pathways were disturbed in cerebral ischemia model rats, the principal component analysis showed that the normal and cerebral ischemia
+    model is clearly distinguished, and the compound can be given to the normal state of change after HL, HQ, LQ administration. This study index the
+    interpretation of cerebral ischemia rat metabolism group and mechanism, the embodiment of metabonomics can reflect the physiological and metabolic
+    state, which can better reflect the traditional Chinese medicine as a whole view, system view and the features of multi ingredient synergistic or
+    antagonistic effects.
+
+### R01096 | 2017 | Journal Article | Lang: English
+TI: Repetitive Transcranial Magnetic Stimulation Ameliorates Cognitive Impairment by Enhancing Neurogenesis and Suppressing Apoptosis in the
+    Hippocampus in Rats with Ischemic Stroke.
+AB: Cognitive impairment is a serious mental deficit caused by stroke that can severely affect the quality of a survivor's life. Repetitive
+    transcranial magnetic stimulation (rTMS) is a well-known rehabilitation modality that has been reported to exert neuroprotective effects after
+    cerebral ischemic injury. In the present study, we evaluated the therapeutic efficacy of rTMS against post-stroke cognitive impairment (PSCI) and
+    investigated the mechanisms underlying its effects in a middle cerebral artery occlusion (MCAO) rat model. The results showed that rTMS
+    ameliorated cognitive deficits and tended to reduce the sizes of cerebral lesions. In addition, rTMS significantly improved cognitive function via
+    a mechanism involving increased neurogenesis and decreased apoptosis in the ipsilateral hippocampus. Moreover, brain-derived neurotrophic factor
+    (BDNF) and its receptor, tropomyosin-related kinase B (TrkB), were clearly upregulated in ischemic hippocampi after treatment with rTMS.
+    Additionally, further studies demonstrated that rTMS markedly enhanced the expression of the apoptosis-related B cell lymphoma/leukemia gene 2
+    (Bcl-2) and decreased the expression of the Bcl-2-associated protein X (Bax) and the number of TUNEL-positive cells in the ischemic hippocampus.
+    Both protein levels and mRNA levels were investigated. Our findings suggest that after ischemic stroke, treatment with rTMS promoted the
+    functional recovery of cognitive impairments by inhibiting apoptosis and enhancing neurogenesis in the hippocampus and that this mechanism might
+    be mediated by the BDNF signaling pathway.
+
+### R01097 | 2017 | Journal Article | Lang: English
+TI: Pharmacokinetic and metabolomic analyses of the neuroprotective effects of salvianolic acid A in a rat ischemic stroke model.
+AB: Salvianolic acid A (SAA), a water-soluble phenolic acid isolated from the root of Dan Shen, displays distinct antioxidant activity and
+    effectiveness in protection against cerebral ischemia/reperfusion (I/R) damage. However, whether SAA can enter the central nervous system and
+    exert its protective effects by directly targeting brain tissue remains unclear. In this study, we evaluated the cerebral protection of SAA in
+    rats subjected to transient middle cerebral artery occlusion (tMCAO) followed by reperfusion. The rats were treated with SAA (5, 10 mg/kg, iv)
+    when the reperfusion was performed. SAA administration significantly decreased cerebral infarct area and the brain water content, attenuated the
+    neurological deficit and pathology, and enhanced the anti-inflammatory and antioxidant capacity in tMCAO rats. The concentration of SAA in the
+    plasma and brain was detected using LC-MS/MS. A pharmacokinetic study revealed that the circulatory system exposure to SAA was equivalent in the
+    sham controls and I/R rats, but the brain exposure to SAA was significantly higher in the I/R rats than in the sham controls (fold change of
+    9.17), suggesting that the enhanced exposure to SAA contributed to its cerebral protective effect. Using a GC/MS-based metabolomic platform,
+    metabolites in the serum and brain tissue were extracted and profiled. According to the metabolomic pattern of the tissue data, SAA administration
+    significantly modulated the I/R-caused perturbation of metabolism in the brain to a greater extent than that in the serum, demonstrating that SAA
+    worked at the brain tissue level rather than the whole circulation system. In conclusion, a larger amount of SAA enters the central nervous system
+    in ischemia/reperfusion rats to facilitate its protective and regulatory effects on the perturbed metabolism.
+
+### R01098 | 2017 | Journal Article | Lang: English
+TI: Enriched housing promotes post-stroke functional recovery through astrocytic HMGB1-IL-6-mediated angiogenesis.
+AB: Enriched environment (EE) is shown to promote angiogenesis, neurogenesis and functional recovery after ischemic stroke. However, the underlying
+    mechanisms remain unclear. C57BL/6 mice underwent middle cerebral artery occlusion (60 min) followed by reperfusion, after which mice were housed
+    in either standard environment (SE) or EE. Here we found that post-ischemic EE exhibited decreased depression and anxiety-like behavior, and
+    promoted angiogenesis and functional recovery compared to SE mice. EE mice treated with high-mobility group box-1 (HMGB1) inhibitor glycyrrhizin
+    had an increased post-stroke depression and anxiety-like behavior, and the angiogenesis and functional recovery were decreased. HMGB1 and
+    interleukin-6 (IL-6) expression in astrocyte were increased in EE mice. EE mice treated with glycyrrhizin decreased, whereas EE mice treated with
+    recombinant HMGB1 (rHMGB1) increased the levels of IL-6 and p-AKT. Blockade of IL-6 with anti-IL-6-neutralizing antibody in EE mice attenuated
+    EE-mediated angiogenesis and functional recovery. Furthermore, our in vitro data revealed that in primary astrocyte cultures rHMGB1 promoted the
+    expression of IL-6 in activated astrocytes. PI3K/AKT signaling pathway was involved in HMGB1-mediated expression of astrocytic IL-6. Thus, our
+    results reveal a previously uncharacterized property of HMGB1/IL-6 signaling pathway in EE-mediated angiogenesis and functional recovery after
+    ischemic stroke.
+
+### R01099 | 2017 | Journal Article | Lang: English
+TI: Nrf2 inhibits NLRP3 inflammasome activation through regulating Trx1/TXNIP complex in cerebral ischemia reperfusion injury.
+AB: The nod-like receptor protein 3 (NLRP3) inflammasome has a critical role in inflammation damage in ischemic injury, and the activation of the
+    inflammasome is closely related to the interaction with thioredoxin interacting protein (TXNIP), which dissociates from the thioredoxin1
+    (Trx1)/TXNIP complex under oxidative stress. However, the negative regulator of NLRP3 inflammasome activation has not been fully investigated.
+    Nuclear factor erythroid 2-related factor 2 (Nrf2) takes on a critical part in the antioxidant stress system, that controls the driven genes of
+    antioxidant response element (ARE). Activate Nrf2 could inhibit the activation of NLRP3 inflammasome in acute liver injury and severe lupus
+    nephritis. We aimed to explore the protective effect of Nrf2 in inhibiting the NLPR3 inflammasome formulation through the Trx1/TXNIP complex in
+    cerebral ischemia reperfusion (cerebral I/R) injury. Middle cerebral artery occlusion/reperfusion (MCAO/R) model was used to imitate ischemic
+    insult. Nrf2 was activated by tert-butylhydroquinone (tBHQ) intraperitoneally (i.p.) injection (16.7mg/kg), Nrf2,Trx1 and NLRP3 siRNAs were
+    infused into the left paracele (12μl per rat), protein and mRNA levels were assessed by Western blot, qRT-PCR. ELISA was used for IL-1β and IL-18
+    activity measurements. After upregulating Nrf2, the expression of TXNIP in cytoplasm, NLRP3 inflammasome, and downstream factors caspase-1, IL-18,
+    and IL-1β were significantly reduced, and Nrf2 knockdown yielded the opposite results. Trx1 knockdown produced the same effect of Nrf2 inhibition
+    and the protective effect of Nrf2 was mostly abolished. Our results suggested that Nrf2 acted as a protective regulator against NLRP3 inflammasome
+    activation by regulating the Trx1/TXNIP complex, which could possibly represent an innovative insight into the treatment of ischemia and
+    reperfusion injury.
+
+### R01100 | 2017 | Journal Article | Lang: English
+TI: Neural differentiation of human Wharton's jelly-derived mesenchymal stem cells improves the recovery of neurological function after
+    transplantation in ischemic stroke rats.
+AB: Human Wharton's jelly-derived mesenchymal stem cells (hWJ-MSCs) have excellent proliferative ability, differentiation ability, low immunogenicity,
+    and can be easily obtained. However, there are few studies on their application in the treatment of ischemic stroke, therefore their therapeutic
+    effect requires further verification. In this study, hWJ-MSCs were transplanted into an ischemic stroke rat model via the tail vein 48 hours after
+    transient middle cerebral artery occlusion. After 4 weeks, neurological functions of the rats implanted with hWJ-MSCs were significantly
+    recovered. Furthermore, many hWJ-MSCs homed to the ischemic frontal cortex whereby they differentiated into neuron-like cells at this region.
+    These results confirm that hWJ-MSCs transplanted into the ischemic stroke rat can differentiate into neuron-like cells to improve rat neurological
+    function and behavior.
+
+### R01101 | 2017 | Journal Article | Lang: English
+TI: Hyperforin protects against acute cerebral ischemic injury through inhibition of interleukin-17A-mediated microglial activation.
+AB: Hyperforin, a pharmacologically active component of the medicinal plant Hypericum perforatum (St. John's wort), has been shown to be
+    neuroprotective against acute ischemic stroke. However, the underlying mechanisms are still unclear and need to be fully elucidated. C57BL/6
+    wildtype (WT) mice or interleukin (IL)-17A knock-out mice were subjected to middle cerebral artery occlusion (60min) followed by reperfusion for
+    72h. Hyperforin (0.5μg) was injected slowly into the right ventricle of WT mice 1, 24 and 48h after middle cerebral artery occlusion (MCAO) onset.
+    Here, we found that hyperforin treatment decreased the mRNA and protein expression of IL-17A at 72h after MCAO onset. Hyperforin reduced infarct
+    volumes and increased neurologic scores accompanied by a decrease in microglial activation and a shift from M1 to M2 phenotypes in the
+    peri-infarct striatum. Furthermore, we revealed that IL-17A was essential to the microglial activation in the acute phase of ischemic stroke.
+    IL-17A knock-out (il-17a-/-) or anti-IL-17 A monoclonal antibody treatment markedly decreased the microglial activation and induced a shift from
+    M1 to M2 phenotypes of activated microglia. In addition, treatment with recombinant mouse IL-17A abolished the protective effects of hyperforin on
+    acute ischemic brain injury, attenuated the inhibitory effects of hyperforin on the microglial activation, and inhibited the enhanced shift from
+    M1 to M2 phenotypes mediated by hyperforin. In conclusion, our results clearly showed that hyperforin could protect against acute cerebral
+    ischemic injury through inhibition of interleukin-17A-mediated microglial activation and polarization of microglia to M2 phenotype.
+
+### R01102 | 2017 | Journal Article | Lang: English
+TI: The prolyl 4-hydroxylase inhibitor GSK360A decreases post-stroke brain injury and sensory, motor, and cognitive behavioral deficits.
+AB: There is interest in pharmacologic preconditioning for end-organ protection by targeting the HIF system. This can be accomplished by inhibition of
+    prolyl 4-hydroxylase (PHD). GSK360A is an orally active PHD inhibitor that has been previously shown to protect the failing heart. We hypothesized
+    that PHD inhibition can also protect the brain from injuries and resulting behavioral deficits that can occur as a result of surgery. Thus, our
+    goal was to investigate the effect of pre-stroke surgery brain protection using a verified GSK360A PHD inhibition paradigm on post-stroke surgery
+    outcomes. Vehicle or an established protective dose (30 mg/kg, p.o.) of GSK360A was administered to male Sprague-Dawley rats. Initially, GSK360A
+    pharmacokinetics and organ distribution were determined, and then PHD-HIF pharmacodynamic markers were measured (i.e., to validate the
+    pharmacological effects of the GSK360A administration regimen). Results obtained using this validated PHD dose-regimen indicated significant
+    improvement by GSK360A (30mg/kg); administered at 18 and 5 hours prior to transient middle cerebral artery occlusion (stroke). GSK360A exposure
+    and plasma, kidney and brain HIF-PHD pharmacodynamics endpoints (e.g., erythropoietin; EPO and Vascular Endothelial Growth Factor; VEGF) were
+    measured. GSK360A provided rapid exposure in plasma (7734 ng/ml), kidney (45-52% of plasma level) and brain (1-4% of plasma level), and increased
+    kidney EPO mRNA (80-fold) and brain VEGF mRNA (2-fold). We also observed that GSK360A increased plasma EPO (300-fold) and VEGF (2-fold). Further
+    assessments indicated that GSK360A reduced post-stroke surgery neurological deficits (47-64%), cognitive dysfunction (60-75%) and brain infarction
+    (30%) 4 weeks later. Thus, PHD inhibition using GSK360A pretreatment produced long-term post-stroke brain protection and improved behavioral
+    functioning. These data support PHD inhibition, specifically by GSK360A, as a potential strategy for pre-surgical use to reduce brain injury and
+    functional decline due to surgery-related cerebral injury.
+
+### R01103 | 2017 | Journal Article | Lang: English
+TI: Temporal remodeling of pial collaterals and functional deficits in a murine model of ischemic stroke.
+AB: BACKGROUND:  Leptomeningeal anastomoses play a critical role in regulating reperfusion following cerebrovascular obstruction; however, methods to
+    evaluate their temporospatial remodeling remains under investigation. NEW METHOD:  We combined arteriole-specific vessel painting with
+    histological evaluation to assess the density and diameter of inter-collateral vessels between the middle cerebral artery and anterior cerebral
+    artery (MCA-ACA) or posterior cerebral artery (MCA-PCA) in a murine model of permanent middle cerebral artery occlusion (pMCAO). RESULTS:  While
+    the overall density was not influenced by pMCAO, the size of MCA-ACA and MCA-PCA vessels had significantly increased 2days post-pMCAO and peaked
+    by 4days compared to the un-injured hemisphere. Using a combination of vessel painting and immunofluorescence, we uniquely observed an induction
+    of cellular division and a remodeling of the smooth muscle cells within the collateral niche following post-pMCAO on whole mount tissue sections.
+    Vessel painting was also applied to pMCAO-injured Cx3cr1GFP mice, in order to identify the spatial relationship between Cx3cr1-positive
+    peripheral-derived monocyte/macrophages and the vessel painted collaterals. Our histological findings were supplemented with analysis of cerebral
+    blood flow using laser Doppler imaging and behavioral changes following pMCAO. COMPARISON WITH EXISTING METHODS:  Compared to polyurethane and
+    latex methods for collateral labeling, this new method provides detailed cell-type specific analysis within the collateral niche at the
+    microscopic level, which has previously been unavailable. CONCLUSIONS:  This simple and reproducible combination of techniques is the first to
+    dissect the temporospatial remodeling of pial collateral arterioles. The method will advance investigations into the underlying mechanisms
+    governing the intricate processes of arteriogenesis.
+
+### R01104 | 2017 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Effects of ticagrelor in a mouse model of ischemic stroke.
+AB: Ticagrelor is a direct acting and reversibly binding P2Y12 antagonist approved for the prevention of thromboembolic events. Its potential benefits
+    in ischemic stroke have not been investigated sufficiently. Mice were subjected to 2 hours of transient middle cerebral artery occlusion (MCAO).
+    Mice were orally treated with ticagrelor (10 or 30 mg/kg), aspirin (60 mg/kg), or vehicle at 3 and 24 hours before MCAO and 0 and 6 hours after
+    reperfusion. The infarct volume and neurological deficits 22 hours after reperfusion were evaluated. Cerebral blood flow (CBF) within 24 hours
+    after MCAO was monitored. We performed western blotting and in vitro analysis using oxygen-glucose deprivation (OGD) stress in human brain
+    microvessel endothelial cells (HBMVECs) to investigate the protective effects of ticagrelor. Ticagrelor (30 mg/kg) improved neurological deficits,
+    reduced the infarct volume, and improved CBF. It promoted the phosphorylation of endothelial nitric oxide synthase (eNOS) and extracellular
+    signal-regulated kinase 1/2 (ERK1/2) during the early phase after reperfusion. Increased phosphorylation of eNOS and ERK1/2 were also observed in
+    HBMVECs after OGD stress. Ticagrelor attenuate ischemia reperfusion injury possibly via phosphorylation of eNOS and ERK1/2 in endothelial cells.
+    This suggests that ticagrelor has neuroprotective effects via mechanisms other than its antiplatelet action.
+
+### R01105 | 2017 | Journal Article | Lang: English
+TI: Effects of crenolanib, a nonselective inhibitor of PDGFR, in a mouse model of transient middle cerebral artery occlusion.
+AB: Neurogenesis in the subventricular zone (SVZ) plays a vital role in neurologic recovery after stroke. However, only a small fraction of newly
+    generated neuroblasts from the SVZ will survive long-term. Successful migration and survival of neuroblasts requires angiogenesis, lesion-derived
+    chemo-attractants, and appropriate local microenvironments, which are partly regulated by the platelet-derived growth factor receptor (PDGFR)
+    signaling pathway. In this study, we investigated the effects of PDGFR inhibition in a mouse model of transient middle cerebral artery occlusion
+    (MCAO). We blocked the pathway using a nonselective PDGFR inhibitor, crenolanib, during the acute post-MCAO phase (days 1-3) or during the
+    sub-acute phase (days 7-9). Downregulating the PDGFR signaling pathway with crenolanib from day 1 to day 3 after MCAO significantly decreased the
+    migration of neuroblasts from the SVZ to the peri-infarct region, decreased angiogenesis, and lowered expression of vascular endothelial growth
+    factor, stromal cell-derived factor-1, and monocyte chemotactic protein-1. Downregulation of the PDGFR signaling pathway on days 7-9 with
+    crenolanib significantly increased apoptosis of the neuroblasts that had migrated to the peri-infarct region, increased the number of activated
+    microglia, and decreased the expression of brain-derived neurotrophic factor, neurotrophin-3, and interleukin-10. Crenolanib treatment increased
+    the apoptosis of pericytes and decreased the pericyte/vascular coverage, but had no effects on apoptosis of astrocytes. We conclude that the PDGFR
+    signaling pathway plays a vital role in the SVZ neurogenesis after stroke. It can also affect angiogenesis, lesion-derived chemo-attractants, and
+    the local microenvironment, which are all important to stroke-induced neurogenesis.
+
+### R01106 | 2017 | Journal Article Research Support, Non-U.S. Gov't | Lang: English
+TI: Neuronal Rho GTPase Rac1 elimination confers neuroprotection in a mouse model of permanent ischemic stroke.
+AB: The Rho GTPase Rac1 is a multifunctional protein involved in distinct pathways ranging from development to pathology. The aim of the present study
+    was to unravel the contribution of neuronal Rac1 in regulating the response to brain injury induced by permanent focal cerebral ischemia (pMCAO).
+    Our results show that pMCAO significantly increased total Rac1 levels in wild type mice, mainly through rising nuclear Rac1, while a reduction in
+    Rac1 activation was observed. Such changes preceded cell death induced by excitotoxic stress. Pharmacological inhibition of Rac1 in primary
+    neuronal cortical cells prevented the increase in oxidative stress induced after overactivation of glutamate receptors. However, this was not
+    sufficient to prevent the associated neuronal cell death. In contrast, RNAi-mediated knock down of Rac1 in primary cortical neurons prevented cell
+    death elicited by glutamate excitotoxicity and decreased the activity of NADPH oxidase. To test whether in vivo down regulation of neuronal Rac1
+    was neuroprotective after pMCAO, we used tamoxifen-inducible neuron-specific conditional Rac1-knockout mice. We observed a significant 50%
+    decrease in brain infarct volume of knockout mice and a concomitant increase in HIF-1α expression compared to littermate control mice,
+    demonstrating that ablation of Rac1 in neurons is neuroprotective. Transmission electron microscopy performed in the ischemic brain showed that
+    lysosomes in the infarct of Rac1- knockout mice were preserved at similar levels to those of non-infarcted tissue, while littermate mice displayed
+    a decrease in the number of lysosomes, further corroborating the notion that Rac1 ablation in neurons is neuroprotective. Our results demonstrate
+    that Rac1 plays important roles in the ischemic pathological cascade and that modulation of its levels is of therapeutic interest.
+
+### R01107 | 2017 | Journal Article | Lang: English
+TI: (-)-Phenserine inhibits neuronal apoptosis following ischemia/reperfusion injury.
+AB: Stroke commonly leads to adult disability and death worldwide. Its major symptoms are spastic hemiplegia and discordant motion, consequent to
+    neuronal cell death induced by brain vessel occlusion. Acetylcholinesterase (AChE) is upregulated and allied with inflammation and apoptosis after
+    stroke. Recent studies suggest that AChE inhibition ameliorates ischemia-reperfusion injury and has neuroprotective properties. (-)-Phenserine, a
+    reversible AChE inhibitor, has a broad range of actions independent of its AChE properties, including neuroprotective ones. However, its
+    protective effects and detailed mechanism of action in the rat middle cerebral artery occlusion model (MCAO) remain to be elucidated. This study
+    investigated the therapeutic effects of (-)-phenserine for stroke in the rat focal cerebral ischemia model and oxygen-glucose
+    deprivation/reperfusion (OGD/RP) damage model in SH-SY5Y neuronal cultures. (-)-Phenserine mitigated OGD/PR-induced SH-SY5Y cell death, providing
+    an inverted U-shaped dose-response relationship between concentration and survival. In MCAO challenged rats, (-)-phenserine reduced infarction
+    volume, cell death and improved body asymmetry, a behavioral measure of stoke impact. In both cellular and animal studies, (-)-phenserine elevated
+    brain-derived neurotrophic factor (BDNF) and B-cell lymphoma 2 (Bcl-2) levels, and decreased activated-caspase 3, amyloid precursor protein (APP)
+    and glial fibrillary acidic protein (GFAP) expression, potentially mediated through the ERK-1/2 signaling pathway. These actions mitigated
+    neuronal apoptosis in the stroke penumbra, and decreased matrix metallopeptidase-9 (MMP-9) expression. In synopsis, (-)-phenserine significantly
+    reduced neuronal damage induced by ischemia/reperfusion injury in a rat model of MCAO and cellular model of OGD/RP, demonstrating that its
+    anti-apoptotic/neuroprotective/neurotrophic cholinergic and non-cholinergic properties warrant further evaluation in conditions of brain injury.
+
+### R01108 | 2017 | Journal Article | Lang: English
+TI: Effects of sevoflurane on rats with ischemic brain injury and the role of the TREK-1 channel.
+AB: The purpose of this investigation was to determine the effects of sevoflurane on rats with ischemic brain injury and to determine the potential
+    role of the TREK-1 channel in this process. Normal rats were randomly divided into three groups: Sham operation, sevoflurane anesthesia or chloral
+    hydrate anesthesia group, an additional group of TREK-1 knockout rats were also studied. Semi-quantitative PCR and western blot analysis confirmed
+    the lack of TREK-1 expression in the brain of TREK-1 knockout rats. The thread-tie method was used to establish middle cerebral artery occlusion
+    (MCAO) model to induce cerebral ischemic brain injury. All rates were treated for 4 days prior to ischemia (for 2 h) followed by a 24 h
+    reperfusion period. Physiological indexes of rats in each group both prior to and after surgery showed no statistical difference (P>0.05).
+    Neurological function was scored both before (no statistical difference) and after surgery where it was found to be significantly better (lower
+    score) in the sevoflurane anesthesia group than in chloral hydrate anesthesia and TREK-1 knockout groups (P<0.01). The area of cerebral infarction
+    was measured by triphenyl tetrazolium chloride staining and terminal deoxynucleotidyl transferase dUTP nick end labeling (TUNEL) assay to detect
+    the apoptosis of brain cells. TTC staining showed different degrees of cerebral infarction in the various groups; the area of cerebral infarction
+    in sevoflurane anesthesia group was significantly lower than that in chloral hydrate anesthesia and TREK-1 knockout groups (P<0.01). TUNEL assay
+    showed that the number of TUNEL-positive cells was significantly lower in sevoflurane anesthesia group than in TREK-1 knockout and chloral hydrate
+    anesthesia groups (P<0.01). In conclusion, results from this investigation showed that sevoflurane can protect the nerve function of rats with
+    cerebral ischemic brain injury possibly by affecting the expression of proteins involved in the TREK-1 signaling pathway.
+
+### R01109 | 2017 | Journal Article | Lang: English
+TI: Aging Systemic Milieu Impairs Outcome after Ischemic Stroke in Rats.
+AB: Compelling evidence indicates that factors in the blood can profoundly reverse aging-related impairments, as exposure of aged mice to young blood
+    rejuvenates adult stem cell function, improves cognition, and ameliorates cardiac hypertrophy. Systemic factors from mice can also extend the life
+    span of a partner exposed to a lethal treatment or disease. These findings suggest that the systemic milieu of a healthy young partner may be
+    beneficial for an aged organism. However, it is unknown whether a healthy young systemic milieu can improve functional recovery after ischemic
+    stroke. Intraperitoneal administration of young plasma into aged rats after ischemic stroke induced by distal middle cerebral artery occlusion
+    (dMCAO) reduced infarct volume and motor impairment, compared with vehicle group. On the contrary, intraperitoneal administration of plasma from
+    aged rats into young ischemic rats worsened brain injury and motor deficits. Using a proteomic approach, we found that haptoglobin levels were
+    significantly increased in serum of aged rats and that intraperitoneal administration of haptoglobin impaired outcome after ischemic stroke in
+    young rats. Our data suggest that the aging systemic milieu plays a critical role in functional outcome after ischemic stroke.
+
+### R01110 | 2017 | Journal Article | Lang: English
+TI: Neuroprotective effect of safranal, an active ingredient of Crocus sativus , in a rat model of transient cerebral ischemia.
+AB: Safranal is a monoterpene aldehyde found in saffron (Crocus sativus L.) petals. It has been previously reported that safranal has a wide range of
+    activities such as antioxidant and anti-inflammatory effects. In this study, we examined the effect of safranal on brain injuries in a transient
+    model of focal cerebral ischemia. Transient focal cerebral ischemia was induced by middle cerebral artery occlusion for 30 min, followed by 24 h
+    of reperfusion. Safranal in the doses of 72.5 and 145 mg/kg was administered intraperitoneally at 0, 3, and 6 h after reperfusion. Neurobehavioral
+    deficit, infarct volume, hippocampal cell loss and markers of oxidative stress including thiobarbituric acid reactive substances (TBARS), total
+    sulfhydryl (SH) content, and antioxidant capacity (using FRAP assay) were also assessed. The focal cerebral ischemia induced a significant
+    increase in the neurological score, infarct volume and neuronal cell loss in the ipsilateral hippocampal CA1 and CA3 subfields (p < 0.001) and
+    also oxidative stress markers (p < 0.01). Following safranal administration, the total SH content and antioxidant capacity significantly
+    increased, while marked decreases were observed in the neurological score, infarct volume and hippocampal cell loss, as well as TBARS level. This
+    study concluded that safranal had protective effects on ischemic reperfusion injury in the rat model of stroke. Such effects of safranal may have
+    been exerted mainly by suppressing the production of free radicals and increasing antioxidant activity.
+
+### R01111 | 2017 | Journal Article | Lang: English
+TI: α-Lipoic Acid Promotes Neurological Recovery After Ischemic Stroke by Activating the Nrf2/HO-1 Pathway to Attenuate Oxidative Damage.
+AB: BACKGROUND/AIMS:  Alpha-lipoic acid (α-LA) has been demonstrated to be protective against cerebral ischemia injury. Herein, we investigate the
+    neuroprotective effect and underlying mechanisms of α-LA. METHODS:  In vivo study, α-LA was administered intravenously upon reperfusion of
+    transient middle cerebral artery occlusion. Garcia score was used to evaluate neurologic recovery. Infarct volume was examined by TTC staining,
+    and oxidative damage was evaluated by ELISA assay. In an in vitro study, neurons were pretreated with α-LA at different doses and then subjected
+    to OGD. Lentiviral vectors were applied to knockdown nuclear factor-erythroid 2-related factor-2 (Nrf2) or heme oxygenase-1 (HO-1). Cell viability
+    was measured using CCK8. Protein expression was evaluated using western blot, and immunofluorescence staining was assessed. RESULTS:  α-LA
+    significantly reduced the infarct volume, brain edema, and oxidative damage and promoted neurologic recovery in rats. Pretreatment of α-LA caused
+    an obvious increase in cell viability and a decrease in intracellular reactive oxygen species. Western blot analyses and immunofluorescence
+    staining demonstrated a distinct increase in Nrf2 and HO-1 protein expression. Conversely, knockdown of Nrf2 or HO-1 resulted in the
+    down-regulation of HO-1 protein and inhibited the neuroprotective effect of α-LA. CONCLUSION:  α-LA treatment is neuroprotective and promotes
+    functional recovery after ischemic stroke by attenuating oxidative damage, which is partially mediated by the Nrf2/HO-1 pathway.
+
+### R01112 | 2017 | Journal Article | Lang: English
+TI: Stroke-induced chronic systolic dysfunction driven by sympathetic overactivity.
+AB: OBJECTIVE:  Cardiac diseases are established risk factors for ischemic stroke incidence and severity. Conversely, there is increasing evidence
+    that brain ischemia can cause cardiac dysfunction. The mechanisms underlying this neurogenic heart disease are incompletely understood. Although
+    it is established that ischemic stroke is associated with cardiac arrhythmias, myocardial damage, elevated cardiac enzymes, and plasma
+    catecholamines in the acute phase, nothing is known about the delayed consequences of ischemic stroke on cardiovascular function. METHODS:  To
+    determine the long-term cardiac consequences of a focal cerebral ischemia, we subjected young and aged mice to a 30-minute transient middle
+    cerebral artery occlusion and analyzed cardiac function by serial transthoracic echocardiography and hemodynamic measurements up to week 8 after
+    surgery. Finally, animals were treated with metoprolol to evaluate a pharmacologic treatment option to prevent the development of heart failure.
+    RESULTS:  Focal cerebral ischemia induced a long-term cardiac dysfunction with a reduction in left ventricular ejection fraction and an increase
+    in left ventricular volumes; this development was associated with higher peripheral sympathetic activity. Metoprolol treatment prevented the
+    development of chronic cardiac dysfunction by decelerating extracellular cardiac remodeling and inhibiting sympathetic signaling relevant to
+    chronic autonomic dysfunction. INTERPRETATION:  Focal cerebral ischemia in mice leads to the development of chronic systolic dysfunction driven by
+    increased sympathetic activity. If these results can be confirmed in a clinical setting, treating physicians should be attentive to clinical signs
+    of heart failure in every patient after ischemic stroke. Therapeutically, the successful β-blockade with metoprolol in mice could also have future
+    clinical implications. Ann Neurol 2017;82:729-743.
+
+=== END OF BATCH b023 (48 records) ===

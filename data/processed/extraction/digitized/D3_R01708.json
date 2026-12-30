@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01708",
+ "groups": [
+  {
+   "group_id": "R01708_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01708_C10b_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 484,
+    "v0": 10,
+    "p1": 212,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 247,
+   "err_px": 0,
+   "mean": 18.71,
+   "dispersion_value": 10.0,
+   "dispersion_type": "IQR",
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.4,
+   "closer_to": "D1",
+   "why_they_differed": "D1 took whiskers as SD; D2 unread; box plot, whiskers min-max",
+   "note": "Box plot, whiskers = min 7.9 and max 28.3 (extreme points), not SD. Box Q1 10, Q3 20 (IQR 10). Grey line 18.7 read as centre line (median or mean unclear; dot-based median approx 17). SD not derivable; use IQR."
+  }
+ ]
+}

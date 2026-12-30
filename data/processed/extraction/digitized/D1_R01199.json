@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01199",
+ "groups": [
+  {
+   "group_id": "R01199_g01",
+   "figure_id": "Fig 8A",
+   "panel": "A, Trpa1 fl/fl bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01199_8A_D1.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 365,
+    "v0": 0,
+    "p1": 50,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 187,
+   "err_px": 159,
+   "mean": 45.21,
+   "dispersion_value": 7.11,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Hemisphere Infarcted (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; upper error bar only."
+  },
+  {
+   "group_id": "R01199_g02",
+   "figure_id": "Fig 8B",
+   "panel": "B, Vehicle bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01199_8B_D1.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 373,
+    "v0": 0,
+    "p1": 65,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 184,
+   "err_px": 165,
+   "mean": 49.09,
+   "dispersion_value": 4.94,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "Hemisphere Infarcted (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; upper error bar only."
+  }
+ ]
+}

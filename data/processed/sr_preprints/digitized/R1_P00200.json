@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00200",
+ "pass": "R1",
+ "groups": [
+  {
+   "group_id": "P00200_g01",
+   "figure_id": "Fig 1b",
+   "panel": "tMCAO",
+   "image": "data/raw/preprint_figures/P00200_p19.png",
+   "page": 19,
+   "calibration": {
+    "axis": "y",
+    "p0": 751,
+    "v0": 0,
+    "p1": 328,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 623.0,
+   "err_px": 4.5,
+   "dispersion_type": "SEM",
+   "n": 3,
+   "unit": "% infarct size, summed over six slices as a share of the non-ischaemic hemisphere, edema-corrected",
+   "confidence_0_to_1": 0.85,
+   "note": "Programmatic re-reading of the whisker. The first reading of this group was made by eye on an enlarged crop and the D1/D2 comparison showed that method runs long, because the bar's own top outline gets read as part of the whisker. The panel, the control group and the calibration are unchanged from the first reading; only the whisker was measured again, by analysis/93_reread_dispersion.py. Bar x 1682 to 1719, width 38; bar top 623; cap centred on 618.5, 20 px wide over a 8 px stem. Whisker 4.5 px against the 8.0 px of the first reading, 0.5319 against 0.9456 in the panel's own units."
+  }
+ ]
+}

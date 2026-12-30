@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01155",
+ "groups": [
+  {
+   "group_id": "R01155_g01",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01155_D_D1.png",
+   "page": 38,
+   "calibration": {
+    "axis": "y",
+    "p0": 265,
+    "v0": 0,
+    "p1": 35,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 145,
+   "err_px": 127,
+   "mean": 10.43,
+   "dispersion_value": 1.57,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar chart low resolution; legend panel labels (Fig 2 image / Fig 3 legend) partly inconsistent; panel D lesion vol/ipsilateral hemisphere (Nissl/IgG-based), WT bar."
+  },
+  {
+   "group_id": "R01155_g02",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01155_D_D1.png",
+   "page": 38,
+   "calibration": {
+    "axis": "y",
+    "p0": 265,
+    "v0": 0,
+    "p1": 35,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 133,
+   "err_px": 111,
+   "mean": 11.48,
+   "dispersion_value": 1.91,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar chart low resolution; legend panel labels (Fig 2 image / Fig 3 legend) partly inconsistent; panel D lesion vol/ipsilateral hemisphere (Nissl/IgG-based), WT bar."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01203",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly assigned'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Baseline imaging compared, no significant difference; male SHR, 4-5 months."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Individually housed; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'An observer blind to experimental condition performs this volume calculation.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No mortality, but experiments terminated for bleeding are not counted."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "WKY comparison group (n=6) run separately, not part of randomisation."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 7,
+ "notes": "Spontaneously hypertensive rats. No conflict statement in the text file supplied. Laser speckle subset (n=4, 3) unexplained; infarct n complete."
+}

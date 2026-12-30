@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01567",
+ "groups": [
+  {
+   "group_id": "R01567_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01567_B_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 222,
+    "v0": 0,
+    "p1": 20,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 72,
+   "err_px": 58,
+   "mean": 44.55,
+   "dispersion_value": 4.16,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct (area relative to non-ischemic hemisphere)",
+   "confidence_0_to_1": 0.7,
+   "note": "Scramble siRNA bar (blue); low-resolution image; individual points drawn but not resolved."
+  }
+ ]
+}

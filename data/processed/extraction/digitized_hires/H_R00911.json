@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00911",
+ "groups": [
+  {
+   "group_id": "R00911_g01",
+   "figure_id": "Fig 6a,b",
+   "image": "data/raw/pdf_pages/fig_R00911_g01_H.png",
+   "page": 8,
+   "dpi": 600,
+   "calibration": {
+    "p0": 740.5,
+    "v0": 0,
+    "p1": 78,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 156.5,
+   "err_px": 123.5,
+   "mean": 61.71,
+   "dispersion_value": 3.48,
+   "dispersion_type": "SEM (legend: mean±SEM, n=6)",
+   "px_per_errorbar": 33,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Saline bar. Embedded raster, moderately blurry; centre-line convention for bar top (thick ~9 px) and cap (~6 px). Dispersion 3.48 vs previous 3.315 (5% higher)."
+  }
+ ]
+}

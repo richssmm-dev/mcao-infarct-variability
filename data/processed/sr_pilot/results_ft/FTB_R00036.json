@@ -1,0 +1,12 @@
+{
+ "label": "FTB:R00036@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00036",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Methods state Rose Bengal photothrombosis, not MCA occlusion, despite 'dMCAo' label in abstract.",
+   "where": "Materials and Methods, Photothrombotic Stroke Model"
+  }
+ ]
+}

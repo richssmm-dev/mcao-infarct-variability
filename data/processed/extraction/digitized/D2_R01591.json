@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01591",
+ "groups": [
+  {
+   "group_id": "R01591_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01591_f2B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 279.5,
+    "v0": 0,
+    "p1": 69.3,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 129,
+   "err_px": 110.5,
+   "mean": 42.96,
+   "dispersion_value": 5.28,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% hemispheric infarct",
+   "confidence_0_to_1": 0.75,
+   "note": "Group M. Bars look like SD (spread of 6 points), legend says SEM; read as drawn."
+  },
+  {
+   "group_id": "R01591_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01591_f2B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 279.5,
+    "v0": 0,
+    "p1": 69.3,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 142,
+   "err_px": 129,
+   "mean": 39.25,
+   "dispersion_value": 3.71,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% hemispheric infarct",
+   "confidence_0_to_1": 0.75,
+   "note": "Group N. Same SD/SEM caveat."
+  }
+ ]
+}

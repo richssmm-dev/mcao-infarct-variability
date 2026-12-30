@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00024",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Groups defined by genotype; no random selection or surgical order stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male littermates; baseline blood flow and temperature not different between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"All procedures and evaluations were performed by investigators blinded to the genotype\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All procedures and evaluations were performed by investigators blinded to the genotype\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "45 used and 45 evaluated; 30 used and 30 evaluated."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Lesion volume, neurological score, ELISA and cytokine results reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Experiment 1 volume extrapolated from one section; experiment 2 values inconsistent across abstract, text, table."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Control group is IL-6 +/+ littermates. No deaths mentioned despite 2 h occlusion."
+}

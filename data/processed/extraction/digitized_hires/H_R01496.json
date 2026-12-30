@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01496",
+ "groups": [
+  {
+   "group_id": "R01496_g01",
+   "figure_id": "Fig 2B",
+   "image": "fig_R01496_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 329.5,
+    "v0": 30,
+    "p1": 42.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 181,
+   "err_px": 21,
+   "mean": 40.35,
+   "dispersion_value": 1.46,
+   "dispersion_type": "error bar (SD/SEM not stated; upper only)",
+   "px_per_errorbar": 21,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Upward-only cap; read to cap centre (160 px). Outer cap edge (156 px) would give 1.74. Mean = bar top edge (181 px)."
+  }
+ ]
+}

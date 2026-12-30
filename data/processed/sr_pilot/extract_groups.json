@@ -1,0 +1,452 @@
+{
+ "X01": {
+  "articles": [
+   {
+    "id": "R00002",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00002_PMC9800254.txt"
+   },
+   {
+    "id": "R00007",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00007_PMC11246610.txt"
+   },
+   {
+    "id": "R00008",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00008_PMC2872862.txt"
+   },
+   {
+    "id": "R00010",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00010_PMC10527786.txt"
+   },
+   {
+    "id": "R00014",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00014_PMC11017955.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/X01.json"
+ },
+ "Y01": {
+  "articles": [
+   {
+    "id": "R00002",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00002_PMC9800254.txt"
+   },
+   {
+    "id": "R00007",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00007_PMC11246610.txt"
+   },
+   {
+    "id": "R00008",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00008_PMC2872862.txt"
+   },
+   {
+    "id": "R00010",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00010_PMC10527786.txt"
+   },
+   {
+    "id": "R00014",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00014_PMC11017955.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/Y01.json"
+ },
+ "X02": {
+  "articles": [
+   {
+    "id": "R00025",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00025_PMC11720997.txt"
+   },
+   {
+    "id": "R00026",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00026_PMC11094947.txt"
+   },
+   {
+    "id": "R00027",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00027_PMC4146175.txt"
+   },
+   {
+    "id": "R00032",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00032_PMC8945978.txt"
+   },
+   {
+    "id": "R00033",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00033_PMC6257775.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/X02.json"
+ },
+ "Y02": {
+  "articles": [
+   {
+    "id": "R00025",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00025_PMC11720997.txt"
+   },
+   {
+    "id": "R00026",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00026_PMC11094947.txt"
+   },
+   {
+    "id": "R00027",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00027_PMC4146175.txt"
+   },
+   {
+    "id": "R00032",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00032_PMC8945978.txt"
+   },
+   {
+    "id": "R00033",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00033_PMC6257775.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/Y02.json"
+ },
+ "X03": {
+  "articles": [
+   {
+    "id": "R00034",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00034_PMC9271312.txt"
+   },
+   {
+    "id": "R00038",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00038_PMC12134340.txt"
+   },
+   {
+    "id": "R00046",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00046_PMC3896417.txt"
+   },
+   {
+    "id": "R00065",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00065_PMC6282486.txt"
+   },
+   {
+    "id": "R00070",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00070_PMC9427317.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/X03.json"
+ },
+ "Y03": {
+  "articles": [
+   {
+    "id": "R00034",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00034_PMC9271312.txt"
+   },
+   {
+    "id": "R00038",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00038_PMC12134340.txt"
+   },
+   {
+    "id": "R00046",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00046_PMC3896417.txt"
+   },
+   {
+    "id": "R00065",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00065_PMC6282486.txt"
+   },
+   {
+    "id": "R00070",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00070_PMC9427317.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/Y03.json"
+ },
+ "X04": {
+  "articles": [
+   {
+    "id": "R00074",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00074_PMC12010981.txt"
+   },
+   {
+    "id": "R00076",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00076_PMC11460776.txt"
+   },
+   {
+    "id": "R00077",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00077_PMC5461720.txt"
+   },
+   {
+    "id": "R00082",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00082_PMC7804913.txt"
+   },
+   {
+    "id": "R00091",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00091_PMC9790097.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/X04.json"
+ },
+ "Y04": {
+  "articles": [
+   {
+    "id": "R00074",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00074_PMC12010981.txt"
+   },
+   {
+    "id": "R00076",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00076_PMC11460776.txt"
+   },
+   {
+    "id": "R00077",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00077_PMC5461720.txt"
+   },
+   {
+    "id": "R00082",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00082_PMC7804913.txt"
+   },
+   {
+    "id": "R00091",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00091_PMC9790097.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/Y04.json"
+ },
+ "X05": {
+  "articles": [
+   {
+    "id": "R00096",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00096_PMC12104562.txt"
+   },
+   {
+    "id": "R00097",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00097_PMC10125764.txt"
+   },
+   {
+    "id": "R00098",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00098_PMC6790016.txt"
+   },
+   {
+    "id": "R00106",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00106_PMC8717804.txt"
+   },
+   {
+    "id": "R00110",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00110_PMC4839545.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/X05.json"
+ },
+ "Y05": {
+  "articles": [
+   {
+    "id": "R00096",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00096_PMC12104562.txt"
+   },
+   {
+    "id": "R00097",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00097_PMC10125764.txt"
+   },
+   {
+    "id": "R00098",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00098_PMC6790016.txt"
+   },
+   {
+    "id": "R00106",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00106_PMC8717804.txt"
+   },
+   {
+    "id": "R00110",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00110_PMC4839545.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/Y05.json"
+ },
+ "X06": {
+  "articles": [
+   {
+    "id": "R00118",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00118_PMC4132215.txt"
+   },
+   {
+    "id": "R00122",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00122_PMC7171187.txt"
+   },
+   {
+    "id": "R00141",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00141_PMC9313355.txt"
+   },
+   {
+    "id": "R00144",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00144_PMC3884213.txt"
+   },
+   {
+    "id": "R00153",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00153_PMC10284816.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/X06.json"
+ },
+ "Y06": {
+  "articles": [
+   {
+    "id": "R00118",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00118_PMC4132215.txt"
+   },
+   {
+    "id": "R00122",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00122_PMC7171187.txt"
+   },
+   {
+    "id": "R00141",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00141_PMC9313355.txt"
+   },
+   {
+    "id": "R00144",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00144_PMC3884213.txt"
+   },
+   {
+    "id": "R00153",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00153_PMC10284816.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/Y06.json"
+ },
+ "X07": {
+  "articles": [
+   {
+    "id": "R00166",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00166_PMC11417465.txt"
+   },
+   {
+    "id": "R00175",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00175_PMC7029732.txt"
+   },
+   {
+    "id": "R00177",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00177_PMC12170639.txt"
+   },
+   {
+    "id": "R00178",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00178_PMC9424180.txt"
+   },
+   {
+    "id": "R00179",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00179_PMC7045811.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/X07.json"
+ },
+ "Y07": {
+  "articles": [
+   {
+    "id": "R00166",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00166_PMC11417465.txt"
+   },
+   {
+    "id": "R00175",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00175_PMC7029732.txt"
+   },
+   {
+    "id": "R00177",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00177_PMC12170639.txt"
+   },
+   {
+    "id": "R00178",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00178_PMC9424180.txt"
+   },
+   {
+    "id": "R00179",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00179_PMC7045811.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/Y07.json"
+ },
+ "X08": {
+  "articles": [
+   {
+    "id": "R00182",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00182_PMC12598305.txt"
+   },
+   {
+    "id": "R00186",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00186_PMC11106166.txt"
+   },
+   {
+    "id": "R00201",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00201_PMC11967803.txt"
+   },
+   {
+    "id": "R00202",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00202_PMC10880125.txt"
+   },
+   {
+    "id": "R00205",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00205_PMC9729703.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/X08.json"
+ },
+ "Y08": {
+  "articles": [
+   {
+    "id": "R00182",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00182_PMC12598305.txt"
+   },
+   {
+    "id": "R00186",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00186_PMC11106166.txt"
+   },
+   {
+    "id": "R00201",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00201_PMC11967803.txt"
+   },
+   {
+    "id": "R00202",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00202_PMC10880125.txt"
+   },
+   {
+    "id": "R00205",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00205_PMC9729703.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/Y08.json"
+ },
+ "X09": {
+  "articles": [
+   {
+    "id": "R00207",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00207_PMC10711175.txt"
+   },
+   {
+    "id": "R00213",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00213_PMC8129085.txt"
+   },
+   {
+    "id": "R00216",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00216_PMC11935545.txt"
+   },
+   {
+    "id": "R00228",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00228_PMC10173736.txt"
+   },
+   {
+    "id": "R00229",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00229_PMC7925884.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/X09.json"
+ },
+ "Y09": {
+  "articles": [
+   {
+    "id": "R00207",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00207_PMC10711175.txt"
+   },
+   {
+    "id": "R00213",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00213_PMC8129085.txt"
+   },
+   {
+    "id": "R00216",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00216_PMC11935545.txt"
+   },
+   {
+    "id": "R00228",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00228_PMC10173736.txt"
+   },
+   {
+    "id": "R00229",
+    "file": "C:/Users/06444876907/Documents/mcao meta/data/raw/fulltext_oa/R00229_PMC7925884.txt"
+   }
+  ],
+  "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/sr_pilot/results_extract/Y09.json"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01330",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Animals were randomized\"; method not stated"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 250-280 g; no between-group comparison"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"All investigators were blinded to the experimental conditions\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of the n=3 TTC animals not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All investigators were blinded to the experimental conditions\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "11 per group, TTC n=3, apparently split across assays; deaths/exclusions not reported"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported"
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Very small infarct SDs with n=3; t-test or ANOVA used"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Anaesthetic agent not named. MCAO success judged by hemiparesis; failures not reported."
+}

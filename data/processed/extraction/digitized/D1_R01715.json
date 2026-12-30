@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01715",
+ "groups": [
+  {
+   "group_id": "R01715_g01",
+   "figure_id": "Fig. 5F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01715_5F_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 737,
+    "v0": 0,
+    "p1": 92,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 533,
+   "err_px": 519,
+   "mean": 31.63,
+   "dispersion_value": 2.17,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "Pixel coords from a 5x enlargement (offset 760,450) of the gridded page. Bar from zero baseline; group MCAO/R (first bar)."
+  },
+  {
+   "group_id": "R01715_g02",
+   "figure_id": "Fig. 5F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01715_5F_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 737,
+    "v0": 0,
+    "p1": 92,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 525,
+   "err_px": 506,
+   "mean": 32.87,
+   "dispersion_value": 2.94,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "Second bar (Scramble). Same enlargement as g01. Bar from zero baseline."
+  }
+ ]
+}

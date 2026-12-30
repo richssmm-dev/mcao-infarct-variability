@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01445",
+ "groups": [
+  {
+   "group_id": "R01445_g01",
+   "figure_id": "Fig 5B",
+   "panel": "I/R bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01445_g01_D3.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 1252,
+    "v0": 10,
+    "p1": 272.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 370,
+   "err_px": 326,
+   "mean": 46.02,
+   "dispersion_value": 1.8,
+   "dispersion_type": "SD",
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D1",
+   "why_they_differed": "Low-res raster; error cap thin and blurry, SD estimates scatter.",
+   "note": "Cap position uncertain by ~3 px (SD 1.5-2.0)."
+  },
+  {
+   "group_id": "R01445_g02",
+   "figure_id": "Fig 9B",
+   "panel": "I/R bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01445_g02_D3.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 762.5,
+    "v0": 0,
+    "p1": 91,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 174.5,
+   "err_px": 151,
+   "mean": 43.78,
+   "dispersion_value": 1.75,
+   "dispersion_type": "SD",
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "neither",
+   "why_they_differed": "Low-res raster; baseline and top-tick pixels differ between readers.",
+   "note": "Cap blurry; SD about 1.5-2.0."
+  }
+ ]
+}

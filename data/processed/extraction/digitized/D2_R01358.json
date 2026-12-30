@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01358",
+ "groups": [
+  {
+   "group_id": "R01358_g01",
+   "figure_id": "Fig 3a",
+   "panel": "a Veh.",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01358_f3a_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 884,
+    "v0": 20,
+    "p1": 68,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 354,
+   "err_px": 120,
+   "mean": 72.0,
+   "dispersion_value": 22.9,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; error bar asymmetric (upper 94.9, lower 54.4: +22.9/-17.6); used upper end. 13 vehicle dots visible in panel, legend n=7 per extractor."
+  },
+  {
+   "group_id": "R01358_g02",
+   "figure_id": "Fig 3b",
+   "panel": "b Veh.",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01358_f3b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 885,
+    "v0": 20,
+    "p1": 88,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 408,
+   "err_px": 268,
+   "mean": 67.9,
+   "dispersion_value": 14.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; upper end 81.9, lower 53.0 (+14.0/-14.9). Individual dots ~8 visible."
+  },
+  {
+   "group_id": "R01358_g03",
+   "figure_id": "Fig 3c",
+   "panel": "c Veh.",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01358_f3c_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 935,
+    "v0": 20,
+    "p1": 128,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 558,
+   "err_px": 380,
+   "mean": 57.4,
+   "dispersion_value": 17.6,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; upper 75.0, lower 40.5 (+17.6/-16.9). ~11 vehicle dots visible vs extractor n=7; check n."
+  },
+  {
+   "group_id": "R01358_g04",
+   "figure_id": "Fig 4b",
+   "panel": "b Veh.",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01358_f4b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1115,
+    "v0": 0,
+    "p1": 290,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 553,
+   "err_px": 295,
+   "mean": 40.9,
+   "dispersion_value": 18.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; only upper error bar drawn (cap 59.6). 11 vehicle dots visible."
+  }
+ ]
+}

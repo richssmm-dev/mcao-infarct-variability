@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00179",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Rats 'were divided into three experimental groups'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male, 220-240 g; blood pressure, gases, glucose 'not different in any experimental groups'."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of the nine animals per group for infarct volume not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding of infarct measurement not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Ischaemia-only group allocated 15, infarct n=9; difference and deaths not explained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have results, some as 'data not shown'."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Text labels the no-ischaemia control as Group 2, contradicting Methods; controls received cyclosporine."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Anaesthetic never named. Control infarct volume at 7 days: 149.3 mm3, Nissl."
+}

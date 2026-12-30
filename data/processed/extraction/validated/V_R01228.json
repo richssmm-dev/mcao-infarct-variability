@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01228",
+ "groups": [
+  {
+   "group_id": "R01228_g01",
+   "figure_id": "Fig 1B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01228_g01_V.png",
+   "calibration": {
+    "p0": 690,
+    "v0": 0,
+    "p1": 66,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 218,
+   "err_px": 141,
+   "mean": 37.8,
+   "dispersion_value": 6.2,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.9,
+   "note": "While locating the figure page I accidentally saw the Results text (values for this group visible); measurement below was taken from the figure."
+  }
+ ]
+}

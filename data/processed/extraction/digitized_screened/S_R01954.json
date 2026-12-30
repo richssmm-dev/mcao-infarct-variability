@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01954",
+ "groups": [
+  {
+   "group_id": "R01954_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B (Vehicle, 24 h)",
+   "image": "fig_R01954_g01_S2.png",
+   "page": 1,
+   "calibration": {
+    "p0": 1248,
+    "v0": 0,
+    "p1": 187,
+    "v1": 0.4,
+    "scale": "linear"
+   },
+   "mean": 0.359,
+   "dispersion_value": 0.0155,
+   "dispersion_type": "SEM",
+   "unit": "cm3",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.85,
+   "note": "Left axis is Infarct volume (cm3); 0.359 cm3 = 359 mm3. Prior reading correct, only unit scale (cm3 vs mm3). Vehicle 24 h mean marker."
+  }
+ ]
+}

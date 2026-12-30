@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01176",
+ "groups": [
+  {
+   "group_id": "R01176_g01",
+   "figure_id": "Fig 4b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01176_g01_full0.png",
+   "page": null,
+   "dpi": "native (source JPG 709 px wide)",
+   "calibration": {
+    "p0": 555.8,
+    "v0": 20,
+    "p1": 504.8,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 468.7,
+   "err_px": 464.0,
+   "mean": 54.16,
+   "dispersion_value": 1.84,
+   "dispersion_type": "SD or SEM not stated in reading; upper error bar end minus bar top",
+   "px_per_errorbar": 4.7,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "MCAO bar (solid black); error bar drawn in grey inside black bar, cap centre at upper end used. Calibrated on 20 and 40 ticks."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01710",
+ "groups": [
+  {
+   "group_id": "R01710_g01",
+   "figure_id": "Fig 4d",
+   "panel": "3 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01710_4d_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 357,
+    "v0": 0,
+    "p1": 78,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 201,
+   "err_px": 178,
+   "mean": 0.1677,
+   "dispersion_value": 0.0248,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% (adjusted infarct volume)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bars from zero; error bar type not stated in legend; upper whisker used."
+  },
+  {
+   "group_id": "R01710_g02",
+   "figure_id": "Fig 4d",
+   "panel": "6 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01710_4d_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 357,
+    "v0": 0,
+    "p1": 78,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 112,
+   "err_px": 77,
+   "mean": 0.2634,
+   "dispersion_value": 0.0377,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% (adjusted infarct volume)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bars from zero; error bar type not stated in legend; upper whisker used."
+  },
+  {
+   "group_id": "R01710_g03",
+   "figure_id": "Fig 4d",
+   "panel": "10 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01710_4d_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 357,
+    "v0": 0,
+    "p1": 78,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 103,
+   "err_px": 80,
+   "mean": 0.2731,
+   "dispersion_value": 0.0247,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% (adjusted infarct volume)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bars from zero; error bar type not stated in legend; upper whisker used."
+  },
+  {
+   "group_id": "R01710_g04",
+   "figure_id": "Fig 4d",
+   "panel": "24 h",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01710_4d_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 357,
+    "v0": 0,
+    "p1": 78,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 78,
+   "err_px": 42,
+   "mean": 0.3,
+   "dispersion_value": 0.0387,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "% (adjusted infarct volume)",
+   "confidence_0_to_1": 0.8,
+   "note": "Bars from zero; error bar type not stated in legend; upper whisker used."
+  }
+ ]
+}

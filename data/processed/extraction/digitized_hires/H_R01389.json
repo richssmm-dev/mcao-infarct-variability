@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01389",
+ "groups": [
+  {
+   "group_id": "R01389_g01",
+   "figure_id": "Fig 1A-B",
+   "image": "fig_R01389_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 476.5,
+    "v0": 0,
+    "p1": 327.5,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 345.5,
+   "err_px": 338.5,
+   "mean": 26.38,
+   "dispersion_value": 1.41,
+   "dispersion_type": "error bar (upper cap, SD/SEM not stated)",
+   "px_per_errorbar": 7,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Source is a native raster figure (not a PDF); 600 dpi rendering adds no resolution, so pixel positions were measured by intensity analysis on the original image (line-centre convention for ticks, bar top and cap). Group = Pre-IR bar; cap centre used."
+  }
+ ]
+}

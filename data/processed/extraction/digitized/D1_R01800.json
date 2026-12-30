@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01800",
+ "groups": [
+  {
+   "group_id": "R01800_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "data/raw/pdf_pages/fig_R01800_1B_D1b.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 376,
+    "v0": 0,
+    "p1": 38,
+    "v1": 800,
+    "scale": "linear"
+   },
+   "mean_px": 185,
+   "err_px": 170,
+   "mean": 452.1,
+   "dispersion_value": 63.9,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Violin+box plot, no mean/SD drawn: value is box median (452.1); box Q1 423.7 (197 px), Q3 487.6 (170 px); dispersion_value = IQR width. Low-resolution crop; px read from crop D1b."
+  }
+ ]
+}

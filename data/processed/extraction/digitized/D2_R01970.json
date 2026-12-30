@@ -1,0 +1,71 @@
+{
+ "screen_id": "R01970",
+ "groups": [
+  {
+   "group_id": "R01970_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01970_1B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 893,
+    "v0": 0,
+    "p1": 198,
+    "v1": 48,
+    "scale": "linear"
+   },
+   "mean_px": 397,
+   "err_px": 372,
+   "mean": 34.26,
+   "dispersion_value": 1.72,
+   "dispersion_type": "SEM",
+   "points": [
+    39.78,
+    38.81,
+    33.63,
+    31.22,
+    31.22,
+    31.22
+   ],
+   "n": 6,
+   "unit": "infarction vol. (axis units as labelled, 0-48)",
+   "confidence_0_to_1": 0.6,
+   "note": "Source image low resolution, upscaled 5x for reading; six Veh points visible."
+  },
+  {
+   "group_id": "R01970_g02",
+   "figure_id": "Fig 1E",
+   "panel": "E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01970_1E_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 893,
+    "v0": 0,
+    "p1": 198,
+    "v1": 48,
+    "scale": "linear"
+   },
+   "mean_px": 432,
+   "err_px": 402,
+   "mean": 31.84,
+   "dispersion_value": 2.07,
+   "dispersion_type": "SEM",
+   "points": [
+    40.82,
+    37.36,
+    34.74,
+    33.77,
+    30.6,
+    27.56,
+    25.62,
+    25.62
+   ],
+   "n": 8,
+   "unit": "infarction vol. (axis units as labelled, 0-48)",
+   "confidence_0_to_1": 0.6,
+   "note": "Eight Veh points visible in panel (extraction n=6); source image low resolution, upscaled 5x."
+  }
+ ]
+}

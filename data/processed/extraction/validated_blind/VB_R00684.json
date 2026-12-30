@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00684",
+ "groups": [
+  {
+   "group_id": "R00684_g01",
+   "figure_id": "Fig. 2a",
+   "image": "data/raw/pdf_pages/fig_R00684_g01_V.png",
+   "calibration": {
+    "p0": 931,
+    "v0": 0,
+    "p1": 122,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 367,
+   "err_px": 203,
+   "mean": 41.8,
+   "dispersion_value": 12.2,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": ""
+  }
+ ]
+}

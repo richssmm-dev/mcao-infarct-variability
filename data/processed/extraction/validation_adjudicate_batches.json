@@ -1,0 +1,449 @@
+{
+ "VA_001": [
+  {
+   "screen_id": "R00043",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00043.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00043.json",
+   "groups": [
+    {
+     "group_id": "R00043_g03",
+     "group_label": "DMSO intravenous vehicle given 24 h before MCAO, 24 h TTC",
+     "figure_id": "Results text; Fig 2",
+     "unit_reported": "mm3",
+     "reading1_mean": "206.4",
+     "reading2_mean": "205.9"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00047",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00047.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00047.json",
+   "groups": [
+    {
+     "group_id": "R00047_g01",
+     "group_label": "C57Bl/6 non-preconditioned, 45 min tMCAO",
+     "figure_id": "Results text; Fig 1-4",
+     "unit_reported": "mm3 (edema-corrected); also % of ipsilateral hemisphere",
+     "reading1_mean": "91.2",
+     "reading2_mean": "91.1"
+    },
+    {
+     "group_id": "R00047_g02",
+     "group_label": "129SvEv non-preconditioned, 90 min tMCAO",
+     "figure_id": "Results text; Fig 1-4",
+     "unit_reported": "mm3 (edema-corrected); also % of ipsilateral hemisphere",
+     "reading1_mean": "72.7",
+     "reading2_mean": "72.9"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00057",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00057.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00057.json",
+   "groups": [
+    {
+     "group_id": "R00057_g01",
+     "group_label": "vehicle infused immediately after MCAO (0 min delay), hemisphere",
+     "figure_id": "Abstract; Fig 1A",
+     "unit_reported": "mm3",
+     "reading1_mean": "166.7",
+     "reading2_mean": "166.1"
+    }
+   ]
+  }
+ ],
+ "VA_002": [
+  {
+   "screen_id": "R00072",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00072.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00072.json",
+   "groups": [
+    {
+     "group_id": "R00072_g01",
+     "group_label": "non-treated (air, ambient pressure) 4 h permanent MCAO MRI",
+     "figure_id": "Fig. 2 (per-slice)",
+     "unit_reported": "mm3",
+     "reading1_mean": "65.85",
+     "reading2_mean": "319.2"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00076",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00076.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00076.json",
+   "groups": [
+    {
+     "group_id": "R00076_g02",
+     "group_label": "pMCAO untreated, infarct at 3 h",
+     "figure_id": "Fig 1",
+     "unit_reported": "mm3",
+     "reading1_mean": "8.5",
+     "reading2_mean": "5.1"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00227",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00227.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00227.json",
+   "groups": [
+    {
+     "group_id": "R00227_g01",
+     "group_label": "Pre-vehicle (1.5% CMC daily from 14 d before pMCAO)",
+     "figure_id": "Abstract; Fig. 1",
+     "unit_reported": "mm3",
+     "reading1_mean": "100.0",
+     "reading2_mean": "100.0"
+    }
+   ]
+  }
+ ],
+ "VA_003": [
+  {
+   "screen_id": "R00231",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00231.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00231.json",
+   "groups": [
+    {
+     "group_id": "R00231_g01",
+     "group_label": "transient 30 min MCAO, T2 hyperintense lesion volume at 24 h",
+     "figure_id": "text; Fig 2C",
+     "unit_reported": "mm3",
+     "reading1_mean": "61.8",
+     "reading2_mean": "61.69"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00238",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00238.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00238.json",
+   "groups": [
+    {
+     "group_id": "R00238_g01",
+     "group_label": "wild-type, 2 h MCAO, 24 h TTC infarct volume",
+     "figure_id": "Fig 7B",
+     "unit_reported": "% volume of contralateral hemisphere",
+     "reading1_mean": "38.99",
+     "reading2_mean": "38.94"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00258",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00258.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00258.json",
+   "groups": [
+    {
+     "group_id": "R00258_g01",
+     "group_label": "saline control, NaHS/MK-801 experiment, 24 h TTC",
+     "figure_id": "Fig. 1",
+     "unit_reported": "mm3",
+     "reading1_mean": "100.0",
+     "reading2_mean": "99.7"
+    }
+   ]
+  }
+ ],
+ "VA_004": [
+  {
+   "screen_id": "R00261",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00261.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00261.json",
+   "groups": [
+    {
+     "group_id": "R00261_g01",
+     "group_label": "vehicle (saline), permanent suture MCAO, 24 h TTC",
+     "figure_id": "Fig. 2A; Table 1",
+     "unit_reported": "mm3",
+     "reading1_mean": "307.1",
+     "reading2_mean": "307.0"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00286",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00286.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00286.json",
+   "groups": [
+    {
+     "group_id": "R00286_g01",
+     "group_label": "vehicle, permanent dMCAO, treatment time 60 min, TTC 48 h",
+     "figure_id": "Fig 3",
+     "unit_reported": "mm3",
+     "reading1_mean": "75.8",
+     "reading2_mean": "76.0"
+    },
+    {
+     "group_id": "R00286_g05",
+     "group_label": "vehicle, 60 min filament MCAO, treatment time 120 min, TTC 24 h (core infarction, whole brain)",
+     "figure_id": "Fig 4",
+     "unit_reported": "mm3",
+     "reading1_mean": "358.9",
+     "reading2_mean": "288.0"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00293",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00293.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00293.json",
+   "groups": [
+    {
+     "group_id": "R00293_g02",
+     "group_label": "ischemic untreated, neurological score <12, 24 h",
+     "figure_id": "Fig 1",
+     "unit_reported": "% total area (damaged/pallid area as % of ipsilateral hemisphere volume)",
+     "reading1_mean": "115.7",
+     "reading2_mean": "65.9"
+    }
+   ]
+  }
+ ],
+ "VA_005": [
+  {
+   "screen_id": "R00375",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00375.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00375.json",
+   "groups": [
+    {
+     "group_id": "R00375_g02",
+     "group_label": "vehicle (distilled water IP) group II, striatal infarct",
+     "figure_id": "Fig 2",
+     "unit_reported": "mm3",
+     "reading1_mean": "72.8",
+     "reading2_mean": "71.9"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00403",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00403.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00403.json",
+   "groups": [
+    {
+     "group_id": "R00403_g04",
+     "group_label": "sham PC OVX + vehicle (50% DMSO in saline pump), cortex/CP",
+     "figure_id": "Fig 4 caudate-putamen",
+     "unit_reported": "% of contralateral structure",
+     "reading1_mean": "107.2",
+     "reading2_mean": "107.7"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00455",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00455.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00455.json",
+   "groups": [
+    {
+     "group_id": "R00455_g04",
+     "group_label": "TAT-HA injections at reperfusion and day 14, day 28 survival (group VI)",
+     "figure_id": "Fig 2A",
+     "unit_reported": "mm3",
+     "reading1_mean": "106.8",
+     "reading2_mean": "55.8"
+    }
+   ]
+  }
+ ],
+ "VA_006": [
+  {
+   "screen_id": "R00575",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00575.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00575.json",
+   "groups": [
+    {
+     "group_id": "R00575_g01",
+     "group_label": "control, 0.9% NaCl iv 2 h after reperfusion, tMCAO 60 min, TTC indirect volume 24 h",
+     "figure_id": "Fig 5A",
+     "unit_reported": "mm3",
+     "reading1_mean": "77.6",
+     "reading2_mean": "77.7"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00596",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00596.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00596.json",
+   "groups": [
+    {
+     "group_id": "R00596_g01",
+     "group_label": "vehicle (3:1 PBS:DMSO) 1 h MCAo/24 h reperfusion TTC",
+     "figure_id": "Fig 1C",
+     "unit_reported": "mm3",
+     "reading1_mean": "203.4",
+     "reading2_mean": "202.6"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00652",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00652.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00652.json",
+   "groups": [
+    {
+     "group_id": "R00652_g01",
+     "group_label": "I/R + saline i.c.v.",
+     "figure_id": "Fig. 1b",
+     "unit_reported": "% of the non-ischemic side (hemispheric infarct volume)",
+     "reading1_mean": "56.6",
+     "reading2_mean": "56.71"
+    }
+   ]
+  }
+ ],
+ "VA_007": [
+  {
+   "screen_id": "R00688",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R00688",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00688.json",
+   "groups": [
+    {
+     "group_id": "R00688_g01",
+     "group_label": "WT male 6-wk, 60 min tMCAO, 24 h TTC",
+     "figure_id": "Fig 2A",
+     "unit_reported": "mm3",
+     "reading1_mean": "129.1",
+     "reading2_mean": "129.0"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00949",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00949.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R00949.json",
+   "groups": [
+    {
+     "group_id": "R00949_g02",
+     "group_label": "wild-type untreated 24 h TTC, mouse",
+     "figure_id": "Fig 8",
+     "unit_reported": "mm3",
+     "reading1_mean": "28.9",
+     "reading2_mean": "28.8"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01106",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01106.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R01106.json",
+   "groups": [
+    {
+     "group_id": "R01106_g01",
+     "group_label": "littermate control (Cre+/- Rac1 flox/wt) 24 h pMCAO",
+     "figure_id": "Fig 3B",
+     "unit_reported": "mm3",
+     "reading1_mean": "20.3",
+     "reading2_mean": "20.0"
+    }
+   ]
+  }
+ ],
+ "VA_008": [
+  {
+   "screen_id": "R01146",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01146.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R01146.json",
+   "groups": [
+    {
+     "group_id": "R01146_g01",
+     "group_label": "MCAO + PBS control",
+     "figure_id": "Fig. 2A",
+     "unit_reported": "mm3",
+     "reading1_mean": "92.0",
+     "reading2_mean": "92.49"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01178",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01178.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R01178.json",
+   "groups": [
+    {
+     "group_id": "R01178_g01",
+     "group_label": "control (MCAO + PBS vehicle, ICV) 24 h TTC",
+     "figure_id": "Fig. 2",
+     "unit_reported": "mm3 (corrected for edema)",
+     "reading1_mean": "156.3",
+     "reading2_mean": "156.2"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01246",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01246.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R01246.json",
+   "groups": [
+    {
+     "group_id": "R01246_g03",
+     "group_label": "Vehicle (saline) MCAO, paxilline experiment",
+     "figure_id": "Fig 8b",
+     "unit_reported": "% of contralateral hemisphere, edema-corrected",
+     "reading1_mean": "22.3",
+     "reading2_mean": "22.31"
+    }
+   ]
+  }
+ ],
+ "VA_009": [
+  {
+   "screen_id": "R01381",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01381.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R01381.json",
+   "groups": [
+    {
+     "group_id": "R01381_g01",
+     "group_label": "tMCAO + vehicle (saline i.p.) 24 h TTC, dose-response experiment",
+     "figure_id": "Fig 1A",
+     "unit_reported": "% (ipsilateral hemisphere)",
+     "reading1_mean": "56.08",
+     "reading2_mean": "57.8"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01441",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01441.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R01441.json",
+   "groups": [
+    {
+     "group_id": "R01441_g02",
+     "group_label": "WT/M untreated wild-type SD rats, 90 min MCAO/R, 3 d TTC",
+     "figure_id": "Fig 7",
+     "unit_reported": "mm3",
+     "reading1_mean": "102.42",
+     "reading2_mean": "64.8"
+    },
+    {
+     "group_id": "R01441_g03",
+     "group_label": "WT/M untreated wild-type SD rats, 90 min MCAO/R, 7 d TTC",
+     "figure_id": "Fig 7",
+     "unit_reported": "mm3",
+     "reading1_mean": "71.01",
+     "reading2_mean": "36.9"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01986",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01986.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_adjudicated/VA_R01986.json",
+   "groups": [
+    {
+     "group_id": "R01986_g02",
+     "group_label": "Stroke (no RIC) females 72 h TTC",
+     "figure_id": "Figure 1c'",
+     "unit_reported": "% (infarct/(contra+ipsi+infarct))",
+     "reading1_mean": "6.76",
+     "reading2_mean": "6.76"
+    }
+   ]
+  }
+ ]
+}

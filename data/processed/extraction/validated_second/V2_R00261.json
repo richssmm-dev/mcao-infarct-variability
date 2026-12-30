@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00261",
+ "groups": [
+  {
+   "group_id": "R00261_g01",
+   "figure_id": "Fig. 2A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00261_g01_V.png",
+   "calibration": {
+    "p0": 482,
+    "v0": 50,
+    "p1": 98,
+    "v1": 350,
+    "scale": "linear"
+   },
+   "mean_px": 153,
+   "err_px": 91,
+   "mean": 307,
+   "dispersion_value": 355.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle bar; dispersion_value is the error-bar end (upper cap)."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01780",
+ "groups": [
+  {
+   "group_id": "R01780_g01",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R_up_b.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 400,
+    "v0": 0,
+    "p1": 35,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 140,
+   "err_px": 73,
+   "mean": 28.49,
+   "dispersion_value": 7.35,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct area (legend: infarct volume / contralateral hemisphere)",
+   "confidence_0_to_1": 0.7,
+   "note": "Read on 3x upscaled gr2 panel D; PBS group taken as the 'MCAO' bar (no separate PBS bar); figure axis label 'Infarction area (%)'. Upper error bar only."
+  },
+  {
+   "group_id": "R01780_g02",
+   "figure_id": "Fig 2D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R_up_b.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 400,
+    "v0": 0,
+    "p1": 35,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 165,
+   "err_px": 126,
+   "mean": 25.75,
+   "dispersion_value": 4.28,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct area (legend: infarct volume / contralateral hemisphere)",
+   "confidence_0_to_1": 0.75,
+   "note": "Read on 3x upscaled gr2 panel D; AAV-empty bar; upper error bar only."
+  }
+ ]
+}

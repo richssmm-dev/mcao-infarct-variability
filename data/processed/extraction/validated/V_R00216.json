@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00216",
+ "groups": [
+  {
+   "group_id": "R00216_g01",
+   "figure_id": "Fig 3",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00216_g01_V.png",
+   "calibration": {
+    "p0": 417,
+    "v0": 0,
+    "p1": 32,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 174,
+   "err_px": 116,
+   "mean": 6.31,
+   "dispersion_value": 1.51,
+   "unit": "% of contralateral hemisphere volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Warning: while locating the figure I glimpsed Results/caption text on the same page that shows a printed value for this group; measurement is from the figure. Dispersion is upper error bar minus bar top (assumed SEM)."
+  }
+ ]
+}

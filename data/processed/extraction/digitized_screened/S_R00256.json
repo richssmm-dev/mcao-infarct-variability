@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00256",
+ "groups": [
+  {
+   "group_id": "R00256_g02",
+   "figure_id": "Fig. 2D",
+   "panel": "D Vehicle bar",
+   "image": "fig_R00256_g02_S.png",
+   "page": 4,
+   "calibration": {
+    "p0": 735,
+    "v0": 0,
+    "p1": 255,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean": 100.0,
+   "dispersion_value": 15.9,
+   "dispersion_type": "SD",
+   "unit": "Infarct volume (percent of control)",
+   "value_source": "figure",
+   "verdict": "confirmed",
+   "what_was_wrong": "",
+   "confidence_0_to_1": 0.95,
+   "note": "Vehicle bar is the normalisation reference, so 100 by definition; SD 84.2-116 (~15.9). Not an error; absolute mm3 not given in this panel."
+  }
+ ]
+}

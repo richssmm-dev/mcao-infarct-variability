@@ -1,0 +1,263 @@
+{
+ "label": "B:b034@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01557",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tdMCAO, drug vs vehicle"
+  },
+  {
+   "id": "R01558",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with cell therapy and control"
+  },
+  {
+   "id": "R01559",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, KO vs WT lesions"
+  },
+  {
+   "id": "R01560",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, model group, infarct volume"
+  },
+  {
+   "id": "R01561",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with EA vs MCAO group"
+  },
+  {
+   "id": "R01562",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, infarction measured, route comparison"
+  },
+  {
+   "id": "R01563",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model with ischemic lesions"
+  },
+  {
+   "id": "R01564",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with drug administration"
+  },
+  {
+   "id": "R01565",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, positive control vs treatment groups"
+  },
+  {
+   "id": "R01566",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, infarct volume by TTC"
+  },
+  {
+   "id": "R01567",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, siRNA vs scramble, infarct size"
+  },
+  {
+   "id": "R01568",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, infarct volume reduced by treatment"
+  },
+  {
+   "id": "R01569",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO sham, model, EA groups"
+  },
+  {
+   "id": "R01570",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO suture model, drug treatment"
+  },
+  {
+   "id": "R01571",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Erratum/corrigendum"
+  },
+  {
+   "id": "R01572",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, folic acid treatment"
+  },
+  {
+   "id": "R01573",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, sedentary vs intervention, infarct ratio"
+  },
+  {
+   "id": "R01574",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, infarct volume measured"
+  },
+  {
+   "id": "R01575",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, Prdx1 KO, TTC infarction"
+  },
+  {
+   "id": "R01576",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, cell transplantation, infarct volume"
+  },
+  {
+   "id": "R01577",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/r, iTBS treatment, TTC"
+  },
+  {
+   "id": "R01578",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, TTC after drug"
+  },
+  {
+   "id": "R01579",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, antibody vs control, TTC infarct"
+  },
+  {
+   "id": "R01580",
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic mouse pMCAO, RvD2 treatment"
+  },
+  {
+   "id": "R01581",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, treatment, atrophy volume"
+  },
+  {
+   "id": "R01582",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, vehicle control, TTC"
+  },
+  {
+   "id": "R01583",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with AAV intervention"
+  },
+  {
+   "id": "R01584",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "MCAO in vivo mentioned briefly; species and outcomes unstated"
+  },
+  {
+   "id": "R01585",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, apocynin, infarct size"
+  },
+  {
+   "id": "R01586",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO vs treated groups"
+  },
+  {
+   "id": "R01587",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, saline model group, TTC infarct"
+  },
+  {
+   "id": "R01588",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model, experimental manipulation"
+  },
+  {
+   "id": "R01589",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, overexpression reduced infarction"
+  },
+  {
+   "id": "R01590",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Plasma miRNA reference genes only; no brain outcome"
+  },
+  {
+   "id": "R01591",
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic rat MCAO, infarct volumes"
+  },
+  {
+   "id": "R01592",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, infarction measured, drug vs inhibitor"
+  },
+  {
+   "id": "R01593",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, sham comparison, brain tissue analysis"
+  },
+  {
+   "id": "R01594",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, sedentary control, infarct volume ratio"
+  },
+  {
+   "id": "R01595",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, PUM2 silencing"
+  },
+  {
+   "id": "R01596",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, extract treatment, infarct volume"
+  },
+  {
+   "id": "R01597",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, MSC transplantation"
+  },
+  {
+   "id": "R01598",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, infarct volume measured"
+  },
+  {
+   "id": "R01599",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischemia, infarct size reduced by drug"
+  }
+ ]
+}

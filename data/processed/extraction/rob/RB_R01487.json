@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01487",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'animals were randomly assigned'; no method of sequence generation described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 12-15 weeks, 28-33 g; but initial 24 h lesions were larger in group 2."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing 'the same for all animals'; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'every dMCAo procedure was performed by the same person in a blinded fashion'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'Data analysis was done in a blinded fashion.'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "'No exclusions of animals or data were made during the analysis.' Deaths not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes (SD features, perfusion, MRI volumes) are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Initial lesion size imbalance; SD events, not animals, used as units for some analyses."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Clinical plus mouse study; judged mouse part. Isoflurane reported for recordings; dMCAo anaesthetic is in supplement, not read."
+}

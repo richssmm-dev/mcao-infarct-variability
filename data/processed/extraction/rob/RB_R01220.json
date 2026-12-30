@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01220",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'assigned randomly to four groups'; method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Weight, age and sex of MCAO rats not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for neurological score, not infarct measurement."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "79 rats assigned to four groups but n = 15 per group (60); 19 unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct volume and neurological score both reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct figure shows SEM while methods state SD."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment refers to neuroscore only. Temperature: ischaemic rats kept in 37 C environment. No animal ethics statement found."
+}

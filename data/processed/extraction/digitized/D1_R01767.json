@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01767",
+ "groups": [
+  {
+   "group_id": "R01767_g01",
+   "figure_id": "Fig 2G",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01767_fig2G_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 302,
+    "v0": 0,
+    "p1": 47,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 110,
+   "err_px": 79,
+   "mean": 18.82,
+   "dispersion_value": 3.04,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 3,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "legend says x±s (SD presumed, not stated); low-res panel"
+  }
+ ]
+}

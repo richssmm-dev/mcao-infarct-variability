@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01600",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Mouse 90-min tMCAO, WT untreated and AAV-control groups exist, but infarct values with dispersion and n are only in supplementary figures (31.7% WT without dispersion/n).",
+ "ft_where": "Results: Supplemental Fig 1a-b, 5a-b, 7a-b",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "China",
+  "journal": "",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

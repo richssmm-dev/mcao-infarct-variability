@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00038",
+ "groups": [
+  {
+   "group_id": "P00038_g01",
+   "figure_id": "Fig 4C",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00038_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 2806,
+    "v0": 0,
+    "p1": 2165,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 2416,
+   "err_px": 79,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% contralateral (infarct volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "Scatter with mean line and symmetric error bars. The caption sits on the next page and gives n = 8, mean +/- SD. The eight points are drawn but the mean line and whisker are cleaner to read than the overlapping markers, so those were used."
+  }
+ ]
+}

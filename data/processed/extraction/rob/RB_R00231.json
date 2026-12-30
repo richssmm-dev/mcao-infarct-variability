@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00231",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation to sham, transient or permanent MCAO mentioned."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male C57BL/6, 25-35 g; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Lesion \"traced by a technician blinded to the experimental group\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "16 used, 14 analysed; 2 failed rCBF criteria; 100% mortality by 24 h (permanent) reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis problem or pooling identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "MRI lesion only, no histology. Permanent group n=3, imaged acutely; group of the two excluded mice not stated."
+}

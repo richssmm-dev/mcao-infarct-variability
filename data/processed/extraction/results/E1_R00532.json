@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00532",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "dMCAO and intraluminal mice used for stem-cell studies; infarct size shown only as representative images, no infarct volume quantified for any group.",
+ "ft_where": "Results; Figures 1-2; Methods (Cresyl Violet)",
+ "study": {
+  "doi": "",
+  "first_author": "Shin",
+  "year": 2010,
+  "country": "USA",
+  "journal": "",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

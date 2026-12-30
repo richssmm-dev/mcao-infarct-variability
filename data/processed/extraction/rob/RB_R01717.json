@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01717",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly divided into five group\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "8 weeks, 180–200 g, half male overall; per-group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "low",
+   "support": "Rats from survivors of each group \"were randomly selected for follow-up experiments\"."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Survival 104/128 given overall; deaths by group not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for described outcomes."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Irreconcilable numbers: 130 rats, 5×32, 128, and 24 per group from 104 survivors."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Anaesthetic not named. Ethics statement mentions patient consent. Success criterion (Bederson 1–3, survival 48 h) excludes severe and dead animals."
+}

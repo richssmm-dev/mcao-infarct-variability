@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00079",
+ "groups": [
+  {
+   "group_id": "R00079_g02",
+   "figure_id": "Fig 2B",
+   "image": "data/raw/pdf_pages/fig_R00079_g02_V.png",
+   "calibration": {
+    "p0": 632,
+    "v0": 0,
+    "p1": 57,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 381,
+   "err_px": 249,
+   "mean": 21.83,
+   "dispersion_value": 11.47,
+   "unit": "% of contralateral hemispheric volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Group label empty; g02 taken as the second bar (TAK-779 treated, filled). Vehicle bar for reference: 31.9, upper whisker 48.4. Dispersion = whisker end minus bar top (error type unknown)."
+  }
+ ]
+}

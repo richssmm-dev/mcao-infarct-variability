@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01286",
+ "groups": [
+  {
+   "group_id": "R01286_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B (MCAO bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01286_g01_D3.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 1237,
+    "v0": 0,
+    "p1": 232,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 356,
+   "err_px": 312,
+   "mean": 52.6,
+   "dispersion_value": 2.62,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% total ipsilateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D2",
+   "why_they_differed": "Low-res reading noise on error bar only",
+   "note": "Bar from 0; upper error end 55.22."
+  }
+ ]
+}

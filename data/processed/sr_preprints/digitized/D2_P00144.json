@@ -1,0 +1,29 @@
+{
+ "screen_id": "P00144",
+ "pass": "D2",
+ "blind": false,
+ "groups": [
+  {
+   "group_id": "P00144_g01",
+   "figure_id": "Fig 5B",
+   "panel": "Vehicle",
+   "image": "data/raw/preprint_figures/P00144_p21.png",
+   "page": 21,
+   "calibration": {
+    "axis": "y",
+    "p0": 928.5,
+    "v0": 0,
+    "p1": 425.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 478.5,
+   "err_px": 21,
+   "dispersion_type": "SEM",
+   "n": null,
+   "unit": "% cerebral infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "Second reading, not blind: read for D1 in the same session. Re-measured. Ticks at 425.5, 593.5, 760.5 and 928.5, 167.7 pixels per twenty per cent. The vehicle bar's top outline is six pixels thick and centres on 478.5, with its cap at 457.5. Every figure in this posting carries the line Legend not included with this version, so no group size can be recovered; the statistics section says means plus or minus SEMs if normally distributed, which is the only statement the paper makes."
+  }
+ ]
+}

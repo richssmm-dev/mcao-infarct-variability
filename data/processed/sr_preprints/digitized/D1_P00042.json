@@ -1,0 +1,26 @@
+{
+ "screen_id": "P00042",
+ "groups": [
+  {
+   "group_id": "P00042_g01",
+   "figure_id": "Fig 4B",
+   "panel": "I/R",
+   "image": "data/raw/preprint_figures/P00042_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 548,
+    "v0": 0,
+    "p1": 216,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 284,
+   "err_px": 24,
+   "dispersion_type": "unclear",
+   "unit": "mm3 (infarction volume)",
+   "confidence_0_to_1": 0.8,
+   "note": "Four bars: Control (sham), I/R, HL-008, edaravone. I/R is the untreated MCAO control. Neither the caption nor the statistics section declares whether the whiskers are SD or SEM; 27 rats in total, per-group n not given."
+  }
+ ]
+}

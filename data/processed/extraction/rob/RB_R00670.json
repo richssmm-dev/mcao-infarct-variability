@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00670",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male C57BL/6, 26-30 g overall; no per-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Deaths, exclusions and allocated numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported; striatal infarct as 'data not shown'."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Full methods are online only and not in the file."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 3,
+ "notes": "Abbreviated Methods; supplement not available, so anaesthetic, temperature, randomisation and blinding may be reported there."
+}

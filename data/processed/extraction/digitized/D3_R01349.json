@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01349",
+ "groups": [
+  {
+   "group_id": "R01349_g01",
+   "figure_id": "Fig 1b",
+   "panel": "b (Model bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01349_g01_Db.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 907,
+    "v0": 0,
+    "p1": 252,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 343,
+   "err_px": 333,
+   "mean": 34.44,
+   "dispersion_value": 0.61,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "neither",
+   "why_they_differed": "Small pixel-level differences in bar top and cap.",
+   "note": ""
+  }
+ ]
+}

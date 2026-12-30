@@ -1,0 +1,51 @@
+{
+ "screen_id": "R00551",
+ "groups": [
+  {
+   "group_id": "R00551_g01",
+   "figure_id": "Fig 1C",
+   "image": "fig_R00551_g01_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1082,
+    "v0": 0,
+    "p1": 62,
+    "v1": 15,
+    "scale": "linear"
+   },
+   "mean_px": 502,
+   "err_px": 494,
+   "mean": 8.529,
+   "dispersion_value": 0.118,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 8,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Vector; WT vehicle white bar; cap centre. Bar only ~8 px, near limit."
+  },
+  {
+   "group_id": "R00551_g02",
+   "figure_id": "Fig 2B",
+   "image": "fig_R00551_g02_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1358,
+    "v0": 0,
+    "p1": 242,
+    "v1": 12,
+    "scale": "linear"
+   },
+   "mean_px": 381,
+   "err_px": 331,
+   "mean": 10.51,
+   "dispersion_value": 0.53,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 50,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "Vector; vehicle bar, cap centre. Previous dispersion 0.57."
+  }
+ ]
+}

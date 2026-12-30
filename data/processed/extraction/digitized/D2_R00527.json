@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00527",
+ "groups": [
+  {
+   "group_id": "R00527_g01",
+   "figure_id": "Fig 3b",
+   "panel": "vehicle bar",
+   "image": "data/raw/pdf_pages/fig_R00527_F3_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 689,
+    "v0": 0,
+    "p1": 376,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 406,
+   "err_px": 384,
+   "mean": 54.3,
+   "dispersion_value": 4.2,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "percent corrected infarction",
+   "confidence_0_to_1": 0.85,
+   "note": "bar from zero"
+  }
+ ]
+}

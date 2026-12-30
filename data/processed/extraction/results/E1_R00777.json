@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00777",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Microglia NG2/TGF-b1 study after transient MCAO; TTC used only to dissect lesion regions, no infarct volume reported.",
+ "ft_where": "Whole article (14 pages; methods qPCR section)",
+ "study": {
+  "doi": "10.1002/glia.22598",
+  "first_author": "Sugimoto",
+  "year": 2014,
+  "country": "Japan",
+  "journal": "Glia",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

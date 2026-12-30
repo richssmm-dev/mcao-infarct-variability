@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01582",
+ "groups": [
+  {
+   "group_id": "R01582_g01",
+   "figure_id": "Fig. 1C",
+   "panel": "MCAO/R+vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01582_f1_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 389,
+    "v0": 0,
+    "p1": 300,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 293,
+   "err_px": 287,
+   "mean": 21.57,
+   "dispersion_value": 1.35,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 12,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.5,
+   "note": "low-resolution image; pixel positions approximate; checkered bar"
+  }
+ ]
+}

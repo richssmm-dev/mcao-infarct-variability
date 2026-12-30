@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00138",
+ "groups": [
+  {
+   "group_id": "R00138_g01",
+   "figure_id": "Fig 2A whole brain (uncorrected)",
+   "panel": "2A whole brain permanent (white)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00138_f2a_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 451,
+    "v0": 0,
+    "p1": 50,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 205,
+   "err_px": 176,
+   "mean": 122.7,
+   "dispersion_value": 14.5,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; error bar upper end read."
+  },
+  {
+   "group_id": "R00138_g03",
+   "figure_id": "Fig 2A whole brain (uncorrected)",
+   "panel": "2A whole brain transient (black)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00138_f2a_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 451,
+    "v0": 0,
+    "p1": 50,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 114,
+   "err_px": 82,
+   "mean": 168.1,
+   "dispersion_value": 15.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline; error bar upper end read."
+  }
+ ]
+}

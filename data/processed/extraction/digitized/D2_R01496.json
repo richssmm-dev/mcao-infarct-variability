@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01496",
+ "groups": [
+  {
+   "group_id": "R01496_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01496_Fig2B_D2c.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 637,
+    "v0": 0,
+    "p1": 162,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 254,
+   "err_px": 238,
+   "mean": 40.3,
+   "dispersion_value": 1.7,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 2,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO bar; error bar drawn upward only; legend says n = 2 (batch says 6) and does not state SD/SEM"
+  }
+ ]
+}

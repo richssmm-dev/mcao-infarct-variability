@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01899",
+ "groups": [
+  {
+   "group_id": "R01899_g01",
+   "figure_id": "Figure 2E",
+   "panel": "infarction volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01899_2E_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 713,
+    "v0": 0,
+    "p1": 76,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 220,
+   "err_px": 180,
+   "mean": 61.9,
+   "dispersion_value": 5.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.85,
+   "note": "CON (AAV-CON) bar; lower cap gives 4.65."
+  },
+  {
+   "group_id": "R01899_g02",
+   "figure_id": "Figure 8C",
+   "panel": "infarction volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01899_8C_D2.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 1025,
+    "v0": 0,
+    "p1": 103,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 376,
+   "err_px": 328,
+   "mean": 56.3,
+   "dispersion_value": 4.2,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO/R(24h) untreated bar (second bar)."
+  }
+ ]
+}

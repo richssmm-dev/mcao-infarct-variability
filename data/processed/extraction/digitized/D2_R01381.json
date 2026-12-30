@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01381",
+ "groups": [
+  {
+   "group_id": "R01381_g02",
+   "figure_id": "Fig 2A",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01381_2A_D2.png",
+   "page": 32,
+   "calibration": {
+    "axis": "y",
+    "p0": 226,
+    "v0": 0,
+    "p1": 22,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 76,
+   "err_px": 55,
+   "mean": 58.82,
+   "dispersion_value": 8.24,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% ipsilateral hemisphere",
+   "confidence_0_to_1": 0.55,
+   "note": "vehicle column; mean line/cap pixels estimated from small image"
+  },
+  {
+   "group_id": "R01381_g03",
+   "figure_id": "Fig 6C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01381_6C_D2.png",
+   "page": 36,
+   "calibration": {
+    "axis": "y",
+    "p0": 160,
+    "v0": 0,
+    "p1": 22,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 61,
+   "err_px": 48,
+   "mean": 57.39,
+   "dispersion_value": 7.54,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 9,
+   "unit": "% ipsilateral hemisphere",
+   "confidence_0_to_1": 0.5,
+   "note": "tMCAO column (no peptide); small figure, axis ticks estimated"
+  }
+ ]
+}

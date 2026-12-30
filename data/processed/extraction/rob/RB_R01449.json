@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01449",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No random allocation to SAG/vehicle described; only random section sampling."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "\"Sex was equally distributed between groups\"; weight/litter baseline not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons/caregivers at treatment not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random sampling applies to sections, not to animals selected for assessment."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"All volumetric quantifications were performed in a blinded manner\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Group n sum to 54 operated, but deaths/exclusions are not mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes (volume, cell fate, behaviour, blots) all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Two cohorts and an adult demyelination model pooled in one report; hemisphere volume values at 2 months appear transposed."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "P10 neonatal rat tMCAO; rat anaesthetic not named (isoflurane stated for mice only). Control = tMCAO+vehicle; outcome is hemisphere volume ratio, not infarct volume."
+}

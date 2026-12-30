@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00785",
+ "groups": [
+  {
+   "group_id": "R00785_g02",
+   "figure_id": "Fig 3B",
+   "image": "fig_R00785_g02_full.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 864.5,
+    "v0": 0,
+    "p1": 521.5,
+    "v1": 160,
+    "scale": "linear"
+   },
+   "mean_px": 577.8,
+   "err_px": 560.8,
+   "mean": 133.7,
+   "dispersion_value": 8.0,
+   "dispersion_type": "error bar, upper arm (SEM/SD as stated in article)",
+   "px_per_errorbar": 17.0,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Pixel positions from intensity profiles of the rendered crop; calibration from axis tick rows; error bar end = cap centre; mean = bar top outline centre. Native JPG resolution; saline bar of panel B; tick spacing slightly uneven so 0 and 160 ticks used."
+  }
+ ]
+}

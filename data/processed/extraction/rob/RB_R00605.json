@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00605",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Forty SHR 'were randomly assigned to five experimental groups (n = 8 each)'. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Adult male SHR; weight and age per group not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeons or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "low",
+   "support": "'Five individuals from each experimental group were randomly chosen to undergo MRI'."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only RotaRod investigator was blinded; MRI lesion volumetry blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n = 8 per group stated; deaths and exclusions never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results given for all described outcomes (day 1 volumes and CFSE as data not shown)."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "One author partly employed by a cord blood bank; study tests cord blood cells."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Blinded assessment credited for RotaRod only, not infarct. Permanent cortical MCAO under ketamine."
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01272",
+ "groups": [
+  {
+   "group_id": "R01272_g03",
+   "figure_id": "Fig 2b",
+   "image": "fig_R01272_g03_Hfull.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 77.2,
+    "v0": 40,
+    "p1": 209.2,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 118.8,
+   "err_px": 113.7,
+   "mean": 30.55,
+   "dispersion_value": 1.16,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 5.1,
+   "confidence_0_to_1": 0.6,
+   "agrees_with_previous": true,
+   "note": "Group is shNC (grey dots) 1 d. 709x311 JPG, native pixels only. Mean line centre 118.8; top cap 113.7, bottom cap 123.9 (partly overlapped by dots); cap centre-lines used."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01813",
+ "groups": [
+  {
+   "group_id": "R01813_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01813_Fig1C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 611,
+    "v0": 0,
+    "p1": 105,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 243,
+   "err_px": 222,
+   "mean": 29.09,
+   "dispersion_value": 1.66,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Image 4x upscaled for gridding (px refer to the upscaled crop). Bar from zero baseline; individual points visible (~28.5, 28.6, 30.7)."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "screen_id": "R01034",
+ "groups": [
+  {
+   "group_id": "R01034_g01",
+   "figure_id": "Fig 1D (3 d)",
+   "panel": "box plot (Con/WT)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01034_f1d_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 648,
+    "v0": 0,
+    "p1": 115,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 430,
+   "err_px": null,
+   "mean": 163.6,
+   "dispersion_value": 99.8,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Box plot: value in 'mean' is the MEDIAN 163.6; Q1 126.1, Q3 225.9; whiskers 78.8-238.6. dispersion_value = IQR width (Q3-Q1)."
+  },
+  {
+   "group_id": "R01034_g02",
+   "figure_id": "Fig 1D (7 d)",
+   "panel": "box plot (Con/WT)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01034_f1d_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 648,
+    "v0": 0,
+    "p1": 115,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 398,
+   "err_px": null,
+   "mean": 187.6,
+   "dispersion_value": 98.3,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Box plot: median 187.6; Q1 133.6, Q3 231.9; whiskers 96.1-338.5. dispersion_value = IQR width."
+  },
+  {
+   "group_id": "R01034_g03",
+   "figure_id": "Fig 1D (28 d)",
+   "panel": "box plot (Con/WT)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01034_f1d_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 648,
+    "v0": 0,
+    "p1": 115,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 387,
+   "err_px": null,
+   "mean": 195.9,
+   "dispersion_value": 104.3,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Box plot: median 195.9; Q1 142.6, Q3 246.9; whiskers 126.1-344.5. dispersion_value = IQR width."
+  },
+  {
+   "group_id": "R01034_g04",
+   "figure_id": "Fig 2A (right)",
+   "panel": "box plot (Con/WT)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01034_f2a_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 643,
+    "v0": 0,
+    "p1": 77,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 247,
+   "err_px": null,
+   "mean": 0.42,
+   "dispersion_value": 0.183,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 8,
+   "unit": "ratio",
+   "confidence_0_to_1": 0.8,
+   "note": "Box plot: median 0.420; Q1 0.334, Q3 0.517; whiskers 0.279-0.548. dispersion_value = IQR width."
+  },
+  {
+   "group_id": "R01034_g05",
+   "figure_id": "Fig 4D (WT)",
+   "panel": "box plot (Con/WT)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01034_f4d_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 452,
+    "v0": 0,
+    "p1": 207,
+    "v1": 0.6,
+    "scale": "linear"
+   },
+   "mean_px": 250,
+   "err_px": null,
+   "mean": 0.495,
+   "dispersion_value": 0.134,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 6,
+   "unit": "ratio",
+   "confidence_0_to_1": 0.5,
+   "note": "Box plot, WT: median line very close to top of box (0.495 vs Q3 0.514); Q1 0.380; whiskers 0.269-0.519. Small figure, lower precision. dispersion_value = IQR width."
+  }
+ ]
+}

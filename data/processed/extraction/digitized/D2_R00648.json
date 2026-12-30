@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00648",
+ "groups": [
+  {
+   "group_id": "R00648_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B control ischemia (30 min) bar",
+   "image": "data/raw/pdf_pages/fig_R00648_f1_D2.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 402,
+    "v0": 0,
+    "p1": 75,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 146,
+   "err_px": 134,
+   "mean": 46.97,
+   "dispersion_value": 2.2,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "infarction % (axis label of figure)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero baseline. Axis is labelled Infarction %, whereas text says infarct size normalised to non-ischemic cortex."
+  }
+ ]
+}

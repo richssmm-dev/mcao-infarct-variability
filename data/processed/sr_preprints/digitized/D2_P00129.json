@@ -1,0 +1,29 @@
+{
+ "screen_id": "P00129",
+ "pass": "D2",
+ "blind": false,
+ "groups": [
+  {
+   "group_id": "P00129_g01",
+   "figure_id": "Fig 3D",
+   "panel": "PBS",
+   "image": "data/raw/preprint_figures/P00129_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 1040,
+    "v0": 0,
+    "p1": 710,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 792,
+   "err_px": 7.5,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "% infarct volume at 3 days",
+   "confidence_0_to_1": 0.7,
+   "note": "Second reading, not blind: read for D1 in the same session. Re-measured. Ticks at 710, 792.5, 875, 957.5 and 1040, 82.5 pixels per ten per cent. The red fill starts at 791 and the dark outline at 793, so the bar top is taken at 792; the cap is the two-row run at 784.5, which makes the whisker seven and a half pixels and the CV about 0.03. Every figure in this posting carries the line Legend not included with this version, so there is no group size anywhere and the dispersion type comes only from the methods line about standard deviation."
+  }
+ ]
+}

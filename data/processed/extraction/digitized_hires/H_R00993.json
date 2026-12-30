@@ -1,0 +1,74 @@
+{
+ "screen_id": "R00993",
+ "groups": [
+  {
+   "group_id": "R00993_g01",
+   "figure_id": "Fig 1E (D1, Vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00993_H.png",
+   "page": 26,
+   "dpi": 600,
+   "calibration": {
+    "p0": 914,
+    "v0": 0,
+    "p1": 239.5,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 216,
+   "err_px": 196.5,
+   "mean": 413.9,
+   "dispersion_value": 11.6,
+   "dispersion_type": "unspecified (error bar)",
+   "px_per_errorbar": 19.5,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Cap/bar-top line centres; line thickness ~8 px."
+  },
+  {
+   "group_id": "R00993_g02",
+   "figure_id": "Fig 1E (D14, Vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00993_H.png",
+   "page": 26,
+   "dpi": 600,
+   "calibration": {
+    "p0": 914,
+    "v0": 0,
+    "p1": 239.5,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 346.5,
+   "err_px": 328,
+   "mean": 336.5,
+   "dispersion_value": 11.0,
+   "dispersion_type": "unspecified (error bar)",
+   "px_per_errorbar": 18.5,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Cap/bar-top line centres."
+  },
+  {
+   "group_id": "R00993_g03",
+   "figure_id": "Fig 1E (D35, Vehicle)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00993_H.png",
+   "page": 26,
+   "dpi": 600,
+   "calibration": {
+    "p0": 914,
+    "v0": 0,
+    "p1": 239.5,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 474,
+   "err_px": 463.5,
+   "mean": 260.9,
+   "dispersion_value": 6.3,
+   "dispersion_type": "unspecified (error bar)",
+   "px_per_errorbar": 10.5,
+   "confidence_0_to_1": 0.5,
+   "agrees_with_previous": true,
+   "note": "Cap and bar-top lines nearly merge (dark block 460-478 px); centres estimated at 463.5 and 474, so uncertain."
+  }
+ ]
+}

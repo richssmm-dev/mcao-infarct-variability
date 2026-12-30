@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00053",
+ "groups": [
+  {
+   "group_id": "R00053_g01",
+   "figure_id": "Fig 3A vehicle",
+   "image": "data/raw/pdf_pages/fig_R00053_g01_V.png",
+   "calibration": {
+    "p0": 641,
+    "v0": 0,
+    "p1": 175,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 338,
+   "err_px": 285,
+   "mean": 260.1,
+   "dispersion_value": 45.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Dispersion = SD"
+  },
+  {
+   "group_id": "R00053_g02",
+   "figure_id": "Fig 4A vehicle",
+   "image": "data/raw/pdf_pages/fig_R00053_g02_V.png",
+   "calibration": {
+    "p0": 680,
+    "v0": 0,
+    "p1": 216,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 344,
+   "err_px": 230,
+   "mean": 217.2,
+   "dispersion_value": 73.7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "Dispersion = SD"
+  }
+ ]
+}

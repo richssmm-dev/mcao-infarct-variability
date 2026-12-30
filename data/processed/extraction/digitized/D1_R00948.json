@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00948",
+ "groups": [
+  {
+   "group_id": "R00948_g01",
+   "figure_id": "Fig 6B",
+   "panel": "Model bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00948_f6B_D1.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 832,
+    "v0": 0,
+    "p1": 143,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 308,
+   "err_px": 231,
+   "mean": 30.42,
+   "dispersion_value": 4.47,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of total volume (cerebral ischemia area %)",
+   "confidence_0_to_1": 0.9,
+   "note": "Legend: mean±SD, n=6-8; baseline zero."
+  }
+ ]
+}

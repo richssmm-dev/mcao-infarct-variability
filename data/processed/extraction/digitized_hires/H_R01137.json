@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01137",
+ "groups": [
+  {
+   "group_id": "R01137_g01",
+   "figure_id": "Fig 4D",
+   "image": "fig_R01137_g01_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 22,
+    "v0": 20,
+    "p1": 288,
+    "v1": 10,
+    "scale": "linear"
+   },
+   "mean_px": 96,
+   "err_px": 60,
+   "mean": 17.22,
+   "dispersion_value": 1.35,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 36,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap centre line; embedded raster, ~36 px bar."
+  }
+ ]
+}

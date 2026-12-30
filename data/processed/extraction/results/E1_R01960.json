@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01960",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MCAO plus chronic mild stress post-stroke depression model; outcomes are behaviour, TUNEL and western blots; no infarct volume reported.",
+ "ft_where": "Methods, Results (SPT, FST, TUNEL, western blots)",
+ "study": {
+  "doi": "10.1016/j.jep.2025.120884",
+  "first_author": "Chen",
+  "year": 2025,
+  "country": "China",
+  "journal": "Journal of Ethnopharmacology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "",
+  "mortality_reported": "yes",
+  "exclusions_reported": "yes"
+ },
+ "groups": []
+}

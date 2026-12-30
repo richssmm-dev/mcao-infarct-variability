@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01946",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Survivors 'randomly divided'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats, 280–300 g; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "TTC used n = 3; selection method not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Score-0 rats excluded, deaths shown as curves; exclusion numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Survival, neurological scores, infarct and other described outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Model group 20 then 7 versus 14–15 treated; allocation description contradictory, after survival."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Infarct assessed in n = 3 per group at 72 h, survivors only. Pentobarbital anaesthesia."
+}

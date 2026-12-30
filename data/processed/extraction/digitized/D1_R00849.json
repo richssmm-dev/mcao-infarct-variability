@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00849",
+ "groups": [
+  {
+   "group_id": "R00849_g01",
+   "figure_id": "Fig 7B",
+   "panel": "B MCAO+Saline",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00849_f7b_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 384,
+    "v0": 0,
+    "p1": 44,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 142,
+   "err_px": 125,
+   "mean": 99.65,
+   "dispersion_value": 6.95,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of mean MCAO+saline group",
+   "confidence_0_to_1": 0.85,
+   "note": "Crop box 0.2,0.17,0.5,0.36 of page 7; bar from zero; normalised so control ~100."
+  }
+ ]
+}

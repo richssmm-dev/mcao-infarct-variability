@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01957",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Diabetic rat transient MCAO with IR vehicle control, but outcomes are neurological scores and molecular markers; no infarct volume reported.",
+ "ft_where": "Methods; Results Fig 2 (neurobehaviour), molecular figures",
+ "study": {
+  "doi": "",
+  "first_author": "Li",
+  "year": null,
+  "country": "China",
+  "journal": "Experimental Physiology",
+  "funding_source": "",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "",
+  "allocation_concealment": "",
+  "blinded_surgery": "",
+  "blinded_outcome": "",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "Harbin 242 Hospital Animal Experiment Ethics Review Committee",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

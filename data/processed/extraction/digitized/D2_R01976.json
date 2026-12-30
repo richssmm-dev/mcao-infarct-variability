@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01976",
+ "groups": [
+  {
+   "group_id": "R01976_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01976_2C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 657,
+    "v0": 0,
+    "p1": 134,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 222,
+   "err_px": 177,
+   "mean": 41.59,
+   "dispersion_value": 4.3,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": null,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.6,
+   "note": "Bar labelled MCAO (no separate DMSO bar shown) used as control; legend says SD per text, upper cap only drawn; n not on panel."
+  }
+ ]
+}

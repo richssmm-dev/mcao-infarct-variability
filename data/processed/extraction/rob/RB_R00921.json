@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00921",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"simple randomization was used to allocate animals to the control or different intervention groups\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male rats 250-270 g; between-group comparison of weight or age not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Concealment of allocation not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Group caging described; random placement not mentioned."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"All experiments were performed in a blinded manner, with different researchers performing drug administration or brain ischemia and analysis\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for outcome assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Blinded experiments; different researchers did surgery or drug administration and morphological analysis."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "Exclusions for insufficient CBF drop and deaths reported per group, including controls."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, edema, neurological scores and permeability reported; blood gases stated as not different."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Results list iv doses (40, 360, 1200) absent from Methods allocation; control n differs across descriptions."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Permanent MCAO, sevoflurane with nitrous oxide. Intravenous dose groups and numbers inconsistent between Results, figure legend and Methods."
+}

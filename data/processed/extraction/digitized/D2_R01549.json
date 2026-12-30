@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01549",
+ "groups": [
+  {
+   "group_id": "R01549_g01",
+   "figure_id": "Figure 2b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01549_f2b_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 226,
+    "v0": 0,
+    "p1": 21,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 90,
+   "err_px": 83,
+   "mean": 39.8,
+   "dispersion_value": 2.05,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Bar with 3 individual points; error bar type SD per protocol (looks like SEM-style; legend does not state). Low-res image."
+  }
+ ]
+}

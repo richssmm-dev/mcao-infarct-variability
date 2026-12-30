@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00080",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "No allocation method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male Sprague-Dawley, final weights 275-350 g; no baseline comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Infarct n=7 and 8; deaths, exclusions and allocated numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, edema, permeability and HSP70 outcomes are all reported."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis or conflict problem apparent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Journal supplement (Acta Neurochir Suppl); peer review not explicitly stated. Pentobarbital anaesthesia."
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01505",
+ "groups": [
+  {
+   "group_id": "R01505_g01",
+   "figure_id": "Fig. 1A",
+   "panel": "infarction size, vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01505_1Ah_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 726,
+    "v0": 0,
+    "p1": 72,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 474,
+   "err_px": 382,
+   "mean": 57.8,
+   "dispersion_value": 21.1,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 15,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Mean line and SD caps read symmetric (382/566 px); 15 points, not all separable."
+  }
+ ]
+}

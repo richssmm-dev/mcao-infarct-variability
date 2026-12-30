@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01105",
+ "groups": [
+  {
+   "group_id": "R01105_g01",
+   "figure_id": "Fig 5B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01105_f5B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 233,
+    "v0": 0,
+    "p1": 50,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 104,
+   "err_px": 77,
+   "mean": 42.3,
+   "dispersion_value": 8.85,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.7,
+   "note": "Vehicle bar; small low-resolution figure image; baseline 0."
+  }
+ ]
+}

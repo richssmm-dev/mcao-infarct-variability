@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01160",
+ "groups": [
+  {
+   "group_id": "R01160_g01",
+   "figure_id": "Fig 5C",
+   "panel": "C rostral Ctrl",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01160_Fig5C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 245,
+    "v0": 0,
+    "p1": 25,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 92,
+   "err_px": 86,
+   "mean": 69.55,
+   "dispersion_value": 2.72,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% ischemic area",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean line with SEM bars among individual points (Ctrl circles, n=7)."
+  },
+  {
+   "group_id": "R01160_g02",
+   "figure_id": "Fig 5C",
+   "panel": "C caudal Ctrl",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01160_Fig5C_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 245,
+    "v0": 0,
+    "p1": 25,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 96,
+   "err_px": 90,
+   "mean": 67.73,
+   "dispersion_value": 2.72,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 7,
+   "unit": "% ischemic area",
+   "confidence_0_to_1": 0.7,
+   "note": "Mean line px 96, SEM end px 90; individual points among bars (Ctrl circles, n=7)."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01293",
+ "groups": [
+  {
+   "group_id": "R01293_g01",
+   "figure_id": "Fig 5d",
+   "panel": "D, MCAO bar (first drawn bar; sham has no bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01293_5Dx5_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 500,
+    "v0": 0,
+    "p1": 143,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 188,
+   "err_px": 172,
+   "mean": 43.7,
+   "dispersion_value": 2.24,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% hemisphere lesion area",
+   "confidence_0_to_1": 0.6,
+   "note": "Source JPG only 778x434 px; panel upscaled 5x before gridding. Bar from zero."
+  }
+ ]
+}

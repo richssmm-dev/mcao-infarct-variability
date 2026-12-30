@@ -1,0 +1,41 @@
+{
+ "screen_id": "R01455",
+ "groups": [
+  {
+   "group_id": "R01455_g01",
+   "figure_id": "Fig 1F",
+   "panel": "",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01455_f1_D1.png",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 12,
+   "unit": "%",
+   "confidence_0_to_1": 0,
+   "note": "Fig 1F shows only TTC photographs; no quantitative chart in gr1"
+  },
+  {
+   "group_id": "R01455_g02",
+   "figure_id": "Fig 7H",
+   "panel": "MCAO/oe-NC",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01455_g02_D1.png",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 12,
+   "unit": "%",
+   "confidence_0_to_1": 0,
+   "note": "Scatter panel too low-resolution (740 px figure); axis tick labels illegible"
+  }
+ ]
+}

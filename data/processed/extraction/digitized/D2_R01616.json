@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01616",
+ "groups": [
+  {
+   "group_id": "R01616_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01616_0_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 266,
+    "v0": 0,
+    "p1": 132,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 152,
+   "err_px": 141,
+   "mean": 34.03,
+   "dispersion_value": 3.28,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.75,
+   "note": "Control = Model bar (image g00 contains the infarct panel)."
+  }
+ ]
+}

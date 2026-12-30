@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01352",
+ "groups": [
+  {
+   "group_id": "R01352_g01",
+   "figure_id": "Figure 1E",
+   "panel": "E (20 min t-MCAO)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01352_g01_S.png",
+   "page": null,
+   "calibration": {
+    "p0": 512,
+    "v0": 0,
+    "p1": 115,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean": 1.0,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "unit": "mm3",
+   "value_source": "figure",
+   "verdict": "corrected",
+   "what_was_wrong": "Previous 0.0; faint speck above baseline, partial ischemia in 1/4 mice",
+   "confidence_0_to_1": 0.35,
+   "note": "Upscaled px; near resolution limit; no visible error bar; text: partial ischemia in 1 of 4 mice"
+  }
+ ]
+}

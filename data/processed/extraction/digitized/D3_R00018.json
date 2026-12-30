@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00018",
+ "groups": [
+  {
+   "group_id": "R00018_g02",
+   "figure_id": "Fig. 5",
+   "panel": "Total lesion, control bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00018_g02_D3b.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 990,
+    "v0": 0,
+    "p1": 97,
+    "v1": 200,
+    "scale": "linear"
+   },
+   "mean_px": 386,
+   "err_px": 358,
+   "mean": 135.3,
+   "dispersion_value": 6.2,
+   "dispersion_type": "SEM",
+   "n": 17,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "neither",
+   "why_they_differed": "Only error-bar cap pixel differed slightly; means agreed.",
+   "note": "Upper error bar only; legend SEM, n 17-22. SEM = 141.5-135.3."
+  }
+ ]
+}

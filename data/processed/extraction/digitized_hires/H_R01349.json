@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01349",
+ "groups": [
+  {
+   "group_id": "R01349_g01",
+   "figure_id": "Fig 1b",
+   "image": "data/raw/pdf_pages/fig_R01349_g01_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 765,
+    "v0": 20,
+    "p1": 98,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 286,
+   "err_px": 266,
+   "mean": 34.36,
+   "dispersion_value": 0.6,
+   "dispersion_type": "upper error bar (SD per legend)",
+   "px_per_errorbar": 20,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Raster figure with thick lines; calibrated with ticks 20 and 40."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01476",
+ "groups": [
+  {
+   "group_id": "R01476_g01",
+   "figure_id": "Fig 4C",
+   "panel": "cerebral infarct volume",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01476_4C_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 212,
+    "v0": 0,
+    "p1": 56,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 81,
+   "err_px": 63,
+   "mean": 25.19,
+   "dispersion_value": 3.46,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "% cerebral infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "MCAO (vehicle) bar; error bar appears symmetric; three individual points visible but not read."
+  }
+ ]
+}

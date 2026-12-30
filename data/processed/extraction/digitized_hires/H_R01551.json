@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01551",
+ "groups": [
+  {
+   "group_id": "R01551_g01",
+   "figure_id": "Figure 1f",
+   "image": "fig_R01551_g01_H.png",
+   "page": null,
+   "dpi": null,
+   "calibration": {
+    "p0": 541.5,
+    "v0": 60,
+    "p1": 725.5,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 642.5,
+   "err_px": 17.0,
+   "mean": 43.53,
+   "dispersion_value": 2.77,
+   "dispersion_type": "SD/SEM as published (upper bar only)",
+   "px_per_errorbar": 17,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Source is a 749 px wide JPEG (no higher resolution exists); pixel rows measured numerically on the original image. Bar-top line centre vs upper cap line centre (cap centre convention). Vehicle bar, panel F."
+  }
+ ]
+}

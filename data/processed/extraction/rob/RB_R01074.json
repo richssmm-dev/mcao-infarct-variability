@@ -1,0 +1,61 @@
+{
+ "screen_id": "R01074",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"All mice were randomly assigned to the operators by an independent person\" | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 12-16 weeks; no weight or group comparison reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Assignment by independent person not involved in data acquisition; surgery performed blinded. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "\"We performed surgery and evaluation of all read-out parameters while blinded\""
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"evaluation of all read-out parameters while blinded to the experimental groups\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Exclusion criteria stated; counts only in supplementary Table S1, not in article."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes have results; functional scores shown only for antibody experiment."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No major problem identified; competing interests declared none."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 7,
+ "notes": "Anaesthetic and temperature not stated in article. Randomisation wording refers to operators. Rag1 experiment WT n=6, below calculated 8-10."
+}

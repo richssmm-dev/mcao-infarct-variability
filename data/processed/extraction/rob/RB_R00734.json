@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00734",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"mice were randomly divided into 6 groups\"; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 8-10 weeks; between-group baseline comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Individual housing; random cage placement not mentioned."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "Surgeon was \"blinded to the analgesic treatment schedule\"."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"A blinded observer estimated cross-sectional areas\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "low",
+   "support": "10 per group, 2 per group sampled for blood; infarct F(3,28) accounts for remaining 8."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes are reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Missing repeated-measures values imputed; infarct values shown only graphically."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 7,
+ "notes": "Untreated MCAO group (MNA) received local lidocaine only; infarct at day 8. Deaths not explicitly mentioned."
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00039",
+ "groups": [
+  {
+   "group_id": "P00039_g01",
+   "figure_id": "Fig 1B",
+   "panel": "I/R (DMSO vehicle)",
+   "image": "data/raw/preprint_figures/P00039_p12.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 1910,
+    "v0": 0,
+    "p1": 1367,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1477,
+   "err_px": 53,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": "Four bars (sham, I/R, barbaloin 50 and 100 mg/kg); I/R received DMSO and is the vehicle control. Text states mean +/- SD, n = 8."
+  }
+ ]
+}

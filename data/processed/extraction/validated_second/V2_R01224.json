@@ -1,0 +1,18 @@
+{
+ "screen_id": "R01224",
+ "groups": [
+  {
+   "group_id": "R01224_g01",
+   "figure_id": "Fig 2 (TTC image)",
+   "image": "fig_R01224_g01_V.png",
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "unit": "%",
+   "confidence_0_to_1": 0,
+   "note": "Only TTC photographs; no infarct-volume bar chart found (the bar chart on p3 is a neurological score)."
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "VB_001": [
+  {
+   "screen_id": "R00001",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00001.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00001.json",
+   "groups": [
+    {
+     "group_id": "R00001_g04",
+     "group_label": "vehicle (oil/ethanol) male cortex infarct 24 h histology",
+     "figure_id": "Fig. 1 legend / Results text",
+     "unit_hint": "% of contralateral structure (edema-corrected)",
+     "experiment_label": "ICI182,780 vs vehicle, male"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00003",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00003.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00003.json",
+   "groups": [
+    {
+     "group_id": "R00003_g01",
+     "group_label": "vehicle (saline n=5 + citric acid n=5 merged), 7 d histology",
+     "figure_id": "Fig. 3 / text",
+     "unit_hint": "mm3",
+     "experiment_label": "U-101033E vs PBN vs vehicle"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00009",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00009.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00009.json",
+   "groups": [
+    {
+     "group_id": "R00009_g01",
+     "group_label": "saline ischemic control 72 h TTC",
+     "figure_id": "Fig. 1",
+     "unit_hint": "mm3",
+     "experiment_label": "spermine dose-response"
+    }
+   ]
+  }
+ ],
+ "VB_002": [
+  {
+   "screen_id": "R00043",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00043.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00043.json",
+   "groups": [
+    {
+     "group_id": "R00043_g03",
+     "group_label": "DMSO intravenous vehicle given 24 h before MCAO, 24 h TTC",
+     "figure_id": "Results text; Fig 2",
+     "unit_hint": "mm3",
+     "experiment_label": "Exp2 intravenous C8-ceramide, timing 24 h before MCAO"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00047",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00047.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00047.json",
+   "groups": [
+    {
+     "group_id": "R00047_g01",
+     "group_label": "C57Bl/6 non-preconditioned, 45 min tMCAO",
+     "figure_id": "Results text; Fig 1-4",
+     "unit_hint": "mm3 (edema-corrected); also % of ipsilateral hemisphere",
+     "experiment_label": "C57Bl/6 transient"
+    },
+    {
+     "group_id": "R00047_g02",
+     "group_label": "129SvEv non-preconditioned, 90 min tMCAO",
+     "figure_id": "Results text; Fig 1-4",
+     "unit_hint": "mm3 (edema-corrected); also % of ipsilateral hemisphere",
+     "experiment_label": "129SvEv transient"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00057",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00057.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00057.json",
+   "groups": [
+    {
+     "group_id": "R00057_g01",
+     "group_label": "vehicle infused immediately after MCAO (0 min delay), hemisphere",
+     "figure_id": "Abstract; Fig 1A",
+     "unit_hint": "mm3",
+     "experiment_label": "Experiment I: DY-9760e infarct volume in SHR"
+    }
+   ]
+  }
+ ],
+ "VB_003": [
+  {
+   "screen_id": "R00072",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00072.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00072.json",
+   "groups": [
+    {
+     "group_id": "R00072_g01",
+     "group_label": "non-treated (air, ambient pressure) 4 h permanent MCAO MRI",
+     "figure_id": "Fig. 2 (per-slice)",
+     "unit_hint": "mm3",
+     "experiment_label": "HBO vs air, permanent MCAO"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00076",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00076.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00076.json",
+   "groups": [
+    {
+     "group_id": "R00076_g02",
+     "group_label": "pMCAO untreated, infarct at 3 h",
+     "figure_id": "Fig 1",
+     "unit_hint": "mm3",
+     "experiment_label": "Exp1 time course"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00079",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00079.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00079.json",
+   "groups": [
+    {
+     "group_id": "R00079_g02",
+     "group_label": "vehicle IV, 1 h MCAO + 48 h",
+     "figure_id": "Fig 2B",
+     "unit_hint": "% of contralateral hemispheric volume",
+     "experiment_label": "IV TAK-779"
+    }
+   ]
+  }
+ ],
+ "VB_004": [
+  {
+   "screen_id": "R00150",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00150.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00150.json",
+   "groups": [
+    {
+     "group_id": "R00150_g03",
+     "group_label": "no infusion control, 24 h TTC",
+     "figure_id": "Results text; Fig 1C",
+     "unit_hint": "mm3",
+     "experiment_label": "rhTRX i.v. infusion"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00152",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00152.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00152.json",
+   "groups": [
+    {
+     "group_id": "R00152_g03",
+     "group_label": "DMEM-injected ischemic control (MRI series)",
+     "figure_id": "Fig 3A",
+     "unit_hint": "% hemispheric lesion volume (of contralateral hemisphere)",
+     "experiment_label": "Experiment 1, MSC-BDNF over 14 d"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00176",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00176.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00176.json",
+   "groups": [
+    {
+     "group_id": "R00176_g01",
+     "group_label": "BALB/c WT littermates (vs IFNg-KO)",
+     "figure_id": "Fig. 2A",
+     "unit_hint": "mm3",
+     "experiment_label": "IFNg-KO vs WT"
+    }
+   ]
+  }
+ ],
+ "VB_005": [
+  {
+   "screen_id": "R00181",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs_oa/R00181.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00181.json",
+   "groups": [
+    {
+     "group_id": "R00181_g01",
+     "group_label": "WKY, 2-mm distal MCAO, tissue loss 14 d",
+     "figure_id": "Fig 2a",
+     "unit_hint": "% of contralateral hemisphere (tissue loss, Swanson)",
+     "experiment_label": "Study 1"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00216",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00216.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00216.json",
+   "groups": [
+    {
+     "group_id": "R00216_g01",
+     "group_label": "Adult saline i.p. 24 h pre-MCAO, 90 min MCAO, TTC 48 h",
+     "figure_id": "Fig 3",
+     "unit_hint": "% of left (contralateral) hemisphere volume",
+     "experiment_label": "Adult MCAO CVF"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00266",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs_oa/R00266.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00266.json",
+   "groups": [
+    {
+     "group_id": "R00266_g01",
+     "group_label": "Ovariectomised females, oil (sesame oil) capsule, 24 h permanent MCAO",
+     "figure_id": "Fig 1B",
+     "unit_hint": "% (lesion area / whole brain section area)",
+     "experiment_label": "Estradiol pretreatment, TTC lesion area"
+    }
+   ]
+  }
+ ],
+ "VB_006": [
+  {
+   "screen_id": "R00289",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00289.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00289.json",
+   "groups": [
+    {
+     "group_id": "R00289_g02",
+     "group_label": "saline MCAO, 90 min filament, TTC 72 h (Schedule B)",
+     "figure_id": "Fig 2D",
+     "unit_hint": "mm3",
+     "experiment_label": "Schedule B, 72 h"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00293",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00293.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00293.json",
+   "groups": [
+    {
+     "group_id": "R00293_g02",
+     "group_label": "ischemic untreated, neurological score <12, 24 h",
+     "figure_id": "Fig 1",
+     "unit_hint": "% total area (damaged/pallid area as % of ipsilateral hemisphere volume)",
+     "experiment_label": "NE >=12 vs <12 characterisation"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00375",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00375.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00375.json",
+   "groups": [
+    {
+     "group_id": "R00375_g02",
+     "group_label": "vehicle (distilled water IP) group II, striatal infarct",
+     "figure_id": "Fig 2",
+     "unit_hint": "mm3",
+     "experiment_label": "enalapril pre-ischemic"
+    }
+   ]
+  }
+ ],
+ "VB_007": [
+  {
+   "screen_id": "R00403",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00403.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00403.json",
+   "groups": [
+    {
+     "group_id": "R00403_g04",
+     "group_label": "sham PC OVX + vehicle (50% DMSO in saline pump), cortex/CP",
+     "figure_id": "Fig 4 caudate-putamen",
+     "unit_hint": "% of contralateral structure",
+     "experiment_label": "isoflurane preconditioning (sham PC arm) before 2 h MCAO"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00455",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00455.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00455.json",
+   "groups": [
+    {
+     "group_id": "R00455_g04",
+     "group_label": "TAT-HA injections at reperfusion and day 14, day 28 survival (group VI)",
+     "figure_id": "Fig 2A",
+     "unit_hint": "mm3",
+     "experiment_label": "TAT-Hsp70 day 28 two injections"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00485",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00485.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00485.json",
+   "groups": [
+    {
+     "group_id": "R00485_g01",
+     "group_label": "saline vehicle, 45 min MCAo, 48 h Nissl",
+     "figure_id": "Fig 3A; Table 1",
+     "unit_hint": "mm3",
+     "experiment_label": "D-JNKI1 3 h post-MCAo (Fig 3A)"
+    }
+   ]
+  }
+ ],
+ "VB_008": [
+  {
+   "screen_id": "R00652",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00652.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00652.json",
+   "groups": [
+    {
+     "group_id": "R00652_g01",
+     "group_label": "I/R + saline i.c.v.",
+     "figure_id": "Fig. 1b",
+     "unit_hint": "% of the non-ischemic side (hemispheric infarct volume)",
+     "experiment_label": "Esc i.c.v. pretreatment, Fig 1"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00663",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00663.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00663.json",
+   "groups": [
+    {
+     "group_id": "R00663_g01",
+     "group_label": "vehicle 24 h TTC, experiment 1 (acute)",
+     "figure_id": "Results 3.1 / Fig. 1B",
+     "unit_hint": "% of total area of brain section (single section 1 mm posterior to bregma)",
+     "experiment_label": "Experiment 1 acute ziprasidone"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00684",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00684.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00684.json",
+   "groups": [
+    {
+     "group_id": "R00684_g01",
+     "group_label": "saline at reperfusion, 60 min tMCAO, day-1 histology",
+     "figure_id": "Results text; Fig. 2a",
+     "unit_hint": "% of ipsilateral hemisphere volume",
+     "experiment_label": "CsA pre/post-treatment"
+    }
+   ]
+  }
+ ],
+ "VB_009": [
+  {
+   "screen_id": "R00685",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00685.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00685.json",
+   "groups": [
+    {
+     "group_id": "R00685_g04",
+     "group_label": "WT littermate with oxygen vehicle preconditioning 72 h TTC",
+     "figure_id": "Fig. 4N",
+     "unit_hint": "% contralateral hemisphere (Swanson-corrected)",
+     "experiment_label": "Exp4 RBP-J knockout"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00767",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00767.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00767.json",
+   "groups": [
+    {
+     "group_id": "R00767_g01",
+     "group_label": "vehicle pMCAO, day 8 TTC (pretreatment paradigm cohort)",
+     "figure_id": "Fig 1d",
+     "unit_hint": "% of contralateral cortex (cortical infarct volume, corrected for swelling)",
+     "experiment_label": "Fig 1 EGb 761 pre/post treatment"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00816",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00816.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00816.json",
+   "groups": [
+    {
+     "group_id": "R00816_g01",
+     "group_label": "control (saline i.p. 20 min pre-MCAO), 90 min MCAO + 24 h reperfusion TTC",
+     "figure_id": "text; Fig 3",
+     "unit_hint": "percentage of corrected infarct volume / corrected cerebral volume (%)",
+     "experiment_label": "TSA and wortmannin"
+    }
+   ]
+  }
+ ],
+ "VB_010": [
+  {
+   "screen_id": "R00861",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00861.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00861.json",
+   "groups": [
+    {
+     "group_id": "R00861_g02",
+     "group_label": "XYM intact, 24 h",
+     "figure_id": "Fig 2B; text",
+     "unit_hint": "% contralateral hemisphere",
+     "experiment_label": "FCG intact gonadal state"
+    },
+    {
+     "group_id": "R00861_g03",
+     "group_label": "XXF intact, 24 h",
+     "figure_id": "Fig 2B; text",
+     "unit_hint": "% contralateral hemisphere",
+     "experiment_label": "FCG intact gonadal state"
+    },
+    {
+     "group_id": "R00861_g06",
+     "group_label": "XYM intact, 72 h",
+     "figure_id": "Fig 2C; text",
+     "unit_hint": "% contralateral hemisphere",
+     "experiment_label": "FCG intact gonadal state"
+    },
+    {
+     "group_id": "R00861_g07",
+     "group_label": "XXF intact, 72 h",
+     "figure_id": "Fig 2C; text",
+     "unit_hint": "% contralateral hemisphere",
+     "experiment_label": "FCG intact gonadal state"
+    },
+    {
+     "group_id": "R00861_g10",
+     "group_label": "XYF gonadectomized + oil vehicle",
+     "figure_id": "Fig 6B; text",
+     "unit_hint": "% contralateral hemisphere",
+     "experiment_label": "GDX + oil/estradiol supplementation"
+    },
+    {
+     "group_id": "R00861_g11",
+     "group_label": "XXM gonadectomized + oil vehicle",
+     "figure_id": "Fig 6B; text",
+     "unit_hint": "% contralateral hemisphere",
+     "experiment_label": "GDX + oil/estradiol supplementation"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00938",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00938.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00938.json",
+   "groups": [
+    {
+     "group_id": "R00938_g01",
+     "group_label": "Saline control (MCAO + 1 mL/kg), TTC 24 h",
+     "figure_id": "Fig 2A",
+     "unit_hint": "mm3",
+     "experiment_label": "AOAA dose-response infarct/neurological outcome"
+    }
+   ]
+  },
+  {
+   "screen_id": "R00949",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R00949.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R00949.json",
+   "groups": [
+    {
+     "group_id": "R00949_g02",
+     "group_label": "wild-type untreated 24 h TTC, mouse",
+     "figure_id": "Fig 8",
+     "unit_hint": "mm3",
+     "experiment_label": "EP1-/- vs WT mice"
+    }
+   ]
+  }
+ ],
+ "VB_011": [
+  {
+   "screen_id": "R01024",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01024.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R01024.json",
+   "groups": [
+    {
+     "group_id": "R01024_g03",
+     "group_label": "model control (M), 28 d TTC",
+     "figure_id": "Results text; Fig 3c",
+     "unit_hint": "relative infarct volume (%), [RV - (LV - MV)]/RV x 100",
+     "experiment_label": "Treadmill exercise x daidzein"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01051",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01051.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R01051.json",
+   "groups": [
+    {
+     "group_id": "R01051_g02",
+     "group_label": "I/R + vehicle (Keap1-siRNA cohort), 72 h reperfusion TTC",
+     "figure_id": "Fig 6I",
+     "unit_hint": "%",
+     "experiment_label": "Exp 3 Keap1-siRNA (Fig 6I)"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01228",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01228.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R01228.json",
+   "groups": [
+    {
+     "group_id": "R01228_g01",
+     "group_label": "PBS control, TTC 7 d after transplantation",
+     "figure_id": "Fig 1A-B",
+     "unit_hint": "% of contralateral hemisphere",
+     "experiment_label": "MSC transplantation infarct volume"
+    }
+   ]
+  }
+ ],
+ "VB_012": [
+  {
+   "screen_id": "R01315",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs_oa/R01315.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R01315.json",
+   "groups": [
+    {
+     "group_id": "R01315_g01",
+     "group_label": "vehicle MCAO permanent 24 h TTC",
+     "figure_id": "Fig 1C",
+     "unit_hint": "corrected percent infarcted area",
+     "experiment_label": "melatonin in permanent MCAO"
+    }
+   ]
+  },
+  {
+   "screen_id": "R01732",
+   "source": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01732.pdf",
+   "out": "C:/Users/06444876907/Documents/mcao meta/data/processed/extraction/validated_blind/VB_R01732.json",
+   "groups": [
+    {
+     "group_id": "R01732_g01",
+     "group_label": "Ischemic brain injury group (PBS intraventricular), TTC",
+     "figure_id": "Fig 3",
+     "unit_hint": "mm3",
+     "experiment_label": "NSC transplantation"
+    }
+   ]
+  }
+ ]
+}

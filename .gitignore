@@ -1,0 +1,57 @@
+# Full-text PDFs are never versioned (copyright)
+data/raw/pdfs/
+# Only PDFs under data/raw/ are copyrighted full texts; our own figure PDFs are deliverables
+data/raw/**/*.pdf
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+renv/staging/
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Full texts (copyright / licence varies; re-download with analysis/02_fetch_oa_fulltext.py)
+data/raw/fulltext_oa/
+
+# Bulk search snapshots (kept on disk; query strings and counts are versioned; archive on Zenodo at the end)
+data/raw/search_results/pubmed_20*/
+data/raw/search_results/*.jsonl.gz
+data/processed/pubmed_records_*.csv
+data/processed/europepmc_records_*.csv
+data/processed/records_deduplicated.csv
+# PI database exports (large; kept on disk, archived on Zenodo at the end)
+data/raw/search_results/embase*.ris
+data/raw/search_results/scopus*.ris
+data/raw/search_results/scopus*.csv
+data/raw/search_results/wos*.ris
+data/raw/search_results/wos*.txt
+
+# OA PDFs downloaded via Unpaywall (copyright varies; re-download with analysis/16_download_oa_pdfs.py)
+data/raw/pdfs_oa/
+# Preprint full texts (re-download with analysis/80_preprint_fulltext_fetch.py; the
+# manifest with every URL and sha256 is versioned, the documents are not)
+data/raw/preprints/
+data/raw/preprint_figures/
+data/processed/sr_preprints/text/
+data/raw/fulltext_pmc/
+data/raw/pdfs_supplements/
+data/raw/pdfs_duplicates/
+data/raw/pdf_pages/
+data/raw/figures/
+
+# scratch (fora do projeto)
+scratch_vb6/
+
+# Built by analysis/102_build_public_release.py; rebuilt on demand, never versioned here
+publication/

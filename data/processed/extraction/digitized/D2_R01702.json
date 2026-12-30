@@ -1,0 +1,105 @@
+{
+ "screen_id": "R01702",
+ "groups": [
+  {
+   "group_id": "R01702_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01702_gr2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 233,
+    "v0": 0,
+    "p1": 71,
+    "v1": 1,
+    "scale": "linear"
+   },
+   "mean_px": 110,
+   "err_px": 98,
+   "mean": 0.76,
+   "dispersion_value": 0.073,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "fraction (axis 0-1, labelled Infarction Volume (%))",
+   "confidence_0_to_1": 0.6,
+   "note": "Low-resolution image (~2 px per 0.01); 6 points visible; MCAO 1d bar from zero."
+  },
+  {
+   "group_id": "R01702_g02",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01702_gr2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 233,
+    "v0": 0,
+    "p1": 71,
+    "v1": 1,
+    "scale": "linear"
+   },
+   "mean_px": 116,
+   "err_px": 95,
+   "mean": 0.72,
+   "dispersion_value": 0.13,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "fraction (axis 0-1, labelled Infarction Volume (%))",
+   "confidence_0_to_1": 0.55,
+   "note": "MCAO 3d bar from zero; low resolution."
+  },
+  {
+   "group_id": "R01702_g03",
+   "figure_id": "Fig 2B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01702_gr2_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 233,
+    "v0": 0,
+    "p1": 71,
+    "v1": 1,
+    "scale": "linear"
+   },
+   "mean_px": 122,
+   "err_px": 102,
+   "mean": 0.685,
+   "dispersion_value": 0.124,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "fraction (axis 0-1, labelled Infarction Volume (%))",
+   "confidence_0_to_1": 0.55,
+   "note": "MCAO 7d bar from zero; low resolution."
+  },
+  {
+   "group_id": "R01702_g04",
+   "figure_id": "Fig 4E",
+   "panel": "E",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01702_gr4_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 614,
+    "v0": 0,
+    "p1": 454,
+    "v1": 1,
+    "scale": "linear"
+   },
+   "mean_px": 490,
+   "err_px": 476,
+   "mean": 0.775,
+   "dispersion_value": 0.0875,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "fraction (axis 0-1, labelled Infarction Volume (%))",
+   "confidence_0_to_1": 0.6,
+   "note": "MCAO bar from zero, 6 points; low resolution."
+  }
+ ]
+}

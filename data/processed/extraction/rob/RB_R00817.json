@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00817",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"were randomly allocated to two groups\" (experimental and sham); genotype itself not randomisable. | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male littermates, ~30 g, 12-14 weeks; physiological parameters similar."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Only generic \"Masking was done in all experiments\"; surgeon or caregiver blinding not specified."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"Masking was done in all experiments, except the neuron-astrocyte coculture.\""
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Surgical deaths reported (WT n=5); post-reperfusion losses not traced to infarct group (n=10)."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes reported in text, figures or supplement."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No unit-of-analysis or pooling problem apparent; authors declare no conflict."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 1,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Survival curve uses all 60/54 MCAO mice although animals were also used for 24 h assays."
+}

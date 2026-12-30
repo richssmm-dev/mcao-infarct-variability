@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00758",
+ "groups": [
+  {
+   "group_id": "R00758_g02",
+   "figure_id": "Fig 3B (scramble IR bar)",
+   "image": "fig_R00758_g02_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 773,
+    "v0": 0,
+    "p1": 34,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 150,
+   "err_px": 113,
+   "mean": 33.72,
+   "dispersion_value": 2.0,
+   "dispersion_type": "error bar above mean (SD/SEM not stated in panel)",
+   "px_per_errorbar": 37,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Cap centre convention; bar top line centre."
+  }
+ ]
+}

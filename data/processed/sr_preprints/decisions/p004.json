@@ -1,0 +1,258 @@
+{
+ "batch": "p004",
+ "reviewer": "single",
+ "decisions": [
+  {
+   "id": "P00127",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Bioinformatics study; rat MCAO used only for RT-qPCR validation of gene expression"
+  },
+  {
+   "id": "P00128",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, MyD88 inhibitor, cerebral infarction volume"
+  },
+  {
+   "id": "P00129",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, bacterial extracellular vesicles, infarct volumes"
+  },
+  {
+   "id": "P00130",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, ALM vs saline, infarction area"
+  },
+  {
+   "id": "P00131",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, myriocin, cortical tissue and neuronal apoptosis"
+  },
+  {
+   "id": "P00132",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO vs MCAO plus electroacupuncture, TTC infarction volume"
+  },
+  {
+   "id": "P00133",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, glibenclamide and Trpm4 knockout, neuronal apoptosis"
+  },
+  {
+   "id": "P00134",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, Zhongfeng capsule, cerebral infarction area"
+  },
+  {
+   "id": "P00135",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAo, DHA vs control, TTC cerebral infarction volume"
+  },
+  {
+   "id": "P00136",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, Bu-Shen-Yi-Qi granule vs I/R, apoptosis in neurovascular unit"
+  },
+  {
+   "id": "P00137",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, cornin, cerebral infarction volume"
+  },
+  {
+   "id": "P00138",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, e-cigarette exposure vs control, brain injury"
+  },
+  {
+   "id": "P00139",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, salidroside plus compound C, cerebral infarction area"
+  },
+  {
+   "id": "P00140",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, IL4 and M2 macrophages, infarct volume"
+  },
+  {
+   "id": "P00141",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, electroacupuncture preconditioning, infarction volume"
+  },
+  {
+   "id": "P00142",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO-R, GcMAF vs vehicle, infarct area"
+  },
+  {
+   "id": "P00143",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, STIM1 depletion, neuronal damage"
+  },
+  {
+   "id": "P00144",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, leptin vs vehicle, infarct volume"
+  },
+  {
+   "id": "P00145",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, OEA liposomes vs MCAO group, survival and neurological deficit"
+  },
+  {
+   "id": "P00146",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, exercise training, striatal and cortical brain outcomes"
+  },
+  {
+   "id": "P00147",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, miR-152-3p, neurological deficit and BBB integrity"
+  },
+  {
+   "id": "P00148",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, P-glycoprotein silencing, cerebral infarct size"
+  },
+  {
+   "id": "P00149",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, alpha-pinene vs control, infarct volume"
+  },
+  {
+   "id": "P00150",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, circadian disruption, infarct volume"
+  },
+  {
+   "id": "P00151",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse permanent MCAO, vagus nerve stimulation vs inactive, brain edema and BBB"
+  },
+  {
+   "id": "P00152",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, gypenoside XVII, cerebral ischaemia injury"
+  },
+  {
+   "id": "P00153",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, constraint induced movement therapy vs ischaemic control"
+  },
+  {
+   "id": "P00154",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, sodium danshensu, infarct volume"
+  },
+  {
+   "id": "P00155",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, ISO-1 vs I/R control, cerebral infarction volume"
+  },
+  {
+   "id": "P00156",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, NAF-1 overexpression, brain tissue damage"
+  },
+  {
+   "id": "P00157",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, astragaloside IV, TTC infarct area"
+  },
+  {
+   "id": "P00158",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, icaritin, TTC infarct volume"
+  },
+  {
+   "id": "P00159",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse MCAO but outcome is intestinal barrier injury; brain tissue outcome not stated"
+  },
+  {
+   "id": "P00160",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, miR-212-5p, infarct volume and histopathology"
+  },
+  {
+   "id": "P00161",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, scutellarin, cerebral astrocyte markers in brain tissue"
+  },
+  {
+   "id": "P00162",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Systematic review and meta-analysis, not an original study"
+  },
+  {
+   "id": "P00163",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, liposomal cyclovirobuxine D, TTC staining"
+  },
+  {
+   "id": "P00164",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, icariside II preconditioning, cerebral injury"
+  },
+  {
+   "id": "P00165",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R, TIGAR overexpression, neuronal apoptosis"
+  },
+  {
+   "id": "P00166",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, trilobatin, BBB integrity and neuronal loss"
+  },
+  {
+   "id": "P00167",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, chrysophanol, infarction volume"
+  },
+  {
+   "id": "P00168",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, miR-196a-3p, cerebral infarct volume"
+  }
+ ]
+}

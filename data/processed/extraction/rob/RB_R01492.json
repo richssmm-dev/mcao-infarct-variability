@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01492",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'Animals were randomly divided'; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 280–300 g; no comparison between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Same facility and light cycle; arrangement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'All procedures and data analysis were carried out blindly and randomly'."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection of animals for assessment not specifically described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'All procedures and data analysis were carried out blindly'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "5 rats excluded (death, haemorrhage, no ischaemia); distribution by group not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Results reported for all described outcomes."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Total animals inconsistent: 72 in abstract, 66 in methods."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 8,
+ "notes": "Blinding rests on one blanket sentence. Exclusions included rats lacking ischaemic injury. Isoflurane with nitrous oxide."
+}

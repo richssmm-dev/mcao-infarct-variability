@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01829",
+ "groups": [
+  {
+   "group_id": "R01829_g01",
+   "figure_id": "Fig 6G",
+   "panel": "G (Vec)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01829_G_D3.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 561,
+    "v0": 0,
+    "p1": 78,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 345.5,
+   "err_px": null,
+   "mean": 36.8,
+   "dispersion_value": 2.82,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "closer_to": "D1",
+   "why_they_differed": "D2 reported SD of points; caption says SEM",
+   "note": "Violin with 6 triangles read (49.2,38.7,36.8,34.5,32.6,29.2); SD 6.90, SEM 2.82 (caption: SEM); violin median 35.7. Calibration ticks 80@78, -20@681."
+  }
+ ]
+}

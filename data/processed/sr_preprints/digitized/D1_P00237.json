@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00237",
+ "groups": [
+  {
+   "group_id": "P00237_g01",
+   "figure_id": "Fig 1B",
+   "panel": "MCAO / Control vector",
+   "image": "data/raw/preprint_figures/P00237_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 594,
+    "v0": 0,
+    "p1": 209,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 400,
+   "err_px": 15,
+   "dispersion_type": "unclear",
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "The panel crosses four surgical arms with two vector arms; the control is MCAO with the control vector, not the sh-TFAM knockdown. Caption gives n = 3 for this TTC panel (n = 8 for the neurological score) but the paper never states what the error bars are, so the dispersion is unclear and the dual scenarios carry it. Its abstract also has in vivo and in vitro swapped - it says the cells were stimulated in vivo and the rats used in vitro. Read from a 10x crop."
+  }
+ ]
+}

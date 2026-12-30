@@ -1,0 +1,80 @@
+{
+ "screen_id": "R00416",
+ "groups": [
+  {
+   "group_id": "R00416_g01",
+   "figure_id": "Fig 1F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00416_1F_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 343,
+    "v0": 0,
+    "p1": 60,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 126,
+   "err_px": 106,
+   "mean": 92.0,
+   "dispersion_value": 8.5,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  },
+  {
+   "group_id": "R00416_g02",
+   "figure_id": "Fig 2G",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00416_2G_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 333,
+    "v0": 0,
+    "p1": 25,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 96,
+   "err_px": 76,
+   "mean": 92.3,
+   "dispersion_value": 7.8,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Control bar visually identical to Fig 1F vehicle."
+  },
+  {
+   "group_id": "R00416_g03",
+   "figure_id": "Fig 3D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00416_3D_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 371,
+    "v0": 0,
+    "p1": 40,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 89,
+   "err_px": 61,
+   "mean": 85.2,
+   "dispersion_value": 8.5,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": ""
+  }
+ ]
+}

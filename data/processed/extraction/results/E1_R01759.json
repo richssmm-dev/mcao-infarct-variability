@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01759",
+ "ft_decision": "exclude",
+ "ft_code": "E6",
+ "ft_why": "Rat MCAO/R model group infarct volume shown only as bar graph (Fig 2B, 4B); animal n per group not stated ('three independent tests').",
+ "ft_where": "Methods 2.5; Results 3.2; Fig 2B, Fig 4",
+ "study": {
+  "doi": "10.1016/j.jep.2024.117766",
+  "first_author": "Jiao",
+  "year": 2024,
+  "country": "China",
+  "journal": "Journal of Ethnopharmacology",
+  "funding_source": "National Natural Science Foundation of China (82174176, 82004346); Hunan Provincial Education Department (19B437)",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

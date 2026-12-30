@@ -1,0 +1,60 @@
+{
+ "screen_id": "R01846",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'After 1 h of reperfusion, model rats were randomly assigned to three groups' | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male SD rats, 200-250 g; no between-group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "'standard cages under standard conditions'; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of animals for TTC (n=3) not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "TTC n=3, neuroscore n=5; allocated numbers, deaths, exclusions not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Stated outcomes appear in results or supplement."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Very small infarct sample (n=3); allocation after reperfusion."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "COI scored from .txt, which lacks it; sibling .xml has a competing-interest statement. Verify. Surgical anaesthetic not stated."
+}

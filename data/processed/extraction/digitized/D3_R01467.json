@@ -1,0 +1,57 @@
+{
+ "screen_id": "R01467",
+ "groups": [
+  {
+   "group_id": "R01467_g01",
+   "figure_id": "Fig 6b",
+   "panel": "b, IgG",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01467_b_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 346.3,
+    "v0": 0,
+    "p1": 188.1,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 225.9,
+   "err_px": 209.7,
+   "mean": 22.83,
+   "dispersion_value": 3.05,
+   "dispersion_type": "SEM",
+   "n": 8,
+   "unit": "infarct area %",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D2",
+   "why_they_differed": "D1 calibration/bar-top offset of about 1.5 units.",
+   "note": "calibration from native ticks 30/20/10"
+  },
+  {
+   "group_id": "R01467_g02",
+   "figure_id": "Fig 6b",
+   "panel": "b, Vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01467_b_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 346.3,
+    "v0": 0,
+    "p1": 188.1,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 218.6,
+   "err_px": 205.5,
+   "mean": 24.2,
+   "dispersion_value": 2.48,
+   "dispersion_type": "SEM",
+   "n": 8,
+   "unit": "infarct area %",
+   "confidence_0_to_1": 0.7,
+   "closer_to": "D2",
+   "why_they_differed": "D1 calibration/bar-top offset of about 1.2 units.",
+   "note": "calibration from native ticks 30/20/10"
+  }
+ ]
+}

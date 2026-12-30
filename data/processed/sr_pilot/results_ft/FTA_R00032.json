@@ -1,0 +1,12 @@
+{
+ "label": "FTA:R00032@de553b7544e805633be663c5271f5b81c45e5b9f2e02187a1c4f9c22c4469e39",
+ "decisions": [
+  {
+   "id": "R00032",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 90-min MCAO/R; PBS-treated MCAO/R control; TTC infarct % in Fig 2b; mean ± SD general; n derivable (>=15 per group).",
+   "where": "Methods 2.1, 2.5, 2.10; Results 3.2; Fig. 2b legend"
+  }
+ ]
+}

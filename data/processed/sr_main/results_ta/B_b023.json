@@ -1,0 +1,293 @@
+{
+ "label": "B:b023@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R01065",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, treated vs control groups"
+  },
+  {
+   "id": "R01066",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with vehicle group"
+  },
+  {
+   "id": "R01067",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, infarct volume, treated vs control"
+  },
+  {
+   "id": "R01068",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, vehicle comparison, infarct volume"
+  },
+  {
+   "id": "R01069",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse MCAO transcriptome reanalysis; control group and outcome unclear"
+  },
+  {
+   "id": "R01070",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Endothelin-1 induced ischaemia, not MCAO"
+  },
+  {
+   "id": "R01071",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, enriched environment vs control"
+  },
+  {
+   "id": "R01072",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, treated vs control"
+  },
+  {
+   "id": "R01073",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, NSC transplantation timing"
+  },
+  {
+   "id": "R01074",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, infarct volume TTC, controls"
+  },
+  {
+   "id": "R01075",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat focal ischaemia-reperfusion, model group, infarct area"
+  },
+  {
+   "id": "R01076",
+   "d": "include",
+   "code": "INC",
+   "why": "Aged rat tMCAO, vehicle vs drug, MRI infarct"
+  },
+  {
+   "id": "R01077",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, knockout and blocker, infarct volume"
+  },
+  {
+   "id": "R01078",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat intraluminal MCAO, I/R group vs treatment"
+  },
+  {
+   "id": "R01079",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient focal ischaemia, treated vs control"
+  },
+  {
+   "id": "R01080",
+   "d": "include",
+   "code": "INC",
+   "why": "Aged rat MCAO, infarct volume MRI"
+  },
+  {
+   "id": "R01081",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat dMCAo, vehicle vs drug"
+  },
+  {
+   "id": "R01082",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, saline vs albumin, infarct size"
+  },
+  {
+   "id": "R01083",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, infarct volume, treated vs control"
+  },
+  {
+   "id": "R01084",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, infarct volume, treated vs control"
+  },
+  {
+   "id": "R01085",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, saline control, stroke volume"
+  },
+  {
+   "id": "R01086",
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic mouse tMCAO, infarct volume, controls"
+  },
+  {
+   "id": "R01087",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, knockout vs wild type"
+  },
+  {
+   "id": "R01088",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, treated vs non-treated animals"
+  },
+  {
+   "id": "R01089",
+   "d": "exclude",
+   "code": "E1",
+   "why": "Erratum"
+  },
+  {
+   "id": "R01090",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with and without diabetes"
+  },
+  {
+   "id": "R01091",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, infarct volume variability by anaesthesia"
+  },
+  {
+   "id": "R01092",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse distal MCAO, treated vs control"
+  },
+  {
+   "id": "R01093",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, propofol post-conditioning vs control"
+  },
+  {
+   "id": "R01094",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO-R, model group, TTC infarct volume"
+  },
+  {
+   "id": "R01095",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, model group vs herb treatment"
+  },
+  {
+   "id": "R01096",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, rTMS vs control, lesion size"
+  },
+  {
+   "id": "R01097",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, infarct area, treated vs control"
+  },
+  {
+   "id": "R01098",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, enriched vs standard housing"
+  },
+  {
+   "id": "R01099",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R, interventions vs control"
+  },
+  {
+   "id": "R01100",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, cell therapy vs control"
+  },
+  {
+   "id": "R01101",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, infarct volume, treated vs control"
+  },
+  {
+   "id": "R01102",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, vehicle vs drug, infarction"
+  },
+  {
+   "id": "R01103",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO model characterisation, time course"
+  },
+  {
+   "id": "R01104",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, vehicle control, infarct volume"
+  },
+  {
+   "id": "R01105",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, PDGFR inhibitor vs control"
+  },
+  {
+   "id": "R01106",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO, knockout vs control, infarct volume"
+  },
+  {
+   "id": "R01107",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, infarction volume, treated vs control"
+  },
+  {
+   "id": "R01108",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, TTC infarct area, groups compared"
+  },
+  {
+   "id": "R01109",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat dMCAO, vehicle vs plasma, infarct volume"
+  },
+  {
+   "id": "R01110",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, infarct volume, treated vs control"
+  },
+  {
+   "id": "R01111",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO, infarct volume TTC, treated vs control"
+  },
+  {
+   "id": "R01112",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse tMCAO; outcomes cardiac, brain assessment not stated"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01887",
+ "groups": [
+  {
+   "group_id": "R01887_g01",
+   "figure_id": "Figure 1e",
+   "panel": "e",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01887_1e_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 251,
+    "v0": 0,
+    "p1": 49,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 146,
+   "err_px": 123,
+   "mean": 51.98,
+   "dispersion_value": 11.39,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "figure on p4 (legend p5); CaMKIIa Vehicle bar"
+  },
+  {
+   "group_id": "R01887_g02",
+   "figure_id": "Figure 1e",
+   "panel": "e",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01887_1e_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 251,
+    "v0": 0,
+    "p1": 49,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 146,
+   "err_px": 118,
+   "mean": 51.98,
+   "dispersion_value": 13.86,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "figure on p4; GAD67 Vehicle bar"
+  },
+  {
+   "group_id": "R01887_g03",
+   "figure_id": "Figure 7b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01887_7b_D1.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 218,
+    "v0": 0,
+    "p1": 23,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 87,
+   "err_px": 59,
+   "mean": 53.74,
+   "dispersion_value": 11.49,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "figure on p12 (legend p13); RVG-NC-EVs bar"
+  }
+ ]
+}

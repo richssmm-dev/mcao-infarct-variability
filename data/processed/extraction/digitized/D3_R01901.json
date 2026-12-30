@@ -1,0 +1,31 @@
+{
+ "screen_id": "R01901",
+ "groups": [
+  {
+   "group_id": "R01901_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01901_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 927,
+    "v0": 0,
+    "p1": 100,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 298,
+   "err_px": 338,
+   "mean": 114.1,
+   "dispersion_value": 7.3,
+   "dispersion_type": "SD",
+   "n": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "closer_to": "D2",
+   "why_they_differed": "Low-res; upper SD cap hidden by dots, lower cap only visible",
+   "note": "Only lower cap (338 px) visible; dispersion = mean minus lower cap; n not stated for this bar (legend 3-10, ~10 dots); px refer to 7x upscaled crop"
+  }
+ ]
+}

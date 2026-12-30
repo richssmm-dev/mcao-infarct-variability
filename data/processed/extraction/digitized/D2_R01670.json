@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01670",
+ "groups": [
+  {
+   "group_id": "R01670_g01",
+   "figure_id": "Figure 1D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01670_D2t.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 130,
+    "v0": 0,
+    "p1": 15,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 73,
+   "err_px": 71,
+   "mean": 19.83,
+   "dispersion_value": 0.69,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.4,
+   "note": "Figure 1D is in file NRR-18-1983-g002.jpg. Very small image (about 1 px per 0.35 %); error bar tiny, SD estimate imprecise."
+  },
+  {
+   "group_id": "R01670_g02",
+   "figure_id": "Figure 1D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01670_D2t.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 130,
+    "v0": 0,
+    "p1": 15,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 66,
+   "err_px": 65,
+   "mean": 22.26,
+   "dispersion_value": 0.35,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.4,
+   "note": "Agomir-Ctrl bar; low resolution, SD imprecise."
+  },
+  {
+   "group_id": "R01670_g03",
+   "figure_id": "Figure 1D",
+   "panel": "D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01670_D2t.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 130,
+    "v0": 0,
+    "p1": 15,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 69,
+   "err_px": 68,
+   "mean": 21.22,
+   "dispersion_value": 0.35,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.4,
+   "note": "Antagomir-Ctrl bar (yellow); low resolution, SD imprecise."
+  }
+ ]
+}

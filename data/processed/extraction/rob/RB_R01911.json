@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01911",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"rats were randomly divided\"; no method stated"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 200–250 g overall; groups not compared"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Cage conditions only; random placement not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for mNSS only, not infarct measurement"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=5 per group in legends; allocated n, deaths and exclusions not reported"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods are reported"
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Infarct legend and text inconsistent on comparison groups; t-tests used among multiple groups"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Temperature given for housing only. Blinded assessment applies to mNSS. No conflict statement in the text version."
+}

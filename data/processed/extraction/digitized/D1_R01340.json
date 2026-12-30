@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01340",
+ "groups": [
+  {
+   "group_id": "R01340_g02",
+   "figure_id": "Fig 2a",
+   "panel": "a (MCAO dot plot)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01340_Fig2a_D1u.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 913,
+    "v0": 0,
+    "p1": 187,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 450,
+   "err_px": 573,
+   "mean": 31.89,
+   "dispersion_value": 8.47,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% of contralateral",
+   "confidence_0_to_1": 0.6,
+   "note": "Dot plot with mean line; error bar spans ~23.4 to ~40.3 (symmetric), looks like SD though legend batch says SEM; individual dots (about 9 visible) not counted reliably. 5x upscaled crop."
+  }
+ ]
+}

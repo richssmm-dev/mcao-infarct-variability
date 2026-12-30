@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01806",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"randomly divided\" into six groups; no generation method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male mice, 30-34 g, divided \"according to body weight\"."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Light cycle, temperature and humidity given; cage arrangement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Selection of n=3 TTC animals not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Scores 0 and 4 excluded, numbers unreported; 60 mice allocated, TTC n=3."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods all have results."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Authors at drug supplier's company yet declare no competing interests; dose units inconsistent."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Ketamine/xylazine anaesthesia. Temperature reported for housing only. Methods give MLST doses as mg/kg, groups as g/kg."
+}

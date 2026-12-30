@@ -1,0 +1,57 @@
+{
+ "screen_id": "R00900",
+ "groups": [
+  {
+   "group_id": "R00900_g01",
+   "figure_id": "Fig 6B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00900_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1122,
+    "v0": 0,
+    "p1": 130,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 465,
+   "err_px": 383,
+   "mean": 26.49,
+   "dispersion_value": 5.4,
+   "dispersion_type": "IQR",
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D2 read IQR as half-width on low-res",
+   "note": "Box plot control: median 26.49, Q1 24.4, Q3 29.8 (IQR=Q3-Q1)."
+  },
+  {
+   "group_id": "R00900_g02",
+   "figure_id": "Fig 6F",
+   "panel": "F",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00900_g02_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1168,
+    "v0": 0,
+    "p1": 243,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 537,
+   "err_px": 515,
+   "mean": 27.29,
+   "dispersion_value": 2.47,
+   "dispersion_type": "IQR",
+   "n": 7,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "closer_to": "D1",
+   "why_they_differed": "D2 low-res box edges misread",
+   "note": "Box plot control: median 27.29, Q1 25.77, Q3 28.24."
+  }
+ ]
+}

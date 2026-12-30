@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01279",
+ "groups": [
+  {
+   "group_id": "R01279_g01",
+   "figure_id": "Fig 2B",
+   "panel": "B (MCAO)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01279_2B_D2c.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 843,
+    "v0": 0,
+    "p1": 102,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 342,
+   "err_px": 293,
+   "mean": 101.4,
+   "dispersion_value": 9.9,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 10,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero baseline, upper error bar only; legend does not state SD or SEM. Image was upscaled 5x from crop (400,30,640,210) of nihms-1539651-f0002.jpg for reading."
+  }
+ ]
+}

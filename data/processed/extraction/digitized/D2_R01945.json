@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01945",
+ "groups": [
+  {
+   "group_id": "R01945_g01",
+   "figure_id": "Fig 5B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01945_5B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 191,
+    "v0": 0,
+    "p1": 46,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 86,
+   "err_px": 66,
+   "mean": 43.45,
+   "dispersion_value": 8.27,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct volume (axis label; text reports 43.42%)",
+   "confidence_0_to_1": 0.8,
+   "note": "I/R bar (2nd). Low-resolution JPG; matches text value 43.42%. Axis is % infarct, not relative to sham."
+  }
+ ]
+}

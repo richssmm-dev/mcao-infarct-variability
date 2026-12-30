@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00605",
+ "groups": [
+  {
+   "group_id": "R00605_g01",
+   "figure_id": "Fig 2A (D7)",
+   "panel": "MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00605_fig2Az_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 372,
+    "v0": 0,
+    "p1": 31,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 154,
+   "err_px": 143,
+   "mean": 63.93,
+   "dispersion_value": 3.23,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% of day-1 lesion size",
+   "confidence_0_to_1": 0.7,
+   "note": "Control = black MCAO bar; value 100 at D1 used as upper calibration tick (tick labels cropped in zoom); bars from zero"
+  },
+  {
+   "group_id": "R00605_g02",
+   "figure_id": "Fig 2A (D29)",
+   "panel": "MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00605_fig2Az_D1.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 372,
+    "v0": 0,
+    "p1": 31,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 200,
+   "err_px": 178,
+   "mean": 50.44,
+   "dispersion_value": 6.45,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% of day-1 lesion size",
+   "confidence_0_to_1": 0.7,
+   "note": "Same calibration; bars from zero"
+  }
+ ]
+}

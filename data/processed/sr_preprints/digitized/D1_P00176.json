@@ -1,0 +1,30 @@
+{
+ "screen_id": "P00176",
+ "groups": [
+  {
+   "group_id": "P00176_g01",
+   "figure_id": "Fig 2E",
+   "panel": "M7",
+   "image": "data/raw/preprint_figures/P00176_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 2454,
+    "v0": 0,
+    "p1": 2094,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "points_px": [
+    2303,
+    2321,
+    2334
+   ],
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Seven bars: sham, then the model, siRNA and negative-control siRNA arms at 7 and at 14 days. M7 is the untreated model at the earlier time point and is the one taken; M14 is the same arm at 14 days and NCM7 is the scrambled-oligo control. All three animals are plotted and the SD comes from the points. Caption gives n = 3 for this panel and mean +/- SD. Read from an 8x crop."
+  }
+ ]
+}

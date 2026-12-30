@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00163",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00163_g01",
+   "figure_id": "Fig 1B",
+   "panel": "Model",
+   "image": "data/raw/preprint_figures/P00163_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 464,
+    "v0": 0,
+    "p1": 224,
+    "v1": 3,
+    "scale": "linear"
+   },
+   "mean_px": 300.5,
+   "err_px": 13.5,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "cm2 (area of cerebral infarction)",
+   "confidence_0_to_1": 0.6,
+   "note": "Second reading. Four arms: sham, model, NMDP and CVBD liposomes; the model column is the untreated control. The panel is small, about eighty pixels per unit, which is the weakest part of this reading. The red mean line is the 44-pixel run at 300.5 and the caps are the 30- and 28-pixel runs at 285.5 and 312.5, which are not quite symmetric, fifteen pixels above and twelve below, so the half-width was taken as 13.5. The ticks come out at roughly 224, 304, 384 and 464 for 3, 2, 1 and 0."
+  }
+ ]
+}

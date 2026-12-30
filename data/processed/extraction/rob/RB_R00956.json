@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00956",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation not mentioned."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Strain and age given; sex, weight and group comparison not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Vivarium conditions described; random placement not mentioned."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of caregivers or surgeons not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Only Bederson scores \"assessed blindly\"; infarct measurement blinding not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n=8 per group in one legend; no deaths or exclusions reported in aged mice."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Infarct, water content, Bederson, oxidative and ERK outcomes reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Methods say killed at 48 h; results report infarct at days 1, 3 and 7."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Aged mice. Anaesthetic not named. blinded_assessment scored 0 because blinding covers neurological score only, not infarct."
+}

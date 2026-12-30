@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01362",
+ "groups": [
+  {
+   "group_id": "R01362_g01",
+   "figure_id": "Fig 4C",
+   "panel": "C Total infarct volume, Ctl (sham nVNS)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01362_4Cz_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1013,
+    "v0": 0,
+    "p1": 37,
+    "v1": 500,
+    "scale": "linear"
+   },
+   "mean_px": 667,
+   "err_px": null,
+   "mean": 177.3,
+   "dispersion_value": 278.7,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 11,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Box plot: mean taken from the '+' marker (177.3); median 115.8, Q1 50.2, Q3 328.9 (dispersion_value = Q3-Q1 = 278.7), whiskers min 24.6, max 401.1."
+  }
+ ]
+}

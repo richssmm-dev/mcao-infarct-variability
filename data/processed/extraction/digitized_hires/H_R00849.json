@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00849",
+ "groups": [
+  {
+   "group_id": "R00849_g01",
+   "figure_id": "Fig 7B (MCAO+Saline bar)",
+   "image": "data/raw/pdf_pages/fig_R00849_g01_H.png",
+   "page": 7,
+   "dpi": 600,
+   "calibration": {
+    "p0": 31,
+    "v0": 140,
+    "p1": 1054,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 323.5,
+   "err_px": 275.5,
+   "mean": 99.97,
+   "dispersion_value": 6.53,
+   "dispersion_type": "SEM (assumed from legend)",
+   "px_per_errorbar": 48.0,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Vector figure; stroke-centre convention (cap centre vs bar-top line centre); cap outer edge would be 270 (same difference). Slightly lower dispersion than previous 6.76."
+  }
+ ]
+}

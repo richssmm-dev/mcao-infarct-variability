@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00816",
+ "groups": [
+  {
+   "group_id": "R00816_g01",
+   "figure_id": "Fig 3",
+   "image": "data/raw/pdf_pages/fig_R00816_V.png",
+   "calibration": {
+    "p0": 757,
+    "v0": 0,
+    "p1": 99,
+    "v1": 35,
+    "scale": "linear"
+   },
+   "mean_px": 322,
+   "err_px": 141,
+   "mean": 23.14,
+   "dispersion_value": 9.63,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Control bar. Rendered page text was glimpsed while locating the figure; printed value was not noted. Error bar upper cap."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01762",
+ "groups": [
+  {
+   "group_id": "R01762_g01",
+   "figure_id": "Fig 9F",
+   "panel": "F WT + Dtx (black bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01762_9F_D2_zoom.png",
+   "page": 1,
+   "calibration": {
+    "axis": "y",
+    "p0": 710,
+    "v0": 10,
+    "p1": 160,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 400,
+   "err_px": 332,
+   "mean": 32.55,
+   "dispersion_value": 4.94,
+   "dispersion_type": "SEM",
+   "points": [
+    44.91,
+    41.78,
+    41.05,
+    30.22,
+    22.0,
+    12.04
+   ],
+   "n": 4,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Pixel values from 6x zoom of f0009.jpg; 6 points visible (7 may exist, legend n=4-6); upper whisker used (lower gives 4.22)."
+  }
+ ]
+}

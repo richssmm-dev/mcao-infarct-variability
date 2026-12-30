@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00956",
+ "groups": [
+  {
+   "group_id": "R00956_g09",
+   "figure_id": "Fig 2A day 7 (Middle aged-MCAO)",
+   "image": "fig_R00956_g09_H.png",
+   "page": 4,
+   "dpi": 600,
+   "calibration": {
+    "p0": 875,
+    "v0": 0,
+    "p1": 106.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 409.5,
+   "err_px": 369,
+   "mean": 36.34,
+   "dispersion_value": 3.17,
+   "dispersion_type": "SEM (per legend, mean±SEM); upper error bar",
+   "px_per_errorbar": 40.5,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": false,
+   "note": "Cap centre convention; upper and lower caps symmetric (369 and 450 px). Previous SEM 2.895 is 9% lower."
+  }
+ ]
+}

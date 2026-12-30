@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00575",
+ "groups": [
+  {
+   "group_id": "R00575_g01",
+   "figure_id": "Fig 5A",
+   "image": "fig_R00575_g01_V.png",
+   "calibration": {
+    "p0": 650,
+    "v0": 0,
+    "p1": 89,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 288,
+   "err_px": 200.5,
+   "mean": 77.4,
+   "dispersion_value": 18.6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "blind masked render; no printed value seen"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01914",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat tMCAO exercise study; outcomes were Western blot, immunofluorescence, TUNEL, neurological scores; no infarct volume or size reported.",
+ "ft_where": "Methods; Results",
+ "study": {
+  "doi": "10.1007/s12035-025-05129-4",
+  "first_author": "Zhao",
+  "year": 2025,
+  "country": "China",
+  "journal": "Molecular Neurobiology",
+  "funding_source": "Excellent Young Scholars Cultivation and other Chinese foundations",
+  "conflict_of_interest_stated": "none_declared",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

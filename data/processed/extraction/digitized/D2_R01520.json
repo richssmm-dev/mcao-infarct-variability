@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01520",
+ "groups": [
+  {
+   "group_id": "R01520_g01",
+   "figure_id": "Fig 4J",
+   "panel": "J",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdfs/R01520.pdf",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 212.5,
+    "v0": 0,
+    "p1": 40.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 83.7,
+   "err_px": 66.5,
+   "mean": 37.44,
+   "dispersion_value": 5.0,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.75,
+   "note": "MCAO bar; pixels measured on 3x render of page 8 clip (x 0.75-0.92, y 0.43-0.55 of page); low-res raster. Legend does not state SD/SEM explicitly; per batch assumed SD."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01636",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "low",
+   "support": "随机数字表法 (random number table) used to allocate 150 rats."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Only overall weight range 260-320 g given; no group comparison."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "low",
+   "support": "\"每组随机选取6只\" (6 per group randomly selected) for TTC."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "No blinding of infarct measurement stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Dead rats replaced, number unreported; score 0/4 excluded; 6 of 10 analysed."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "All stated outcomes (score, infarct, MAPK) reported in tables."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Sham infarct 0.00±0.00 and very small SDs; time subgroups pooled by timepoint."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Chinese article. Anaesthetic Zoletil (tiletamine, NMDA antagonist) treated as not satisfying. Table n=6 vs 10 per subgroup."
+}

@@ -1,0 +1,24 @@
+{
+ "screen_id": "R01971",
+ "groups": [
+  {
+   "group_id": "R01971_g02",
+   "figure_id": "Fig 3C",
+   "image": "data/raw/pdf_pages/fig_R01971_V2.png",
+   "calibration": {
+    "p0": 950,
+    "v0": 0,
+    "p1": 177,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 577,
+   "err_px": 557,
+   "mean": 38.6,
+   "dispersion_value": 2.1,
+   "unit": "%",
+   "confidence_0_to_1": 0.85,
+   "note": "Error bars appear to be SEM; dispersion = upper whisker minus mean."
+  }
+ ]
+}

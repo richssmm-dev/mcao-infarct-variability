@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00907",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Methods paper on infarct-volume algorithms; 101 untreated MCAO rats reported only as post-hoc infarct-size strata and algorithm differences, no control-group infarct mean/SD; published data re-analysed.",
+ "ft_where": "Methods; Results; Table 2; Fig 3",
+ "study": {
+  "doi": "10.1007/s12975-015-0400-3",
+  "first_author": "McBride",
+  "year": 2015,
+  "country": "USA",
+  "journal": "Translational Stroke Research",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

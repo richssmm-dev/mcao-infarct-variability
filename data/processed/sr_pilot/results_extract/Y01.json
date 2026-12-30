@@ -1,0 +1,157 @@
+{
+ "articles": [
+  {
+   "id": "R00002",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "AAV9-Control (null/GFP) + 60 min tMCAO, 7 d T2-MRI infarct volume",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "mm3",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods Focal ischemia; Figure 4C-D legend (n = 9/group)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Unit not stated explicitly (volume, edema-corrected, assumed mm3). Exclusion criteria given but no counts. Control is vector control, not vehicle."
+  },
+  {
+   "id": "R00007",
+   "n_eligible_control_groups": 3,
+   "groups": [
+    {
+     "label": "vehicle, 24 h, T2WI MRI infarct volume",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": null,
+     "unit_category": "mm3",
+     "dispersion_type": "SEM",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Results RG108 section (97.96 mm3); Figure 4C legend n = 9"
+    },
+    {
+     "label": "vehicle, 24 h, ADC MRI infarct volume",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": null,
+     "unit_category": "mm3",
+     "dispersion_type": "SEM",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Results RG108 section (101.0 mm3); Figure 4C legend n = 9"
+    },
+    {
+     "label": "vehicle, 24 h, TTC infarct volume",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": null,
+     "unit_category": "other",
+     "dispersion_type": "SEM",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Results RG108 section (28.99%); Figure 4E legend n = 13"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "T2WI and ADC come from the same mice; counted separately as different methods (could be 2). TTC unit % unspecified. Occlusion duration only in Supporting Information."
+  },
+  {
+   "id": "R00008",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "control (no intervention), 60 min MCAO, 24 h TTC infarct ratio",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 60,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "IQR",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Methods; Results Fig. 1; Abstract (10 rats per group)"
+    }
+   ],
+   "mortality_reported": "zero_stated",
+   "exclusions_reported": "no",
+   "note": "Median (quartile) shown in box plot only; no numeric infarct value in text."
+  },
+  {
+   "id": "R00010",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "ECA-ligation model, untreated MCAO, 7 d TTC lesion volume",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 45,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SD",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Results lesion volume (24.03 +/- 14.66%, n = 23); Figure 6A"
+    },
+    {
+     "label": "CCA-repair model, untreated MCAO, 7 d TTC lesion volume",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 45,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SD",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Results lesion volume (29.00 +/- 12.70%, n = 27); Figure 6A"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "no",
+   "note": "Surgical-model comparison with no vehicle/treatment arm; both arms are untreated MCAO. Denominator of lesion % not stated (assumed hemisphere). Deaths reported, other exclusions not."
+  },
+  {
+   "id": "R00014",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "vehicle, distal FeCl3 MCAo, 24 h lesion volume (cresyl violet)",
+     "species": "mouse",
+     "occlusion": "distal",
+     "transient_or_permanent": "unclear",
+     "occlusion_min": null,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Figure 2F legend; Figure 2C legend n = 7"
+    },
+    {
+     "label": "vehicle, tMCAo + IL-1beta, 30 min, 6 h infarct volume",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 30,
+     "unit_category": "other",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "range",
+     "where": "Methods tMCAo; Figure 5B and 5D legend (n = 8-10)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Lesion volume unit not stated in text. FeCl3 occlusion type/duration unclear. Second control also received IL-1beta pre-stroke. Exclusion criterion stated but no counts."
+  }
+ ]
+}

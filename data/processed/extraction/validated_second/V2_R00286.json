@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00286",
+ "groups": [
+  {
+   "group_id": "R00286_g01",
+   "figure_id": "Fig 3",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00286_g01_V.png",
+   "calibration": {
+    "p0": 688,
+    "v0": 0,
+    "p1": 146,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 276,
+   "err_px": 252,
+   "mean": 76.0,
+   "dispersion_value": 80.4,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "60 min panel, vehicle bar; dispersion_value is error-bar end."
+  },
+  {
+   "group_id": "R00286_g05",
+   "figure_id": "Fig 4",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00286_g05_V.png",
+   "calibration": {
+    "p0": 897,
+    "v0": 0,
+    "p1": 165,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 370,
+   "err_px": 331,
+   "mean": 288,
+   "dispersion_value": 309.3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.5,
+   "note": "Captions masked: chose lower of two stacked panels (smaller volumes, taken as 60-min filament vs upper presumed permanent), 120 min panel, control necrosis (cross-hatched) bar. Panel identity uncertain; dispersion_value is error-bar end."
+  }
+ ]
+}

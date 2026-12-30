@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00057",
+ "groups": [
+  {
+   "group_id": "R00057_g01",
+   "figure_id": "Abstract; Fig 1A",
+   "image": "data/raw/pdf_pages/fig_R00057_g01_V.png",
+   "calibration": {
+    "p0": 670,
+    "v0": 0,
+    "p1": 104,
+    "v1": 250,
+    "scale": "linear"
+   },
+   "mean_px": 294,
+   "err_px": 243,
+   "mean": 166.1,
+   "dispersion_value": 22.5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Page 4 [Hemisphere] panel, white 'Vehicle' bar at 0 min. dispersion_value = upper error end minus mean (188.6-166.1)."
+  }
+ ]
+}

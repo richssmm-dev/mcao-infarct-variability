@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01764",
+ "groups": [
+  {
+   "group_id": "R01764_g01",
+   "figure_id": "Fig 2C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01764_Cz_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 248,
+    "v0": 0,
+    "p1": 45,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 105,
+   "err_px": 82,
+   "mean": 42.27,
+   "dispersion_value": 6.79,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": null,
+   "unit": "% infarct ratio",
+   "confidence_0_to_1": 0.7,
+   "note": "I/R grey bar (control); one-sided error bar; n not stated (TTC shows 6 slices per group)."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "screen_id": "R00855",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "\"Randomization and exclusion criteria were taken into consideration to assign groups\" (method unstated). | recoded to unclear: no method of sequence generation described (harmonisation 2026-12-23)",
+   "original_judgement": "low"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 270±10 g overall; only physiological parameters compared between groups."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "8 excluded (low CBF or death) counted by assay; reasons pooled, totals confusing."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Abstract lists survival time as evaluated; no survival result reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Article is watermarked RETRACTED ARTICLE; TTC groups only n=2-3."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "RETRACTED: consider excluding from review. Ketamine/xylazine. Only CPCSEA animal-house registration number, no compliance or ethics-approval statement."
+}

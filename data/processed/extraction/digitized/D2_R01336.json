@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01336",
+ "groups": [
+  {
+   "group_id": "R01336_g01",
+   "figure_id": "Fig 1C",
+   "panel": "WT MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01336_1C_D2.png",
+   "page": 3,
+   "calibration": {
+    "axis": "y",
+    "p0": 306,
+    "v0": 0,
+    "p1": 38,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 105,
+   "err_px": 101,
+   "mean": 60.0,
+   "dispersion_value": 1.19,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 9,
+   "unit": "Infarct volume (%)",
+   "confidence_0_to_1": 0.7,
+   "note": "bar from zero; very small error bar, only upper end drawn; read at ~3px resolution"
+  }
+ ]
+}

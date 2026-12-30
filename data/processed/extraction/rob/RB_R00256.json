@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00256",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Discussion says 'randomized, masked fashion'; no random method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male rats 250-300 g; no per-group baseline comparison of all animals."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Allocation concealment procedure not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "low",
+   "support": "'individuals performing the surgery and calculating infarct volumes were unaware'"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Random selection for outcome assessment not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'calculated by an investigator who was masked to the experimental groups'"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "164 rats used; 42% excluded for tremor/seizure, not reported by group."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Cresyl violet infarct measurement described; no 14-day infarct volumes reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Shared vehicle group across treatment times; group n inconsistent (R4: 7 versus 6)."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 1,
+  "blinded_induction": 1,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Ketamine/xylazine anaesthesia. Randomisation mentioned only in Discussion."
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01790",
+ "groups": [
+  {
+   "group_id": "R01790_g01",
+   "figure_id": "Fig. 2",
+   "panel": "model group bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01790_2_D2.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 711,
+    "v0": 0,
+    "p1": 74,
+    "v1": 2,
+    "scale": "linear"
+   },
+   "mean_px": 172,
+   "err_px": 107,
+   "mean": 1.692,
+   "dispersion_value": 0.204,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "One-sided error bar (upward)."
+  }
+ ]
+}

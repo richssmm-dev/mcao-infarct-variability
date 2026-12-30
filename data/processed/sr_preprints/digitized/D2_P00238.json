@@ -1,0 +1,29 @@
+{
+ "screen_id": "P00238",
+ "pass": "D2",
+ "blind": false,
+ "groups": [
+  {
+   "group_id": "P00238_g01",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO/R alone",
+   "image": "data/raw/preprint_figures/P00238_p17.png",
+   "page": 17,
+   "calibration": {
+    "axis": "y",
+    "p0": 643,
+    "v0": 0,
+    "p1": 358,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 430,
+   "err_px": 48,
+   "dispersion_type": "unclear",
+   "n": 5,
+   "unit": "fraction of brain infarcted (axis labelled %, scaled 0 to 0.3)",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading, not blind: the first reading of this study was made in the same session. Six arms: sham, MCAO/R alone, three TA doses and NMDP; MCAO/R alone is the control. The axis is labelled infarct volume in per cent but runs 0 to 0.3, so the numbers are fractions and 0.224 means 22.4 per cent; this is one of the figures already flagged for that mismatch. Ticks at 358, 454, 549 and 643, 95 pixels per 0.1. Cap rows 381 to 383 centred on 382, three-pixel stem to 429, bar top 430: a clean profile with nothing overlapping. The caption gives n = 5 for panel C against the three the extraction recorded, and says nothing about SD or SEM."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01644",
+ "groups": [
+  {
+   "group_id": "R01644_g01",
+   "figure_id": "Fig 1B",
+   "panel": "cortex",
+   "image": "data/raw/pdf_pages/fig_R01644_B_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 236,
+    "v0": 0,
+    "p1": 66,
+    "v1": 140,
+    "scale": "linear"
+   },
+   "mean_px": 104,
+   "err_px": 89,
+   "mean": 108.7,
+   "dispersion_value": 12.4,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Legend: mean+-SD per caption (Persian); axis labels low-res."
+  },
+  {
+   "group_id": "R01644_g02",
+   "figure_id": "Fig 1C",
+   "panel": "hippocampus CA1",
+   "image": "data/raw/pdf_pages/fig_R01644_CD_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 262,
+    "v0": 0,
+    "p1": 94,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 108,
+   "err_px": 94,
+   "mean": 73.3,
+   "dispersion_value": 6.7,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Panel C axis; low-res."
+  },
+  {
+   "group_id": "R01644_g03",
+   "figure_id": "Fig 1D",
+   "panel": "striatum",
+   "image": "data/raw/pdf_pages/fig_R01644_CD_D1.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 269,
+    "v0": 0,
+    "p1": 70,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 101,
+   "err_px": 84,
+   "mean": 50.7,
+   "dispersion_value": 5.1,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.55,
+   "note": "Panel D axis; low-res."
+  }
+ ]
+}

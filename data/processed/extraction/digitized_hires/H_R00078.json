@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00078",
+ "groups": [
+  {
+   "group_id": "R00078_g04",
+   "figure_id": "Fig 7D control bar",
+   "image": "fig_R00078_g04_H.png",
+   "page": 9,
+   "dpi": 600,
+   "calibration": {
+    "p0": 94,
+    "v0": 0,
+    "p1": 1150,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 934,
+   "err_px": 982.5,
+   "mean": 23.86,
+   "dispersion_value": 1.38,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 48.5,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "Horizontal bar; embedded raster is low resolution (blurred edges), so 600 dpi adds little. Bar end line centre to cap centre. Caption says SD."
+  }
+ ]
+}

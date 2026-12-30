@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01510",
+ "groups": [
+  {
+   "group_id": "R01510_g01",
+   "figure_id": "Fig 1C",
+   "panel": "MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01510_fig1c_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 480,
+    "v0": 0,
+    "p1": 85,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 208,
+   "err_px": 180,
+   "mean": 41.32,
+   "dispersion_value": 4.25,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.6,
+   "note": "Source 709 px jpg, upscaled 6x (crop x340-430,y140-300 of JAH3-10-e022791-g001.jpg); bar top is hard to separate from overlapping dots; points not separable except one outlier ~48; error cap approx."
+  },
+  {
+   "group_id": "R01510_g02",
+   "figure_id": "Fig 2A",
+   "panel": "WT MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01510_fig2a_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 637,
+    "v0": 0,
+    "p1": 68,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 242,
+   "err_px": 203,
+   "mean": 41.65,
+   "dispersion_value": 4.11,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.7,
+   "note": "Fig 2 is file JAH3-10-e022791-g003.jpg (upscaled 5x crop x265-430,y30-215); legend gives n=6 to 8/group, text list n=6; SD."
+  }
+ ]
+}

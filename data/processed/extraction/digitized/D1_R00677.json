@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00677",
+ "groups": [
+  {
+   "group_id": "R00677_g01",
+   "figure_id": "Fig 2A (total, T)",
+   "panel": "A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00677_2a_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 445,
+    "v0": 0,
+    "p1": 29,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 232,
+   "err_px": 208,
+   "mean": 204.8,
+   "dispersion_value": 23.1,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Control, dark grey T bar; error bar upward only; legend does not state SD/SEM explicitly in figure caption (SEM per extraction)."
+  }
+ ]
+}

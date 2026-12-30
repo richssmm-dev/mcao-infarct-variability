@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01634",
+ "groups": [
+  {
+   "group_id": "R01634_g01",
+   "figure_id": "Fig 3B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01634_3B_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 772,
+    "v0": 0,
+    "p1": 200,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 325,
+   "err_px": 298,
+   "mean": 46.89,
+   "dispersion_value": 2.83,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "hemisphere volume (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "I/R bar; axis label 'Hemisphere volume(%)'; 600 dpi crop"
+  }
+ ]
+}

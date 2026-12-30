@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00085",
+ "groups": [
+  {
+   "group_id": "P00085_g01",
+   "figure_id": "Fig 2B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00085_p05.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 996,
+    "v0": 0,
+    "p1": 362,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 443,
+   "err_px": 31,
+   "dispersion_type": "unclear",
+   "n": null,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO is the untreated control. The Research Square posting is ten pages of title, abstract and figures with no manuscript body, so there are no methods and no statistics paragraph to read: neither the dispersion type nor the group size is recoverable from what was retrieved. The figure itself is clean. If the PI can obtain the published version this one is worth revisiting. Read from a 3x crop."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01927",
+ "groups": [
+  {
+   "group_id": "R01927_g01",
+   "figure_id": "Fig 2B",
+   "panel": "cerebral infarct volume, MCAO",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01927_fig2B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 350,
+    "v0": 20,
+    "p1": 55,
+    "v1": 32,
+    "scale": "linear"
+   },
+   "mean_px": 134,
+   "err_px": 110,
+   "mean": 28.79,
+   "dispersion_value": 0.97,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "axis unit not stated",
+   "confidence_0_to_1": 0.75,
+   "note": "Axis starts at 20 (non-zero baseline); mean is axis value."
+  }
+ ]
+}

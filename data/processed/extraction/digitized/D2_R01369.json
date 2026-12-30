@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01369",
+ "groups": [
+  {
+   "group_id": "R01369_g01",
+   "figure_id": "Fig. 4B",
+   "panel": "Fig. 4B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01369_Fig4B_D2.png",
+   "page": 6,
+   "calibration": {
+    "axis": "y",
+    "p0": 659,
+    "v0": 0,
+    "p1": 95,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 352,
+   "err_px": 344,
+   "mean": 54.43,
+   "dispersion_value": 1.42,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% infarct size of right hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "MCAO bar; legend n=4-5; bar from zero baseline."
+  }
+ ]
+}

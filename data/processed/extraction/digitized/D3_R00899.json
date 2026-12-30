@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00899",
+ "groups": [
+  {
+   "group_id": "R00899_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00899_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 748,
+    "v0": 0,
+    "p1": 73,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 254,
+   "err_px": 244,
+   "mean": 29.27,
+   "dispersion_value": 0.6,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "closer_to": "D2",
+   "why_they_differed": "D1/D2 SEM read differently on low-res bar; mean agrees",
+   "note": "Black bar M/R+veh, 5x upscale, baseline 0."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01663",
+ "groups": [
+  {
+   "group_id": "R01663_g01",
+   "figure_id": "Fig 1b",
+   "panel": "b",
+   "image": "data/raw/pdf_pages/fig_R01663_1b_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 232,
+    "v0": 0,
+    "p1": 47,
+    "v1": 800,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": 103,
+   "mean": 505.9,
+   "dispersion_value": 51.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 5,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Bar from zero; individual dots overlap error bar, not read."
+  }
+ ]
+}

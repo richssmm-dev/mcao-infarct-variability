@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00914",
+ "groups": [
+  {
+   "group_id": "R00914_g06",
+   "figure_id": "Fig 2B",
+   "panel": "B vehicle 7d (cross-checked with Fig 2E points)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00914_g06_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 1010,
+    "v0": 0,
+    "p1": 123,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 903,
+   "err_px": 820,
+   "mean": 8.44,
+   "dispersion_value": 13.25,
+   "dispersion_type": "IQR",
+   "n": 4,
+   "unit": "% of ipsilateral hemisphere",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "D2",
+   "why_they_differed": "D1 low-res median misread; 5x crop median 8.44, matches paired points.",
+   "note": "Box plot: value is MEDIAN, dispersion = IQR (Q3 14.99, Q1 1.74). Fig 2E 7d points 15.9, 12.0, 5.0, ~0.9 give median 8.5, consistent."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "screen_id": "R01754",
+ "groups": [
+  {
+   "group_id": "R01754_g01",
+   "figure_id": "Fig 1F",
+   "panel": "bar (grey, NS)",
+   "image": "data/raw/pdf_pages/fig_R01754_1Fup_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 687,
+    "v0": 0,
+    "p1": 235,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 361,
+   "err_px": 349,
+   "mean": 72.12,
+   "dispersion_value": 2.66,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% brain protection",
+   "confidence_0_to_1": 0.5,
+   "note": "Image 6x upscaled from 700x403 source; reads brain protection %, not infarct; error bar upper side only; legend SEM assumed."
+  },
+  {
+   "group_id": "R01754_g02",
+   "figure_id": "Fig 1F",
+   "panel": "bar (black, PNS60)",
+   "image": "data/raw/pdf_pages/fig_R01754_1Fup_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 687,
+    "v0": 0,
+    "p1": 235,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 373,
+   "err_px": 350,
+   "mean": 69.47,
+   "dispersion_value": 2.9,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% brain protection",
+   "confidence_0_to_1": 0.5,
+   "note": "Image 6x upscaled from 700x403 source; reads brain protection %, not infarct; error bar upper side only; legend SEM assumed."
+  },
+  {
+   "group_id": "R01754_g03",
+   "figure_id": "Fig 1F",
+   "panel": "bar (brown, w/o treatment)",
+   "image": "data/raw/pdf_pages/fig_R01754_1Fup_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 687,
+    "v0": 0,
+    "p1": 235,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 416,
+   "err_px": 404,
+   "mean": 59.96,
+   "dispersion_value": 2.65,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 4,
+   "unit": "% brain protection",
+   "confidence_0_to_1": 0.5,
+   "note": "Image 6x upscaled from 700x403 source; reads brain protection %, not infarct; error bar upper side only; legend SEM assumed."
+  }
+ ]
+}

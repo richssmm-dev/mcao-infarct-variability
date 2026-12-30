@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00240",
+ "groups": [
+  {
+   "group_id": "P00240_g01",
+   "figure_id": "Fig 1h",
+   "panel": "tMCAO + saline",
+   "image": "data/raw/preprint_figures/P00240_p12.png",
+   "page": 12,
+   "calibration": {
+    "axis": "y",
+    "p0": 1899,
+    "v0": 0,
+    "p1": 1487,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1594,
+   "err_px": 44,
+   "dispersion_type": "SD",
+   "n": 10,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "tMCAO + saline is the vehicle control. Caption gives n = 10 per group and data as mean +/- SD. The infarct panel shows only the two ischaemic arms; the sham arms appear in the other panels. Read from a 12x crop."
+  }
+ ]
+}

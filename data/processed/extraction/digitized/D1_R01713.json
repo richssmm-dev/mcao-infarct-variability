@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01713",
+ "groups": [
+  {
+   "group_id": "R01713_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01713_g00_D1.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 657,
+    "v0": 0,
+    "p1": 83,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 238,
+   "err_px": 212,
+   "mean": 36.5,
+   "dispersion_value": 2.26,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 3,
+   "unit": "infarct rate (%)",
+   "confidence_0_to_1": 0.8,
+   "note": "Pixel coords are from a 4x enlargement (offset 230,20) of the gridded image of mmr-28-05-13111-g00.jpg. Bar from zero baseline; upper error bar only."
+  }
+ ]
+}

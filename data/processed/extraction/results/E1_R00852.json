@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00852",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat 90-min filament MCAO with saline controls, but outcomes are FDG-PET metabolism, neuro scores and IHC; no infarct volume or size reported.",
+ "ft_where": "Methods; Results; Figs 1-4",
+ "study": {
+  "doi": "10.1007/s12264-014-1470-z",
+  "first_author": "Dong",
+  "year": 2014,
+  "country": "China",
+  "journal": "Neuroscience Bulletin",
+  "funding_source": "National Basic Research Development Program of China; NSFC; Zhejiang provincial grants",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01402",
+ "groups": [
+  {
+   "group_id": "R01402_g01",
+   "figure_id": "Fig 3B",
+   "image": "fig_R01402_g01_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 993.5,
+    "v0": 0,
+    "p1": 90.5,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 203.5,
+   "err_px": 164.5,
+   "mean": 52.49,
+   "dispersion_value": 2.59,
+   "dispersion_type": "error bar (upper cap; legend says SEM)",
+   "px_per_errorbar": 39,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Vector/high-res panel, cap centre used. Vehicle bar. dispersion = 55.08-52.49."
+  }
+ ]
+}

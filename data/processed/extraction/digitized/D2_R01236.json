@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01236",
+ "groups": [
+  {
+   "group_id": "R01236_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01236_Fig4Bz_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 246,
+    "v0": 0,
+    "p1": 52,
+    "v1": 0.3,
+    "scale": "linear"
+   },
+   "mean_px": 115,
+   "err_px": 104,
+   "mean": 0.2026,
+   "dispersion_value": 0.017,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 11,
+   "unit": "Infarct size (%) axis 0-0.3 (as labelled; legend says % of section area, likely fraction)",
+   "confidence_0_to_1": 0.6,
+   "note": "ImageJ bar (blue); SAT bar essentially identical (~0.21). Axis unit ambiguous: 0.2 labelled as %, probably fraction (20%). Small image, low resolution."
+  }
+ ]
+}

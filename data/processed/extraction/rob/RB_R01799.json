@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01799",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "'randomly divided into four groups'; no method stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, 250-280 g; no comparison between groups reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Ventilated cages; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding stated only for analyses; surgery and care not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "'experimenter was blinded to the treatment... prior to all subsequent analyses'."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "80 rats in four groups (20 each), analysed n=6-8; deaths and exclusions unreported."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "TNFα immunohistochemistry described in Methods; no result reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Methods give mean ± SEM, legends mean ± SD; reperfusion duration contradictory."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Full-text version has no competing-interests statement (funder role only). Second experiment also states 80 rats."
+}

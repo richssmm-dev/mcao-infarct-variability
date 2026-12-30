@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00575",
+ "groups": [
+  {
+   "group_id": "R00575_g01",
+   "figure_id": "Fig 5A",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00575_g01_V.png",
+   "calibration": {
+    "p0": 650,
+    "v0": 0,
+    "p1": 90,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 288,
+   "err_px": 200,
+   "mean": 77.6,
+   "dispersion_value": 18.9,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.85,
+   "note": "Ctrl bar (first). Dispersion = upward error end 96.4 minus mean. Locating page showed caption and nearby text (not the Fig 5A infarct value)."
+  }
+ ]
+}

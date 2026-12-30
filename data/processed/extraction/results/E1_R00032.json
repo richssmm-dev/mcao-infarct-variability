@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00032",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Rat MRI study of T1/diffusion in global and transient MCAO; untreated MCAO groups exist but no infarct volume or size is reported (only T1/ADC changes, qualitative T2 outcome).",
+ "ft_where": "Methods, Results, Figs 4-5",
+ "study": {
+  "doi": "10.1002/1522-2594(200012)44:6<833::AID-MRM3>3.0.CO;2-F",
+  "first_author": "Kettunen",
+  "year": 2000,
+  "country": "Finland",
+  "journal": "Magnetic Resonance in Medicine",
+  "funding_source": "Aili and Aarne Turunen Foundation; Finnish Cultural Foundation of Northern Savo; Magnus Ehrnrooth Foundation; Academy of Finland; Sigrid Juselius Foundation",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "not_reported",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

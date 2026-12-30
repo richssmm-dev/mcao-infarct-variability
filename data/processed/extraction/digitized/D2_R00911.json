@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00911",
+ "groups": [
+  {
+   "group_id": "R00911_g01",
+   "figure_id": "Fig 6b",
+   "panel": "b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00911_fig6b_D2.png",
+   "page": 8,
+   "calibration": {
+    "axis": "y",
+    "p0": 269,
+    "v0": 0,
+    "p1": 48,
+    "v1": 70,
+    "scale": "linear"
+   },
+   "mean_px": 75,
+   "err_px": 64,
+   "mean": 61.45,
+   "dispersion_value": 3.48,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "% ipsilateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Saline bar from zero baseline; dispersion = |64.93-61.45|; low-resolution raster."
+  }
+ ]
+}

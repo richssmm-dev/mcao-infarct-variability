@@ -1,0 +1,133 @@
+{
+ "articles": [
+  {
+   "id": "R00096",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "tMCAO 1.5 h + vehicle (PBS), 24 h MAP2-negative infarct area %",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 90,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "range",
+     "where": "Methods Mice, Image Analysis; Figure 5B legend (N = 5-6/group)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct as % of whole brain from MAP2 slices (edema-adjusted); exact unit wording ambiguous (pct_brain vs pct_hemisphere)."
+  },
+  {
+   "id": "R00097",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "MCAO/R untreated (anesthesia only), 72 h TTC infarct ratio",
+     "species": "rat",
+     "occlusion": "other",
+     "transient_or_permanent": "transient",
+     "occlusion_min": null,
+     "unit_category": "pct_brain",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods 2.1 (n = 25/group), 2.3, 2.10 (mean ± SD); Results 3.1, Figure 2(c,d)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "MCAO method and duration only by reference to earlier papers; infarct unit ('infarct ratio') not defined; n for TTC may differ from 25."
+  },
+  {
+   "id": "R00098",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "WT + vehicle (2% DMSO), 48 h TTC infarct volume",
+     "species": "mouse",
+     "occlusion": "distal",
+     "transient_or_permanent": "permanent",
+     "occlusion_min": null,
+     "unit_category": "mm3",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods Infarct volume quantification (n = 6/group); Figure 1b legend"
+    },
+    {
+     "label": "AHRflx/flx littermate (Cre-negative) untreated, 48 h TTC infarct volume",
+     "species": "mouse",
+     "occlusion": "distal",
+     "transient_or_permanent": "permanent",
+     "occlusion_min": null,
+     "unit_category": "mm3",
+     "dispersion_type": "SEM",
+     "value_source": "figure",
+     "n_reported_how": "per_group_statement",
+     "where": "Methods Infarct volume quantification; Figure 1b legend (n = 6/group, SEM)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "AHRflx/flx counted as genotype control for cKO; if only WT-vehicle qualifies, count is 1. Permanent distal MCA cautery plus 20 min bilateral CCA clip."
+  },
+  {
+   "id": "R00106",
+   "n_eligible_control_groups": 2,
+   "groups": [
+    {
+     "label": "untreated males, 2 h MCAO, 24 h TTC infarct %",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Methods; Results 'Infarct volume and extent of swelling' (51.2±3.8%); Figure 2B legend (n=6)"
+    },
+    {
+     "label": "untreated females, 2 h MCAO, 24 h TTC infarct %",
+     "species": "rat",
+     "occlusion": "filament",
+     "transient_or_permanent": "transient",
+     "occlusion_min": 120,
+     "unit_category": "pct_hemisphere",
+     "dispersion_type": "SEM",
+     "value_source": "text",
+     "n_reported_how": "exact",
+     "where": "Results (46.0±3.2%); Figure 2B legend (n=6)"
+    }
+   ],
+   "mortality_reported": "no",
+   "exclusions_reported": "no",
+   "note": "Infarct only in untreated cohorts (not vehicle groups); filament type inferred from 'monofilaments'; exclusion criteria are in an online supplement not available."
+  },
+  {
+   "id": "R00110",
+   "n_eligible_control_groups": 1,
+   "groups": [
+    {
+     "label": "SPF AB(-/-) conventional microbiota, MCAo, MRI infarct day 1",
+     "species": "mouse",
+     "occlusion": "filament",
+     "transient_or_permanent": "unclear",
+     "occlusion_min": null,
+     "unit_category": "other",
+     "dispersion_type": "IQR",
+     "value_source": "figure",
+     "n_reported_how": "exact",
+     "where": "Results first section; Figure 1B legend (n=18, box plot min-max whiskers)"
+    }
+   ],
+   "mortality_reported": "yes",
+   "exclusions_reported": "no",
+   "note": "Box plot (IQR box, min-max whiskers); unit not stated in text; MCAo technique only by reference to SOP; exclusion numbers only in supplement; survival counts in Figure 2."
+  }
+ ]
+}

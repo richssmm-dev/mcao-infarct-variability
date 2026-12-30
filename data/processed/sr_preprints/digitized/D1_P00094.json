@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00094",
+ "groups": [
+  {
+   "group_id": "P00094_g01",
+   "figure_id": "Fig 1B",
+   "panel": "Vehicle",
+   "image": "data/raw/preprint_figures/P00094_p04.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 1114,
+    "v0": 0,
+    "p1": 663,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 790,
+   "err_px": 32,
+   "dispersion_type": "SD",
+   "n": 5,
+   "unit": "% of contralateral hemisphere size",
+   "confidence_0_to_1": 0.85,
+   "note": "Vehicle is the untreated MCAO control; the panel has no sham bar, so the first bar is the control. Measured 3 days after stroke rather than at 24 h. Caption gives mean +/- SD, n = 5 in each group. Read from a 5x crop."
+  }
+ ]
+}

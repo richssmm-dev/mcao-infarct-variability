@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00029",
+ "groups": [
+  {
+   "group_id": "P00029_g01",
+   "figure_id": "Fig 2B",
+   "panel": "Model (untreated MCAO)",
+   "image": "data/raw/preprint_figures/P00029_p15.png",
+   "page": 15,
+   "calibration": {
+    "axis": "y",
+    "p0": 1489,
+    "v0": 0,
+    "p1": 1068,
+    "v1": 20,
+    "scale": "linear"
+   },
+   "mean_px": 1143,
+   "err_px": 26,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% infarct volume versus whole area",
+   "confidence_0_to_1": 0.9,
+   "note": "Bar chart, six groups; the Model bar is the untreated MCAO control. Caption states mean +/- SEM, n = 6. Error bar drawn upward only."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00406",
+ "groups": [
+  {
+   "group_id": "R00406_g01",
+   "figure_id": "Fig 3C",
+   "image": "fig_R00406_g01_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 848,
+    "v0": 80,
+    "p1": 87,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 698,
+   "err_px": 583,
+   "mean": 83.94,
+   "dispersion_value": 3.02,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 115,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "Control (infarct only) bar; cap centre used."
+  }
+ ]
+}

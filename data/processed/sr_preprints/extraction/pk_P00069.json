@@ -1,0 +1,222 @@
+{
+ "batch": "pk_P00069",
+ "extractor": "E1",
+ "note": "Core variability fields only; moderator fields of the main dictionary are left NA for this stratum.",
+ "studies": [
+  {
+   "screen_id": "P00069",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Surgical-technique feasibility paper for encephalomyosynangiosis after MCAo; the text never mentions infarct volume, size or area"
+  },
+  {
+   "screen_id": "P00070",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "C57BL/6J (WT littermates)",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "occlusion_duration_min": 30,
+   "anesthetic_agent": "isoflurane",
+   "groups": [
+    {
+     "group_label": "WT littermate, MCAO",
+     "control_type": "untreated MCAO",
+     "unit_reported": "% of whole brain",
+     "value_source": "figure",
+     "figure_id": "Fig S1F-H",
+     "dispersion_type": "SEM",
+     "note": "text says about 5% of the whole brain affected and that Cobl KO infarct volumes were comparable to WT; values are in a supplementary figure"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00071",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal monofilament",
+   "groups": [
+    {
+     "group_label": "tMCAO + control vector",
+     "control_type": "vehicle",
+     "n_analyzed": 8,
+     "unit_reported": "infarct area in striatum (DARPP32)",
+     "value_source": "figure",
+     "dispersion_type": "SEM",
+     "note": "infarct area measured by DARPP32 staining; n = 8 per group for the sham+control comparison, n = 12 for the CD68-EGFP control line"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00072",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament (Doccol 6-0 nylon)",
+   "occlusion_duration_min": 45,
+   "infarct_method": "MRI (ADC lesion)",
+   "edema_correction": "yes",
+   "groups": [
+    {
+     "group_label": "IgG isotype control",
+     "control_type": "vehicle",
+     "n_analyzed": 52,
+     "infarct_mean": 75.66,
+     "dispersion_value": 34.79,
+     "dispersion_type": "SD",
+     "unit_reported": "mm3",
+     "value_source": "text",
+     "page_or_section": "Abstract and Results; Fig 2",
+     "table_or_figure_id": "Fig 2",
+     "note": "preclinical randomised multicentre trial, four centres, pooled data set; text states explicitly 'the mean infarct volume and SD'"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00073",
+   "eligible": false,
+   "resolve_by": "text",
+   "why": "Fibrotic scarring study; infarct volume appears only in a citation to other work, not measured here"
+  },
+  {
+   "screen_id": "P00074",
+   "eligible": true,
+   "species": "mouse",
+   "permanence": "permanent",
+   "occlusion_method": "MCAO (pMCAO)",
+   "groups": [
+    {
+     "group_label": "PBS control",
+     "control_type": "vehicle",
+     "n_analyzed": 6,
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "figure_id": "Fig 3A",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00075",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "poly-L-lysine-coated nylon monofilament",
+   "anesthetic_agent": "chloral hydrate",
+   "groups": [
+    {
+     "group_label": "MCAO/R model",
+     "control_type": "untreated MCAO",
+     "unit_reported": "NA",
+     "value_source": "figure",
+     "figure_id": "Fig 2",
+     "dispersion_type": "SD"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00076",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "occlusion_duration_min": 120,
+   "anesthetic_agent": "isoflurane",
+   "groups": [
+    {
+     "group_label": "untreated stroke",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 8,
+     "unit_reported": "% infarct volume",
+     "value_source": "figure",
+     "dispersion_type": "SD",
+     "note": "text gives 53.9% at 48 h reperfusion with no dispersion; read mean and error from the figure"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00077",
+   "eligible": false,
+   "duplicate_of": "P00115",
+   "why": "Same study as P00115: same first author (Dong T), same drug (l-borneolum), same Dll4/Notch1 pathway, same pMCAO model and same infarction-rate formula, posted twice on Research Square (rs-1042952 and the earlier rs-847271). The earlier DOI is kept"
+  },
+  {
+   "screen_id": "P00078",
+   "eligible": true,
+   "species": "rat",
+   "age_weeks": "aged",
+   "sex": "male and female",
+   "permanence": "both (5 h transient and permanent arms)",
+   "occlusion_method": "intraluminal monofilament",
+   "anesthetic_agent": "isoflurane",
+   "infarct_method": "MRI",
+   "groups": [
+    {
+     "group_label": "aged rats, permanent occlusion",
+     "control_type": "untreated MCAO",
+     "infarct_mean": 96.5,
+     "unit_reported": "mm3",
+     "value_source": "text",
+     "page_or_section": "Results",
+     "ambiguity_flag": "values are averaged across sex and across LIF-treated and untreated animals, so a clean control group is not separable from the text; no dispersion reported"
+    },
+    {
+     "group_label": "aged rats, transient occlusion",
+     "control_type": "untreated MCAO",
+     "infarct_mean": 31.46,
+     "unit_reported": "mm3",
+     "value_source": "text",
+     "page_or_section": "Results",
+     "ambiguity_flag": "same pooling problem; no dispersion reported"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00079",
+   "eligible": true,
+   "species": "mouse",
+   "strain": "WT littermates",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal filament",
+   "anesthetic_agent": "isoflurane",
+   "groups": [
+    {
+     "group_label": "wildtype littermate control",
+     "control_type": "untreated MCAO",
+     "n_analyzed": 10,
+     "median": 36.66,
+     "range": 13.64,
+     "dispersion_type": "range",
+     "unit_reported": "mm3",
+     "value_source": "text",
+     "page_or_section": "Results; Fig 2B",
+     "table_or_figure_id": "Fig 2B",
+     "ambiguity_flag": "caption states 'median +/- range', not mean +/- SD; the text also reports 34.15% +/- 13.56% as percent parenchyma loss, and the abstract garbles it as '3415 % +/- 1.56 %'"
+    }
+   ]
+  },
+  {
+   "screen_id": "P00080",
+   "eligible": true,
+   "species": "rat",
+   "permanence": "transient",
+   "occlusion_method": "intraluminal suture",
+   "occlusion_duration_min": 90,
+   "groups": [
+    {
+     "group_label": "I/R + vehicle",
+     "control_type": "vehicle",
+     "n_analyzed": 6,
+     "infarct_mean": 44.23,
+     "unit_reported": "% infarct area",
+     "dispersion_type": "SD",
+     "value_source": "figure",
+     "figure_id": "Fig 1B",
+     "page_or_section": "Results; Fig 1A,B",
+     "note": "text gives the I/R group at approximately 44.23% without a dispersion; read the error bar from Fig 1B. Captions state mean +/- SD, n = 6 per subgroup"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "R01002",
+ "ft_decision": "exclude",
+ "ft_code": "E5",
+ "ft_why": "Carvacrol in 2-h MCAO rats; outcomes are cytokines, MPO, iNOS, COX-2, SOD, MDA, NF-kB. No infarct volume or size measured.",
+ "ft_where": "Methods; Results; Figs 1-4 (PDF pp 2-6)",
+ "study": {
+  "doi": "10.1007/s10753-016-0392-5",
+  "first_author": "Li",
+  "year": 2016,
+  "country": "China",
+  "journal": "Inflammation",
+  "funding_source": "not reported",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "not_reported",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "not_reported",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

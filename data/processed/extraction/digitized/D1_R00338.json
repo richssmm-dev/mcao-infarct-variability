@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00338",
+ "groups": [
+  {
+   "group_id": "R00338_g01",
+   "figure_id": "Figure 1b",
+   "panel": "b (DMSO bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00338_1b_D1b.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 773,
+    "v0": 0,
+    "p1": 120,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 543,
+   "err_px": 490,
+   "mean": 0.2818,
+   "dispersion_value": 0.0649,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "non-infarcted area ratio",
+   "confidence_0_to_1": 0.75,
+   "note": "Y axis is the NON-infarcted ipsilateral area / total non-infarcted area (axis label), not infarct ratio; infarct fraction would be 1 - value if so defined; check text. Bars from zero."
+  },
+  {
+   "group_id": "R00338_g02",
+   "figure_id": "Figure 1b",
+   "panel": "b (MCAO bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00338_1b_D1b.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 773,
+    "v0": 0,
+    "p1": 120,
+    "v1": 0.8,
+    "scale": "linear"
+   },
+   "mean_px": 536,
+   "err_px": 480,
+   "mean": 0.2904,
+   "dispersion_value": 0.0686,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "non-infarcted area ratio",
+   "confidence_0_to_1": 0.75,
+   "note": "Y axis is the NON-infarcted ipsilateral area / total non-infarcted area (axis label), not infarct ratio; infarct fraction would be 1 - value if so defined; check text. Bars from zero."
+  }
+ ]
+}

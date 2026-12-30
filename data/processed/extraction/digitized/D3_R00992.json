@@ -1,0 +1,31 @@
+{
+ "screen_id": "R00992",
+ "groups": [
+  {
+   "group_id": "R00992_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B (IR bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00992_g01_D3.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 229.3,
+    "v0": 0,
+    "p1": 20.7,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 61,
+   "err_px": 56.3,
+   "mean": 24.2,
+   "dispersion_value": 0.68,
+   "dispersion_type": "SD",
+   "n": 3,
+   "unit": "percent infarct volume",
+   "confidence_0_to_1": 0.75,
+   "closer_to": "neither",
+   "why_they_differed": "Sub-pixel reading noise on short error bar; both within 1%",
+   "note": "Black IR bar; dispersion type SD as read by D1/D2, not verified"
+  }
+ ]
+}

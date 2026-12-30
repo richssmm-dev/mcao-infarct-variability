@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00227",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Groups listed; no random method described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male rats 220–350 g; group weights not compared."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Blinding of surgeon or caregivers not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blinding stated for neuroscore and cylinder test only, not infarct volume."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "10 per group allocated; 8 vehicle and 7 atorvastatin analysed, unexplained."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Post-treatment groups' infarct results \"data not shown\"."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Funded by Pfizer, atorvastatin maker; no conflict of interest statement."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 4,
+ "notes": "Abstract states 10 per group, figure legends give 8 and 7. blinded_assessment 0: blinding covers behaviour only."
+}

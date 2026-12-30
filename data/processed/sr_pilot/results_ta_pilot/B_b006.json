@@ -1,0 +1,227 @@
+{
+ "label": "B:b006@71e8c97f9e9574febcc8d1a48a36894e587258a9bc300563c5180fb38864b76d",
+ "decisions": [
+  {
+   "id": "R00193",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with model control group, acupuncture intervention"
+  },
+  {
+   "id": "R00194",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient MCAO, cell transplantation timing groups, original study"
+  },
+  {
+   "id": "R00195",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with model group and treatments"
+  },
+  {
+   "id": "R00196",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with saline model group"
+  },
+  {
+   "id": "R00197",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO, anti-CCR2 blocking versus control"
+  },
+  {
+   "id": "R00198",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R drug study with infarct volume"
+  },
+  {
+   "id": "R00199",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient focal ischemia, time-course characterisation"
+  },
+  {
+   "id": "R00200",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with untreated I/R group"
+  },
+  {
+   "id": "R00201",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO/R with stimulation versus untreated"
+  },
+  {
+   "id": "R00202",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, zolpidem versus vehicle"
+  },
+  {
+   "id": "R00203",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with exosome injections and comparison groups"
+  },
+  {
+   "id": "R00204",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, AP-39 treatment versus stroke group"
+  },
+  {
+   "id": "R00205",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO validation with dexmedetomidine versus model"
+  },
+  {
+   "id": "R00206",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO characterisation study"
+  },
+  {
+   "id": "R00207",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse dMCAO, dose groups versus control"
+  },
+  {
+   "id": "R00208",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAo, drug versus control"
+  },
+  {
+   "id": "R00209",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with DMSO control group"
+  },
+  {
+   "id": "R00210",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO, berberine treatment study"
+  },
+  {
+   "id": "R00211",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Mouse MCAO methods paper on IgG staining; control group unclear"
+  },
+  {
+   "id": "R00212",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO versus sham characterisation, scRNA-seq"
+  },
+  {
+   "id": "R00213",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO antibody test included, wild-type rats"
+  },
+  {
+   "id": "R00214",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO with untreated stroke control, infarct volume"
+  },
+  {
+   "id": "R00215",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse dMCAO young versus aged"
+  },
+  {
+   "id": "R00216",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with and without GTN, infarct volumes"
+  },
+  {
+   "id": "R00217",
+   "d": "include",
+   "code": "INC",
+   "why": "Humanized mice MCAO antibody treatment study"
+  },
+  {
+   "id": "R00218",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO with model group and EA"
+  },
+  {
+   "id": "R00219",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse DH-MCAO time-course characterisation"
+  },
+  {
+   "id": "R00220",
+   "d": "include",
+   "code": "INC",
+   "why": "Knockout mice in focal cerebral ischemia model"
+  },
+  {
+   "id": "R00221",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, saponin treatment study"
+  },
+  {
+   "id": "R00222",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model with cell delivery, infarct quantified"
+  },
+  {
+   "id": "R00223",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R model versus Rg3 treatment"
+  },
+  {
+   "id": "R00224",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO, PlexinD1 inhibition study"
+  },
+  {
+   "id": "R00225",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO versus EA groups"
+  },
+  {
+   "id": "R00226",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, nanoparticle treatment; original article"
+  },
+  {
+   "id": "R00227",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, 2-BFI treatment, infarction measured"
+  },
+  {
+   "id": "R00228",
+   "d": "include",
+   "code": "INC",
+   "why": "Conditional knockout mice MCAO, infarct reduced"
+  },
+  {
+   "id": "R00229",
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic rat MCAO, herbal decoction treatment"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "screen_id": "P00115",
+ "groups": [
+  {
+   "group_id": "P00115_g01",
+   "figure_id": "Fig 5C",
+   "panel": "Model group",
+   "image": "data/raw/preprint_figures/P00115_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 551.5,
+    "v0": 0,
+    "p1": 217.5,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 249,
+   "err_px": 14,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% cerebral infarction rate by weight",
+   "confidence_0_to_1": 0.9,
+   "note": "Seven bars. Model group is the untreated MCAO arm. Caption gives n = 6 for this panel (n = 12 for the two behavioural panels) and mean +/- SD. The whisker is tight, a CV near 0.05, and is worth a second look at D2. Calibration and bar were relocated by tick detection and colour threshold after the first reading, which had used ticks estimated by eye; the mean moved by 0.06 and the SD by 0.03, so the change is immaterial but the record now carries measured positions. This is the study kept from the P00077 to P00115 duplicate pair."
+  },
+  {
+   "group_id": "P00115_g02",
+   "figure_id": "Fig 5C",
+   "panel": "Vehicle group",
+   "image": "data/raw/preprint_figures/P00115_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 551.5,
+    "v0": 0,
+    "p1": 217.5,
+    "v1": 25,
+    "scale": "linear"
+   },
+   "mean_px": 255,
+   "err_px": 14,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% cerebral infarction rate by weight",
+   "confidence_0_to_1": 0.9,
+   "note": "The solvent arm, the third bar, read as a control group in its own right alongside the model group; the first reading of this study had set it aside, which left the queue's second group unread. Same panel, same calibration and the same fourteen-pixel whisker as the model arm, so its CV is also near 0.05. Bar top and cap located by colour threshold on the dark red fill and by row profile."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00133",
+ "groups": [
+  {
+   "group_id": "P00133_g01",
+   "figure_id": "Fig 3G",
+   "panel": "tMCAO 24 h (WT + vehicle)",
+   "image": "data/raw/preprint_figures/P00133_p23.png",
+   "page": 23,
+   "calibration": {
+    "axis": "y",
+    "p0": 1640,
+    "v0": 0,
+    "p1": 1398,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 1472,
+   "err_px": 38,
+   "dispersion_type": "unclear",
+   "n": 6,
+   "unit": "% infarction volume",
+   "confidence_0_to_1": 0.55,
+   "note": "Panel G is a very small scatter of four points with long whiskers; the reading is coarse and should be checked at D2. The 24 h vehicle arm is taken as the control, matching the standard timepoint. Caption gives N = 6 per group but never says whether the whiskers are SD or SEM."
+  }
+ ]
+}

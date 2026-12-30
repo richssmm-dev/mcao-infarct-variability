@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00047",
+ "groups": [
+  {
+   "group_id": "R00047_g01",
+   "figure_id": "Results text; Fig 1-4",
+   "image": "fig_R00047_g01_V.png",
+   "calibration": {
+    "p0": 696,
+    "v0": 0,
+    "p1": 55,
+    "v1": 120,
+    "scale": "linear"
+   },
+   "mean_px": 210,
+   "err_px": 147,
+   "mean": 91.0,
+   "dispersion_value": 11.8,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "C57Bl/6 transient MCAO Control bar"
+  },
+  {
+   "group_id": "R00047_g02",
+   "figure_id": "Results text; Fig 1-4",
+   "image": "fig_R00047_g02_V.png",
+   "calibration": {
+    "p0": 557,
+    "v0": 20,
+    "p1": 153,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 201,
+   "err_px": 132,
+   "mean": 72.9,
+   "dispersion_value": 10.3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.9,
+   "note": "129SvEv transient MCAO Control bar"
+  }
+ ]
+}

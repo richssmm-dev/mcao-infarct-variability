@@ -1,0 +1,37 @@
+{
+ "screen_id": "R01829",
+ "groups": [
+  {
+   "group_id": "R01829_g01",
+   "figure_id": "Fig 6G",
+   "panel": "G",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01829_G_D1.png",
+   "page": 10,
+   "calibration": {
+    "axis": "y",
+    "p0": 561,
+    "v0": 0,
+    "p1": 80,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": 36.67,
+   "dispersion_value": 2.85,
+   "dispersion_type": "individual_points",
+   "points": [
+    49.06,
+    38.75,
+    36.76,
+    34.43,
+    32.1,
+    28.94
+   ],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.6,
+   "note": "Violin plot with points; mean computed from 6 read points (SD 6.98, SEM 2.85 computed, caption says SEM). Violin median line 35.76, quartiles 31.93-41.25."
+  }
+ ]
+}

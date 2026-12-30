@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00152",
+ "groups": [
+  {
+   "group_id": "R00152_g03",
+   "figure_id": "Fig 3A",
+   "image": "data/raw/pdf_pages/fig_R00152_g03_V.png",
+   "calibration": {
+    "p0": 1072,
+    "v0": 0,
+    "p1": 97,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 433,
+   "err_px": 362,
+   "mean": 32.77,
+   "dispersion_value": 3.64,
+   "unit": "% hemispheric lesion volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Time point not specified in group label; reported Day 7 DMEM bar (white). Other days from same figure: Day 2 mean 38.77 (err 4.97), Day 14 mean 29.69 (err 3.69). Error bar assumed SEM/SD as plotted (type not read from figure). While locating the figure the page render also showed Results text with printed values; measurement taken from figure pixels."
+  }
+ ]
+}

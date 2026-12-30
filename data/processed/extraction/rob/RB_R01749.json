@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01749",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Animals allocated \"randomly\" to three groups; method not stated."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "No group comparison of baseline weight or age reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "All surviving animals analysed; random selection not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Neurological score by observer unaware of treatment; blinding of TTC infarct analysis not stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "Control 5/12 died (41%), excluded; only survivors (n=7) analysed, likely biasing control volume and variance."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Neurological score, infarct volume and swelling all reported."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Small groups; pitavastatin group differential mortality (22% vs 41%) alters survivor population."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 1,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 6,
+ "notes": "Persian article with English abstract; text read via extracted (RTL, noisy) PDF text. Isoflurane 2.5%; body temperature 37–38 °C by heating lamp. Conflict statement not found."
+}

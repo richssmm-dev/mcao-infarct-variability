@@ -1,0 +1,97 @@
+{
+ "screen_id": "R01542",
+ "groups": [
+  {
+   "group_id": "R01542_g01",
+   "figure_id": "Fig 2b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 773.5,
+    "v0": 0,
+    "p1": 102.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 315.5,
+   "err_px": 296.5,
+   "mean": 34.13,
+   "dispersion_value": 1.41,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 19,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "tMCAO scatter with mean+-SEM; mean line and cap line centres used; top cap 296.5, bottom cap 333.5 (symmetric)."
+  },
+  {
+   "group_id": "R01542_g02",
+   "figure_id": "Fig 3b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_g02_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 749.5,
+    "v0": 0,
+    "p1": 92.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 298.5,
+   "err_px": 285.5,
+   "mean": 34.32,
+   "dispersion_value": 1.05,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 14,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "tMCAO; cap centres 285.5/313.5 (half-width 14 px); mean line centre 298.5. Cap centres used."
+  },
+  {
+   "group_id": "R01542_g03",
+   "figure_id": "Fig 4b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_g03_H.png",
+   "page": 6,
+   "dpi": 600,
+   "calibration": {
+    "p0": 822,
+    "v0": 0,
+    "p1": 174,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 379.5,
+   "err_px": 362,
+   "mean": 34.14,
+   "dispersion_value": 1.35,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 17.5,
+   "confidence_0_to_1": 0.9,
+   "agrees_with_previous": true,
+   "note": "tMCAO; cap centres 362/397 symmetric about mean 379.5."
+  },
+  {
+   "group_id": "R01542_g05",
+   "figure_id": "Fig 5b",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01542_g05_H.png",
+   "page": 7,
+   "dpi": 600,
+   "calibration": {
+    "p0": 690.5,
+    "v0": 0,
+    "p1": 148.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 320.5,
+   "err_px": 305.5,
+   "mean": 34.13,
+   "dispersion_value": 1.39,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 15,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "tMCAO I/R 3h/24h bar; red caps at 305.5/335.5, mean taken at cap midpoint 320.5 (bar-top stroke centre 323.5 would give 33.86; bar top outer edge 321). Mean 34.13 vs previous 33.925; dispersion 1.39 vs previous 1.6."
+  }
+ ]
+}

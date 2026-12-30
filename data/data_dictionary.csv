@@ -1,0 +1,74 @@
+level,field,type,allowed_values,definition
+study,screen_id,string,R00001...,ID from title/abstract screening (data/processed/screening_ta.csv)
+study,ft_decision,category,include|exclude|unclear,Full-text eligibility (protocol/screening/ft_screening_protocol.md)
+study,ft_code,category,INC|UNC|E1|E2|E3|E4|E5|E6|E7|E9,First failing criterion (E-codes as in the full-text protocol)
+study,ft_why,string,,Deciding fact (max 25 words)
+study,doi,string,,DOI as printed in the article
+study,first_author,string,,Surname of first author
+study,year,integer,,Publication year
+study,country,string,,Country of the corresponding author's affiliation
+study,journal,string,,Journal name
+study,funding_source,string,,"Funders as stated, or 'not reported'"
+study,conflict_of_interest_stated,category,none_declared|declared|not_reported,Competing-interest statement
+study,randomization,category,yes|no|not_reported,Random allocation to groups stated
+study,allocation_concealment,category,yes|no|not_reported,Concealment of allocation stated
+study,blinded_surgery,category,yes|no|not_reported,Surgeon blinded to group during ischaemia induction
+study,blinded_outcome,category,yes|no|not_reported,Infarct assessor blinded
+study,sample_size_calculation_reported,category,yes|no,A priori sample size or power calculation reported
+study,exclusion_criteria_prespecified,category,yes|no|not_reported,Animal exclusion criteria stated
+study,arrive_compliance_statement,category,yes|no,ARRIVE guidelines cited as followed
+study,animal_welfare_approval,category,yes|no|not_reported,Ethics committee approval stated
+study,mortality_reported,category,yes|zero_stated|no,Deaths among ischaemic animals reported (numbers or %)
+study,exclusions_reported,category,yes|zero_stated|no,Post-surgery exclusions reported
+group,group_label,string,,Short description of the control group (e.g. 'vehicle 24 h TTC exp 1')
+group,experiment_label,string,,Experiment the group belongs to (for study > experiment > group hierarchy)
+group,control_type,category,vehicle|no_treatment|empty_vector_shRNA|control_IgG|wild_type_untreated|other,Type of control (protocol 10.2)
+group,species,category,rat|mouse,
+group,strain,string,,"e.g. Sprague-Dawley, Wistar, C57BL/6J"
+group,sex,category,male|female|both|not_reported,
+group,age_weeks,number,,Age in weeks (midpoint if a range); blank if not reported
+group,weight_g,number,,Body weight in grams (midpoint if a range); blank if not reported
+group,supplier,string,,Animal supplier
+group,comorbidity_model,string,,"none, or e.g. SHR, diabetic (STZ), db/db, aged, obese (HFD)"
+group,occlusion_method,category,filament|distal_electrocoagulation|distal_ligation|distal_clip|distal_FeCl3|embolic_clot|embolic_thrombin|other,
+group,filament_type_coating,string,,"e.g. silicone-coated nylon (Doccol 6-0), heat-blunted nylon, poly-L-lysine"
+group,filament_diameter,string,,As stated (e.g. 0.23 mm tip)
+group,occlusion_duration_min,number,,Minutes of occlusion (blank if permanent)
+group,permanent_or_transient,category,transient|permanent|unclear,
+group,reperfusion_confirmed,category,yes|no|not_reported,Reperfusion verified (e.g. LDF recovery)
+group,cbf_monitoring_laser_doppler,category,yes|no|not_reported,Laser Doppler or laser speckle used during occlusion
+group,cbf_reduction_threshold,string,,Inclusion threshold for CBF drop (e.g. '>70%')
+group,anesthetic_agent,string,,"e.g. isoflurane, chloral hydrate, pentobarbital, ketamine/xylazine"
+group,anesthesia_duration,string,,As stated
+group,temperature_control,category,yes|no|not_reported,Body temperature monitored and maintained
+group,surgeon_experience_reported,category,yes|no,
+group,infarct_method,category,TTC|MRI|histology|other,
+group,assessment_timepoint_h,number,,Hours after ischaemia onset at which infarct was measured
+group,slice_thickness_mm,number,,
+group,edema_correction,category,yes|no|not_reported,Indirect / Swanson / Lin correction applied
+group,unit_reported,string,,Unit exactly as reported
+group,unit_category,category,mm3|pct_hemisphere_ipsi|pct_hemisphere_contra|pct_brain|pct_unspecified|area_slice|other,Protocol 12.1 categories; pct_unspecified = % without stated denominator (category f)
+group,n_allocated,integer,,Animals allocated to the group
+group,n_analyzed,integer,,Animals analysed for infarct (exact number)
+group,n_reported_how,category,exact|range|per_group_statement|derivable|not_reported,
+group,infarct_mean,number,,Mean (or central value) of the control group; blank if only in a figure
+group,dispersion_value,number,,SD/SEM/CI half-width etc. as reported; blank if only in a figure
+group,dispersion_type,category,SD|SEM|CI|IQR|range|individual_points|unclear,unclear = type not stated anywhere (ambiguity_flag=1)
+group,median,number,,
+group,iqr,string,,Q1-Q3 as reported
+group,range,string,,min-max as reported
+group,value_source,category,text|table|figure,Where the control mean appears (table > text > figure)
+group,figure_id,string,,Figure and panel holding the value (e.g. Fig 2B); used for the digitisation queue
+group,digitized_flag,0/1,0|1,1 if values were later obtained by digitisation (kept apart for sensitivity analysis)
+group,ambiguity_flag,0/1,0|1,1 if any value or its type is uncertain
+group,ambiguity_note,string,,Reason for ambiguity
+group,mortality_n,integer,,Deaths in this control group (blank if not reported)
+group,excluded_n,integer,,Exclusions in this control group (blank if not reported)
+group,exclusion_reasons,string,,
+group,neuro_score_scale,string,,"e.g. Longa 0-4, mNSS 0-18"
+group,neuro_score_mean,number,,
+group,neuro_score_dispersion,string,,Value and type (e.g. '0.5 SD')
+provenance,page_or_section,string,,Page (PDF) or section heading (XML text) holding the values
+provenance,table_or_figure_id,string,,
+provenance,extractor_confidence_0_to_1,number,0-1,Extractor's confidence in this group's values
+provenance,extractor,string,,Reviewer label and model (filled by the pipeline)

@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00032",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00032_g01",
+   "figure_id": "Fig 4B",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00032_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 691.5,
+    "v0": 0,
+    "p1": 398.5,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 467.5,
+   "err_px": 33,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct ratio (infarcted over total brain volume)",
+   "confidence_0_to_1": 0.85,
+   "note": "Second reading. Four arms: sham, MCAO, MCAO with a negative-control exosome and MCAO with the miR-26a-5p mimic. The plain MCAO bar is the untreated arm the queue calls the saline control. Ticks every 58.6 pixels per ten per cent from 398.5 down to 691.5. The bar's top outline runs six pixels thick, so its centre at 467.5 is taken as the value; the cap sits at 434.5 above a four-pixel stem. The text declares mean plus or minus SD and the extraction recorded n = 6."
+  }
+ ]
+}

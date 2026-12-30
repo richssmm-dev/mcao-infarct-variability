@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01375",
+ "groups": [
+  {
+   "group_id": "R01375_g01",
+   "figure_id": "Fig. 1d",
+   "panel": "Fig. 1d",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01375_Fig1d_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 790,
+    "v0": 0,
+    "p1": 144,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 222,
+   "err_px": 181,
+   "mean": 43.96,
+   "dispersion_value": 3.18,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.85,
+   "note": "Control = black T2DM-MCAo bar; zero baseline."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "screen_id": "R01073",
+ "groups": [
+  {
+   "group_id": "R01073_g01",
+   "figure_id": "Fig 2",
+   "panel": "",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01073_f2_D2.png",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 15,
+   "unit": "mm3 (as printed)",
+   "confidence_0_to_1": 0,
+   "note": "Fig 2 shows Sham and NSC-treated groups (1 h to 7 d) only; no MCAO+PBS control (G2) bar. Sham bar ~200 does not match text 191.39. Unreadable for the control group."
+  }
+ ]
+}

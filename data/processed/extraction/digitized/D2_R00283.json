@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00283",
+ "groups": [
+  {
+   "group_id": "R00283_g01",
+   "figure_id": "Fig 3",
+   "panel": "model bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00283_f3_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 428,
+    "v0": 0,
+    "p1": 20,
+    "v1": 30,
+    "scale": "linear"
+   },
+   "mean_px": 98,
+   "err_px": 48,
+   "mean": 24.26,
+   "dispersion_value": 3.68,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarction area of brain (%)",
+   "confidence_0_to_1": 0.9,
+   "note": ""
+  }
+ ]
+}

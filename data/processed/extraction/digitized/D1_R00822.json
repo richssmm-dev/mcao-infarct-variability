@@ -1,0 +1,55 @@
+{
+ "screen_id": "R00822",
+ "groups": [
+  {
+   "group_id": "R00822_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C (MCAO bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00822_1C_D1.png",
+   "page": 2,
+   "calibration": {
+    "axis": "y",
+    "p0": 314,
+    "v0": 0,
+    "p1": 48,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 131,
+   "err_px": 120,
+   "mean": 55.04,
+   "dispersion_value": 3.31,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 8,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.8,
+   "note": "Low-resolution panel; bar from zero baseline."
+  },
+  {
+   "group_id": "R00822_g02",
+   "figure_id": "Fig 5 infarct panel",
+   "panel": "B in image (A in legend), Veh(A)+MCAO bar",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00822_5B_D1.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 302,
+    "v0": 0,
+    "p1": 36,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 137,
+   "err_px": 123,
+   "mean": 49.62,
+   "dispersion_value": 4.21,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 10,
+   "unit": "% of contralateral hemisphere",
+   "confidence_0_to_1": 0.75,
+   "note": "Veh(A) = apocynin vehicle bar (fifth); bar from zero baseline."
+  }
+ ]
+}

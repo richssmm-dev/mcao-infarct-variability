@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01941",
+ "groups": [
+  {
+   "group_id": "R01941_g01",
+   "figure_id": "Fig 2D",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01941_g01_H.png",
+   "page": null,
+   "dpi": 600,
+   "calibration": {
+    "p0": 65.1,
+    "v0": 30,
+    "p1": 221.0,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 64.2,
+   "err_px": 55.7,
+   "mean": 30.17,
+   "dispersion_value": 1.64,
+   "dispersion_type": "SD",
+   "px_per_errorbar": 8.5,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "MCAO bar. Source is g009.jpg at native 600x760; the 600 dpi setting does not add pixels, so measurement is on native pixels with anti-aliased sub-pixel centroid of tick, outline and cap rows. Cap centre row 55.7; bar outline centre 64.2; ticks 40..0 spaced 52 px."
+  }
+ ]
+}

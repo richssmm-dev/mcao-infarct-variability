@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00282",
+ "groups": [
+  {
+   "group_id": "R00282_g01",
+   "figure_id": "Fig 2D (DWI, 1 day, control bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00282_g01_H.png",
+   "page": 5,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1537.5,
+    "v0": 0,
+    "p1": 113.5,
+    "v1": 400,
+    "scale": "linear"
+   },
+   "mean_px": 183,
+   "err_px": 146.5,
+   "mean": 380.5,
+   "dispersion_value": 10.2,
+   "dispersion_type": "error bar (type not stated; SEM presumed)",
+   "px_per_errorbar": 36.5,
+   "confidence_0_to_1": 0.8,
+   "agrees_with_previous": true,
+   "note": "Embedded raster is low resolution (blurred); bar top = centre of box outline (182-184), cap centre 145-148. Ticks 0 (1537.5) and 400 (113.5)."
+  }
+ ]
+}

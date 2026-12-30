@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00743",
+ "groups": [
+  {
+   "group_id": "R00743_g01",
+   "figure_id": "Figure 1 (ischemia bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00743_g01_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 282.5,
+    "v0": 200,
+    "p1": 457.5,
+    "v1": 150,
+    "scale": "linear"
+   },
+   "mean_px": 356,
+   "err_px": 345.5,
+   "mean": 179.0,
+   "dispersion_value": 3.0,
+   "dispersion_type": "SEM (cap centre; upper bar only)",
+   "px_per_errorbar": 10.5,
+   "confidence_0_to_1": 0.4,
+   "agrees_with_previous": false,
+   "note": "Embedded raster very coarse (4 px blocks), so only ~10 px rest on measurement; high resolution does not add information. Bar top edge at 356, cap centre 345.5 (outer edge 343.5 would give 3.6). Dispersion 3.0 vs previous 3.7."
+  }
+ ]
+}

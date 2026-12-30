@@ -1,0 +1,55 @@
+{
+ "screen_id": "R01789",
+ "groups": [
+  {
+   "group_id": "R01789_g01",
+   "figure_id": "Fig. 2C",
+   "panel": "C (I/R bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01789_2C_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 839,
+    "v0": 0,
+    "p1": 138,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 356,
+   "err_px": 443,
+   "mean": 41.34,
+   "dispersion_value": 7.45,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Lower error end 33.89 (upper end 49.04 gives 7.7)."
+  },
+  {
+   "group_id": "R01789_g02",
+   "figure_id": "Fig. 2C",
+   "panel": "C (I/R+shNC bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01789_2C_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 839,
+    "v0": 0,
+    "p1": 138,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 400,
+   "err_px": 297,
+   "mean": 37.57,
+   "dispersion_value": 8.82,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 6,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Upper error end 46.39; lower end 29.19 gives 8.38."
+  }
+ ]
+}

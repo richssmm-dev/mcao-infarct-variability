@@ -1,0 +1,287 @@
+{
+ "label": "B:b020@cc837bc7e12823a5c3bcb1c4f6c5aa7fc51f373a68f8b75ce5c3c93765f908ca",
+ "decisions": [
+  {
+   "id": "R00924",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO chloral hydrate vs control, TTC infarct"
+  },
+  {
+   "id": "R00925",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat filament MCAO, model vs picroside groups"
+  },
+  {
+   "id": "R00926",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse 60 min MCAO rosiglitazone, infarct volume"
+  },
+  {
+   "id": "R00927",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO diabetic vs nondiabetic"
+  },
+  {
+   "id": "R00928",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO/R ALA, infarct volume"
+  },
+  {
+   "id": "R00929",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with alcohol-naive control groups"
+  },
+  {
+   "id": "R00930",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO, PBS control vs stem cell groups"
+  },
+  {
+   "id": "R00931",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model group (saline) vs TMP"
+  },
+  {
+   "id": "R00932",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Rhesus monkeys only"
+  },
+  {
+   "id": "R00933",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO nafamostat vs control, infarct"
+  },
+  {
+   "id": "R00934",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat 2 h MCAO, MCAO vs arjunolic acid, infarct size"
+  },
+  {
+   "id": "R00935",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO expression study with in vivo ischemia"
+  },
+  {
+   "id": "R00936",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO SGLT-1 knockdown, infarct volume"
+  },
+  {
+   "id": "R00937",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO liposomal FK506 treatment study"
+  },
+  {
+   "id": "R00938",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO AOAA doses, infarct volume"
+  },
+  {
+   "id": "R00939",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO exercise vs control, infarct volume"
+  },
+  {
+   "id": "R00940",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model vs minocycline group"
+  },
+  {
+   "id": "R00941",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO, PACAP38 vs saline microarray"
+  },
+  {
+   "id": "R00942",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO isotype control, TTC infarct volume"
+  },
+  {
+   "id": "R00943",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO BMSC treatment with comparison groups"
+  },
+  {
+   "id": "R00944",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO ischemia vs burr hole groups"
+  },
+  {
+   "id": "R00945",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO exenatide, infarction size"
+  },
+  {
+   "id": "R00946",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO triptolide vs model, infarction volume"
+  },
+  {
+   "id": "R00947",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rats scutellarin in vivo plus in vitro"
+  },
+  {
+   "id": "R00948",
+   "d": "include",
+   "code": "INC",
+   "why": "MCAO rat model with TMP treatment"
+  },
+  {
+   "id": "R00949",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse transient focal ischemia, EP1 antagonist or knockout"
+  },
+  {
+   "id": "R00950",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat pMCAO HLJDD components vs control"
+  },
+  {
+   "id": "R00951",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse focal ischemia, genetic TNF variant, infarct volume"
+  },
+  {
+   "id": "R00952",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat temporary MCAO miR-122 mimic, infarction"
+  },
+  {
+   "id": "R00953",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO FosDT knockdown, infarct volume"
+  },
+  {
+   "id": "R00954",
+   "d": "include",
+   "code": "INC",
+   "why": "Diabetic rats 2 h MCAO, BMSC vs saline"
+  },
+  {
+   "id": "R00955",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse MCAO intranasal exendin-4, infarct volume"
+  },
+  {
+   "id": "R00956",
+   "d": "include",
+   "code": "INC",
+   "why": "Aged and young mice MCAO ginsenoside pretreatment"
+  },
+  {
+   "id": "R00957",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO groups with and without diabetes"
+  },
+  {
+   "id": "R00958",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO exercise vs non-exercise groups"
+  },
+  {
+   "id": "R00959",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO andrographolide, brain infarction"
+  },
+  {
+   "id": "R00960",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model group vs CIMT"
+  },
+  {
+   "id": "R00961",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse pMCAO, PACAP38 vs saline control transcriptome"
+  },
+  {
+   "id": "R00962",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat transient MCAO herbal vs control, TTC infarct volume"
+  },
+  {
+   "id": "R00963",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO groups vs PAMD pretreatment"
+  },
+  {
+   "id": "R00964",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rats focal cerebral ischemia, model method not stated"
+  },
+  {
+   "id": "R00965",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Rats cerebral ischemia reperfusion, abstract truncated, model unspecified"
+  },
+  {
+   "id": "R00966",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO model group vs electroacupuncture"
+  },
+  {
+   "id": "R00967",
+   "d": "include",
+   "code": "INC",
+   "why": "Mouse tMCAO transgenic vs C57Bl/6 damage comparison"
+  },
+  {
+   "id": "R00968",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Dissertation on cell labeling; rat MCAO transplantation, comparison unclear"
+  },
+  {
+   "id": "R00969",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat tMCAO CoQ10 vs saline, infarct volume"
+  },
+  {
+   "id": "R00970",
+   "d": "include",
+   "code": "INC",
+   "why": "Rat MCAO with control groups, infarct volume"
+  }
+ ]
+}

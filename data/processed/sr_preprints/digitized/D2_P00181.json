@@ -1,0 +1,28 @@
+{
+ "screen_id": "P00181",
+ "pass": "D2",
+ "groups": [
+  {
+   "group_id": "P00181_g01",
+   "figure_id": "Fig 2d",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00181_p20.png",
+   "page": 20,
+   "calibration": {
+    "axis": "y",
+    "p0": 1493.5,
+    "v0": 0,
+    "p1": 1327.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 1354,
+   "err_px": 23.5,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% cerebral infarct size",
+   "confidence_0_to_1": 0.75,
+   "note": "Second reading. Seven arms: sham, MCAO, two comparator drugs and three PGSF doses; the plain MCAO bar is the control. Caption gives n = 6 per group for the TTC panels, against n = 15 for the behavioural ones. The panel is small, 41.5 pixels per ten per cent, which limits the precision. The top candidate tick at 1290.5 is 37 pixels from the next where every other gap is 41.5, so it is the panel border and not the 50 mark; calibration uses 1327.5 for 40 down to 1493.5 for zero. Hash glyphs at 1320 to 1327, cap at 1330.5, bar top at 1354."
+  }
+ ]
+}

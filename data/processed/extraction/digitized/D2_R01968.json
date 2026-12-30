@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01968",
+ "groups": [
+  {
+   "group_id": "R01968_g01",
+   "figure_id": "Fig 5B",
+   "panel": "B (Vehicle bar)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01968_5B_D2.png",
+   "page": 9,
+   "calibration": {
+    "axis": "y",
+    "p0": 751,
+    "v0": 0,
+    "p1": 111,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 267,
+   "err_px": 252,
+   "mean": 30.25,
+   "dispersion_value": 0.94,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": null,
+   "unit": "infarction size (%)",
+   "confidence_0_to_1": 0.85,
+   "note": "Bar from zero; about 6 individual points visible, n not stated for this panel (n=10 refers to behaviour)."
+  }
+ ]
+}

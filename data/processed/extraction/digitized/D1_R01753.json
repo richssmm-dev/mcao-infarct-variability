@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01753",
+ "groups": [
+  {
+   "group_id": "R01753_g01",
+   "figure_id": "Fig 1C",
+   "panel": "bar",
+   "image": "data/raw/pdf_pages/fig_R01753_1C_D1.png",
+   "page": 5,
+   "calibration": {
+    "axis": "y",
+    "p0": 297,
+    "v0": 0,
+    "p1": 41,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 70,
+   "err_px": 55,
+   "mean": 44.34,
+   "dispersion_value": 2.93,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 5,
+   "unit": "infarct volume (%)",
+   "confidence_0_to_1": 0.75,
+   "note": "MCAO bar (second bar); legend SD. Control-group saline label assumed to be the MCAO bar."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R00336",
+ "groups": [
+  {
+   "group_id": "R00336_g01",
+   "figure_id": "Figure 2A",
+   "image": "data/raw/pdf_pages/fig_R00336_g01_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 1187,
+    "v0": 0,
+    "p1": 467,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 504,
+   "err_px": 478,
+   "mean": 37.9,
+   "dispersion_value": 1.44,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 26,
+   "confidence_0_to_1": 0.85,
+   "agrees_with_previous": true,
+   "note": "24 h bar; line centres of bar top and cap."
+  }
+ ]
+}

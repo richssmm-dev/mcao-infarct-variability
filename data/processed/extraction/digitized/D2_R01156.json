@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01156",
+ "groups": [
+  {
+   "group_id": "R01156_g01",
+   "figure_id": "Fig 4B",
+   "panel": "B vehicle",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01156_Fig4B_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 345,
+    "v0": 0.6,
+    "p1": 124,
+    "v1": 1.0,
+    "scale": "linear"
+   },
+   "mean_px": 244,
+   "err_px": 228,
+   "mean": 0.783,
+   "dispersion_value": 0.04,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": null,
+   "unit": "L/R cerebral volume ratio (viable ipsilateral/contralateral)",
+   "confidence_0_to_1": 0.5,
+   "note": "Box plot: value is median (white line), dispersion = Q3-Q1 (box top px 228, bottom px 250 -> 0.812 to 0.772); whiskers 0.853 to 0.761; ~10 points; ratio not infarct percent; axis ticks approximate."
+  }
+ ]
+}

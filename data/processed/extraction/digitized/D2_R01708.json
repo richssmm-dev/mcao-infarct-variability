@@ -1,0 +1,23 @@
+{
+ "screen_id": "R01708",
+ "groups": [
+  {
+   "group_id": "R01708_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01708_1C_D2.png",
+   "page": null,
+   "calibration": null,
+   "mean_px": null,
+   "err_px": null,
+   "mean": null,
+   "dispersion_value": null,
+   "dispersion_type": "IQR",
+   "points": [],
+   "n": 7,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.0,
+   "note": "Box plot (Stroke) too small/low resolution (panel ~100 px wide, ~2 px per mm3, overlapping dots) to read median and quartiles reliably; left null."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "screen_id": "P00192",
+ "pass": "D3",
+ "groups": [
+  {
+   "group_id": "P00192_g01",
+   "figure_id": "NA",
+   "panel": "MCAO",
+   "mean_value": 37.21,
+   "dispersion_value": 0.77,
+   "dispersion_type": "SEM",
+   "n": 6,
+   "unit": "% (infarct area / total brain area)",
+   "value_source": "text",
+   "confidence_0_to_1": 0.7,
+   "note": "D3 adjudication, from the text reading. A dispersion of 0.77 on a mean of 37.21 is implausibly tight for a control group, against 5.2 on 29.67 in the treated arm of the same figure. Kept, with the type resolved to SEM, which is what the figure legend declares for the whole figure, and n = 6, which the same legend gives. Read that way the control's SD is 1.9 rather than 0.77, which is tight but no longer absurd. What remains odd is that the control's dispersion is a seventh of the treated arm's in the same panel, and that oddity is the paper's own: it is exactly the kind of reporting this review exists to measure, not a reason to drop the group."
+  }
+ ]
+}

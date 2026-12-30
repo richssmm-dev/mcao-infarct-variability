@@ -1,0 +1,119 @@
+{
+ "screen_id": "R00861",
+ "groups": [
+  {
+   "group_id": "R00861_g02",
+   "figure_id": "Fig 2B",
+   "image": "fig_R00861_2B_V.png",
+   "calibration": {
+    "p0": 423,
+    "v0": 0,
+    "p1": 42,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 305,
+   "err_px": 285,
+   "mean": 30.97,
+   "dispersion_value": 36.22,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.5,
+   "note": "group_label empty; bar assigned by group order (assumed): XYF"
+  },
+  {
+   "group_id": "R00861_g03",
+   "figure_id": "Fig 2B",
+   "image": "fig_R00861_2B_V.png",
+   "calibration": {
+    "p0": 423,
+    "v0": 0,
+    "p1": 42,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 277,
+   "err_px": 252,
+   "mean": 38.32,
+   "dispersion_value": 44.88,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.5,
+   "note": "group_label empty; bar assigned by group order (assumed): XXM"
+  },
+  {
+   "group_id": "R00861_g06",
+   "figure_id": "Fig 2C",
+   "image": "fig_R00861_2C_V.png",
+   "calibration": {
+    "p0": 459,
+    "v0": 0,
+    "p1": 50,
+    "v1": 90,
+    "scale": "linear"
+   },
+   "mean_px": 323,
+   "err_px": 295,
+   "mean": 29.93,
+   "dispersion_value": 36.09,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.5,
+   "note": "group_label empty; bar assigned by group order (assumed): XYF"
+  },
+  {
+   "group_id": "R00861_g07",
+   "figure_id": "Fig 2C",
+   "image": "fig_R00861_2C_V.png",
+   "calibration": {
+    "p0": 459,
+    "v0": 0,
+    "p1": 50,
+    "v1": 90,
+    "scale": "linear"
+   },
+   "mean_px": 273,
+   "err_px": 262,
+   "mean": 40.93,
+   "dispersion_value": 43.35,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.5,
+   "note": "group_label empty; bar assigned by group order (assumed): XXM"
+  },
+  {
+   "group_id": "R00861_g10",
+   "figure_id": "Fig 6B",
+   "image": "fig_R00861_6B_V.png",
+   "calibration": {
+    "p0": 482,
+    "v0": 10,
+    "p1": 65,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 367,
+   "err_px": 348,
+   "mean": 34.82,
+   "dispersion_value": 38.92,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.35,
+   "note": "group_label empty; bar assigned by group order (assumed): XXF GDX+E2 (guess)"
+  },
+  {
+   "group_id": "R00861_g11",
+   "figure_id": "Fig 6B",
+   "image": "fig_R00861_6B_V.png",
+   "calibration": {
+    "p0": 482,
+    "v0": 10,
+    "p1": 65,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": 282,
+   "err_px": 272,
+   "mean": 53.17,
+   "dispersion_value": 55.32,
+   "unit": "% contralateral hemisphere",
+   "confidence_0_to_1": 0.35,
+   "note": "group_label empty; bar assigned by group order (assumed): XYF GDX+oil (guess)"
+  }
+ ]
+}

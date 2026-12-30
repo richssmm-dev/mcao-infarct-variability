@@ -1,0 +1,43 @@
+{
+ "screen_id": "R00159",
+ "groups": [
+  {
+   "group_id": "R00159_g01",
+   "figure_id": "Fig 2",
+   "image": "data/raw/pdf_pages/fig_R00159_g01_V.png",
+   "calibration": {
+    "p0": 805,
+    "v0": 200,
+    "p1": 601,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 684,
+   "err_px": 667,
+   "mean": 259.3,
+   "dispersion_value": 8.3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Control (diamond) at 24 h; error bar type (SD/SEM) not stated in figure panel read. Page render showed some article text (no lesion volumes seen)."
+  },
+  {
+   "group_id": "R00159_g02",
+   "figure_id": "Fig 2",
+   "image": "data/raw/pdf_pages/fig_R00159_g01_V.png",
+   "calibration": {
+    "p0": 805,
+    "v0": 200,
+    "p1": 601,
+    "v1": 300,
+    "scale": "linear"
+   },
+   "mean_px": 622,
+   "err_px": 601,
+   "mean": 289.7,
+   "dispersion_value": 10.3,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.8,
+   "note": "Control (diamond) at 48 h; upper error cap at ~600 px approx. at the 300 gridline, so dispersion approximate."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "screen_id": "R01612",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation is not mentioned; only 'There were 10 mice in each group'."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male C57BL/6, 8 weeks old, 21-23 g."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Separate cages with controlled temperature; random placement not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Blind scoring stated only for neurological deficits, not for TTC infarct area."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "n = 10 per group reported; deaths and exclusions never mentioned."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Outcomes described in Methods, including TTC infarct area, are reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Incompatible timelines (24 h sacrifice, four-day dosing, five-day water maze); same n for destructive assays."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 6,
+ "notes": "Blinded assessment credited for neurological scoring only. Infarct outcome is area, method poorly specified."
+}

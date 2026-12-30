@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00455",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Animals \"assigned to seven groups\"; randomisation not stated"
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male mice 22-27 g; no between-group baseline comparison"
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described"
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "Mortality percentages given; analysed n and handling of deaths not reported"
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported"
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "Saline control dropped from later analyses after showing similarity to TAT-HA"
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 5,
+ "notes": "Two control groups (saline, TAT-HA). Isoflurane given with nitrous oxide."
+}

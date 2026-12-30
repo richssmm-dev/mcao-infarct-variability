@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00074",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Random allocation not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Male, wide weight range (240-440 g); group weights not reported."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "\"housed under standard conditions\"; order not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "low",
+   "support": "Infarct morphometry performed \"by a blinded investigator (A.R.)\"."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "\"6-7 animals were analyzed\" per group; deaths, exclusions and allocated numbers not reported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "Described outcomes reported; white cells in sLex groups stated as not monitored."
+  },
+  "other_bias": {
+   "judgement": "unclear",
+   "support": "No clear additional problem identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 1,
+  "anaesthetic_without_marked_neuroprotection": 0,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 0,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 3,
+ "notes": "Anaesthetic not stated (methods refer to previous work). No animal welfare statement found in text before reference list."
+}

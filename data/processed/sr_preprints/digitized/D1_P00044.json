@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00044",
+ "groups": [
+  {
+   "group_id": "P00044_g01",
+   "figure_id": "Fig 1B",
+   "panel": "1 day (IS)",
+   "image": "data/raw/preprint_figures/P00044_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 989,
+    "v0": 0,
+    "p1": 720,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 929,
+   "err_px": 37,
+   "dispersion_type": "unclear",
+   "n": null,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.75,
+   "note": "Natural-history study of tMCAO with no treatment arm, so the MCAO animals are themselves the control group; the 1-day point is taken as the one comparable to the 24 h measurement used elsewhere in the review. The left sub-panel draws the 1-day bar black and the 1-week bar grey, which matches the IS/EI legend of the right sub-panel, but the text settles it: the largest infarct size (IS) was observed 1 week post-stroke, and only IS peaks there, so both bars are IS. Two things are not recoverable: the paper's statistics section names only a t-test and never says whether the whiskers are SD or SEM, and n is given as a range (5 to 29 per group) rather than per group, so n is left empty for imputation. Read from a 4x crop."
+  }
+ ]
+}

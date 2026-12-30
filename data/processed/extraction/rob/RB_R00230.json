@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00230",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Treatments infused into \"3 separate groups\"; no random allocation mentioned."
+  },
+  "baseline_characteristics": {
+   "judgement": "unclear",
+   "support": "Rats male, 260-280 g; mice \"matching\"; no group comparison for rats."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Housing not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Computer-assisted infarct analysis; no blinding stated."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "unclear",
+   "support": "No deaths or exclusions reported; allocated n not stated; group n differs between assays."
+  },
+  "selective_reporting": {
+   "judgement": "high",
+   "support": "Rat infarct volume reported for saline and tPA, not for tPA plus tranexamic acid."
+  },
+  "other_bias": {
+   "judgement": "low",
+   "support": "No pooling of experiments affecting infarct volume identified."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 1,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 1,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 0
+ },
+ "camarades_score": 5,
+ "notes": "Comorbidity applies to the rat experiment (SHR) only; mouse experiment uses tPA knockouts and wild types."
+}

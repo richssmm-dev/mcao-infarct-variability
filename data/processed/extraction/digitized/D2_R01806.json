@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01806",
+ "groups": [
+  {
+   "group_id": "R01806_g01",
+   "figure_id": "Fig 2A",
+   "panel": "infarct volume bar chart",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01806_p7A_D2.png",
+   "page": 7,
+   "calibration": {
+    "axis": "y",
+    "p0": 715,
+    "v0": 0,
+    "p1": 88,
+    "v1": 60,
+    "scale": "linear"
+   },
+   "mean_px": 213,
+   "err_px": 157,
+   "mean": 48.04,
+   "dispersion_value": 5.36,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.8,
+   "note": "Y-axis labelled 'Infarct volume' (legend: infarction volume rate, %); Model = 2nd bar (red). Error bar upper end read."
+  }
+ ]
+}

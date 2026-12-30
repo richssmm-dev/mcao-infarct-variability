@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00152",
+ "groups": [
+  {
+   "group_id": "R00152_g03",
+   "figure_id": "Fig 3A",
+   "image": "fig_R00152_g03_V.png",
+   "calibration": {
+    "p0": 790,
+    "v0": 0,
+    "p1": 68,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 449,
+   "err_px": 402,
+   "mean": 23.6,
+   "dispersion_value": 3.3,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.35,
+   "note": "group_label empty; assumed MSC-BDNF at day 14 (last bar). Others: day2 DMEM 38.5, Fibro 37.7, MSC 37.7, MSC-BDNF 34.9; day7 32.5, 31.4, 30.6, 25.4; day14 DMEM 29.6, Fibro 27.4, MSC 26.2. Dispersion = upper whisker minus mean."
+  }
+ ]
+}

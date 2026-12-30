@@ -1,0 +1,24 @@
+{
+ "screen_id": "R00072",
+ "groups": [
+  {
+   "group_id": "R00072_g01",
+   "figure_id": "Fig. 2 (per-slice)",
+   "image": "fig_R00072_g01_V.png",
+   "calibration": {
+    "p0": 515,
+    "v0": 0,
+    "p1": 67,
+    "v1": 100,
+    "scale": "linear"
+   },
+   "mean_px": null,
+   "err_px": null,
+   "mean": 318.7,
+   "dispersion_value": null,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.7,
+   "note": "Figure plots per-slice volumes (8 slices); non-treated open squares read: 4.0,30.6,46.2,65.6,65.0,46.7,28.8,31.9; total = sum 318.7 mm3 (reading 2 style). Reading 1 (65.85) is a single slice. Per-slice error bars only, no total SD."
+  }
+ ]
+}

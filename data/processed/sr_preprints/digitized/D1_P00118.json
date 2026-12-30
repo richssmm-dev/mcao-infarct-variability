@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00118",
+ "groups": [
+  {
+   "group_id": "P00118_g01",
+   "figure_id": "Fig 3C",
+   "panel": "MCAO",
+   "image": "data/raw/preprint_figures/P00118_p18.png",
+   "page": 18,
+   "calibration": {
+    "axis": "y",
+    "p0": 1755,
+    "v0": 0,
+    "p1": 1043,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 1449,
+   "err_px": 52,
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.9,
+   "note": "MCAO alone is the control; DS is diethyl succinate, which here worsens the infarct rather than protecting. Caption gives n = 6 and the methods say all experimental data were expressed as mean +/- SD. Read from a 5x crop."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "screen_id": "R01336",
+ "groups": [
+  {
+   "group_id": "R01336_g01",
+   "figure_id": "Fig 1C",
+   "image": "fig_R01336_g01_H.png",
+   "page": 3,
+   "dpi": 600,
+   "calibration": {
+    "p0": 81.5,
+    "v0": 80,
+    "p1": 884.5,
+    "v1": 0,
+    "scale": "linear"
+   },
+   "mean_px": 281,
+   "err_px": 271,
+   "mean": 60.12,
+   "dispersion_value": 1.0,
+   "dispersion_type": "SEM",
+   "px_per_errorbar": 10,
+   "confidence_0_to_1": 0.7,
+   "agrees_with_previous": true,
+   "note": "WT MCAO bar. Mean at bar outline centre, outer edge of cap used (cap line is thick, ~6 px; cap centre would give 0.75). Previous 1.195; difference within cap-convention ambiguity."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "screen_id": "R00590",
+ "groups": [
+  {
+   "group_id": "R00590_g01",
+   "figure_id": "Fig 1C",
+   "panel": "C",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R00590_F1C_D2.png",
+   "page": 4,
+   "calibration": {
+    "axis": "y",
+    "p0": 262,
+    "v0": 0,
+    "p1": 52,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "mean_px": 107,
+   "err_px": 82,
+   "mean": 36.9,
+   "dispersion_value": 5.96,
+   "dispersion_type": "unclear",
+   "points": [],
+   "n": 6,
+   "unit": "%",
+   "confidence_0_to_1": 0.7,
+   "note": "Legend does not state error-bar type (methods SD); one-sided upper bar read."
+  }
+ ]
+}

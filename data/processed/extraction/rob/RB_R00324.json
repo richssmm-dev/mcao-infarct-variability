@@ -1,0 +1,59 @@
+{
+ "screen_id": "R00324",
+ "syrcle": {
+  "sequence_generation": {
+   "judgement": "unclear",
+   "support": "Allocation method not described."
+  },
+  "baseline_characteristics": {
+   "judgement": "low",
+   "support": "Male Wistar, 280-305 g; pre-stroke MAP not significantly different."
+  },
+  "allocation_concealment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_housing": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_caregivers": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "random_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "blinding_outcome_assessment": {
+   "judgement": "unclear",
+   "support": "Not described."
+  },
+  "incomplete_outcome_data": {
+   "judgement": "high",
+   "support": "23 rats stated, group sizes total 35; only Bederson 3 analysed; exclusions and deaths unreported."
+  },
+  "selective_reporting": {
+   "judgement": "low",
+   "support": "BP, infarct, hemoglobin and neurological results all reported."
+  },
+  "other_bias": {
+   "judgement": "high",
+   "support": "Inconsistent n (saline 12 vs 18; 23 rats); author consults for Pfizer, AstraZeneca, BMS-Sanofi."
+  }
+ },
+ "camarades": {
+  "peer_reviewed_publication": 1,
+  "temperature_control": 0,
+  "random_allocation": 0,
+  "blinded_induction": 0,
+  "blinded_assessment": 0,
+  "anaesthetic_without_marked_neuroprotection": 1,
+  "animal_model_comorbidity": 0,
+  "sample_size_calculation": 0,
+  "compliance_animal_welfare_regulations": 1,
+  "conflict_of_interest_statement": 1
+ },
+ "camarades_score": 4,
+ "notes": "Isoflurane for MCAO; ketamine only at termination. Pentobarbital used earlier for telemetry implantation."
+}

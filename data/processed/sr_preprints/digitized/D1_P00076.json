@@ -1,0 +1,27 @@
+{
+ "screen_id": "P00076",
+ "groups": [
+  {
+   "group_id": "P00076_g01",
+   "figure_id": "Fig 1C",
+   "panel": "Stroke",
+   "image": "data/raw/preprint_figures/P00076_p16.png",
+   "page": 16,
+   "calibration": {
+    "axis": "y",
+    "p0": 667,
+    "v0": 0,
+    "p1": 315,
+    "v1": 80,
+    "scale": "linear"
+   },
+   "mean_px": 431,
+   "err_px": 27,
+   "dispersion_type": "SD",
+   "n": 8,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.85,
+   "note": "Stroke is the untreated MCAO control. Eight points are plotted but several overlap, so the bar top and the two whisker caps were read instead; the caps gave 6.2 and 5.9 and were averaged. Axis title and caption both say mean +/- SD; the methods allocate n = 8 per group, which matches the point count. Worth noting for the discussion: this paper states outright that the severity and consistency of brain damage in each group mattered to its design. Read from a 5x crop."
+  }
+ ]
+}

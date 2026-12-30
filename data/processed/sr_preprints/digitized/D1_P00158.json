@@ -1,0 +1,33 @@
+{
+ "screen_id": "P00158",
+ "groups": [
+  {
+   "group_id": "P00158_g01",
+   "figure_id": "Fig 5C",
+   "panel": "tMCAO + ICT + DMSO",
+   "image": "data/raw/preprint_figures/P00158_p22.png",
+   "page": 22,
+   "calibration": {
+    "axis": "y",
+    "p0": 1457,
+    "v0": 0,
+    "p1": 1040,
+    "v1": 50,
+    "scale": "linear"
+   },
+   "points_px": [
+    1303,
+    1331,
+    1349,
+    1360,
+    1369,
+    1379
+   ],
+   "dispersion_type": "SD",
+   "n": 6,
+   "unit": "% infarct volume",
+   "confidence_0_to_1": 0.75,
+   "note": "The untreated tMCAO arm's infarct volume is never quantified. Figure 1B shows its TTC sections as photographs only, and the abstract still claims ICT significantly decreased the infarct volume. The only quantified ischaemic groups are in Figure 5C, where every animal received both tMCAO and ICT and the arms differ by inhibitor: DMSO, U0126, G15. The DMSO arm is taken as the control group of that experiment, but it carries a co-intervention (ICT) and must be coded control_type = vehicle-with-co-treatment, not untreated. All six animals are plotted and the SD comes from the points, agreeing with the whisker. Caption gives mean +/- SD. Read from a 6x crop."
+  }
+ ]
+}

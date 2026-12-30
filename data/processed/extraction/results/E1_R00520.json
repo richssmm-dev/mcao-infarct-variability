@@ -1,0 +1,27 @@
+{
+ "screen_id": "R00520",
+ "ft_decision": "unclear",
+ "ft_code": "UNC",
+ "ft_why": "Rat permanent distal MCAO with vehicle groups; infarct volume values only in Table 1, which is absent from the supplied text file.",
+ "ft_where": "Results 2.1 refers to Table 1 (missing)",
+ "study": {
+  "doi": "",
+  "first_author": "",
+  "year": null,
+  "country": "",
+  "journal": "",
+  "funding_source": "",
+  "conflict_of_interest_stated": "not_reported",
+  "randomization": "yes",
+  "allocation_concealment": "not_reported",
+  "blinded_surgery": "not_reported",
+  "blinded_outcome": "yes",
+  "sample_size_calculation_reported": "no",
+  "exclusion_criteria_prespecified": "yes",
+  "arrive_compliance_statement": "no",
+  "animal_welfare_approval": "yes",
+  "mortality_reported": "no",
+  "exclusions_reported": "no"
+ },
+ "groups": []
+}

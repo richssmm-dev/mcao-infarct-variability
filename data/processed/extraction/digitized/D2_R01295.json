@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01295",
+ "groups": [
+  {
+   "group_id": "R01295_g01",
+   "figure_id": "Fig 3",
+   "panel": "b (cortex)",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/pdf_pages/fig_R01295_f003_D2.png",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 437,
+    "v0": 0,
+    "p1": 277,
+    "v1": 90,
+    "scale": "linear"
+   },
+   "mean_px": 327,
+   "err_px": 308,
+   "mean": 61.88,
+   "dispersion_value": 10.68,
+   "dispersion_type": "SEM",
+   "points": [],
+   "n": 6,
+   "unit": "mm3",
+   "confidence_0_to_1": 0.6,
+   "note": "Group label does not say which region; cortex infarct volume read (striatum and hippocampus also plotted, ~37 and ~7 mm3). Bar = HCHF+MCAO+vehicle (patterned, 2nd bar), drawn from 0. Image file OMCL2019-9658267.003.jpg; low resolution."
+  }
+ ]
+}

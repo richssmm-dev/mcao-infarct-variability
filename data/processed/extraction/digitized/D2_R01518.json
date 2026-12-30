@@ -1,0 +1,30 @@
+{
+ "screen_id": "R01518",
+ "groups": [
+  {
+   "group_id": "R01518_g01",
+   "figure_id": "Fig 1B",
+   "panel": "B",
+   "image": "C:/Users/06444876907/Documents/mcao meta/data/raw/figures/R01518/fnins-15-772401-g001.jpg",
+   "page": null,
+   "calibration": {
+    "axis": "y",
+    "p0": 419,
+    "v0": 0,
+    "p1": 252.5,
+    "v1": 40,
+    "scale": "linear"
+   },
+   "mean_px": 254.5,
+   "err_px": 247,
+   "mean": 39.52,
+   "dispersion_value": 1.8,
+   "dispersion_type": "SD",
+   "points": [],
+   "n": 10,
+   "unit": "% infarct area",
+   "confidence_0_to_1": 0.85,
+   "note": "MCAO bar; ticks from label centres, bar baseline 0 (y=419). Pixel positions measured on source image."
+  }
+ ]
+}
